@@ -42,14 +42,14 @@ export const metadata: Metadata = {
   // present in the SERP title-link and site-name sources; the leading keyword phrase
   // targets commercial queries while the pipe keeps NoorPath visible.
   title: {
-    absolute: "Online Quran Classes for Kids & Adults — Free Trial | NoorPath",
+    absolute: "Online Quran Classes for Kids & Adults — NoorPath Academy | Free Trial",
   },
   description:
     `Live 1-on-1 online Quran classes for kids & adults. Noorani Qaida, Tajweed & Hifz with certified tutors. ${TRIAL.classes} free trial sessions, no credit card. From $${PRICING_PLANS[0].monthlyPriceUsd}/mo.`,
   // No trailing slash — consistent with trailingSlash:false in next.config.ts
   alternates: { canonical: "https://www.noorpath.online" },
   openGraph: {
-    title: "Online Quran Classes for Kids & Adults — Free Trial | NoorPath",
+    title: "Online Quran Classes for Kids & Adults — NoorPath Academy | Free Trial",
     description: `Live 1-on-1 online Quran classes for kids & adults. Noorani Qaida, Tajweed & Hifz with certified tutors. ${TRIAL.classes} free trial sessions, no credit card. From $${PRICING_PLANS[0].monthlyPriceUsd}/mo.`,
     url: "https://www.noorpath.online",
     type: "website",

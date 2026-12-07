@@ -103,6 +103,12 @@ const nextConfig: NextConfig = {
         destination: "/free-quran-classes-online",
         permanent: true,
       },
+      // Search Console reports this truncated URL as a 404 (broken inbound link).
+      {
+        source: "/free-quran-classes-",
+        destination: "/free-quran-classes-online",
+        permanent: true,
+      },
       // ── Root / directory index .html redirects ──────────────────────────────
       {
         source: "/index.html",

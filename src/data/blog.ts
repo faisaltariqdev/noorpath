@@ -30,7 +30,7 @@ export const blogPosts: BlogPost[] = [
     slug: "benefits-of-reading-quran-every-day-in-ramadan",
     title: "Benefits of Reading the Quran Every Day in Ramadan",
     description:
-      "Ten benefits of reading the Quran every day in Ramadan, from a stronger connection with Allah to a lasting habit, with practical tips for individuals and families.",
+      "Ten benefits of reading the Quran every day in Ramadan, from a stronger connection with Allah to a lasting habit, with practical tips for families.",
     category: "Ramadan",
     date: "2026-11-24",
     updatedAt: "2026-11-24",
@@ -424,7 +424,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "allahu-akbar-meaning-in-english",
-    title: "Allahu Akbar Meaning in English — Arabic, When to Say It & Benefits",
+    title: "Allahu Akbar Meaning in English: Arabic, When to Say It",
     description: "Allahu Akbar (الله أكبر) means 'Allah is the Greatest'. Arabic, transliteration, word-by-word meaning, when Muslims say it and its use in Salah and Adhan.",
     category: "Dhikr & Duas",
     date: "2026-07-10",
@@ -776,7 +776,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "subhanallah-meaning",
-    title: "Subhanallah Meaning in English — Arabic, When to Say It & Benefits",
+    title: "Subhanallah Meaning in English: Arabic, When to Say It",
     description: "Subhanallah (سبحان الله) means 'Glory be to Allah'. Its full meaning, when to say it, benefits from Hadith and how it differs from Alhamdulillah.",
     category: "Dhikr & Duas",
     date: "2026-07-03",
@@ -793,9 +793,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "jazakallah-khair-meaning",
-    title: "Jazakallah Khair Meaning & How to Reply to a Man or Woman",
+    title: "Jazakallah Khair Meaning in English + Reply (Man, Woman, Group)",
     description:
-      "Jazakallah Khair (جزاك الله خيرا) means 'May Allah reward you with good'. The correct reply to a man, woman or group — Wa iyyak, Wa iyyaki, Wa iyyakum.",
+      "Jazakallah Khair = 'May Allah reward you with good'. Reply: Wa iyyak (to a man), Wa iyyaki (to a woman), Wa iyyakum (group). Arabic and when to say it.",
     category: "Dhikr & Duas",
     date: "2026-07-03",
     updatedAt: "2026-11-03",
@@ -828,7 +828,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dua-for-anxiety-stress-depression",
-    title: "Dua for Anxiety, Stress & Depression — 15 Duas in Arabic & English",
+    title: "Dua for Anxiety & Stress: 15 Duas in Arabic & English",
     description: "15 authentic duas for anxiety, stress, depression & overthinking — Arabic, transliteration, English meaning, Hadith source and when to recite.",
     category: "Dhikr & Duas",
     date: "2026-07-03",
@@ -920,8 +920,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dua-e-qunoot-arabic-english",
-    title: "Dua e Qunoot — Arabic Text, English Translation & How to Read",
-    description: "Complete guide to Dua e Qunoot with full Arabic text, English translation, transliteration, and step-by-step guide on when and how to recite it.",
+    title: "Dua e Qunoot: Arabic Text, English Translation & Transliteration",
+    description: "Dua e Qunoot in full: Arabic text, English translation and transliteration, plus when to recite it in Witr and how to learn it correctly.",
     category: "Prayers & Duas",
     date: "2025-09-10",
     readTime: "6 min",
@@ -975,7 +975,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "islamic-baby-names-2026",
-    title: "200+ Best Islamic Baby Names 2026 — Arabic Meanings for Boys & Girls",
+    title: "200+ Islamic Baby Names 2026 with Arabic Meanings",
     description: "The ultimate list of Islamic baby names for 2026 — unique, modern, and traditional Arabic names for boys and girls with meanings and origin.",
     category: "Islamic Culture",
     date: "2025-11-15",
@@ -1054,7 +1054,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "five-pillars-of-islam-explained",
-    title: "Five Pillars of Islam — Complete Guide with Quran & Hadith Evidence",
+    title: "Five Pillars of Islam: Complete Guide with Quran & Hadith",
     description: "Learn the Five Pillars of Islam (Arkan al-Islam) with full Quran references, Hadith evidence, and practical guidance for children and new Muslims.",
     category: "Islamic Knowledge",
     date: "2026-04-01",
@@ -1065,7 +1065,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "surah-al-fatiha-arabic-english",
-    title: "Surah Al-Fatiha — Arabic Text, English Translation, Meaning & Benefits",
+    title: "Surah Al-Fatiha: Arabic Text, English Translation & Meaning",
     description: "Complete Surah Al-Fatiha guide: full Arabic text, word-by-word English translation, tafsir, virtues, and how it is the cornerstone of every salah.",
     category: "Quran Learning",
     date: "2026-04-10",
@@ -1087,7 +1087,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "surah-al-kahf-arabic-english-friday",
-    title: "Surah Al-Kahf — Arabic Text, English Translation & Why Read on Friday",
+    title: "Surah Al-Kahf: Arabic, English Translation & Friday Reading",
     description: "Complete Surah Al-Kahf guide: full Arabic text, English translation, word-by-word meaning, and the powerful Hadith about reading it every Friday.",
     category: "Quran",
     date: "2026-06-01",
@@ -1180,7 +1180,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-long-to-memorize-quran",
-    title: "How Long Does It Take to Memorize the Quran? — Complete 2026 Guide",
+    title: "How Long Does It Take to Memorize the Quran? (2026 Guide)",
     description:
       "How long does it take to memorize the Quran? Typical Hifz timelines by age, lessons per week and method, with the Sabaq–Sabqi–Manzil revision system.",
     category: "Hifz & Memorization",
@@ -1249,7 +1249,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "new-muslim-guide-to-reading-quran",
-    title: "New Muslim? How to Start Reading the Quran — Step-by-Step Revert Guide",
+    title: "New Muslim? How to Start Reading the Quran, Step by Step",
     description:
       "New Muslim and want to read the Quran? Where to start, which English translation, learning the Arabic letters, your first surahs and salah basics.",
     category: "Quran Learning",
@@ -1287,7 +1287,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-to-choose-online-quran-teacher",
-    title: "How to Choose an Online Quran Teacher — 12-Point Checklist & Red Flags",
+    title: "How to Choose an Online Quran Teacher: 12-Point Checklist",
     description:
       "How to choose an online Quran teacher: a 12-point checklist — Ijazah, trial class tests, Tajweed accuracy, child safety, pricing traps and red flags.",
     category: "Quran Learning",
@@ -1325,9 +1325,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "attahiyat-full-arabic-english-tashahhud",
-    title: "Attahiyat Full Dua in Arabic & English (Tashahhud + Meaning)",
+    title: "Attahiyat Full Dua: Arabic, English Meaning & Transliteration",
     description:
-      "Attahiyat full dua (Tashahhud) in Arabic with English transliteration and meaning, line by line — when to recite it in Salah, common mistakes and tips for kids.",
+      "Read the full Attahiyat dua (Tashahhud) in Arabic, with English transliteration and meaning line by line. When to recite it in Salah, plus mistakes to avoid.",
     category: "Prayer & Worship",
     date: "2026-07-14",
     updatedAt: "2026-11-03",
@@ -1531,7 +1531,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "muslim-families-europe-balance-school-quran",
-    title: "How Muslim Families in Europe Can Balance School and Quran Learning",
+    title: "Balancing School and Quran Learning for Muslim Families in Europe",
     description:
       "Practical CET/CEST scheduling for European Muslim families — homework, siblings, sustainable plans, and how to use published pricing wisely.",
     category: "Kids & Parenting",
@@ -1612,7 +1612,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dua-before-school-for-kids",
-    title: "Dua Before School for Kids — Short Morning Routine (Arabic & English)",
+    title: "Dua Before School for Kids: Arabic, English & Morning Routine",
     description:
       "Best short dua before school for kids: leaving-home Sunnah, Rabbi zidni ilma, 2-minute morning routine, age tips, and a parent prayer for the school day.",
     category: "Dhikr & Duas",
@@ -1711,7 +1711,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "quran-classes-for-adhd-kids",
-    title: "How to Teach Quran to a Child with ADHD — Short Sessions That Work",
+    title: "How to Teach Quran to a Child with ADHD: Short Sessions",
     description:
       "How to teach Quran to a child with ADHD: 7 steps with 15-minute blocks, movement breaks, varied activities, rewards and tutor teamwork, without shame.",
     category: "Kids & Parenting",
@@ -2487,7 +2487,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "sibling-online-quran-classes-scheduling",
-    title: "Sibling Online Quran Classes — Schedule, Discounts & Same-Tutor Tips",
+    title: "Sibling Online Quran Classes: Schedule, Discounts & Tips",
     description:
       "Online Quran classes for siblings: separate vs shared lessons, family discounts of 15–25%, one tutor or two, and scheduling back-to-back classes.",
     category: "Kids & Parenting",
@@ -2529,7 +2529,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "online-quran-classes-for-teenagers",
-    title: "Online Quran Classes for Teenagers — Fluency, Tajweed or Light Hifz",
+    title: "Online Quran Classes for Teenagers: Fluency, Tajweed, Hifz",
     description:
       "Online Quran classes for teenagers: what to learn after a long break, lesson length, restarting without embarrassment, female tutors and 90-day goals.",
     category: "Kids & Parenting",
@@ -2592,7 +2592,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dua-for-children-arabic-english",
-    title: "Dua for Children — Arabic, English & Protection Duas Parents Teach",
+    title: "Dua for Children: Arabic, English & Protection Duas",
     description:
       "Dua for children in Islam: the prophetic protection dua (Bukhari) and Quran duas for righteous children, in Arabic, transliteration and English.",
     category: "Dhikr & Duas",

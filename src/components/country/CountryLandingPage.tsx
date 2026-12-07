@@ -1,3 +1,5 @@
+import { getCountryLocalFacts } from "@/data/countryLocalFacts";
+import { strengthenGeoTitle } from "@/lib/geoTitle";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -174,7 +176,7 @@ export function countryLandingMetadata(slug: string): Metadata {
   if (!content) throw new Error(`No country landing content for ${slug}`);
   const url = pageUrl(slug);
   return {
-    title: { absolute: content.metaTitle },
+    title: { absolute: strengthenGeoTitle(content.metaTitle) },
     description: content.metaDescription,
     alternates: { canonical: url, languages: getCountryHubHreflang() },
     robots: { index: true, follow: true },
@@ -883,6 +885,28 @@ export default async function CountryLandingPage({ slug }: { slug: string }) {
         <section id="country-guide" style={{ background: "var(--ivory)" }}>
           <div className="max-w-[1000px] mx-auto px-4">
             <CountryQuranClassesGuide guide={countryGuide} eyebrow={`Guide for families in ${content.countryName}`} />
+          </div>
+        </section>
+      )}
+
+      {/* Local facts (sourced) */}
+      {getCountryLocalFacts(slug).length > 0 && (
+        <section aria-labelledby="country-facts-heading">
+          <div className="max-w-[900px] mx-auto px-4">
+            <span className="section-eyebrow">Local facts</span>
+            <h2 id="country-facts-heading" className="section-title">
+              Planning Quran lessons in {content.countryName}: <em className="accent">facts from official sources</em>
+            </h2>
+            <ul style={{ listStyle: "none", padding: 0, margin: "16px 0 0", display: "grid", gap: 12 }}>
+              {getCountryLocalFacts(slug).map((f) => (
+                <li key={f.text} style={{ background: "#fff", border: "1px solid var(--border, #e2e8f0)", borderRadius: 12, padding: "14px 18px", lineHeight: 1.7 }}>
+                  {f.text}{" "}
+                  <a href={f.url} target="_blank" rel="noopener noreferrer" style={{ color: "var(--emerald)", fontSize: ".85rem" }}>
+                    ({f.source}, {f.year})
+                  </a>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
       )}

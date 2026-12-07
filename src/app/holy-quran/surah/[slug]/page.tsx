@@ -55,7 +55,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     `Read Surah ${surah.name} (${surah.arabic}), Quran ${surah.number}, ${surah.verses} ayahs, ${revelationLabel(surah.type)} — verified Uthmani Arabic. Free, no login.`.slice(0, 160);
 
   return {
-    title: { absolute: `${title} | NoorPath` },
+    title: { absolute: `${title} (Uthmani Text) | NoorPath Academy` },
     description,
     alternates: { canonical: url },
     openGraph: {

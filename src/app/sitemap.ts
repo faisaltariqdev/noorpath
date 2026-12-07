@@ -241,6 +241,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/free-quran-teaching-resources`,            priority: 0.85, changeFrequency: "monthly", lastModified: TEACHING_RESOURCES_LAUNCH },
     ...toolsSitemapEntries(BASE),
     { url: `${BASE}/safeguarding`,                             priority: 0.65, changeFrequency: "monthly", lastModified: CONTENT_UPDATE },
+    { url: `${BASE}/refund-policy`,                           priority: 0.6, changeFrequency: "monthly", lastModified: CONTENT_UPDATE },
     { url: `${BASE}/editorial-policy`,                         priority: 0.5,  changeFrequency: "yearly",  lastModified: CONTENT_UPDATE },
     { url: `${BASE}/accessibility-statement`,                  priority: 0.5,  changeFrequency: "yearly",  lastModified: CONTENT_UPDATE },
     { url: `${BASE}/privacy-policy`,                           priority: 0.4,  changeFrequency: "yearly",  lastModified: CONTENT_UPDATE },

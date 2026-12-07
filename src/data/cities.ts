@@ -15,18 +15,18 @@ export interface City {
 }
 
 /**
- * Thin near-duplicate city templates (≈99% overlap after city-name normalisation).
- * Kept live for users/internal links, but excluded from search indexing + sitemap
- * until each page has genuine local differentiation (Google doorway / scaled-content risk).
+ * Cities that stay in search: the four with a long, genuinely unique local guide, plus larger
+ * markets that carry the most demand. Every other city page is built from one shared template
+ * (about 80% identical text), which Google can treat as doorway / scaled content. Those pages
+ * stay live for visitors and internal links but are noindex and canonical to their country hub,
+ * so the hub collects the ranking signals. Add a slug here only after giving that city page
+ * real, verifiable local content.
  */
-export const TEMPLATE_CITY_NOINDEX_SLUGS = new Set<string>([
-  "copenhagen",
-  "espoo",
+export const INDEXABLE_CITY_SLUGS = new Set<string>([
+  "london", "birmingham", "glasgow", "los-angeles",
+  "manchester", "new-york", "houston", "chicago", "toronto", "dubai",
+  "sydney", "melbourne", "dublin", "riyadh", "karachi", "lahore",
 ]);
-
-export function isCityIndexable(slug: string): boolean {
-  return !TEMPLATE_CITY_NOINDEX_SLUGS.has(slug);
-}
 
 const baseCities: City[] = [
   // ── United Kingdom ──────────────────────────────────────────────
@@ -657,6 +657,15 @@ const baseCities: City[] = [
 
 /** Existing city pages plus the Phase 2 city expansion (see citiesNew.ts). */
 export const cities: City[] = [...baseCities, ...newCities];
+
+/** Template city pages excluded from indexing (also drives the generated noindex headers). */
+export const TEMPLATE_CITY_NOINDEX_SLUGS = new Set<string>(
+  cities.map((c) => c.slug).filter((slug) => !INDEXABLE_CITY_SLUGS.has(slug)),
+);
+
+export function isCityIndexable(slug: string): boolean {
+  return !TEMPLATE_CITY_NOINDEX_SLUGS.has(slug);
+}
 
 export function getCity(slug: string): City | undefined {
   return cities.find((c) => c.slug === slug);

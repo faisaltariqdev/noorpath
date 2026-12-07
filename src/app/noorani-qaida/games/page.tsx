@@ -255,6 +255,36 @@ export default function NooraniQaidaGamesHubPage() {
             </div>
           </section>
 
+          <section className="qaida-section" aria-labelledby="practice-by-skill-heading">
+            <span className="qaida-eyebrow">Practice by skill</span>
+            <h2 id="practice-by-skill-heading">After the game, open the matching lesson or worksheet</h2>
+            <p>
+              Each game trains one skill. When your child stumbles, open the page for that skill, read the short
+              explanation together, then go back to the game for a few more rounds.
+            </p>
+            <div className="qaida-grid qaida-grid-topics" style={{ marginTop: "1.25rem" }}>
+              {[
+                { href: `${QAIDA_BASE_PATH}/worksheets/harakat-worksheet`, title: "Harakat worksheet", text: "Printable practice for Fatha, Kasra and Damma." },
+                { href: `${QAIDA_BASE_PATH}/worksheets/tanween-worksheet`, title: "Tanween worksheet", text: "Write and read the doubled vowel signs." },
+                { href: `${QAIDA_BASE_PATH}/worksheets/madd-worksheet`, title: "Madd worksheet", text: "Practise long vowels with simple words." },
+                { href: `${QAIDA_BASE_PATH}/lessons/mixed-movements-tanween`, title: "Mixed movements and Tanween", text: "Read short and doubled vowels in one line." },
+                { href: `${QAIDA_BASE_PATH}/lessons/madd-waw`, title: "Madd with Waw", text: "Learn how Waw stretches the sound." },
+                { href: `${QAIDA_BASE_PATH}/lessons/madd-and-leen`, title: "Madd and Leen", text: "Tell long vowels from soft letters." },
+                { href: `${QAIDA_BASE_PATH}/lessons/quranic-practice`, title: "Quranic practice", text: "Apply Qaida rules to short Quranic words." },
+                { href: `${QAIDA_BASE_PATH}/tajweed/noon-sakinah-tanween`, title: "Noon Sakinah and Tanween", text: "A first look at the rules your child meets next." },
+                { href: `${QAIDA_BASE_PATH}/tajweed/ghunnah`, title: "Ghunnah", text: "The nasal sound, explained for beginners." },
+                { href: `${QAIDA_BASE_PATH}/arabic-letters/sheen`, title: "Letter Sheen", text: "Shape, sound and joining forms." },
+                { href: `${QAIDA_BASE_PATH}/arabic-letters/lam`, title: "Letter Lam", text: "Shape, sound and joining forms." },
+                { href: `${QAIDA_BASE_PATH}/guides/practice`, title: "Daily practice guide", text: "A simple home routine between live lessons." },
+              ].map((item) => (
+                <Link key={item.href} href={item.href} className="qaida-card">
+                  <h3>{item.title}</h3>
+                  <p>{item.text}</p>
+                </Link>
+              ))}
+            </div>
+          </section>
+
           <section className="qaida-section" aria-labelledby="share-games-heading">
             <span className="qaida-eyebrow">Parent to parent</span>
             <h2 id="share-games-heading">Know another parent teaching Noorani Qaida?</h2>

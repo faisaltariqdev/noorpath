@@ -1,3 +1,4 @@
+import { strengthenGeoTitle } from "@/lib/geoTitle";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
@@ -66,7 +67,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (isRebuiltCountry(slug)) {
     const rebuilt = getCountryLandingPageData(slug)!;
     return {
-      title: absolutePageTitle(rebuilt.metaTitle),
+      title: absolutePageTitle(strengthenGeoTitle(rebuilt.metaTitle)),
       description: rebuilt.metaDescription,
       keywords: getLocationKeywords(loc),
       alternates: {
@@ -92,7 +93,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     // absolute: geo titles already end with | NoorPath — avoid layout template doubling
     title: absolutePageTitle(
-      content?.metadataTitle ?? `Online Quran Classes in ${loc.country} | NoorPath Academy`
+      strengthenGeoTitle(content?.metadataTitle ?? `Online Quran Classes in ${loc.country}`)
     ),
     description,
     keywords: getLocationKeywords(loc),

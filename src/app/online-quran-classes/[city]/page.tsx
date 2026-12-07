@@ -11,6 +11,7 @@ import { getCityGuide } from "@/data/cityGuides";
 import { getLocation } from "@/data/locations";
 import { CONTACT, FAMILY_DISCOUNTS, PRICING_PLANS, TRIAL } from "@/lib/academyFacts";
 import { ORGANIZATION_REF } from "@/lib/organizationSchema";
+import { strengthenGeoTitle } from "@/lib/geoTitle";
 import { getCurrencyNote, getLocale, getOpenGraphLocale } from "@/lib/geoSeo";
 import { toWeeklyWorkload } from "@/lib/jsonLd";
 import { CheckCircle, Clock, MapPin, Shield, BookOpen, Users } from "lucide-react";
@@ -40,15 +41,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const rebuilt = getCityLandingPageData(c.slug)!;
     return {
       title: {
-        absolute: rebuilt.metaTitle,
+        absolute: strengthenGeoTitle(rebuilt.metaTitle),
       },
       description: rebuilt.metaDescription,
       keywords: [rebuilt.primaryKeyword, ...rebuilt.secondaryKeywords, ...getCityKeywords(c)],
       alternates: {
-        canonical: `https://www.noorpath.online/online-quran-classes/${c.slug}`,
+        canonical: isCityIndexable(c.slug)
+          ? `https://www.noorpath.online/online-quran-classes/${c.slug}`
+          : `https://www.noorpath.online/locations/${c.countrySlug}`,
       },
+      ...(isCityIndexable(c.slug) ? {} : { robots: { index: false, follow: true } }),
       openGraph: {
-        title: rebuilt.metaTitle,
+        title: strengthenGeoTitle(rebuilt.metaTitle),
         description: rebuilt.metaDescription,
         url: `https://www.noorpath.online/online-quran-classes/${c.slug}`,
         locale: getOpenGraphLocale(c.countrySlug),
@@ -76,7 +80,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     : `https://www.noorpath.online/locations/${c.countrySlug}`;
   return {
     title: {
-      absolute: `Online Quran Classes in ${c.city} — Live 1-on-1 | NoorPath`,
+      absolute: strengthenGeoTitle(`Online Quran Classes in ${c.city} — Live 1-on-1`),
     },
     description,
     keywords: getCityKeywords(c),

@@ -149,7 +149,13 @@ if (rules.size > MAX_STATIC_REDIRECTS) {
 }
 fs.writeFileSync(
   path.join(out, "_redirects"),
-  [...rules].map(([from, to]) => `${from} ${to} 301`).join("\n") + "\n",
+  [...rules].map(([from, to]) => `${from} ${to} 301`).join("\n") +
+    "\n" +
+    // Catch-alls (evaluated after the static rules above). Without them Cloudflare's own
+    // html_handling answers old *.html and trailing-slash URLs with a temporary 307.
+    // Google reports those as "Page with redirect"; a permanent 301 passes ranking signals.
+    "/*.html /:splat 301\n" +
+    "/*/ /:splat 301\n",
 );
 
 // ── 5. _headers ───────────────────────────────────────────────────────────────

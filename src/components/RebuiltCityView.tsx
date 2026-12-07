@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { CheckCircle, Clock, Shield, Star, Users, BookOpen, Sparkles, UserCheck, Calendar, ArrowRight } from "lucide-react";
 import type { CityLandingPageData } from "@/data/cityLandingPages";
+import { getCityLocalFacts } from "@/data/cityLocalFacts";
 import CTAForm from "@/components/CTAForm";
 import WhatsAppLink from "@/components/WhatsAppLink";
 import FaqJsonLd from "@/components/FaqJsonLd";
@@ -328,6 +329,28 @@ export default function RebuiltCityView({ data, pageUrl, rates, currency }: Prop
                 </table>
               </div>
             </section>
+
+            {/* ── Local facts (sourced) ── */}
+            {getCityLocalFacts(data.slug).length > 0 && (
+              <section id="local-facts" style={{ marginBottom: 44, scrollMarginTop: 80 }}>
+                <h2 style={{ fontFamily: "var(--font-playfair), serif", fontSize: "1.6rem", margin: "0 0 12px" }}>
+                  Planning Quran Lessons in {data.city}: Local Facts
+                </h2>
+                <p style={{ color: "var(--muted, #64748b)", fontSize: ".95rem", lineHeight: 1.7, marginBottom: 16 }}>
+                  Facts from official sources that help {data.city} families choose lesson times and plan a routine.
+                </p>
+                <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: 12 }}>
+                  {getCityLocalFacts(data.slug).map((f) => (
+                    <li key={f.text} style={{ background: "#fff", border: "1px solid var(--border, #e2e8f0)", borderRadius: 12, padding: "14px 18px", lineHeight: 1.7, color: "var(--slate, #334155)" }}>
+                      {f.text}{" "}
+                      <a href={f.url} target="_blank" rel="noopener noreferrer" style={{ color: "var(--emerald, #0a6e4f)", fontSize: ".85rem" }}>
+                        ({f.source}, {f.year})
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
 
             {/* ── 5) LOCAL PRICING ── */}
             <section id="local-pricing" style={{ marginBottom: 44, scrollMarginTop: 80 }}>

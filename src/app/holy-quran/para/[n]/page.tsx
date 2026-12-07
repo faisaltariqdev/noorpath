@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     `Read Para ${para.number} (${para.name}${amma}) in verified Uthmani Arabic — ${para.ayahCount} ayahs from ${paraStartLabel(para)} to ${paraEndLabel(para)}. Free, no login.`.slice(0, 160);
 
   return {
-    title: { absolute: `${title} | NoorPath` },
+    title: { absolute: `${title} (Uthmani Text) | NoorPath Academy` },
     description,
     alternates: { canonical: url },
     openGraph: {

@@ -404,6 +404,9 @@ export default async function BlogPostPage({ params }: Props) {
     "la-ilaha-illallah-meaning": "Want to read Arabic yourself, or teach your child?",
     "what-is-wazifa-in-islam": "Want to read the Quran properly yourself?",
     "4-quls": "Want to recite the 4 Quls with correct Tajweed?",
+    "dua-e-qunoot-arabic-english": "Want to recite Dua Qunoot with correct Arabic?",
+    "morning-evening-adhkar-dhikr": "Want your child to learn these adhkar with correct Arabic?",
+    "signs-of-qiyamah": "Want to read the Quran with understanding, or teach your child?",
   };
   const ctaQuestion = PHRASE_CTA[slug] ?? "Want to read Arabic like this yourself, or teach your child?";
   const ctaIsContextual = slug in PHRASE_CTA;
