@@ -26,6 +26,9 @@ export const INDEXABLE_CITY_SLUGS = new Set<string>([
   "london", "birmingham", "glasgow", "los-angeles",
   "manchester", "new-york", "houston", "chicago", "toronto", "dubai",
   "sydney", "melbourne", "dublin", "riyadh", "karachi", "lahore",
+  // restored: real Search Console clicks/impressions (8 Dec 2026)
+  "mumbai", "abuja", "doha", "auckland", "hyderabad",
+  "perth", "winnipeg", "mississauga",
 ]);
 
 const baseCities: City[] = [

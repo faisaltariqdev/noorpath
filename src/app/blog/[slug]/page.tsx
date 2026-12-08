@@ -403,6 +403,8 @@ export default async function BlogPostPage({ params }: Props) {
     "bismillah-meaning-in-english": "Want to read Arabic yourself, or teach your child?",
     "assalamu-alaikum-meaning-and-reply": "Want your child to greet and make dua in correct Arabic?",
     "ameen-meaning-in-islam": "Want your child to say duas and ameen with correct Arabic?",
+    "jazakallah-khair-reply": "Want to say these duas in correct Arabic?",
+    "jazakallah-khair-in-arabic": "Want to read Arabic confidently?",
     "fi-amanillah-meaning": "Want your child to learn everyday duas in correct Arabic?",
     "la-ilaha-illallah-meaning": "Want to read Arabic yourself, or teach your child?",
     "what-is-wazifa-in-islam": "Want to read the Quran properly yourself?",

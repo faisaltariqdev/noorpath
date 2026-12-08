@@ -435,8 +435,8 @@ Primary resources:
 - [Pakistan](https://www.noorpath.online/locations/online-quran-classes-pakistan)
 
 Also useful:
-- [hyderabad](https://www.noorpath.online/online-quran-classes/hyderabad)
-- [mumbai](https://www.noorpath.online/online-quran-classes/mumbai)
+- [Hyderabad](https://www.noorpath.online/online-quran-classes/hyderabad)
+- [Mumbai](https://www.noorpath.online/online-quran-classes/mumbai)
 
 ### Nigeria online Quran classes (WAT)
 
@@ -447,7 +447,7 @@ Primary resources:
 
 Also useful:
 - [lagos](https://www.noorpath.online/online-quran-classes/lagos)
-- [abuja](https://www.noorpath.online/online-quran-classes/abuja)
+- [Abuja](https://www.noorpath.online/online-quran-classes/abuja)
 
 ### Australia / New Zealand online Quran classes
 
@@ -632,6 +632,10 @@ NoorPath serves students and families who prefer or need online Quran learning �
 
 - [Online Quran Classes — India](https://www.noorpath.online/locations/online-quran-classes-india)
   India IST after-school scheduling context for online Quran classes.
+- [Online Quran Classes in Mumbai](https://www.noorpath.online/online-quran-classes/mumbai)
+  Indexable city page for online scheduling context. Not a physical branch.
+- [Online Quran Classes in Hyderabad](https://www.noorpath.online/online-quran-classes/hyderabad)
+  Indexable city page for online scheduling context. Not a physical branch.
 
 ### Pakistan
 
@@ -646,11 +650,15 @@ NoorPath serves students and families who prefer or need online Quran learning �
 
 - [Online Quran Classes — Nigeria](https://www.noorpath.online/locations/online-quran-classes-nigeria)
   Nigeria WAT after-school scheduling context for online Quran classes.
+- [Online Quran Classes in Abuja](https://www.noorpath.online/online-quran-classes/abuja)
+  Indexable city page for online scheduling context. Not a physical branch.
 
 ### New Zealand
 
 - [Online Quran Classes — New Zealand](https://www.noorpath.online/locations/online-quran-classes-new-zealand)
   New Zealand timezone and school-year context for online Quran classes.
+- [Online Quran Classes in Auckland](https://www.noorpath.online/online-quran-classes/auckland)
+  Indexable city page for online scheduling context. Not a physical branch.
 
 ### Ireland
 
@@ -670,6 +678,8 @@ NoorPath serves students and families who prefer or need online Quran learning �
 
 - [Online Quran Classes — Qatar](https://www.noorpath.online/locations/online-quran-classes-qatar)
   Qatar timezone scheduling context for online Quran classes.
+- [Online Quran Classes in Doha](https://www.noorpath.online/online-quran-classes/doha)
+  Indexable city page for online scheduling context. Not a physical branch.
 
 ### Kuwait
 
@@ -872,7 +882,7 @@ Selected high-value articles. For the fuller guide set, see llms-full.txt. Indiv
 - [Jazakallah Khair meaning](https://www.noorpath.online/blog/jazakallah-khair-meaning)
 - [Barakallah meaning](https://www.noorpath.online/blog/barakallah-meaning)
 - [Assalamu alaikum meaning and reply](https://www.noorpath.online/blog/assalamu-alaikum-meaning-and-reply)
-- …and 34 more in https://www.noorpath.online/llms-full.txt
+- …and 36 more in https://www.noorpath.online/llms-full.txt
 
 ### Source-led Research & Planning Assets
 

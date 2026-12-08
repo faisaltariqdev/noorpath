@@ -210,4 +210,108 @@ export const salamPhrasesBlogContent: Record<string, { style: string; content: s
             <p>Yes. They are short and easy, and a tutor can help children say the Arabic correctly.</p>
           </details>`,
   },
+  "jazakallah-khair-reply": {
+    style: S,
+    content: `<div class="answer-box">
+  <strong>Quick Answer:</strong> The most common reply to <em>jazakallahu khairan</em> is <strong>“Wa iyyak”</strong> (<span class="arabic" style="font-size:1.3rem">وَإِيَّاكَ</span>), meaning “and to you.” To a woman say <strong>“Wa iyyaki”</strong> (وَإِيَّاكِ). A fuller reply is “Wa antum fa jazakumullahu khairan.”
+</div>
+
+<p>When someone says jazakallahu khairan, you can reply with a short dua in return. There is no single required wording, so these are the common, well-understood replies, including the reply to a man, a woman and a group.</p>
+
+<h2 id="reply-table">Reply to jazakallah khair: man, woman and group</h2>
+<table>
+  <thead><tr><th>Who you are replying to</th><th>Arabic</th><th>Transliteration</th></tr></thead>
+  <tbody>
+    <tr><td>A man</td><td class="arabic">وَإِيَّاكَ</td><td>Wa iyyāka</td></tr>
+    <tr><td>A woman</td><td class="arabic">وَإِيَّاكِ</td><td>Wa iyyāki</td></tr>
+    <tr><td>A group</td><td class="arabic">وَإِيَّاكُمْ</td><td>Wa iyyākum</td></tr>
+    <tr><td>Fuller reply (man)</td><td class="arabic">وَأَنْتَ فَجَزَاكَ اللَّهُ خَيْرًا</td><td>Wa anta fa jazākallāhu khairan</td></tr>
+  </tbody>
+</table>
+
+<h2 id="meaning">What jazakallahu khairan means</h2>
+<div class="verse-card">
+  <span class="vnum">THANK-YOU DUA</span>
+  <div class="arabic">جَزَاكَ اللَّهُ خَيْرًا</div>
+  <p class="translit">Jazākallāhu khairan</p>
+  <p class="trans-en"><strong>English:</strong> May Allah reward you with good.</p>
+</div>
+<p>The Prophet ﷺ is reported to have said that whoever is done a kindness and says <em>jazakallahu khairan</em> to the doer has done their utmost in praise (al-Tirmidhi). For the full explanation read <a href="/blog/jazakallah-khair-meaning">jazakallah khair meaning</a>.</p>
+
+<h2 id="other">Other replies you may hear</h2>
+<ul>
+  <li><strong>“Wa iyyak / wa iyyaki”</strong>, the shortest and most common reply.</li>
+  <li><strong>“Barakallahu feek”</strong> (بَارَكَ اللَّهُ فِيكَ), “May Allah bless you.” See <a href="/blog/barakallah-meaning">barakallah meaning</a>.</li>
+  <li><strong>“Afwan”</strong> or “you are welcome,” which is fine in everyday speech.</li>
+</ul>
+
+<div class="gold-box">
+  <strong>Want to say these duas in correct Arabic?</strong> A patient tutor can fix pronunciation in your first lesson. <a href="/free-quran-classes-online">Book 3 free 30-minute trial sessions</a> (no credit card) or see <a href="/online-quran-for-beginners">Quran for beginners</a>.
+</div>
+
+<h2 id="faq">Frequently asked questions</h2>
+          <details class="faq-acc"><summary>What is the reply to jazakallah khair?<span>+</span></summary>
+            <p>Say “Wa iyyak” (to a man) or “Wa iyyaki” (to a woman), meaning “and to you.”</p>
+          </details>
+          <details class="faq-acc"><summary>What is the reply to jazakallah khair to a female?<span>+</span></summary>
+            <p>Say “Wa iyyaki.” The ending changes for a woman. A fuller reply is “Wa anti fa jazakillahu khairan.”</p>
+          </details>
+          <details class="faq-acc"><summary>Is it required to reply to jazakallah khair?<span>+</span></summary>
+            <p>There is no fixed required wording. Replying with a kind dua in return is the common practice.</p>
+          </details>
+          <details class="faq-acc"><summary>Can I reply with “ameen”?<span>+</span></summary>
+            <p>Yes, many people say “ameen” because jazakallahu khairan is itself a dua. Adding “wa iyyak” is more complete.</p>
+          </details>
+          <details class="faq-acc"><summary>Can my child learn these phrases?<span>+</span></summary>
+            <p>Yes. They are short, and a tutor can help children say the Arabic correctly.</p>
+          </details>`,
+  },
+  "jazakallah-khair-in-arabic": {
+    style: S,
+    content: `<div class="answer-box">
+  <strong>Quick Answer:</strong> Jazakallah khair in Arabic is <span class="arabic" style="font-size:1.3rem">جَزَاكَ اللَّهُ خَيْرًا</span> (<em>Jazākallāhu khairan</em>) to a man, <span class="arabic" style="font-size:1.3rem">جَزَاكِ اللَّهُ خَيْرًا</span> to a woman, and <span class="arabic" style="font-size:1.3rem">جَزَاكُمُ اللَّهُ خَيْرًا</span> to a group. It means “May Allah reward you with good.”
+</div>
+
+<h2 id="arabic">Jazakallah in Arabic writing</h2>
+<table>
+  <thead><tr><th>To</th><th>Arabic</th><th>Transliteration</th></tr></thead>
+  <tbody>
+    <tr><td>A man</td><td class="arabic">جَزَاكَ اللَّهُ خَيْرًا</td><td>Jazākallāhu khairan</td></tr>
+    <tr><td>A woman</td><td class="arabic">جَزَاكِ اللَّهُ خَيْرًا</td><td>Jazākillāhu khairan</td></tr>
+    <tr><td>A group</td><td class="arabic">جَزَاكُمُ اللَّهُ خَيْرًا</td><td>Jazākumullāhu khairan</td></tr>
+  </tbody>
+</table>
+<p>People also write jazak allah, jazakallahu khair and jazakallah khairan. All refer to the same Arabic dua.</p>
+
+<h2 id="pronounce">How to pronounce it</h2>
+<ul>
+  <li><strong>Ja-zaa-kal-laa-hu khai-ran.</strong> Stretch the “aa” in jazaa and in Allah.</li>
+  <li>The “kh” is a rough sound from the back of the throat, like the Scottish “loch.”</li>
+  <li>For a woman the ending changes to “ki.”</li>
+</ul>
+
+<h2 id="reply">How to reply</h2>
+<p>Reply with “Wa iyyak” (to a man) or “Wa iyyaki” (to a woman). See the full guide: <a href="/blog/jazakallah-khair-reply">reply to jazakallah khair</a>. For the meaning and the hadith behind it, read <a href="/blog/jazakallah-khair-meaning">jazakallah khair meaning</a>.</p>
+
+<div class="gold-box">
+  <strong>Want to read Arabic confidently?</strong> Start with the Noorani Qaida with a one-to-one tutor. <a href="/free-quran-classes-online">Book 3 free 30-minute trial sessions</a> (no credit card) or see <a href="/online-quran-for-beginners">Quran for beginners</a>.
+</div>
+
+<h2 id="faq">Frequently asked questions</h2>
+          <details class="faq-acc"><summary>How do you write jazakallah khair in Arabic?<span>+</span></summary>
+            <p>جَزَاكَ اللَّهُ خَيْرًا to a man, جَزَاكِ اللَّهُ خَيْرًا to a woman and جَزَاكُمُ اللَّهُ خَيْرًا to a group.</p>
+          </details>
+          <details class="faq-acc"><summary>What does jazakallah khairan mean in English?<span>+</span></summary>
+            <p>“May Allah reward you with good.” It is the Islamic way of saying thank you.</p>
+          </details>
+          <details class="faq-acc"><summary>Is it jazakallah or jazak allah?<span>+</span></summary>
+            <p>Both spellings are used for the same Arabic phrase. The Arabic is one connected phrase.</p>
+          </details>
+          <details class="faq-acc"><summary>What is the difference between jazakallah and jazakallahu khairan?<span>+</span></summary>
+            <p>Jazakallah is the short form. Jazakallahu khairan is the full phrase with “khairan” (good).</p>
+          </details>
+          <details class="faq-acc"><summary>How can my child learn to read Arabic phrases?<span>+</span></summary>
+            <p>A tutor can start with the Noorani Qaida letters. See our free trial sessions.</p>
+          </details>`,
+  },
 };

@@ -529,8 +529,8 @@ Primary resources:
 - [Pakistan](https://www.noorpath.online/locations/online-quran-classes-pakistan)
 
 Supporting resources:
-- [hyderabad](https://www.noorpath.online/online-quran-classes/hyderabad)
-- [mumbai](https://www.noorpath.online/online-quran-classes/mumbai)
+- [Hyderabad](https://www.noorpath.online/online-quran-classes/hyderabad)
+- [Mumbai](https://www.noorpath.online/online-quran-classes/mumbai)
 - [India after-school online Quran classes for kids](https://www.noorpath.online/blog/after-school-quran-classes-for-kids-in-india)
 - [Balancing school and online Quran in Pakistan](https://www.noorpath.online/blog/balancing-school-and-online-quran-in-pakistan)
 - [Interactive Noorani Qaida Hub](https://www.noorpath.online/noorani-qaida)
@@ -546,7 +546,7 @@ Primary resources:
 
 Supporting resources:
 - [lagos](https://www.noorpath.online/online-quran-classes/lagos)
-- [abuja](https://www.noorpath.online/online-quran-classes/abuja)
+- [Abuja](https://www.noorpath.online/online-quran-classes/abuja)
 - [Interactive Noorani Qaida Hub](https://www.noorpath.online/noorani-qaida)
 - [Female Quran Teacher Online](https://www.noorpath.online/female-quran-teacher-online)
 - [Free Trial Sessions](https://www.noorpath.online/free-quran-classes-online)
@@ -564,7 +564,7 @@ Supporting resources:
 - [New Zealand kids online Quran classes guide](https://www.noorpath.online/blog/online-quran-classes-new-zealand-for-kids)
 - [Sydney](https://www.noorpath.online/online-quran-classes/sydney)
 - [Melbourne](https://www.noorpath.online/online-quran-classes/melbourne)
-- [auckland](https://www.noorpath.online/online-quran-classes/auckland)
+- [Auckland](https://www.noorpath.online/online-quran-classes/auckland)
 - [wellington](https://www.noorpath.online/online-quran-classes/wellington)
 - [Interactive Noorani Qaida Hub](https://www.noorpath.online/noorani-qaida)
 - [Female Quran Teacher Online](https://www.noorpath.online/female-quran-teacher-online)
@@ -740,6 +740,10 @@ NoorPath serves students and families who prefer or need online Quran learning â
 
 - [Online Quran Classes â€” India](https://www.noorpath.online/locations/online-quran-classes-india)
   India IST after-school scheduling context for online Quran classes.
+- [Online Quran Classes in Mumbai](https://www.noorpath.online/online-quran-classes/mumbai)
+  Indexable city page for online scheduling context. Not a physical branch.
+- [Online Quran Classes in Hyderabad](https://www.noorpath.online/online-quran-classes/hyderabad)
+  Indexable city page for online scheduling context. Not a physical branch.
 
 ### Pakistan
 
@@ -754,11 +758,15 @@ NoorPath serves students and families who prefer or need online Quran learning â
 
 - [Online Quran Classes â€” Nigeria](https://www.noorpath.online/locations/online-quran-classes-nigeria)
   Nigeria WAT after-school scheduling context for online Quran classes.
+- [Online Quran Classes in Abuja](https://www.noorpath.online/online-quran-classes/abuja)
+  Indexable city page for online scheduling context. Not a physical branch.
 
 ### New Zealand
 
 - [Online Quran Classes â€” New Zealand](https://www.noorpath.online/locations/online-quran-classes-new-zealand)
   New Zealand timezone and school-year context for online Quran classes.
+- [Online Quran Classes in Auckland](https://www.noorpath.online/online-quran-classes/auckland)
+  Indexable city page for online scheduling context. Not a physical branch.
 
 ### Ireland
 
@@ -778,6 +786,8 @@ NoorPath serves students and families who prefer or need online Quran learning â
 
 - [Online Quran Classes â€” Qatar](https://www.noorpath.online/locations/online-quran-classes-qatar)
   Qatar timezone scheduling context for online Quran classes.
+- [Online Quran Classes in Doha](https://www.noorpath.online/online-quran-classes/doha)
+  Indexable city page for online scheduling context. Not a physical branch.
 
 ### Kuwait
 
@@ -1014,6 +1024,8 @@ Expanded guide set for deeper AI retrieval. Individual articles carry their own 
 - [Assalamu alaikum meaning and reply](https://www.noorpath.online/blog/assalamu-alaikum-meaning-and-reply)
 - [Ameen meaning](https://www.noorpath.online/blog/ameen-meaning-in-islam)
 - [Fi amanillah meaning](https://www.noorpath.online/blog/fi-amanillah-meaning)
+- [Reply to jazakallah khair](https://www.noorpath.online/blog/jazakallah-khair-reply)
+- [Jazakallah khair in Arabic](https://www.noorpath.online/blog/jazakallah-khair-in-arabic)
 - [Dua for success and exams](https://www.noorpath.online/blog/dua-for-success-exams)
 - [Dua for marriage](https://www.noorpath.online/blog/dua-for-marriage)
 - [Rabbana Atina Fid Dunya](https://www.noorpath.online/blog/rabbana-atina-fid-dunya)

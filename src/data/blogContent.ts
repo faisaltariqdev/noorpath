@@ -2290,6 +2290,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <h2 id="reply-table">How do you reply to Jazakallah Khair in Arabic and English?</h2>
+          <p>See also: <a href="/blog/jazakallah-khair-reply">full reply guide (man, woman, group)</a> and <a href="/blog/jazakallah-khair-in-arabic">jazakallah khair in Arabic with pronunciation</a>.</p>
           <table class="np-table">
             <thead>
               <tr><th>Person You Are Replying To</th><th>Arabic Response</th><th>Transliteration</th><th>English Meaning</th></tr>

@@ -53,6 +53,32 @@ export const blogPosts: BlogPost[] = [
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {
+    slug: "jazakallah-khair-reply",
+    title: "Reply to Jazakallah Khair: Man, Woman & Group",
+    description:
+      "How to reply to jazakallah khair: wa iyyak, wa iyyaki for a woman, and fuller duas, with Arabic and transliteration.",
+    category: "Dhikr & Duas",
+    date: "2026-12-08",
+    updatedAt: "2026-12-08",
+    readTime: "3 min",
+    keywords: ["jazakallah reply", "reply to jazakallah khair", "jazakallah khairan reply", "reply to jazakallah khair to female", "wa iyyak meaning"],
+    excerpt: "The reply to jazakallah khair for a man, a woman and a group.",
+    author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
+  },
+  {
+    slug: "jazakallah-khair-in-arabic",
+    title: "Jazakallah Khair in Arabic: Writing & Pronunciation",
+    description:
+      "Jazakallah khair in Arabic for a man, woman and group, with transliteration, pronunciation tips and the correct reply.",
+    category: "Dhikr & Duas",
+    date: "2026-12-08",
+    updatedAt: "2026-12-08",
+    readTime: "3 min",
+    keywords: ["jazakallah khair in arabic", "jazakallah in arabic", "jazak allah khair in arabic", "jazakallah khairan in arabic", "jazakallah arabic writing"],
+    excerpt: "Jazakallah khair written in Arabic with pronunciation for a man, woman and group.",
+    author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
+  },
+  {
     slug: "fi-amanillah-meaning",
     title: "Fi Amanillah Meaning in English + Reply and Duas",
     description:
@@ -686,7 +712,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "darood-sharif",
-    title: "Darood Sharif in Arabic & English — Durood Ibrahim & Benefits",
+    title: "Darood Sharif in English & Arabic: Durood Ibrahim, Meaning",
     description: "Darood Sharif (Durood Ibrahim) in Arabic with English translation and transliteration — the Darood recited in Salah, its meaning and rewards from Hadith.",
     category: "Dhikr & Duas",
     date: "2026-07-07",
@@ -1364,7 +1390,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "attahiyat-full-arabic-english-tashahhud",
-    title: "Attahiyat Full Dua: Arabic, English Meaning & Transliteration",
+    title: "Attahiyat Lillahi Wa Salawatu: Full Dua, Arabic & English",
     description:
       "Read the full Attahiyat dua (Tashahhud) in Arabic, with English transliteration and meaning line by line. When to recite it in Salah, plus mistakes to avoid.",
     category: "Prayer & Worship",
@@ -1989,7 +2015,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dua-e-masura-arabic-english",
-    title: "Dua e Masura in Arabic & English — Full Text with Meaning",
+    title: "Dua e Masura in Arabic: Full Text, English & Transliteration",
     description:
       "Dua e Masura full text in Arabic with English transliteration and meaning, line by line. When to recite it in Salah — after Attahiyat and Durood, before Salam.",
     category: "Dhikr & Duas",

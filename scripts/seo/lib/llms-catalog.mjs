@@ -587,6 +587,11 @@ export const INDEXABLE_CITIES = [
   { path: "/online-quran-classes/riyadh", label: "Riyadh", country: "Saudi Arabia" },
   { path: "/online-quran-classes/karachi", label: "Karachi", country: "Pakistan" },
   { path: "/online-quran-classes/lahore", label: "Lahore", country: "Pakistan" },
+  { path: "/online-quran-classes/mumbai", label: "Mumbai", country: "India" },
+  { path: "/online-quran-classes/hyderabad", label: "Hyderabad", country: "India" },
+  { path: "/online-quran-classes/abuja", label: "Abuja", country: "Nigeria" },
+  { path: "/online-quran-classes/doha", label: "Doha", country: "Qatar" },
+  { path: "/online-quran-classes/auckland", label: "Auckland", country: "New Zealand" },
 ];
 
 /** Tier-1 core service and audience owners */
@@ -780,6 +785,8 @@ export const BLOG_CLUSTERS = [
       { slug: "assalamu-alaikum-meaning-and-reply", label: "Assalamu alaikum meaning and reply" },
       { slug: "ameen-meaning-in-islam", label: "Ameen meaning" },
       { slug: "fi-amanillah-meaning", label: "Fi amanillah meaning" },
+      { slug: "jazakallah-khair-reply", label: "Reply to jazakallah khair" },
+      { slug: "jazakallah-khair-in-arabic", label: "Jazakallah khair in Arabic" },
       { slug: "dua-for-success-exams", label: "Dua for success and exams" },
       { slug: "dua-for-marriage", label: "Dua for marriage" },
       { slug: "rabbana-atina-fid-dunya", label: "Rabbana Atina Fid Dunya" },
