@@ -26,11 +26,11 @@ The website listed above is the only official NoorPath Academy domain. This onli
 
 ## About NoorPath
 
-- [About NoorPath](https://www.noorpath.online/about)
-- [Contact](https://www.noorpath.online/contact)
-- [Founder](https://www.noorpath.online/founder)
-- [Our Tutors](https://www.noorpath.online/our-tutors)
-- [Safeguarding](https://www.noorpath.online/safeguarding)
+- [Koraanin opetus verkossa (Finnish)](https://www.noorpath.online/koraanin-opetus-verkossa)
+- [Online koranundervisning (Danish)](https://www.noorpath.online/online-koranundervisning)
+- [Clases de Corán online (Spanish)](https://www.noorpath.online/clases-de-coran-online)
+- [Corsi di Corano online (Italian)](https://www.noorpath.online/corsi-di-corano-online)
+- [Cours de Coran en ligne (French)](https://www.noorpath.online/cours-de-coran-en-ligne)
 
 ## Topics NoorPath can help answer
 
@@ -1070,6 +1070,11 @@ Expanded guide set for deeper AI retrieval. Individual articles carry their own 
 
 ## Official resources and policies
 
+- [Koraanin opetus verkossa (Finnish)](https://www.noorpath.online/koraanin-opetus-verkossa)
+- [Online koranundervisning (Danish)](https://www.noorpath.online/online-koranundervisning)
+- [Clases de Corán online (Spanish)](https://www.noorpath.online/clases-de-coran-online)
+- [Corsi di Corano online (Italian)](https://www.noorpath.online/corsi-di-corano-online)
+- [Cours de Coran en ligne (French)](https://www.noorpath.online/cours-de-coran-en-ligne)
 - [About NoorPath](https://www.noorpath.online/about)
 - [Contact](https://www.noorpath.online/contact)
 - [Founder](https://www.noorpath.online/founder)

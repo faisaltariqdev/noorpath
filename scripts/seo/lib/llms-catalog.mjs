@@ -650,6 +650,11 @@ export const COURSES = [
 ];
 
 export const ABOUT_TRUST = [
+  { path: "/koraanin-opetus-verkossa", label: "Koraanin opetus verkossa (Finnish)" },
+  { path: "/online-koranundervisning", label: "Online koranundervisning (Danish)" },
+  { path: "/clases-de-coran-online", label: "Clases de Corán online (Spanish)" },
+  { path: "/corsi-di-corano-online", label: "Corsi di Corano online (Italian)" },
+  { path: "/cours-de-coran-en-ligne", label: "Cours de Coran en ligne (French)" },
   { path: "/about", label: "About NoorPath" },
   { path: "/contact", label: "Contact" },
   { path: "/founder", label: "Founder" },

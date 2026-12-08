@@ -1,4 +1,5 @@
 import { getCountryLocalFacts } from "@/data/countryLocalFacts";
+import { NATIVE_LANGUAGE_PAGES } from "@/data/nativeLanguagePages";
 import { strengthenGeoTitle } from "@/lib/geoTitle";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -888,6 +889,19 @@ export default async function CountryLandingPage({ slug }: { slug: string }) {
           </div>
         </section>
       )}
+
+      {/* Native-language version of this hub (FI/DK/ES/IT/FR) */}
+      {NATIVE_LANGUAGE_PAGES.filter((n) => n.countrySlug === slug).map((n) => (
+        <section key={n.path} aria-label="Native-language page">
+          <div className="max-w-[900px] mx-auto px-4" style={{ textAlign: "center" }}>
+            <p style={{ fontSize: ".95rem", color: "var(--slate)" }}>
+              <Link href={n.path} hrefLang={n.lang} style={{ color: "var(--emerald)", fontWeight: 700 }}>
+                {n.h1} →
+              </Link>
+            </p>
+          </div>
+        </section>
+      ))}
 
       {/* Local facts (sourced) */}
       {getCountryLocalFacts(slug).length > 0 && (

@@ -207,6 +207,11 @@ const KEYWORD_LANDING_PAGES: MetadataRoute.Sitemap = [
   { url: `${BASE}/online-madrasah`, priority: 0.9, changeFrequency: "weekly", lastModified: new Date("2026-11-10") },
   { url: `${BASE}/nazra-quran-online`, priority: 0.9, changeFrequency: "weekly", lastModified: new Date("2026-11-10") },
   { url: `${BASE}/online-quran-classes-in-urdu`, priority: 0.9, changeFrequency: "weekly", lastModified: new Date("2026-11-10") },
+  { url: `${BASE}/koraanin-opetus-verkossa`, priority: 0.8, changeFrequency: "monthly", lastModified: new Date("2026-12-08") },
+  { url: `${BASE}/online-koranundervisning`, priority: 0.8, changeFrequency: "monthly", lastModified: new Date("2026-12-08") },
+  { url: `${BASE}/clases-de-coran-online`, priority: 0.8, changeFrequency: "monthly", lastModified: new Date("2026-12-08") },
+  { url: `${BASE}/corsi-di-corano-online`, priority: 0.8, changeFrequency: "monthly", lastModified: new Date("2026-12-08") },
+  { url: `${BASE}/cours-de-coran-en-ligne`, priority: 0.8, changeFrequency: "monthly", lastModified: new Date("2026-12-08") },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

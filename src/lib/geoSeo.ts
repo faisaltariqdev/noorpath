@@ -91,6 +91,9 @@ export const PRIORITY_MARKETS: readonly PriorityMarket[] = [
       "online tajweed classes uk",
       "online hifz classes uk",
       "noorani qaida online uk",
+      "online quran classes for adults uk",
+      "online quran tuition uk",
+      "online qaida teaching uk",
     ],
     content: {
       metadataTitle: `Online Quran Classes UK — ${TRIAL.classes} Free Trials | NoorPath Academy`,
@@ -122,6 +125,9 @@ export const PRIORITY_MARKETS: readonly PriorityMarket[] = [
       "online tajweed classes usa",
       "online hifz classes usa",
       "quran tutor online usa",
+      "affordable quran classes usa",
+      "online quran classes in america",
+      "noorani qaida near me",
     ],
     content: {
       metadataTitle: `Online Quran Classes USA — ${TRIAL.classes} Free Trials | NoorPath Academy`,
@@ -184,6 +190,8 @@ export const PRIORITY_MARKETS: readonly PriorityMarket[] = [
       "online tajweed classes canada",
       "online hifz classes canada",
       "quran tutor online canada",
+      "online quran classes for kids canada",
+      "quran tutor canada",
     ],
     content: {
       metadataTitle: `Online Quran Classes Canada — ${TRIAL.classes} Free Trials | NoorPath`,
