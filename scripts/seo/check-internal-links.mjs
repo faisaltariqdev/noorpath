@@ -75,10 +75,12 @@ function main() {
 
   const inbound = new Map(); // route -> Set(source routes)
   const brokenBy = new Map(); // href -> Set(source routes)
+  const noindexRoutes = new Set(); // pages that tell Google not to index them need no inbound links
 
   for (const file of files) {
     const src = routeOf(file);
     const html = readFileSync(file, "utf8");
+    if (/<meta name="robots" content="noindex/.test(html)) noindexRoutes.add(src);
     for (const m of html.matchAll(/href="(\/[^"#?]*)"/g)) {
       const raw = m[1];
       // Protocol-relative URLs (//example.com) are external preconnect hints.
@@ -116,6 +118,7 @@ function main() {
   // ── Orphans ───────────────────────────────────────────────────────────────
   const orphans = [...routes]
     .filter((r) => !ORPHAN_ALLOWLIST.has(r))
+    .filter((r) => !noindexRoutes.has(r))
     .filter((r) => !(inbound.get(r)?.size > 0))
     .sort();
 
