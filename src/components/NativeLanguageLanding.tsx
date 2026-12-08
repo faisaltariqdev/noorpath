@@ -19,10 +19,7 @@ export function nativeMetadata(p: NativeLanguagePage) {
     keywords: p.keywords,
     alternates: {
       canonical: url,
-      languages: {
-        [p.lang]: url,
-        "x-default": `${BASE_URL}/online-quran-classes`,
-      },
+      languages: { [p.lang]: url },
     },
     openGraph: {
       title: p.metaTitle,
