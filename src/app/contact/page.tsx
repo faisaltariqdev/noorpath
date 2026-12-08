@@ -10,7 +10,7 @@ export const revalidate = false;
 const pageUrl = `${BASE_URL}/contact`;
 
 export const metadata: Metadata = {
-  title: absolutePageTitle("Contact NoorPath Academy"),
+  title: absolutePageTitle("Contact NoorPath Academy | Book a Free Quran Trial"),
   description:
     "Contact NoorPath Academy about online Quran classes, trial requests, tutor matching, scheduling or website corrections.",
   alternates: { canonical: pageUrl },

@@ -12,7 +12,7 @@
 
 export const BASE = "https://www.noorpath.online";
 
-export const REVIEWED = "2026-11-06";
+export const REVIEWED = "2026-12-08";
 
 /**
  * Semantic topic → resource map for AI answerability.
@@ -574,25 +574,19 @@ export const INDEXABLE_CITIES = [
   { path: "/online-quran-classes/london", label: "London", country: "United Kingdom" },
   { path: "/online-quran-classes/birmingham", label: "Birmingham", country: "United Kingdom" },
   { path: "/online-quran-classes/manchester", label: "Manchester", country: "United Kingdom" },
-  { path: "/online-quran-classes/bradford", label: "Bradford", country: "United Kingdom" },
-  { path: "/online-quran-classes/leicester", label: "Leicester", country: "United Kingdom" },
   { path: "/online-quran-classes/glasgow", label: "Glasgow", country: "United Kingdom" },
   { path: "/online-quran-classes/new-york", label: "New York", country: "United States" },
   { path: "/online-quran-classes/houston", label: "Houston", country: "United States" },
   { path: "/online-quran-classes/chicago", label: "Chicago", country: "United States" },
-  { path: "/online-quran-classes/dallas", label: "Dallas", country: "United States" },
   { path: "/online-quran-classes/los-angeles", label: "Los Angeles", country: "United States" },
   { path: "/online-quran-classes/toronto", label: "Toronto", country: "Canada" },
   { path: "/online-quran-classes/dubai", label: "Dubai", country: "United Arab Emirates" },
   { path: "/online-quran-classes/dublin", label: "Dublin", country: "Ireland" },
-  { path: "/online-quran-classes/auckland", label: "Auckland", country: "New Zealand" },
-  { path: "/online-quran-classes/wellington", label: "Wellington", country: "New Zealand" },
   { path: "/online-quran-classes/sydney", label: "Sydney", country: "Australia" },
   { path: "/online-quran-classes/melbourne", label: "Melbourne", country: "Australia" },
-  { path: "/online-quran-classes/hyderabad", label: "Hyderabad", country: "India" },
-  { path: "/online-quran-classes/mumbai", label: "Mumbai", country: "India" },
-  { path: "/online-quran-classes/lagos", label: "Lagos", country: "Nigeria" },
-  { path: "/online-quran-classes/abuja", label: "Abuja", country: "Nigeria" },
+  { path: "/online-quran-classes/riyadh", label: "Riyadh", country: "Saudi Arabia" },
+  { path: "/online-quran-classes/karachi", label: "Karachi", country: "Pakistan" },
+  { path: "/online-quran-classes/lahore", label: "Lahore", country: "Pakistan" },
 ];
 
 /** Tier-1 core service and audience owners */
@@ -660,6 +654,7 @@ export const ABOUT_TRUST = [
   { path: "/accessibility-statement", label: "Accessibility Statement" },
   { path: "/privacy-policy", label: "Privacy Policy" },
   { path: "/terms-of-service", label: "Terms of Service" },
+  { path: "/refund-policy", label: "Refund and Cancellation Policy" },
   { path: "/locations", label: "All Locations" },
   { path: "/blog", label: "Blog" },
   { path: "/islamic-resources", label: "Islamic Resources" },

@@ -2,7 +2,7 @@
 
 > NoorPath Academy is an online-only Quran learning platform providing live one-to-one classes for children, adults, beginners and families (1,000+ enrolled students). Plans start at $29/month (15â€“25% sibling discounts), with 3 free 30-minute trial sessions, no credit card, and a 7-day refund after the first paid class. Every tutor holds an Ijazah or a Quran teaching certificate, male and female tutors are available, and the tutor is changed immediately if a family is not comfortable. The site also includes a free interactive Noorani Qaida platform and a Parent Portal for homework, attendance and progress.
 
-Last reviewed: 2026-11-10
+Last reviewed: 2026-12-08
 
 ## Brand identity
 
@@ -58,27 +58,6 @@ Primary resources:
 Also useful:
 - [One-on-One Quran Classes](https://www.noorpath.online/one-on-one-quran-classes)
 - [Pricing](https://www.noorpath.online/pricing)
-
-### Online madrasah / madrasa / maktab for children
-
-One-to-one online alternative to an evening madrasah: Quran reading, daily duas and Islamic studies for children.
-
-Primary resources:
-- [Online Madrasah for Kids](https://www.noorpath.online/online-madrasah)
-
-### Nazra Quran / Quran reading classes
-
-Reading the Quran by sight after Noorani Qaida, with live correction.
-
-Primary resources:
-- [Nazra Quran Online](https://www.noorpath.online/nazra-quran-online)
-
-### Quran classes in Urdu / Urdu-speaking Quran teacher
-
-Lessons explained in Urdu, English or both, for Urdu-speaking families worldwide.
-
-Primary resources:
-- [Online Quran Classes in Urdu](https://www.noorpath.online/online-quran-classes-in-urdu)
 
 ### Quran classes for kids / children
 
@@ -369,7 +348,7 @@ Primary resources:
 
 Also useful:
 - [Manchester](https://www.noorpath.online/online-quran-classes/manchester)
-- [Bradford](https://www.noorpath.online/online-quran-classes/bradford)
+- [bradford](https://www.noorpath.online/online-quran-classes/bradford)
 
 ### United States online Quran classes (New York, Houston, Chicago, Dallas, Los Angeles)
 
@@ -382,7 +361,7 @@ Primary resources:
 
 Also useful:
 - [Chicago](https://www.noorpath.online/online-quran-classes/chicago)
-- [Dallas](https://www.noorpath.online/online-quran-classes/dallas)
+- [dallas](https://www.noorpath.online/online-quran-classes/dallas)
 
 ### Canada online Quran classes (Toronto & provinces)
 
@@ -456,8 +435,8 @@ Primary resources:
 - [Pakistan](https://www.noorpath.online/locations/online-quran-classes-pakistan)
 
 Also useful:
-- [Hyderabad](https://www.noorpath.online/online-quran-classes/hyderabad)
-- [Mumbai](https://www.noorpath.online/online-quran-classes/mumbai)
+- [hyderabad](https://www.noorpath.online/online-quran-classes/hyderabad)
+- [mumbai](https://www.noorpath.online/online-quran-classes/mumbai)
 
 ### Nigeria online Quran classes (WAT)
 
@@ -467,8 +446,8 @@ Primary resources:
 - [Nigeria](https://www.noorpath.online/locations/online-quran-classes-nigeria)
 
 Also useful:
-- [Lagos](https://www.noorpath.online/online-quran-classes/lagos)
-- [Abuja](https://www.noorpath.online/online-quran-classes/abuja)
+- [lagos](https://www.noorpath.online/online-quran-classes/lagos)
+- [abuja](https://www.noorpath.online/online-quran-classes/abuja)
 
 ### Australia / New Zealand online Quran classes
 
@@ -607,10 +586,6 @@ NoorPath serves students and families who prefer or need online Quran learning â
   Indexable city page for online scheduling context. Not a physical branch.
 - [Online Quran Classes in Manchester](https://www.noorpath.online/online-quran-classes/manchester)
   Indexable city page for online scheduling context. Not a physical branch.
-- [Online Quran Classes in Bradford](https://www.noorpath.online/online-quran-classes/bradford)
-  Indexable city page for online scheduling context. Not a physical branch.
-- [Online Quran Classes in Leicester](https://www.noorpath.online/online-quran-classes/leicester)
-  Indexable city page for online scheduling context. Not a physical branch.
 - [Online Quran Classes in Glasgow](https://www.noorpath.online/online-quran-classes/glasgow)
   Indexable city page for online scheduling context. Not a physical branch.
 
@@ -623,8 +598,6 @@ NoorPath serves students and families who prefer or need online Quran learning â
 - [Online Quran Classes in Houston](https://www.noorpath.online/online-quran-classes/houston)
   Indexable city page for online scheduling context. Not a physical branch.
 - [Online Quran Classes in Chicago](https://www.noorpath.online/online-quran-classes/chicago)
-  Indexable city page for online scheduling context. Not a physical branch.
-- [Online Quran Classes in Dallas](https://www.noorpath.online/online-quran-classes/dallas)
   Indexable city page for online scheduling context. Not a physical branch.
 - [Online Quran Classes in Los Angeles](https://www.noorpath.online/online-quran-classes/los-angeles)
   Indexable city page for online scheduling context. Not a physical branch.
@@ -659,33 +632,25 @@ NoorPath serves students and families who prefer or need online Quran learning â
 
 - [Online Quran Classes â€” India](https://www.noorpath.online/locations/online-quran-classes-india)
   India IST after-school scheduling context for online Quran classes.
-- [Online Quran Classes in Hyderabad](https://www.noorpath.online/online-quran-classes/hyderabad)
-  Indexable city page for online scheduling context. Not a physical branch.
-- [Online Quran Classes in Mumbai](https://www.noorpath.online/online-quran-classes/mumbai)
-  Indexable city page for online scheduling context. Not a physical branch.
 
 ### Pakistan
 
 - [Online Quran Classes â€” Pakistan](https://www.noorpath.online/locations/online-quran-classes-pakistan)
   Pakistan PKT scheduling context for online Quran classes (online only).
+- [Online Quran Classes in Karachi](https://www.noorpath.online/online-quran-classes/karachi)
+  Indexable city page for online scheduling context. Not a physical branch.
+- [Online Quran Classes in Lahore](https://www.noorpath.online/online-quran-classes/lahore)
+  Indexable city page for online scheduling context. Not a physical branch.
 
 ### Nigeria
 
 - [Online Quran Classes â€” Nigeria](https://www.noorpath.online/locations/online-quran-classes-nigeria)
   Nigeria WAT after-school scheduling context for online Quran classes.
-- [Online Quran Classes in Lagos](https://www.noorpath.online/online-quran-classes/lagos)
-  Indexable city page for online scheduling context. Not a physical branch.
-- [Online Quran Classes in Abuja](https://www.noorpath.online/online-quran-classes/abuja)
-  Indexable city page for online scheduling context. Not a physical branch.
 
 ### New Zealand
 
 - [Online Quran Classes â€” New Zealand](https://www.noorpath.online/locations/online-quran-classes-new-zealand)
   New Zealand timezone and school-year context for online Quran classes.
-- [Online Quran Classes in Auckland](https://www.noorpath.online/online-quran-classes/auckland)
-  Indexable city page for online scheduling context. Not a physical branch.
-- [Online Quran Classes in Wellington](https://www.noorpath.online/online-quran-classes/wellington)
-  Indexable city page for online scheduling context. Not a physical branch.
 
 ### Ireland
 
@@ -715,6 +680,8 @@ NoorPath serves students and families who prefer or need online Quran learning â
 
 - [Online Quran Classes â€” Saudi Arabia](https://www.noorpath.online/locations/online-quran-classes-saudi-arabia)
   Saudi Arabia timezone scheduling context for online Quran classes.
+- [Online Quran Classes in Riyadh](https://www.noorpath.online/online-quran-classes/riyadh)
+  Indexable city page for online scheduling context. Not a physical branch.
 
 ### Germany
 
@@ -927,6 +894,7 @@ Selected high-value articles. For the fuller guide set, see llms-full.txt. Indiv
 - [Accessibility Statement](https://www.noorpath.online/accessibility-statement)
 - [Privacy Policy](https://www.noorpath.online/privacy-policy)
 - [Terms of Service](https://www.noorpath.online/terms-of-service)
+- [Refund and Cancellation Policy](https://www.noorpath.online/refund-policy)
 - [All Locations](https://www.noorpath.online/locations)
 - [Blog](https://www.noorpath.online/blog)
 - [Islamic Resources](https://www.noorpath.online/islamic-resources)

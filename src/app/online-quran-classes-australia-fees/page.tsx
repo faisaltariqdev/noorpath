@@ -11,7 +11,7 @@ const config: FeesPageConfig = {
   currencyName: "Australian dollar",
   locationPath: "/locations/online-quran-classes-australia",
   locationLabel: "online Quran classes in Australia",
-  metaTitle: `Online Quran Classes Australia Fees: From $${PRICING_PLANS[0].monthlyPriceUsd}/Month (in AUD) | NoorPath`,
+  metaTitle: `Online Quran Classes Australia Fees: From $${PRICING_PLANS[0].monthlyPriceUsd}/Month | NoorPath`,
   metaDescription: `What online Quran classes cost for Australian families: 1-to-1 plans from $${PRICING_PLANS[0].monthlyPriceUsd}/month with approximate AUD amounts, sibling discounts and a 7-day refund. ${TRIAL_OFFER}, no card.`,
   h1: "Online Quran Classes Australia: Fees and Plans",
   intro: `Live one-to-one Quran lessons for Australian children and adults, from $${PRICING_PLANS[0].monthlyPriceUsd} a month. See what each plan costs in Australian dollars, what you get, and how to start with free trial sessions first.`,
