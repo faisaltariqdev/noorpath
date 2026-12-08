@@ -49,6 +49,7 @@ import { highDemandPracticeBlogContent } from "./blogContentHighDemandPractice";
 import { commercialDemandBlogContent } from "./blogContentCommercialDemand";
 import { problemSolvingLeadsBlogContent } from "./blogContentProblemSolvingLeads";
 import { wazaifDemandBlogContent } from "./blogContentWazaifDemand";
+import { salamPhrasesBlogContent } from "./blogContentSalamPhrases";
 import { geoCommercialBlogContent } from "./blogContentGeoCommercial";
 import { brandingVisibilityBlogContent } from "./blogContentBranding";
 import { earningPillarBlogContent } from "./blogContentEarningPillars";
@@ -74,6 +75,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
   ...commercialDemandBlogContent,
   ...problemSolvingLeadsBlogContent,
   ...wazaifDemandBlogContent,
+  ...salamPhrasesBlogContent,
   ...geoCommercialBlogContent,
   ...brandingVisibilityBlogContent,
   ...earningPillarBlogContent,

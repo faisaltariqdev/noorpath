@@ -27,6 +27,45 @@ const AUTHOR_SLUG = "founder";
 export const blogPosts: BlogPost[] = [
   ...backlinkAssets,
   {
+    slug: "assalamu-alaikum-meaning-and-reply",
+    title: "Assalamu Alaikum Meaning in English + Correct Reply",
+    description:
+      "Assalamu alaikum = 'peace be upon you'. Reply: Wa alaikum assalam. The 3 forms of the greeting, Quran 4:86, spelling, pronunciation and answers to common questions.",
+    category: "Dhikr & Duas",
+    date: "2026-12-08",
+    updatedAt: "2026-12-08",
+    readTime: "5 min",
+    keywords: ["assalamu alaikum meaning", "assalamu alaikum reply", "wa alaikum assalam meaning", "salam meaning in islam", "assalamualaikum meaning in english"],
+    excerpt: "What assalamu alaikum means, the full greeting and the correct reply, with Arabic, pronunciation and Quran 4:86.",
+    author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
+  },
+  {
+    slug: "ameen-meaning-in-islam",
+    title: "Ameen Meaning in Islam: When and How to Say It",
+    description:
+      "Ameen means 'O Allah, accept our dua'. Why we say it after Al-Fatiha and every dua, the hadith, correct spelling and pronunciation, and how it differs from 'amen'.",
+    category: "Dhikr & Duas",
+    date: "2026-12-08",
+    updatedAt: "2026-12-08",
+    readTime: "4 min",
+    keywords: ["ameen meaning", "ameen meaning in islam", "amin meaning in islam", "ameen after fatiha", "what does ameen mean"],
+    excerpt: "What ameen means, when Muslims say it and how to pronounce it correctly.",
+    author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
+  },
+  {
+    slug: "fi-amanillah-meaning",
+    title: "Fi Amanillah Meaning in English + Reply and Duas",
+    description:
+      "Fi amanillah means 'in the protection of Allah'. How and when to say it, how to reply, spelling, and the authentic parting dua taught in the Sunnah.",
+    category: "Dhikr & Duas",
+    date: "2026-12-08",
+    updatedAt: "2026-12-08",
+    readTime: "4 min",
+    keywords: ["fi amanillah meaning", "fi amanillah reply", "fe amanillah meaning", "islamic goodbye phrases", "fi amanillah in english"],
+    excerpt: "The meaning of fi amanillah, how to reply and the prophetic parting duas.",
+    author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
+  },
+  {
     slug: "benefits-of-reading-quran-every-day-in-ramadan",
     title: "Benefits of Reading the Quran Every Day in Ramadan",
     description:

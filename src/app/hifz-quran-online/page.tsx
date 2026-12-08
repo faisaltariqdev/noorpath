@@ -78,6 +78,9 @@ export default function HifzQuranOnlinePage() {
             <Link href="/blog/quran-memorization-retention-research" style={{ color: "var(--emerald)", fontWeight: 700 }}>
               Quran memorization retention research
             </Link>
+            <Link href="/blog/how-to-start-hifz-for-kids" style={{ color: "var(--emerald)", fontWeight: 700 }}>
+              How to start Hifz for kids
+            </Link>
           </div>
         </aside>
       }

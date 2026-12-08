@@ -81,6 +81,10 @@ export default function LearnTajweedOnlinePage() {
             <Link href="/blog/tajweed-learning-format-comparison" style={{ color: "var(--emerald)", fontWeight: 700 }}>
               compare Tajweed learning formats
             </Link>
+            , or read about{" "}
+            <Link href="/blog/online-tajweed-classes-for-kids" style={{ color: "var(--emerald)", fontWeight: 700 }}>
+              online Tajweed classes for kids
+            </Link>
             . The visual is an educational reference and cannot diagnose your recitation. Live listening and feedback from a qualified teacher may still be needed.
           </p>
         </aside>
