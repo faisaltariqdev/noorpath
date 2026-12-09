@@ -176,7 +176,7 @@ export const countryGuidesNordic: Record<string, CountryGuideContent> = {
         directAnswer:
           "Families can specifically request a qualified female Quran teacher for daughters, young children, or adult female learners in Finland.",
         paragraphs: [
-          "Many Muslim mothers in Finland prefer female tutors for their daughters. NoorPath has dedicated female Islamic scholars and Tajweed certified teachers available across EET/EEST-friendly time slots.",
+          "Many Muslim mothers in Finland prefer female tutors for their daughters. NoorPath has dedicated female Islamic scholars and Tajweed experienced teachers available across EET/EEST-friendly time slots.",
           "State your female tutor preference on the trial booking form; matching is confirmed before the trial takes place.",
         ],
       },
@@ -287,9 +287,9 @@ export const countryGuidesNordic: Record<string, CountryGuideContent> = {
         id: "denmark-safety",
         heading: "Safety, legitimacy and progress tracking",
         directAnswer:
-          "Safe online lessons with vetted tutors, parent supervision welcome at any time, and regular progress reports.",
+          "Safe online lessons with matched tutors, parent supervision welcome at any time, and regular progress reports.",
         paragraphs: [
-          "All tutors are background checked and trained in child pedagogy. Parents can observe lessons directly from their living room, ensuring complete peace of mind.",
+          "Parents can sit in on lessons from their own living room and see exactly how their child is taught.",
           "Subscription billing is transparent in USD with no lock-in contracts or cancellation penalties.",
         ],
       },

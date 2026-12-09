@@ -99,7 +99,7 @@ const jsonLd = {
       offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
       description:
         "Free online digital Tasbeeh counter with sound effects, haptic vibration, and authentic Sunnah Dhikr presets.",
-      publisher: { "@type": "Organization", name: "NoorPath Academy", url: BASE_URL },
+      publisher: { "@type": "Organization", "@id": `${BASE_URL}/#organization`, name: "NoorPath Academy", url: BASE_URL },
     },
     {
       "@type": "FAQPage",

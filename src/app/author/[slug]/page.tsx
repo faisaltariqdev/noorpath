@@ -41,7 +41,7 @@ const AUTHORS_DATA: Record<
     credentials: [
       "Founder & CEO of NoorPath Academy",
       "10+ Years in Islamic Digital Education & Curriculum Development",
-      "Supervising Qualified Tutors with Authentic Ijazah Credentials",
+      "Oversees tutor selection and lesson quality at NoorPath Academy",
       "Author of 150+ In-Depth Guides on Quranic Duas, Tajweed, and Adhkar",
     ],
   },

@@ -106,7 +106,7 @@ const jsonLd = {
       offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
       description:
         "Free online calculator to plan Quran memorization timelines, daily page targets, and Sabaq-Sabqi-Manzil revision timetables.",
-      publisher: { "@type": "Organization", name: "NoorPath Academy", url: BASE_URL },
+      publisher: { "@type": "Organization", "@id": `${BASE_URL}/#organization`, name: "NoorPath Academy", url: BASE_URL },
     },
     {
       "@type": "FAQPage",

@@ -125,7 +125,7 @@ export default function OnlineQuranClassesForAdultsPage() {
             {[
               [<BookOpen size={22} key="b" />, "Complete Beginner Friendly", "Start with Noorani Qaida — Arabic alphabet, pronunciation, and reading fundamentals."],
               [<Clock size={22} key="c" />, "Your Schedule", "Share your timezone and preferred lesson windows; tutor availability is confirmed after your request."],
-              [<Award size={22} key="a" />, "Certified Tutors", "Every tutor holds an Ijazah or a Quran teaching certificate. Not comfortable with your tutor? We change the tutor immediately."],
+              [<Award size={22} key="a" />, "Experienced Tutors", "Tutors are selected for accurate recitation and teaching experience. Not comfortable with your tutor? We change the tutor immediately."],
               [<CheckCircle size={22} key="ch" />, "Learning Goals", "Request matching for beginner Qaida, Quran reading, Tajweed, Hifz, Arabic grammar, or Tafseer."],
             ].map(([icon, title, desc]) => (
               <div key={String(title)} className="content-card" style={{ textAlign: "center" }}>
@@ -284,7 +284,7 @@ export default function OnlineQuranClassesForAdultsPage() {
             </p>
             <p style={{ color: "var(--muted)", lineHeight: 1.8, marginBottom: 40, fontSize: ".95rem" }}>
               Verified basics only: {TRIAL_OFFER} with no credit card, a {REFUND_WINDOW_DAYS}-day refund after the first paid class, live one-to-one matching by subject/age/timezone/gender preference,
-              and every tutor holds an Ijazah or a Quran teaching certificate. Availability is confirmed after your request.
+              and tutors are selected for accurate recitation and teaching experience. Availability is confirmed after your request.
             </p>
           </div>
 

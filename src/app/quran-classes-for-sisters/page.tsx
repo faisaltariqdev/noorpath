@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     absolute: `Quran Classes for Sisters — Female Tutors Online | NoorPath`,
   },
   description:
-    `Private Quran lessons for sisters with certified female tutors. Learn from home with full privacy. ${TRIAL.classes} free trial classes. Book yours today.`,
+    `Private Quran lessons for sisters with experienced female tutors. Learn from home with full privacy. ${TRIAL.classes} free trial classes. Book yours today.`,
   keywords: [
     "quran classes for sisters",
     "quran classes for ladies online",
@@ -31,14 +31,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: `Quran Classes for Sisters — Female Tutors Online | NoorPath`,
     description:
-      `Private Quran lessons for sisters with certified female tutors. Learn from home with full privacy. ${TRIAL.classes} free trial classes. Book yours today.`,
+      `Private Quran lessons for sisters with experienced female tutors. Learn from home with full privacy. ${TRIAL.classes} free trial classes. Book yours today.`,
     url: pageUrl,
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Quran Classes for Sisters — NoorPath Academy" }],
   },
   twitter: {
     card: "summary_large_image",
     title: `Quran Classes for Sisters — Female Tutors Online | NoorPath`,
-    description: `Private Quran lessons for sisters with certified female tutors. Learn from home with full privacy. ${TRIAL.classes} free trial classes. Book yours today.`,
+    description: `Private Quran lessons for sisters with experienced female tutors. Learn from home with full privacy. ${TRIAL.classes} free trial classes. Book yours today.`,
     images: ["/og-image.png"],
   },
 };
@@ -72,7 +72,7 @@ const benefits = [
   { icon: <BookOpen size={22} />, title: "Beginner to Hifz", desc: "Qaida, Quran reading, Tajweed, or memorisation — matched after assessing your level." },
   { icon: <Clock size={22} />, title: "Schedule matching", desc: "Share morning, evening, or weekend preferences in your timezone." },
   { icon: <Users size={22} />, title: "Mothers & adult sisters", desc: "Adult-aware pacing for beginners and returning learners." },
-  { icon: <CheckCircle size={22} />, title: "Certified female tutors", desc: "Every tutor holds an Ijazah or a Quran teaching certificate, and female tutors are available." },
+  { icon: <CheckCircle size={22} />, title: "Experienced female tutors", desc: "Tutors are selected for accurate recitation and teaching experience, and female tutors are available." },
 ];
 
 const jsonLd = {
@@ -81,7 +81,7 @@ const jsonLd = {
     buildStandardCourseJsonLd({
       name: "Quran Classes for Sisters Online",
       description:
-        "Private live 1-to-1 Quran lessons for sisters with certified female tutors covering Qaida, Tajweed, and Hifz.",
+        "Private live 1-to-1 Quran lessons for sisters with experienced female tutors covering Qaida, Tajweed, and Hifz.",
       url: pageUrl,
       workload: "PT30M",
       availableLanguage: ["English", "Urdu", "Arabic"],

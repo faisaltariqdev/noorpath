@@ -94,7 +94,7 @@ const jsonLd = {
       name: "Free Quran Teaching Resources",
       description: DESCRIPTION,
       url: PAGE_URL,
-      publisher: { "@type": "Organization", name: "NoorPath Academy", url: BASE_URL },
+      publisher: { "@type": "Organization", "@id": `${BASE_URL}/#organization`, name: "NoorPath Academy", url: BASE_URL },
     },
     {
       "@type": "ItemList",

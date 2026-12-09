@@ -46,7 +46,7 @@ const jsonLd = {
       name: "Free Islamic Educational Resources",
       description: "Free Islamic resources including Quran learning guides, duas for kids, Tajweed charts, and Islamic studies materials.",
       url: "https://www.noorpath.online/islamic-resources",
-      publisher: { "@type": "Organization", name: "NoorPath Academy", url: "https://www.noorpath.online" },
+      publisher: { "@type": "Organization", "@id": "https://www.noorpath.online/#organization", name: "NoorPath Academy", url: "https://www.noorpath.online" },
     },
     {
       "@type": "ItemList",

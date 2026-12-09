@@ -106,7 +106,7 @@ const faqs = [
   },
   {
     q: "Can parents request a female Quran teacher?",
-    a: "Yes. Qualified female Quran teachers holding an Ijazah or certified Islamic credentials are available upon request for daughters, sisters, and young children. You can select your preference directly on the trial request form.",
+    a: "Yes. Female Quran teachers are available upon request for daughters, sisters, and young children. You can select your preference directly on the trial request form.",
   },
   {
     q: "Are class timings flexible for international families?",
@@ -296,7 +296,7 @@ export default function OnlineQuranClassesForKidsPage() {
           >
             <strong style={{ color: "var(--emerald)" }}>Quick answer: </strong>
             <span>
-              Online Quran classes for kids connect children ages 4–12 with certified teachers via live 1-on-1 video lessons.
+              Online Quran classes for kids connect children ages 4–12 with experienced teachers via live 1-on-1 video lessons.
               Children learn from home through tailored instruction covering Noorani Qaida, Tajweed, daily duas, and Hifz.
               Parents choose convenient lesson windows in their local timezone with male or female tutors.
               NoorPath Academy offers {TRIAL_OFFER} with no credit card required, plus full parent portal visibility and a {REFUND_WINDOW_DAYS}-day full refund after your first paid class.
@@ -410,7 +410,7 @@ export default function OnlineQuranClassesForKidsPage() {
                     <Link href="/female-quran-teacher-online" style={{ color: "var(--emerald)", fontWeight: 650 }}>
                       female Quran teacher online
                     </Link>{" "}
-                    for daughters, sisters, or young boys. Every tutor holds an Ijazah or certified teaching credentials.
+                    for daughters, sisters, or young boys. Tutors are selected for accurate recitation and teaching experience.
                   </>
                 ),
               },
@@ -708,7 +708,7 @@ export default function OnlineQuranClassesForKidsPage() {
               {
                 num: "02",
                 title: "Tutor Matching & Confirmation",
-                desc: "Our academic team pairs your child with a certified tutor whose schedule and teaching style match your needs. We confirm the lesson day and meeting link via WhatsApp or email.",
+                desc: "Our academic team pairs your child with an experienced tutor whose schedule and teaching style match your needs. We confirm the lesson day and meeting link via WhatsApp or email.",
               },
               {
                 num: "03",
@@ -1041,7 +1041,7 @@ export default function OnlineQuranClassesForKidsPage() {
               <div style={{ display: "grid", gap: 10, marginBottom: 28 }}>
                 {[
                   `3 free 30-minute private lessons ($0 charge, no card)`,
-                  "Certified male & female Quran teachers holding an Ijazah",
+                  "Male & female Quran teachers available",
                   "Scheduled in your local timezone around school hours",
                   `Sibling discounts from ${FAMILY_DISCOUNTS[0].discountPercent}% to ${FAMILY_DISCOUNTS[2].discountPercent}%`,
                   `${REFUND_WINDOW_DAYS}-day full refund after your first paid class`,

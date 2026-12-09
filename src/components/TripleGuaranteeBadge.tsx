@@ -24,7 +24,7 @@ export default function TripleGuaranteeBadge() {
     },
     {
       icon: Award,
-      title: "Certified Tutors",
+      title: "Experienced Tutors",
       desc: TUTOR_FACTS.credentials,
       badge: "Verified Quality",
     },

@@ -87,6 +87,6 @@ export const tutorMatchingRoles = [
   {
     id: "female",
     name: "Female Tutors",
-    focus: "Certified female tutors for sisters and daughters",
+    focus: "Experienced female tutors for sisters and daughters",
   },
 ] as const;

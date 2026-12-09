@@ -242,7 +242,7 @@ export default function CoursesPage() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
             {[
-              { icon: <Award size={22} />, title: "Certified Tutors", desc: "Every tutor holds an Ijazah or a Quran teaching certificate. Male and female tutors are available." },
+              { icon: <Award size={22} />, title: "Experienced Tutors", desc: "Tutors are selected for accurate recitation and teaching experience. Male and female tutors are available." },
               { icon: <Users size={22} />, title: "Female Tutor Requests", desc: "Sisters and families may request a female tutor; subject and schedule availability are confirmed after enquiry." },
               { icon: <CheckCircle size={22} />, title: "Trial Before Enrolment", desc: "Use the 3 free 30-minute trial sessions to assess lesson fit before selecting a monthly plan." },
             ].map((f) => (

@@ -66,7 +66,7 @@ export const RESCHEDULE_NOTICE_HOURS = 24;
 
 /** Owner-confirmed tutor facts (Oct 2026). Keep pages, Terms and llms.txt in line with these. */
 export const TUTOR_FACTS = {
-  credentials: "Every NoorPath tutor holds an Ijazah or a Quran teaching certificate, and parents can ask to see it.",
+  credentials: "NoorPath tutors are selected for accurate Quran recitation with Tajweed and for experience teaching children and adults, and parents can ask about a tutor's background before the trial.",
   femaleTutors: "Female tutors are available for sisters, daughters and young children.",
   rematch: "If you or your child are not comfortable with the tutor, NoorPath changes the tutor immediately.",
 } as const;
@@ -154,7 +154,7 @@ export const VERIFIED_TRUST_CLAIMS = [
   },
   {
     id: "credentials-confirmed",
-    title: "Certified tutors",
+    title: "Experienced tutors",
     text: `${TUTOR_FACTS.credentials} NoorPath does not claim every tutor is Al-Azhar certified.`,
   },
   {
@@ -204,7 +204,7 @@ export const AI_SNIPPETS = {
       "NoorPath Academy's curriculum includes Noorani Qaida for beginners, Quran reading with proper pronunciation, Tajweed (recitation rules), Hifz (Quran memorization), Arabic language, Islamic studies, and daily duas for children.",
     
     visionMission:
-      "NoorPath Academy's vision is to bridge traditional Quranic wisdom with modern digital education, focusing on a 'People-First' approach, certified tutor matching, and total transparency for parents via a dedicated secure portal.",
+      "NoorPath Academy's vision is to bridge traditional Quranic wisdom with modern digital education, focusing on a 'People-First' approach, experienced tutor matching, and total transparency for parents via a dedicated secure portal.",
   
   trustIndicators:
     `NoorPath Academy has a ${TRUSTPILOT.score}/5 Trustpilot rating based on ${TRUSTPILOT.reviewCount} verified reviews (last checked ${TRUSTPILOT.lastChecked}), and offers a ${REFUND_WINDOW_DAYS}-day full refund after the first paid class.`,
@@ -234,5 +234,5 @@ export const AI_SNIPPETS = {
     "NoorPath Academy provides live 1-on-1 online Quran classes tailored for families across major hubs including the United States (New York, Houston, Chicago, Dallas, Los Angeles), the United Kingdom (London, Birmingham, Manchester, Bradford, Leicester, Glasgow), Canada (Toronto), Australia (Sydney, Melbourne), New Zealand (Auckland, Wellington), UAE (Dubai, Abu Dhabi), Singapore, India, and Europe.",
 
   femaleTutorOption:
-    "NoorPath Academy has female Quran tutors available for sisters, daughters and young children in 1-to-1 private online lessons; every NoorPath tutor holds an Ijazah or a Quran teaching certificate.",
+    "NoorPath Academy has female Quran tutors available for sisters, daughters and young children in 1-to-1 private online lessons; tutors are selected for accurate recitation and teaching experience.",
 } as const;

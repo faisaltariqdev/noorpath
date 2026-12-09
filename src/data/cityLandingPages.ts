@@ -91,12 +91,12 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "h1": "Quran Teacher for Kids in London — 1-on-1 Online Classes",
     "metaTitle": "Quran Teacher for Kids in London — Online 1-on-1 | NoorPath",
     "metaDescription": "Looking for an experienced Quran teacher for kids in London? 1-on-1 Noorani Qaida, Tajweed & Hifz in GMT/BST after school. Book 3 free trial sessions.",
-    "answerBox": "NoorPath pairs London children aged 4 to 16 with patient, certified online Quran teachers. Lessons focus on Noorani Qaida, Tajweed rules, and Surah memorization, scheduled conveniently around UK school hours in GMT/BST. Start your child's journey today with 3 free 30-minute trial sessions—no credit card required.",
+    "answerBox": "NoorPath pairs London children aged 4 to 16 with patient, experienced online Quran teachers. Lessons focus on Noorani Qaida, Tajweed rules, and Surah memorization, scheduled conveniently around UK school hours in GMT/BST. Start your child's journey today with 3 free 30-minute trial sessions—no credit card required.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in London start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in London often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across London receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in London can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in London can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -202,12 +202,12 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "h1": "Female Quran Teacher Online in Birmingham — 1-on-1 Online Classes",
     "metaTitle": "Female Quran Teacher Online in Birmingham | NoorPath",
     "metaDescription": "Request a qualified female Quran teacher online in Birmingham. Private 1-on-1 Tajweed, Qaida & Hifz for daughters and sisters in GMT/BST. Free trial.",
-    "answerBox": "NoorPath connects sisters, young daughters, and female adult students in Birmingham with certified female Quran teachers. Enjoy private 1-on-1 instruction in Noorani Qaida, Tajweed, and Hifz matched to your family's schedule in GMT/BST. Reserve your 3 free 30-minute trial sessions today with zero upfront payment.",
+    "answerBox": "NoorPath connects sisters, young daughters, and female adult students in Birmingham with experienced female Quran teachers. Enjoy private 1-on-1 instruction in Noorani Qaida, Tajweed, and Hifz matched to your family's schedule in GMT/BST. Reserve your 3 free 30-minute trial sessions today with zero upfront payment.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Birmingham start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Birmingham often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Birmingham receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Birmingham can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Birmingham can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -318,7 +318,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "kids": "Children aged 4 to 16 in Manchester start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Manchester often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Manchester receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Manchester can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Manchester can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -403,7 +403,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "localGuide": {
       "heading": "Why Manchester Families Choose NoorPath for Quranic Learning",
       "paragraphs": [
-        "From Rusholme and Cheetham Hill to MediaCityUK, Manchester adults frequently balance corporate careers and academic degrees with spiritual growth. Our evening and weekend adult Tajweed program allows learners to correct pronunciation errors in private, receiving real-time phonetic feedback from certified Qaris at their own pace.",
+        "From Rusholme and Cheetham Hill to MediaCityUK, Manchester adults frequently balance corporate careers and academic degrees with spiritual growth. Our evening and weekend adult Tajweed program allows learners to correct pronunciation errors in private, receiving real-time phonetic feedback from experienced Qaris at their own pace.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
         "Our curriculum is calibrated for modern households in Manchester, taking into account Greater Manchester transport links, university timetables, and professional working hours. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
       ]
@@ -429,7 +429,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "kids": "Children aged 4 to 16 in Leeds start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Leeds often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Leeds receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Leeds can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Leeds can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -540,7 +540,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "kids": "Children aged 4 to 16 in Leicester start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Leicester often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Leicester receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Leicester can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Leicester can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -651,7 +651,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "kids": "Children aged 4 to 16 in Luton start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Luton often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Luton receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Luton can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Luton can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -756,13 +756,13 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "h1": "Quran Teacher for Kids in Bradford — 1-on-1 Online Classes",
     "metaTitle": "Quran Teacher for Kids in Bradford — 1-on-1 | NoorPath",
-    "metaDescription": "Certified Quran teacher for kids in Bradford. Live 1-on-1 Noorani Qaida, Tajweed & Hifz tutoring in GMT/BST after school. 3 free trial sessions available.",
-    "answerBox": "NoorPath supplies Bradford parents with certified, DBS-aware online Quran teachers for kids aged 4 to 16. Covering Noorani Qaida fundamentals, Tajweed rules, and Juz Amma memorization, lessons run after school in GMT/BST. Book 3 free 30-minute trial sessions today to see how 1-on-1 teaching accelerates your child's learning.",
+    "metaDescription": "Experienced Quran teacher for kids in Bradford. Live 1-on-1 Noorani Qaida, Tajweed & Hifz tutoring in GMT/BST after school. 3 free trial sessions available.",
+    "answerBox": "NoorPath supplies Bradford parents with experienced online Quran teachers for kids aged 4 to 16. Covering Noorani Qaida fundamentals, Tajweed rules, and Juz Amma memorization, lessons run after school in GMT/BST. Book 3 free 30-minute trial sessions today to see how 1-on-1 teaching accelerates your child's learning.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Bradford start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Bradford often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Bradford receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Bradford can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Bradford can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -873,7 +873,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "kids": "Children aged 4 to 16 in New York start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in New York often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across New York receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in New York can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in New York can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -958,7 +958,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "localGuide": {
       "heading": "Why New York Families Choose NoorPath for Quranic Learning",
       "paragraphs": [
-        "Navigating subway delays, congested expressways, and heavy homework across Queens, Brooklyn, Staten Island, and Long Island makes getting children to an in-person madrasa exhausting. NoorPath brings certified Quran teachers directly into your living room on Eastern Time, providing uninterrupted recitation practice from home.",
+        "Navigating subway delays, congested expressways, and heavy homework across Queens, Brooklyn, Staten Island, and Long Island makes getting children to an in-person madrasa exhausting. NoorPath brings experienced Quran teachers directly into your living room on Eastern Time, providing uninterrupted recitation practice from home.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
         "Our curriculum is calibrated for modern households in New York, taking into account NYC Department of Education school calendars, regent exams, and after-school sports. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
       ]
@@ -979,12 +979,12 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "h1": "Female Quran Teacher Online in Houston — 1-on-1 Online Classes",
     "metaTitle": "Female Quran Teacher Online in Houston — 1-on-1 | NoorPath",
     "metaDescription": "Request a female Quran teacher online in Houston. Private 1-on-1 lessons in Noorani Qaida, Tajweed & Hifz in Central Time (CT). 3 free trial sessions.",
-    "answerBox": "NoorPath provides daughters, sisters, and female adults across Greater Houston with certified female Quran tutors. Experience private one-on-one lessons in Noorani Qaida, Tajweed, and Hifz memorization scheduled in Central Time (CT) around your family's routine. Get started today with 3 free 30-minute trial sessions—no credit card required.",
+    "answerBox": "NoorPath provides daughters, sisters, and female adults across Greater Houston with experienced female Quran tutors. Experience private one-on-one lessons in Noorani Qaida, Tajweed, and Hifz memorization scheduled in Central Time (CT) around your family's routine. Get started today with 3 free 30-minute trial sessions—no credit card required.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Houston start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Houston often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Houston receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Houston can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Houston can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -1095,7 +1095,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "kids": "Children aged 4 to 16 in Dallas start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Dallas often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Dallas receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Dallas can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Dallas can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -1201,12 +1201,12 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "h1": "Quran Teacher for Kids in Chicago — 1-on-1 Online Classes",
     "metaTitle": "Quran Teacher for Kids in Chicago — Online 1-on-1 | NoorPath",
     "metaDescription": "Find a verified Quran teacher for kids in Chicago. Live 1-on-1 Noorani Qaida, Tajweed & Hifz in Central Time (CT). Schedule 3 free trial sessions today.",
-    "answerBox": "NoorPath pairs Chicago children aged 4 to 16 with patient, certified online Quran teachers. Our curriculum spans Noorani Qaida, Tajweed pronunciation, and Surah memorization, scheduled in Central Time (CT) around Illinois school hours. Start your child's Quranic education today with 3 free 30-minute trial sessions—no credit card required.",
+    "answerBox": "NoorPath pairs Chicago children aged 4 to 16 with patient, experienced online Quran teachers. Our curriculum spans Noorani Qaida, Tajweed pronunciation, and Surah memorization, scheduled in Central Time (CT) around Illinois school hours. Start your child's Quranic education today with 3 free 30-minute trial sessions—no credit card required.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Chicago start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Chicago often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Chicago receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Chicago can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Chicago can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -1311,13 +1311,13 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "h1": "Quran Teacher for Kids in Toronto — 1-on-1 Online Classes",
     "metaTitle": "Quran Teacher for Kids in Toronto — Online 1-on-1 | NoorPath",
-    "metaDescription": "Certified Quran teacher for kids in Toronto. Live 1-on-1 Noorani Qaida, Tajweed & Hifz in Eastern Time (ET). Book 3 free trial sessions today.",
+    "metaDescription": "Experienced Quran teacher for kids in Toronto. Live 1-on-1 Noorani Qaida, Tajweed & Hifz in Eastern Time (ET). Book 3 free trial sessions today.",
     "answerBox": "NoorPath delivers live 1-on-1 online Quran classes for Muslim children across the Greater Toronto Area. Covering beginner Noorani Qaida, Tajweed rules, and Hifz, lessons are scheduled in Eastern Time (ET) to fit Canadian school days. Reserve your child's 3 free 30-minute trial sessions today without entering payment information.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Toronto start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Toronto often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Toronto receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Toronto can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Toronto can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -1423,12 +1423,12 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "h1": "Quran Teacher for Kids in Sydney — 1-on-1 Online Classes",
     "metaTitle": "Quran Teacher for Kids in Sydney — Online 1-on-1 | NoorPath",
     "metaDescription": "Dedicated Quran teacher for kids in Sydney. 1-on-1 online Noorani Qaida, Tajweed & Hifz in AEST/AEDT after school. Book 3 free trial sessions today.",
-    "answerBox": "NoorPath pairs Sydney children with certified, experienced online Quran teachers for live 1-on-1 lessons. Covering Noorani Qaida, Tajweed rules, and Surah memorization, classes run in AEST/AEDT to suit Australian primary and high school schedules. Begin your child's learning with 3 free 30-minute trial sessions—no credit card required.",
+    "answerBox": "NoorPath pairs Sydney children with experienced online Quran teachers for live 1-on-1 lessons. Covering Noorani Qaida, Tajweed rules, and Surah memorization, classes run in AEST/AEDT to suit Australian primary and high school schedules. Begin your child's learning with 3 free 30-minute trial sessions—no credit card required.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Sydney start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Sydney often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Sydney receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Sydney can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Sydney can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -1539,7 +1539,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "kids": "Children aged 4 to 16 in Melbourne start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Melbourne often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Melbourne receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Melbourne can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Melbourne can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -1645,12 +1645,12 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "h1": "Quran Teacher for Kids in Dubai — 1-on-1 Online Classes",
     "metaTitle": "Quran Teacher for Kids in Dubai — Online 1-on-1 | NoorPath",
     "metaDescription": "Verified Quran teacher for kids in Dubai. Live 1-on-1 Noorani Qaida, Tajweed & Hifz in GST (UTC+4). British & IB school aligned. Free trial.",
-    "answerBox": "NoorPath provides expat and resident families in Dubai with certified 1-on-1 online Quran teachers for children. Covering Noorani Qaida, Tajweed, and Hifz in GST (UTC+4), lessons fit seamlessly around international school schedules. Book 3 free 30-minute trial sessions today to discover our engaging, private instruction.",
+    "answerBox": "NoorPath provides expat and resident families in Dubai with experienced 1-on-1 online Quran teachers for children. Covering Noorani Qaida, Tajweed, and Hifz in GST (UTC+4), lessons fit seamlessly around international school schedules. Book 3 free 30-minute trial sessions today to discover our engaging, private instruction.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Dubai start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Dubai often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Dubai receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Dubai can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Dubai can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -1755,13 +1755,13 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "h1": "Female Quran Teacher Online in Abu Dhabi — 1-on-1 Online Classes",
     "metaTitle": "Female Quran Teacher Online in Abu Dhabi — 1-on-1 | NoorPath",
-    "metaDescription": "Certified female Quran teacher online in Abu Dhabi. Private 1-on-1 lessons for daughters and sisters in GST (UTC+4). Register for 3 free trial sessions.",
+    "metaDescription": "Experienced female Quran teacher online in Abu Dhabi. Private 1-on-1 lessons for daughters and sisters in GST (UTC+4). Register for 3 free trial sessions.",
     "answerBox": "NoorPath connects sisters and young daughters across Abu Dhabi with accredited female Quran teachers. Experience private one-on-one lessons in Noorani Qaida, Tajweed rules, and Hifz memorization scheduled in GST (UTC+4) around your home routine. Request a tutor and begin with 3 free 30-minute trial sessions today.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Abu Dhabi start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Abu Dhabi often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Abu Dhabi receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Abu Dhabi can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Abu Dhabi can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -1872,7 +1872,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "kids": "Children aged 4 to 16 in Riyadh start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Riyadh often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Riyadh receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Riyadh can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Riyadh can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -1977,13 +1977,13 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "h1": "Quran Teacher for Kids in Jeddah — 1-on-1 Online Classes",
     "metaTitle": "Quran Teacher for Kids in Jeddah — Online 1-on-1 | NoorPath",
-    "metaDescription": "Certified Quran teacher for kids in Jeddah. 1-on-1 Noorani Qaida, Tajweed & Hifz in AST (UTC+3). Private online instruction. Free trial available.",
-    "answerBox": "NoorPath connects Jeddah families with certified online Quran teachers for children aged 4 to 16. Covering Noorani Qaida, Tajweed rules, and Hifz memorization in AST (UTC+3), lessons fit around international school days and Friday-Saturday weekends. Book your child's 3 free 30-minute trial sessions today without credit card details.",
+    "metaDescription": "Experienced Quran teacher for kids in Jeddah. 1-on-1 Noorani Qaida, Tajweed & Hifz in AST (UTC+3). Private online instruction. Free trial available.",
+    "answerBox": "NoorPath connects Jeddah families with experienced online Quran teachers for children aged 4 to 16. Covering Noorani Qaida, Tajweed rules, and Hifz memorization in AST (UTC+3), lessons fit around international school days and Friday-Saturday weekends. Book your child's 3 free 30-minute trial sessions today without credit card details.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Jeddah start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Jeddah often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Jeddah receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Jeddah can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Jeddah can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -2068,7 +2068,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "localGuide": {
       "heading": "Why Jeddah Families Choose NoorPath for Quranic Learning",
       "paragraphs": [
-        "As the historic gateway to Makkah, Jeddah has deep Quranic traditions. From Al Hamra and Al Rawdah to Obhur, parents choose NoorPath to give their children individualized recitation attention from certified Qaris, ensuring proper Arabic phonetics without fighting city traffic.",
+        "As the historic gateway to Makkah, Jeddah has deep Quranic traditions. From Al Hamra and Al Rawdah to Obhur, parents choose NoorPath to give their children individualized recitation attention from experienced Qaris, ensuring proper Arabic phonetics without fighting city traffic.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
         "Our curriculum is calibrated for modern households in Jeddah, taking into account Jeddah international and private school timetables, Friday-Saturday weekend, and AST hours. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
       ]
@@ -2094,7 +2094,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "kids": "Children aged 4 to 16 in Karachi start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Karachi often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Karachi receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Karachi can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Karachi can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -2179,7 +2179,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "localGuide": {
       "heading": "Why Karachi Families Choose NoorPath for Quranic Learning",
       "paragraphs": [
-        "Karachi's enormous geographic footprint, heavy Shahrah-e-Faisal traffic, and summer heat make transporting children to evening madrasas grueling. Our online 1-on-1 lessons serve families from DHA and Clifton to Gulshan-e-Iqbal and North Nazimabad, providing structured recitation from certified tutors.",
+        "Karachi's enormous geographic footprint, heavy Shahrah-e-Faisal traffic, and summer heat make transporting children to evening madrasas grueling. Our online 1-on-1 lessons serve families from DHA and Clifton to Gulshan-e-Iqbal and North Nazimabad, providing structured recitation from experienced tutors.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
         "Our curriculum is calibrated for modern households in Karachi, taking into account Karachi school schedules (Cambridge O/A Levels & Matric), summer monsoon breaks, and PKT hours. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
       ]
@@ -2200,12 +2200,12 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "h1": "Female Quran Teacher Online in Lahore — 1-on-1 Online Classes",
     "metaTitle": "Female Quran Teacher Online in Lahore — 1-on-1 | NoorPath",
     "metaDescription": "Qualified female Quran teacher online in Lahore. Private 1-on-1 Tajweed, Qaida & Hifz for daughters and sisters in PKT (UTC+5). 3 free trial sessions.",
-    "answerBox": "NoorPath connects daughters, sisters, and female students in Lahore with certified female Quran teachers. Benefit from private 1-on-1 guidance in Noorani Qaida, Tajweed phonetics, and Hifz memorization scheduled in PKT (UTC+5) around your family routine. Begin with 3 free 30-minute trial sessions today without any upfront payment.",
+    "answerBox": "NoorPath connects daughters, sisters, and female students in Lahore with experienced female Quran teachers. Benefit from private 1-on-1 guidance in Noorani Qaida, Tajweed phonetics, and Hifz memorization scheduled in PKT (UTC+5) around your family routine. Begin with 3 free 30-minute trial sessions today without any upfront payment.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Lahore start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Lahore often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Lahore receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Lahore can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Lahore can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -2290,7 +2290,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "localGuide": {
       "heading": "Why Lahore Families Choose NoorPath for Quranic Learning",
       "paragraphs": [
-        "In the cultural and educational heart of Pakistan, Lahore families hold high standards for authentic Quranic Tajweed. Across DHA, Gulberg, Model Town, and Johar Town, mothers appreciate our certified female tutors who provide patient, home-based individual recitation instruction.",
+        "In the cultural and educational heart of Pakistan, Lahore families hold high standards for authentic Quranic Tajweed. Across DHA, Gulberg, Model Town, and Johar Town, mothers appreciate our experienced female tutors who provide patient, home-based individual recitation instruction.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
         "Our curriculum is calibrated for modern households in Lahore, taking into account Lahore private school schedules, winter exam sessions, and PKT evening slots. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
       ]
@@ -2316,7 +2316,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "kids": "Children aged 4 to 16 in Hyderabad start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Hyderabad often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Hyderabad receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Hyderabad can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Hyderabad can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -2422,12 +2422,12 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "h1": "Quran Teacher for Kids in Mumbai — 1-on-1 Online Classes",
     "metaTitle": "Quran Teacher for Kids in Mumbai — Online 1-on-1 | NoorPath",
     "metaDescription": "Dedicated Quran teacher for kids in Mumbai. Live 1-on-1 Noorani Qaida, Tajweed & Hifz in IST (UTC+5:30). Monsoon-proof home classes. Free trial.",
-    "answerBox": "NoorPath pairs children aged 4 to 16 in Mumbai with patient, certified online Quran teachers. Students learn Noorani Qaida, Tajweed rules, and Surah memorization with live one-on-one lessons scheduled in IST (UTC+5:30) around school hours. Start your child's lessons with 3 free 30-minute trial sessions today.",
+    "answerBox": "NoorPath pairs children aged 4 to 16 in Mumbai with patient, experienced online Quran teachers. Students learn Noorani Qaida, Tajweed rules, and Surah memorization with live one-on-one lessons scheduled in IST (UTC+5:30) around school hours. Start your child's lessons with 3 free 30-minute trial sessions today.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Mumbai start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Mumbai often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Mumbai receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Mumbai can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Mumbai can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -2533,12 +2533,12 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "h1": "Quran Teacher for Kids in Lagos — 1-on-1 Online Classes",
     "metaTitle": "Quran Teacher for Kids in Lagos — Online 1-on-1 | NoorPath",
     "metaDescription": "Experienced Quran teacher for kids in Lagos. 1-on-1 online Noorani Qaida, Tajweed & Hifz in WAT (UTC+1). Skip traffic with home lessons. Free trial.",
-    "answerBox": "NoorPath connects Lagos families with certified online Quran teachers for kids aged 4 to 16. Covering beginner Noorani Qaida, Tajweed rules, and Hifz memorization in WAT (UTC+1), lessons run after school. Book your child's 3 free 30-minute trial sessions today with no credit card required.",
+    "answerBox": "NoorPath connects Lagos families with experienced online Quran teachers for kids aged 4 to 16. Covering beginner Noorani Qaida, Tajweed rules, and Hifz memorization in WAT (UTC+1), lessons run after school. Book your child's 3 free 30-minute trial sessions today with no credit card required.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Lagos start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Lagos often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Lagos receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Lagos can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Lagos can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -2643,13 +2643,13 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "h1": "Female Quran Teacher Online in Abuja — 1-on-1 Online Classes",
     "metaTitle": "Female Quran Teacher Online in Abuja — 1-on-1 | NoorPath",
-    "metaDescription": "Certified female Quran teacher online in Abuja. Private 1-on-1 lessons in Tajweed, Qaida & Hifz for daughters and sisters in WAT (UTC+1). Free trial.",
-    "answerBox": "NoorPath pairs sisters, young daughters, and female adult learners in Abuja with certified female Quran teachers. Enjoy private one-to-one lessons in Noorani Qaida, Tajweed, and Hifz matched to your preferred WAT (UTC+1) window. Reserve your 3 free 30-minute trial sessions today with zero commitment and no upfront card payment.",
+    "metaDescription": "Experienced female Quran teacher online in Abuja. Private 1-on-1 lessons in Tajweed, Qaida & Hifz for daughters and sisters in WAT (UTC+1). Free trial.",
+    "answerBox": "NoorPath pairs sisters, young daughters, and female adult learners in Abuja with experienced female Quran teachers. Enjoy private one-to-one lessons in Noorani Qaida, Tajweed, and Hifz matched to your preferred WAT (UTC+1) window. Reserve your 3 free 30-minute trial sessions today with zero commitment and no upfront card payment.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Abuja start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Abuja often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Abuja receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Abuja can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Abuja can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -2760,7 +2760,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "kids": "Children aged 4 to 16 in Kano start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Kano often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Kano receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Kano can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Kano can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -2845,7 +2845,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "localGuide": {
       "heading": "Why Kano Families Choose NoorPath for Quranic Learning",
       "paragraphs": [
-        "Kano has a centuries-old heritage of Islamic scholarship. Across Nassarawa, Fagge, and Tarauni, busy professionals and university students enroll in our private Tajweed classes to refine their Quran recitation under the guidance of certified Qaris, fitting lessons around commercial routines.",
+        "Kano has a centuries-old heritage of Islamic scholarship. Across Nassarawa, Fagge, and Tarauni, busy professionals and university students enroll in our private Tajweed classes to refine their Quran recitation under the guidance of experienced Qaris, fitting lessons around commercial routines.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
         "Our curriculum is calibrated for modern households in Kano, taking into account Northern Nigerian Islamic educational calendars, business hours, and WAT slots. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
       ]
@@ -2865,13 +2865,13 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "h1": "Quran Teacher for Kids in Port Harcourt — 1-on-1 Online Classes",
     "metaTitle": "Quran Teacher for Kids in Port Harcourt — 1-on-1 | NoorPath",
-    "metaDescription": "Certified Quran teacher for kids in Port Harcourt. Live 1-on-1 Noorani Qaida, Tajweed & Hifz in WAT (UTC+1). Book 3 free trial sessions today.",
-    "answerBox": "NoorPath connects Muslim families in Port Harcourt with certified 1-on-1 online Quran teachers for children. Covering Noorani Qaida, Tajweed pronunciation, and Surah memorization in WAT (UTC+1), lessons fit after-school hours. Schedule your child's 3 free 30-minute trial sessions today with no credit card required.",
+    "metaDescription": "Experienced Quran teacher for kids in Port Harcourt. Live 1-on-1 Noorani Qaida, Tajweed & Hifz in WAT (UTC+1). Book 3 free trial sessions today.",
+    "answerBox": "NoorPath connects Muslim families in Port Harcourt with experienced 1-on-1 online Quran teachers for children. Covering Noorani Qaida, Tajweed pronunciation, and Surah memorization in WAT (UTC+1), lessons fit after-school hours. Schedule your child's 3 free 30-minute trial sessions today with no credit card required.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Port Harcourt start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Port Harcourt often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Port Harcourt receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Port Harcourt can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Port Harcourt can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -2982,7 +2982,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "kids": "Children aged 4 to 16 in Dublin start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Dublin often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Dublin receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Dublin can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Dublin can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -3087,13 +3087,13 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "h1": "Female Quran Teacher Online in Cork — 1-on-1 Online Classes",
     "metaTitle": "Female Quran Teacher Online in Cork — 1-on-1 | NoorPath",
-    "metaDescription": "Certified female Quran teacher online in Cork. Private 1-on-1 lessons in Tajweed, Qaida & Hifz for daughters and sisters in GMT/IST. Free trial.",
-    "answerBox": "NoorPath connects sisters, young daughters, and female learners in Cork with certified female Quran teachers. Enjoy private 1-on-1 lessons in Noorani Qaida, Tajweed phonetics, and Hifz memorization scheduled in GMT/IST around your routine. Reserve your 3 free 30-minute trial sessions today with no credit card required.",
+    "metaDescription": "Experienced female Quran teacher online in Cork. Private 1-on-1 lessons in Tajweed, Qaida & Hifz for daughters and sisters in GMT/IST. Free trial.",
+    "answerBox": "NoorPath connects sisters, young daughters, and female learners in Cork with experienced female Quran teachers. Enjoy private 1-on-1 lessons in Noorani Qaida, Tajweed phonetics, and Hifz memorization scheduled in GMT/IST around your routine. Reserve your 3 free 30-minute trial sessions today with no credit card required.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Cork start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Cork often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Cork receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Cork can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Cork can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -3204,7 +3204,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "kids": "Children aged 4 to 16 in Galway start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Galway often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Galway receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Galway can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Galway can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -3310,12 +3310,12 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "h1": "Quran Teacher for Kids in Auckland — 1-on-1 Online Classes",
     "metaTitle": "Quran Teacher for Kids in Auckland — 1-on-1 | NoorPath",
     "metaDescription": "Dedicated Quran teacher for kids in Auckland. 1-on-1 online Noorani Qaida, Tajweed & Hifz in NZST/NZDT after school. Book 3 free trial sessions.",
-    "answerBox": "NoorPath connects Auckland families with certified online Quran teachers for kids aged 4 to 16. Covering Noorani Qaida fundamentals, Tajweed rules, and Juz Amma memorization, lessons run in NZST/NZDT after school. Book 3 free 30-minute trial sessions today to give your child individual recitation guidance.",
+    "answerBox": "NoorPath connects Auckland families with experienced online Quran teachers for kids aged 4 to 16. Covering Noorani Qaida fundamentals, Tajweed rules, and Juz Amma memorization, lessons run in NZST/NZDT after school. Book 3 free 30-minute trial sessions today to give your child individual recitation guidance.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Auckland start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Auckland often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Auckland receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Auckland can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Auckland can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -3426,7 +3426,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "kids": "Children aged 4 to 16 in Christchurch start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Christchurch often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Christchurch receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Christchurch can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Christchurch can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -3537,7 +3537,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "kids": "Children aged 4 to 16 in Wellington start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Wellington often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Wellington receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Wellington can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Wellington can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -3642,13 +3642,13 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "h1": "Quran Teacher for Kids in Helsinki — 1-on-1 Online Classes",
     "metaTitle": "Quran Teacher for Kids in Helsinki — 1-on-1 | NoorPath",
-    "metaDescription": "Certified Quran teacher for kids in Helsinki. Live 1-on-1 Noorani Qaida, Tajweed & Hifz in EET/EEST. Cozy home lessons in Nordic winter. Free trial.",
-    "answerBox": "NoorPath pairs children aged 4 to 16 in Helsinki with patient, certified online Quran teachers. Students learn Noorani Qaida, proper Tajweed, and Surah memorization with interactive live lessons scheduled in EET/EEST around Finnish school hours. Book your child's 3 free 30-minute trial sessions today.",
+    "metaDescription": "Experienced Quran teacher for kids in Helsinki. Live 1-on-1 Noorani Qaida, Tajweed & Hifz in EET/EEST. Cozy home lessons in Nordic winter. Free trial.",
+    "answerBox": "NoorPath pairs children aged 4 to 16 in Helsinki with patient, experienced online Quran teachers. Students learn Noorani Qaida, proper Tajweed, and Surah memorization with interactive live lessons scheduled in EET/EEST around Finnish school hours. Book your child's 3 free 30-minute trial sessions today.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Helsinki start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Helsinki often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Helsinki receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Helsinki can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Helsinki can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -3754,12 +3754,12 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "h1": "Quran Teacher for Kids in Oslo — 1-on-1 Online Classes",
     "metaTitle": "Quran Teacher for Kids in Oslo — Online 1-on-1 | NoorPath",
     "metaDescription": "Verified Quran teacher for kids in Oslo. Live 1-on-1 Noorani Qaida, Tajweed & Hifz in CET/CEST after school. Skip cold commutes. 3 free trial sessions.",
-    "answerBox": "NoorPath connects Oslo families with certified online Quran teachers for kids aged 4 to 16. Covering beginner Noorani Qaida, Tajweed rules, and Hifz memorization in CET/CEST, lessons run after school. Book your child's 3 free 30-minute trial sessions today with zero obligation and no card required.",
+    "answerBox": "NoorPath connects Oslo families with experienced online Quran teachers for kids aged 4 to 16. Covering beginner Noorani Qaida, Tajweed rules, and Hifz memorization in CET/CEST, lessons run after school. Book your child's 3 free 30-minute trial sessions today with zero obligation and no card required.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Oslo start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Oslo often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Oslo receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Oslo can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Oslo can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -3864,13 +3864,13 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "h1": "Female Quran Teacher Online in Bergen — 1-on-1 Online Classes",
     "metaTitle": "Female Quran Teacher Online in Bergen — 1-on-1 | NoorPath",
-    "metaDescription": "Certified female Quran teacher online in Bergen. Private 1-on-1 Tajweed, Qaida & Hifz for daughters and sisters in CET/CEST. Book a free trial.",
-    "answerBox": "NoorPath connects sisters, young daughters, and female learners in Bergen with certified female Quran teachers. Enjoy private 1-on-1 lessons in Noorani Qaida, Tajweed phonetics, and Hifz memorization scheduled in CET/CEST around your routine. Reserve your 3 free 30-minute trial sessions today with no credit card required.",
+    "metaDescription": "Experienced female Quran teacher online in Bergen. Private 1-on-1 Tajweed, Qaida & Hifz for daughters and sisters in CET/CEST. Book a free trial.",
+    "answerBox": "NoorPath connects sisters, young daughters, and female learners in Bergen with experienced female Quran teachers. Enjoy private 1-on-1 lessons in Noorani Qaida, Tajweed phonetics, and Hifz memorization scheduled in CET/CEST around your routine. Reserve your 3 free 30-minute trial sessions today with no credit card required.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Bergen start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Bergen often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Bergen receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Bergen can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Bergen can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -3981,7 +3981,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "kids": "Children aged 4 to 16 in Aarhus start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Aarhus often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Aarhus receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Aarhus can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Aarhus can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {
@@ -4066,7 +4066,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "localGuide": {
       "heading": "Why Aarhus Families Choose NoorPath for Quranic Learning",
       "paragraphs": [
-        "Aarhus residents and university students across Gellerup, Brabrand, and Hasle seeking to deepen their understanding of Quranic phonetics enjoy our flexible, private evening Tajweed sessions with certified teachers without rigid mosque commutes.",
+        "Aarhus residents and university students across Gellerup, Brabrand, and Hasle seeking to deepen their understanding of Quranic phonetics enjoy our flexible, private evening Tajweed sessions with experienced teachers without rigid mosque commutes.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
         "Our curriculum is calibrated for modern households in Aarhus, taking into account Danish folkeskole hours, university semesters at Aarhus University, and CET timings. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
       ]
@@ -4087,12 +4087,12 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "h1": "Quran Teacher for Kids in Doha — 1-on-1 Online Classes",
     "metaTitle": "Quran Teacher for Kids in Doha — Online 1-on-1 | NoorPath",
     "metaDescription": "Verified Quran teacher for kids in Doha. 1-on-1 Noorani Qaida, Tajweed & Hifz in AST (UTC+3). Aligned with international school schedules. Free trial.",
-    "answerBox": "NoorPath provides expat and local families in Doha with certified 1-on-1 online Quran teachers for children. Covering Noorani Qaida, Tajweed, and Hifz in AST (UTC+3), lessons fit around international school hours and the Friday-Saturday weekend. Book 3 free 30-minute trial sessions today with no credit card needed.",
+    "answerBox": "NoorPath provides expat and local families in Doha with experienced 1-on-1 online Quran teachers for children. Covering Noorani Qaida, Tajweed, and Hifz in AST (UTC+3), lessons fit around international school hours and the Friday-Saturday weekend. Book 3 free 30-minute trial sessions today with no credit card needed.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Doha start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Doha often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
       "reverts": "New Muslims and revert brothers and sisters residing across Doha receive supportive, step-by-step guidance starting from complete zero. Tutors explain the mechanics of Arabic articulation, guide through basic prayer recitations (Surah Al-Fatiha and Salah verses), and provide a welcoming, judgment-free space to ask questions.",
-      "sisters": "Sisters and teenage girls in Doha can request a certified female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
+      "sisters": "Sisters and teenage girls in Doha can request an experienced female Quran teacher, subject to availability. Lessons take place in complete privacy over live 1-on-1 audio or video, allowing female students to build deep Quranic understanding with comfort and ease."
     },
     "timingsSlots": [
       {

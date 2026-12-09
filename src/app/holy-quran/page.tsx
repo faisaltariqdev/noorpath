@@ -209,7 +209,7 @@ export default function HolyQuranHubPage() {
 
         {/* High-Converting Country & City Student Recruitment Section */}
         <QuranCountryStudentCTA
-          title="Master Holy Quran Recitation Online with Certified Live Teachers"
+          title="Master Holy Quran Recitation Online with Experienced Live Teachers"
           contextName="Holy Quran Reader"
         />
 

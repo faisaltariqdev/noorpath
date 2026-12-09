@@ -98,7 +98,7 @@ const jsonLd = {
       offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
       description:
         "Accurate Shariah inheritance calculator implementing Quranic shares (Surah An-Nisa 4:11-12) with debt and Wasiyyah deductions.",
-      publisher: { "@type": "Organization", name: "NoorPath Academy", url: BASE_URL },
+      publisher: { "@type": "Organization", "@id": `${BASE_URL}/#organization`, name: "NoorPath Academy", url: BASE_URL },
     },
     {
       "@type": "FAQPage",

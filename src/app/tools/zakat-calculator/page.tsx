@@ -100,7 +100,7 @@ const jsonLd = {
       offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
       description:
         "Free in-browser zakat calculator covering cash, gold, silver, shares, cryptocurrency, vested RSUs, business assets and retirement accounts, with live nisab thresholds.",
-      publisher: { "@type": "Organization", name: "NoorPath Academy", url: "https://www.noorpath.online" },
+      publisher: { "@type": "Organization", "@id": "https://www.noorpath.online/#organization", name: "NoorPath Academy", url: "https://www.noorpath.online" },
     },
     {
       "@type": "FAQPage",

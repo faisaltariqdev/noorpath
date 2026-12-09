@@ -373,7 +373,7 @@ export default function RebuiltCityView({ data, pageUrl, rates, currency }: Prop
                 <p style={{ color: "var(--slate, #334155)", fontSize: ".92rem", lineHeight: 1.7, marginBottom: 12 }}>
                   Plans are billed in US dollars: {PRICING_PLANS.map((plan) => `$${plan.monthlyPriceUsd}`).join(", ")} a month for{" "}
                   {PRICING_PLANS.map((plan) => plan.sessionsPerWeek).join(", ")} lessons a week. Sibling discounts: {siblingDiscounts}.
-                  All plans include private one-to-one lessons with certified tutors, regular progress updates through the Parent
+                  All plans include private one-to-one lessons with experienced tutors, regular progress updates through the Parent
                   Portal, and rescheduling with {RESCHEDULE_NOTICE_HOURS} hours&apos; notice, subject to tutor availability.
                 </p>
                 <div style={{ marginBottom: 12 }}>
