@@ -6,13 +6,41 @@ import Script from "next/script";
 import FacebookPixel from "@/components/FacebookPixel";
 import TikTokPixel from "@/components/TikTokPixel";
 import { captureAttribution } from "@/lib/leadAttribution";
+import { GA_ID, GOOGLE_ADS_ID } from "@/lib/analyticsIds";
+import { isNoorPathWhatsAppHref, trackWhatsAppClick } from "@/lib/trackWhatsAppClick";
 
 type ConsentChoice = "analytics" | "essential";
 
 const STORAGE_KEY = "noorpath-consent-v1";
-const GA_ID = process.env.NEXT_PUBLIC_GA_ID ?? "G-CTEG1YPKCT";
-const GOOGLE_ADS_ID = "AW-18212142815";
 const CONSENT_EVENT = "noorpath-consent-change";
+
+const CONSENT_GRANTED = {
+  analytics_storage: "granted",
+  ad_storage: "granted",
+  ad_user_data: "granted",
+  ad_personalization: "granted",
+} as const;
+
+const CONSENT_DENIED = {
+  analytics_storage: "denied",
+  ad_storage: "denied",
+  ad_user_data: "denied",
+  ad_personalization: "denied",
+} as const;
+
+/**
+ * Google Consent Mode v2. Google tags still load only after "Accept analytics";
+ * the default is set to denied first, then updated to granted, so every Google
+ * hit carries an explicit consent signal.
+ */
+const GOOGLE_TAG_BOOTSTRAP = [
+  "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}",
+  `gtag('consent','default',${JSON.stringify({ ...CONSENT_DENIED, wait_for_update: 500 })});`,
+  `gtag('consent','update',${JSON.stringify(CONSENT_GRANTED)});`,
+  "gtag('js',new Date());",
+  `gtag('config','${GA_ID}',{page_path:window.location.pathname});`,
+  `gtag('config','${GOOGLE_ADS_ID}');`,
+].join("");
 
 function getConsentSnapshot(): ConsentChoice | null {
   const saved = window.localStorage.getItem(STORAGE_KEY);
@@ -48,7 +76,26 @@ export default function TrackingConsent() {
     captureAttribution();
   }, []);
 
+  // One listener tracks every click on a NoorPath WhatsApp link, wherever it is rendered.
+  useEffect(() => {
+    function onClick(event: MouseEvent) {
+      const target = event.target;
+      if (!(target instanceof Element)) return;
+      const link = target.closest("a[href]");
+      if (link && isNoorPathWhatsAppHref(link.getAttribute("href"))) {
+        trackWhatsAppClick();
+      }
+    }
+    document.addEventListener("click", onClick, true);
+    return () => document.removeEventListener("click", onClick, true);
+  }, []);
+
   function saveChoice(nextChoice: ConsentChoice) {
+    const gtag = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
+    // If tags already loaded on this page and consent is withdrawn, tell Google straight away.
+    if (nextChoice === "essential" && typeof gtag === "function") {
+      gtag("consent", "update", CONSENT_DENIED);
+    }
     window.localStorage.setItem(STORAGE_KEY, nextChoice);
     window.dispatchEvent(new Event(CONSENT_EVENT));
     setSettingsOpen(false);
@@ -65,7 +112,7 @@ export default function TrackingConsent() {
             strategy="afterInteractive"
           />
           <Script id="noorpath-google-tags" strategy="afterInteractive">
-            {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}',{page_path:window.location.pathname});gtag('config','${GOOGLE_ADS_ID}');`}
+            {GOOGLE_TAG_BOOTSTRAP}
           </Script>
         </>
       )}

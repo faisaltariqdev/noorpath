@@ -29,7 +29,7 @@ export default function PrivacyPolicyPage() {
       <div className="page-hero">
         <div className="max-w-[1200px] mx-auto px-4 page-hero-content">
           <h1>Privacy Policy</h1>
-          <p>Last updated: 14 July 2026</p>
+          <p>Last updated: 9 December 2026</p>
         </div>
       </div>
       <section>
@@ -89,8 +89,9 @@ export default function PrivacyPolicyPage() {
             <h2 style={sectionStyle}>Services that receive information</h2>
             <p style={paragraphStyle}>
               NoorPath uses service providers to operate the website and
-              classes. Depending on the features enabled, these may include FormSubmit for trial-form
-              delivery; WhatsApp for conversations; Google Analytics and Google
+              classes. Depending on the features enabled, these may include Cloudflare
+              for website hosting and form processing; Resend for delivering
+              trial-request emails to our team; WhatsApp for conversations; Google Analytics and Google
               Ads for consented measurement; Meta Pixel and Conversions API for
               consented advertising measurement; TikTok Pixel for consented
               advertising measurement; and online meeting providers
@@ -111,6 +112,16 @@ export default function PrivacyPolicyPage() {
               analytics&quot;. Selecting &quot;Essential only&quot; keeps those
               optional tools disabled. You can reopen Cookie settings at any
               time to change your choice.
+            </p>
+            <p style={paragraphStyle}>
+              When you accept analytics, NoorPath sends your choice to Google
+              using Google Consent Mode, so Google Analytics and Google Ads
+              receive an explicit consent signal with each measurement. If you
+              later choose &quot;Essential only&quot;, the signal is changed to
+              denied straight away and the tools are not loaded on later visits.
+              With consent, we count trial requests and WhatsApp button clicks
+              as enquiry events. The events sent to Google do not include your
+              name, email or phone number.
             </p>
 
             <h2 style={sectionStyle}>Children and parent information</h2>

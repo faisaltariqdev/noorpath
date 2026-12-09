@@ -7,6 +7,7 @@ import { captureAttribution } from "@/lib/leadAttribution";
 import { normalisePhone } from "@/lib/phone";
 import { saveThankYouDetails } from "@/lib/thankYouHandoff";
 import { identifyTikTokUser } from "@/lib/tiktokMatching";
+import { trackTrialLead } from "@/lib/trackLead";
 
 export type TrialFormStatus = "idle" | "loading" | "success" | "error";
 
@@ -189,16 +190,8 @@ export function useTrialFormSubmit(options: Options = {}) {
 
         const nameParts = name.split(/\s+/);
         if (hasAnalyticsConsent()) {
-          // GA4 recommended lead event; no personal data is sent.
-          try {
-            (window as Window & { gtag?: (...args: unknown[]) => void }).gtag?.("event", "generate_lead", {
-              form_variant: formVariant,
-              page_path: window.location.pathname,
-              lead_source: "trial_form",
-            });
-          } catch {
-            /* ignore */
-          }
+          // The only generate_lead (+ Google Ads conversion) per trial request; no personal data is sent.
+          trackTrialLead(formVariant);
           // Hashed email/phone for TikTok matching; must run before the event is sent.
           await identifyTikTokUser({ email, phone });
           track({
