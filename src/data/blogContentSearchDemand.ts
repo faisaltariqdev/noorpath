@@ -380,7 +380,7 @@ export const searchDemandBlogContent: Record<string, { style: string; content: s
 </div>
 
 <div class="key-takeaways">
-  <h3>Key Takeaways</h3>
+  <h2>Key Takeaways</h2>
   <ul>
     <li>Authentic supplication from Sahih al-Bukhari and Muslim for illness and pain.</li>
     <li>Proclaims Allah alone as Ash-Shafi (The Ultimate Healer).</li>
@@ -441,7 +441,7 @@ export const searchDemandBlogContent: Record<string, { style: string; content: s
           <p>Children can learn “Allahumma Rabban-naas…” in pieces. Correct Arabic sounds matter — parents who want help can book a gentle class: <a href="/free-quran-classes-online">free trial</a> · <a href="/blog/duas-for-kids-to-memorize">duas for kids</a>.</p>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>The authentic dua for a sick person is 'Allahumma Rabban-naas, adhhibil-ba's, washfi antash-Shaafi...' from Sahih al-Bukhari. Islam pairs sincere supplication with professional medical care, encouraging believers to seek healing from Allah.</p>
           </div>
 
@@ -468,7 +468,7 @@ export const searchDemandBlogContent: Record<string, { style: string; content: s
 </div>
 
 <div class="key-takeaways">
-  <h3>Key Takeaways</h3>
+  <h2>Key Takeaways</h2>
   <ul>
     <li>Means "May Allah bless you" — asking Allah to place divine barakah in someone's life.</li>
     <li>Common forms include <em>Barakallahu feek</em> (singular) and <em>Barakallahu feekum</em> (plural).</li>
@@ -554,7 +554,7 @@ export const searchDemandBlogContent: Record<string, { style: string; content: s
           <p>Children should know they are making a dua, not copying a social-media sticker. Practise Arabic sounds kindly at NoorPath Academy — <a href="/blog/arabic-alphabet-for-kids">Arabic alphabet for kids</a> · <a href="/free-quran-classes-online">free Quran trial</a>.</p>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Barakallah (بَارَكَ ٱللَّٰهُ) means 'May Allah bless you' and is used to invoke divine abundance, protection, and gratitude. Reply with 'Wa feek barakallah' to reciprocate the supplication warmly.</p>
           </div>
 
@@ -575,7 +575,7 @@ export const searchDemandBlogContent: Record<string, { style: string; content: s
           <div style="background:linear-gradient(135deg,#072b1d,#0a6e4f);border-radius:16px;padding:32px 24px;color:#fff;margin:36px 0;box-shadow:0 8px 24px rgba(10,110,79,.18);">
             <div style="display:inline-block;background:var(--gold);color:var(--charcoal);font-size:.75rem;font-weight:800;padding:4px 12px;border-radius:20px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:12px;">Live 1-on-1 Quran Classes</div>
             <h3 style="font-family:var(--font-playfair),serif;color:#fff;font-size:1.55rem;margin:0 0 10px;">Master Daily Duas, Tajweed &amp; Quran Fluency from Home</h3>
-            <p style="color:rgba(255,255,255,.9);font-size:.95rem;line-height:1.7;max-width:640px;margin:0 0 20px;">NoorPath Academy matches children and adults with certified Quran tutors. Learn correct pronunciation, Noorani Qaida, and everyday Islamic etiquette. Request 3 free 30-minute trial sessions.</p>
+            <p style="color:rgba(255,255,255,.9);font-size:.95rem;line-height:1.7;max-width:640px;margin:0 0 20px;">NoorPath Academy matches children and adults with experienced Quran tutors. Learn correct pronunciation, Noorani Qaida, and everyday Islamic etiquette. Request 3 free 30-minute trial sessions.</p>
             <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:16px;">
               <a href="/free-quran-classes-online" style="background:var(--gold);color:var(--charcoal);font-weight:800;padding:12px 24px;border-radius:8px;text-decoration:none;font-size:.92rem;display:inline-block;">Book 3 Free Classes →</a>
               <span style="font-size:.85rem;color:rgba(255,255,255,.8);">· No card required · Male &amp; female tutors</span>

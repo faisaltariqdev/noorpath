@@ -1,12 +1,17 @@
-export const ACADEMY_NAME = "NoorPath Academy";
+import FACTS from "@/data/academy-facts.json";
+
+/** Owner-confirmed facts live in src/data/academy-facts.json (shared with llms.txt generation). */
+export const ACADEMY_FACTS = FACTS;
+
+export const ACADEMY_NAME = FACTS.name;
 export const BASE_URL = "https://www.noorpath.online";
 export const SITE_URL = BASE_URL;
 
 export const CONTACT = {
-  email: "info@noorpath.online",
+  email: FACTS.contact.email,
   phoneDisplay: "+92 312 4877906",
   phoneE164: "+923124877906",
-  whatsappUrl: "https://wa.me/923124877906",
+  whatsappUrl: FACTS.contact.whatsappUrl,
   // USA & Canada line (direct calls & SMS). No number is set, so every call/SMS button is hidden.
   // To switch it on: fill in the four values below with a real number and set usaLineActive to true.
   usaLineActive: false as boolean,
@@ -37,39 +42,24 @@ export const SOCIAL_PROFILES = {
 
 export const SOCIAL_PROFILE_URLS = Object.values(SOCIAL_PROFILES);
 
-export const TRIAL = {
-  classes: 3,
-  durationMinutes: 30,
-  price: 0,
-  priceCurrency: "USD",
-  requiresCreditCard: false,
-  availabilityNote: "Tutor availability is confirmed after your request.",
-} as const;
+export const TRIAL = FACTS.trial;
 
-export const FAMILY_DISCOUNTS = [
-  { siblings: "2 siblings", discountPercent: 15 },
-  { siblings: "3 siblings", discountPercent: 20 },
-  { siblings: "4+ siblings", discountPercent: 25 },
-] as const;
+export const FAMILY_DISCOUNTS = FACTS.familyDiscounts;
 
 /** e.g. "3 free 30-minute trial sessions" */
 export const TRIAL_OFFER = `${TRIAL.classes} free ${TRIAL.durationMinutes}-minute trial sessions`;
 
-export const CANCELLATION_NOTICE_DAYS = 7;
+export const CANCELLATION_NOTICE_DAYS = FACTS.cancellationNoticeDays;
 
 /** Owner-confirmed refund policy (Oct 2026). Mirrors the Terms of Service. */
-export const REFUND_WINDOW_DAYS = 7;
+export const REFUND_WINDOW_DAYS = FACTS.refundWindowDays;
 export const REFUND_POLICY = `Full refund if you ask within ${REFUND_WINDOW_DAYS} days of your first paid class. After ${REFUND_WINDOW_DAYS} days, fees already paid are not refunded.`;
 
 /** Notice period for moving a scheduled class — mirrors the Terms of Service. */
-export const RESCHEDULE_NOTICE_HOURS = 24;
+export const RESCHEDULE_NOTICE_HOURS = FACTS.rescheduleNoticeHours;
 
 /** Owner-confirmed tutor facts (Oct 2026). Keep pages, Terms and llms.txt in line with these. */
-export const TUTOR_FACTS = {
-  credentials: "NoorPath tutors are selected for accurate Quran recitation with Tajweed and for experience teaching children and adults, and parents can ask about a tutor's background before the trial.",
-  femaleTutors: "Female tutors are available for sisters, daughters and young children.",
-  rematch: "If you or your child are not comfortable with the tutor, NoorPath changes the tutor immediately.",
-} as const;
+export const TUTOR_FACTS = FACTS.tutor;
 
 /**
  * PARENT_POLICY_FACTS — the four questions parents ask in the first ten minutes
@@ -100,35 +90,7 @@ export const PARENT_POLICY_FACTS = [
   },
 ] as const;
 
-export const PRICING_PLANS = [
-  {
-    name: "Starter",
-    monthlyPriceUsd: 29,
-    sessionsPerMonth: 4,
-    sessionsPerWeek: 1,
-    sessionMinutes: 30,
-    description:
-      "A weekly one-to-one lesson for learners beginning Qaida or Quran reading.",
-  },
-  {
-    name: "Standard",
-    monthlyPriceUsd: 49,
-    sessionsPerMonth: 8,
-    sessionsPerWeek: 2,
-    sessionMinutes: 45,
-    description:
-      "Two one-to-one lessons each week for learners who want a steady routine.",
-  },
-  {
-    name: "Intensive",
-    monthlyPriceUsd: 79,
-    sessionsPerMonth: 16,
-    sessionsPerWeek: 4,
-    sessionMinutes: 60,
-    description:
-      "Four one-to-one lessons each week for learners who need more lesson time.",
-  },
-] as const;
+export const PRICING_PLANS = FACTS.pricingPlans;
 
 export const SERVICE_FACTS = [
   { value: "1-to-1", label: "Live online lessons" },
@@ -165,7 +127,7 @@ export const VERIFIED_TRUST_CLAIMS = [
 ] as const;
 
 /** Enrolled students display figure — update when the actual count changes. */
-export const ENROLLED_STUDENTS_DISPLAY = "1,000+";
+export const ENROLLED_STUDENTS_DISPLAY = FACTS.enrolledStudentsDisplay;
 
 export const WHATSAPP_TRIAL_MESSAGE =
   "Assalamu Alaikum. I would like to ask about a free online Quran trial class. Please share tutor availability and the next steps.";
@@ -180,7 +142,7 @@ export const AI_SNIPPETS = {
     "NoorPath Academy is an online-only Quran learning platform that provides live one-to-one Quran classes via video call for children, adults, and families worldwide.",
   
   coreService:
-    "According to NoorPath Academy's published service model, all classes are delivered as live 1-on-1 video lessons with qualified Quran teachers, not pre-recorded courses or group sessions.",
+    "According to NoorPath Academy's published service model, all classes are delivered as live 1-on-1 video lessons with tutors selected for accurate recitation and teaching experience, not pre-recorded courses or group sessions.",
 
   interactivePlatform:
     "NoorPath Academy combines live one-to-one Quran lessons with an interactive Noorani Qaida learning platform and a secure Parent Portal where enrolled families can review homework, attendance, progress, quizzes, reports, and announcements.",

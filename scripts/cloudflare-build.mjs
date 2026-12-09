@@ -44,7 +44,7 @@ if (!inCI) {
   work = path.join(os.tmpdir(), "noorpath-cf-build");
   console.log(`[cloudflare-build] local run: working on a copy in ${work}`);
   const skip = new Set(["node_modules", ".next", "out", ".git", ".claude", "scratch", "seo-reports", "legacy-html-do-not-deploy"]);
-  for (const entry of ["src", "out", ".next"]) fs.rmSync(path.join(work, entry), { recursive: true, force: true });
+  for (const entry of ["src", "public", "scripts", "out", ".next"]) fs.rmSync(path.join(work, entry), { recursive: true, force: true });
   fs.mkdirSync(work, { recursive: true });
   fs.cpSync(repo, work, {
     recursive: true,
@@ -166,6 +166,24 @@ const security = [
   "X-DNS-Prefetch-Control: on",
   "Permissions-Policy: camera=(), microphone=(), geolocation=()",
   "Strict-Transport-Security: max-age=63072000; includeSubDomains; preload",
+  // Report-only: browsers log violations in the console but block nothing.
+  // Switch to an enforcing Content-Security-Policy only after a clean period with no
+  // unexpected violations (owner decision).
+  "Content-Security-Policy-Report-Only: " +
+    [
+      "default-src 'self'",
+      "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://connect.facebook.net",
+      "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://www.google.com https://*.doubleclick.net https://www.facebook.com https://formsubmit.co",
+      "img-src 'self' data: blob: https:",
+      "media-src 'self' blob: https://cdn.islamic.network",
+      "style-src 'self' 'unsafe-inline'",
+      "font-src 'self' data:",
+      "frame-src 'self' https://www.googletagmanager.com https://td.doubleclick.net https://www.facebook.com",
+      "object-src 'none'",
+      "base-uri 'self'",
+      "form-action 'self' https://formsubmit.co",
+      "frame-ancestors 'self'",
+    ].join("; "),
 ];
 const headers = [
   ["/*", security],

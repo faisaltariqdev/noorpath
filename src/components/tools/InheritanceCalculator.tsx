@@ -122,12 +122,12 @@ Calculated according to Quran (Surah An-Nisa 4:11-12) via https://www.noorpath.o
         <div className="lg:col-span-7 space-y-6">
           {/* Card 1: Estate Assets & Obligations Prior to Distribution */}
           <div className="bg-white border border-[var(--border)] rounded-3xl p-6 sm:p-7 shadow-sm">
-            <h3 className="font-serif text-lg font-bold text-[var(--charcoal)] mb-2 flex items-center gap-2">
+            <h2 className="font-serif text-lg font-bold text-[var(--charcoal)] mb-2 flex items-center gap-2">
               <span className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[var(--emerald)] text-white text-xs font-extrabold">
                 1
               </span>
               <span>Total Estate &amp; Prior Obligations (Tajheez &amp; Dayn)</span>
-            </h3>
+            </h2>
             <p className="text-xs text-[var(--muted)] leading-relaxed mb-4">
               In Islamic law, debts and funeral costs MUST be cleared before any heir receives inheritance.
             </p>
@@ -203,12 +203,12 @@ Calculated according to Quran (Surah An-Nisa 4:11-12) via https://www.noorpath.o
 
           {/* Card 2: Surviving Heirs & Family Tree */}
           <div className="bg-white border border-[var(--border)] rounded-3xl p-6 sm:p-7 shadow-sm">
-            <h3 className="font-serif text-lg font-bold text-[var(--charcoal)] mb-4 flex items-center gap-2">
+            <h2 className="font-serif text-lg font-bold text-[var(--charcoal)] mb-4 flex items-center gap-2">
               <span className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[var(--emerald)] text-white text-xs font-extrabold">
                 2
               </span>
               <span>Surviving Primary Heirs (Ashab al-Furood &amp; &apos;Asabah)</span>
-            </h3>
+            </h2>
 
             {/* Deceased Gender */}
             <div className="mb-4">
@@ -338,7 +338,7 @@ Calculated according to Quran (Surah An-Nisa 4:11-12) via https://www.noorpath.o
             <div className="flex items-center justify-between gap-2 mb-4 pb-3 border-b border-white/10">
               <div className="flex items-center gap-2">
                 <Scale size={20} className="text-[var(--gold-lt)]" />
-                <h3 className="font-serif text-lg font-bold text-white m-0">Net Inheritance Pool</h3>
+                <h2 className="font-serif text-lg font-bold text-white m-0">Net Inheritance Pool</h2>
               </div>
               <span className="text-xs font-bold text-[var(--gold-lt)]">{currency}</span>
             </div>

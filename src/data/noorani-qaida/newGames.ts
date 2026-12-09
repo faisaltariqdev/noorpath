@@ -924,7 +924,7 @@ export const NEW_QAIDA_GAMES: NewQaidaGameMeta[] = [
   {
     slug: "word-reading-quiz",
     title: "Word Reading Quiz — Noorani Qaida Blending Practice",
-    metaTitle: "Word Reading Quiz — Noorani Qaida Blending Practice Online",
+    metaTitle: "Word Reading Quiz — Noorani Qaida Blending Practice",
     description:
       "Blend short vowels, sukoon, and joining shapes into complete Quranic words. Free interactive word reading quiz with instant feedback for beginner readers.",
     keywords: [

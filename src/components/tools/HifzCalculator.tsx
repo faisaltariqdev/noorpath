@@ -33,6 +33,7 @@ import { CONTACT, TRIAL } from "@/lib/academyFacts";
 export default function HifzCalculator() {
   const [inputs, setInputs] = useState<HifzInputs>(DEFAULT_HIFZ_INPUTS);
   const [copied, setCopied] = useState(false);
+  const [now] = useState(() => Date.now());
 
   const plan = useMemo(() => calculateHifzPlan(inputs), [inputs]);
 
@@ -91,12 +92,12 @@ Generated privately via https://www.noorpath.online/tools/hifz-calculator`;
         <div className="lg:col-span-7 space-y-6">
           {/* Card 1: Starting Level / Current Progress */}
           <div className="bg-white border border-[var(--border)] rounded-2xl p-5 sm:p-6 shadow-sm">
-            <h3 className="font-serif text-lg font-bold text-[var(--charcoal)] mb-4 flex items-center gap-2">
+            <h2 className="font-serif text-lg font-bold text-[var(--charcoal)] mb-4 flex items-center gap-2">
               <span className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[var(--emerald)] text-white text-xs font-extrabold">
                 1
               </span>
               <span>Current Memorization Progress</span>
-            </h3>
+            </h2>
 
             <div className="space-y-4">
               <div>
@@ -146,7 +147,7 @@ Generated privately via https://www.noorpath.online/tools/hifz-calculator`;
 
           {/* Card 2: Pace & Schedule Configuration */}
           <div className="bg-white border border-[var(--border)] rounded-2xl p-5 sm:p-6 shadow-sm">
-            <h3 className="font-serif text-lg font-bold text-[var(--charcoal)] mb-4 flex items-center gap-2">
+            <h2 className="font-serif text-lg font-bold text-[var(--charcoal)] mb-4 flex items-center gap-2">
               <span className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[var(--emerald)] text-white text-xs font-extrabold">
                 2
               </span>
@@ -157,7 +158,7 @@ Generated privately via https://www.noorpath.online/tools/hifz-calculator`;
                   ? "Target Finish Date"
                   : "Daily Study Pace"}
               </span>
-            </h3>
+            </h2>
 
             {inputs.mode === "by_pace" && (
               <div className="space-y-4">
@@ -227,10 +228,10 @@ Generated privately via https://www.noorpath.online/tools/hifz-calculator`;
                 </label>
                 <input
                   type="date"
-                  min={new Date(Date.now() + 30 * 24 * 3600 * 1000).toISOString().split("T")[0]}
+                  min={new Date(now + 30 * 24 * 3600 * 1000).toISOString().split("T")[0]}
                   value={
                     inputs.targetDateStr ||
-                    new Date(Date.now() + 730 * 24 * 3600 * 1000).toISOString().split("T")[0]
+                    new Date(now + 730 * 24 * 3600 * 1000).toISOString().split("T")[0]
                   }
                   onChange={(e) => update("targetDateStr", e.target.value)}
                   className="w-full sm:w-64 py-2.5 px-3.5 rounded-xl border border-[var(--border)] font-bold text-sm text-[var(--charcoal)]"
@@ -313,9 +314,9 @@ Generated privately via https://www.noorpath.online/tools/hifz-calculator`;
             <div className="bg-[var(--ivory)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 shadow-sm">
               <div className="flex items-center gap-2 mb-3">
                 <Flame size={18} className="text-[var(--gold)]" />
-                <h3 className="font-serif text-base font-bold text-[var(--charcoal)] m-0">
+                <h2 className="font-serif text-base font-bold text-[var(--charcoal)] m-0">
                   The Sabaq–Sabqi–Manzil Retention Framework
-                </h3>
+                </h2>
               </div>
               <p className="text-xs text-[var(--muted)] leading-relaxed mb-4">
                 Top Huffaz never rely on memorizing new pages alone. Here is your daily structured division:
@@ -374,7 +375,7 @@ Generated privately via https://www.noorpath.online/tools/hifz-calculator`;
             <div className="flex items-center justify-between gap-2 mb-4 pb-3 border-b border-white/10">
               <div className="flex items-center gap-2">
                 <Trophy size={20} className="text-[var(--gold-lt)]" />
-                <h3 className="font-serif text-lg font-bold text-white m-0">Your Hifz Timeline</h3>
+                <h2 className="font-serif text-lg font-bold text-white m-0">Your Hifz Timeline</h2>
               </div>
               <span className="text-[0.7rem] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-white/10 text-[var(--gold-lt)]">
                 {plan.mode.replace("_", " ")}
@@ -450,9 +451,9 @@ Generated privately via https://www.noorpath.online/tools/hifz-calculator`;
                 <GraduationCap size={22} />
               </div>
               <div>
-                <h4 className="font-serif text-sm font-bold text-[var(--charcoal)] mb-0.5">
+                <h3 className="font-serif text-sm font-bold text-[var(--charcoal)] mb-0.5">
                   Start Your Hifz with a Verified Tutor
-                </h4>
+                </h3>
                 <p className="text-xs text-[var(--muted)] leading-relaxed">
                   Self-study without teacher correction risks memorizing pronunciation mistakes. Get matched with a live
                   1-on-1 Qari / Hafiza.
@@ -481,10 +482,10 @@ Generated privately via https://www.noorpath.online/tools/hifz-calculator`;
           {/* Milestones Roadmap */}
           {plan.milestones.length > 0 && (
             <div className="bg-white border border-[var(--border)] rounded-2xl p-4 sm:p-5 shadow-sm">
-              <h4 className="font-serif text-xs font-bold text-[var(--charcoal)] uppercase tracking-wider mb-3 flex items-center gap-1.5">
+              <h3 className="font-serif text-xs font-bold text-[var(--charcoal)] uppercase tracking-wider mb-3 flex items-center gap-1.5">
                 <Milestone size={14} className="text-[var(--emerald)]" />
                 <span>Estimated Target Milestones</span>
-              </h4>
+              </h3>
               <div className="space-y-2">
                 {plan.milestones.map((m) => (
                   <div

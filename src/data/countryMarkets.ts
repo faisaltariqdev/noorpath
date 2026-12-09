@@ -1308,7 +1308,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       countryName: "Malaysia",
       formCountry: "Malaysia",
       h1: "Online Quran Classes in Malaysia — Taught in English for Kids and Adults",
-      metaTitle: "Online Quran Classes Malaysia in English — Kids & Adults | NoorPath",
+      metaTitle: "Online Quran Classes Malaysia in English | NoorPath",
       metaDescription:
         "One-to-one online Quran classes taught in English for kids, adults and mualaf in Malaysia: Iqra/Qaida, reading, Tajweed and Hifz in MYT. KL, Penang, JB. Free trial.",
       eyebrow: "For families in KL, Penang, Johor Bahru and across Malaysia",

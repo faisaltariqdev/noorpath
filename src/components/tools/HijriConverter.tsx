@@ -181,12 +181,12 @@ export default function HijriConverter() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Inputs Column */}
           <div className="lg:col-span-6 space-y-4">
-            <h3 className="font-serif text-lg font-bold text-[var(--charcoal)] flex items-center gap-2">
+            <h2 className="font-serif text-lg font-bold text-[var(--charcoal)] flex items-center gap-2">
               <Calendar size={18} className="text-[var(--emerald)]" />
               <span>
                 {direction === "greg_to_hijri" ? "Select Gregorian Date" : "Select Islamic Hijri Date"}
               </span>
-            </h3>
+            </h2>
 
             {direction === "greg_to_hijri" ? (
               <div className="space-y-3">
@@ -333,9 +333,9 @@ export default function HijriConverter() {
       <div className="bg-white border border-[var(--border)] rounded-3xl p-6 sm:p-8 shadow-sm">
         <div className="flex items-center justify-between gap-2 mb-6">
           <div>
-            <h3 className="font-serif text-xl font-bold text-[var(--charcoal)] m-0">
+            <h2 className="font-serif text-xl font-bold text-[var(--charcoal)] m-0">
               Upcoming Islamic Events &amp; Holidays
-            </h3>
+            </h2>
             <p className="text-xs text-[var(--muted)] mt-1">
               Live countdowns for key Islamic dates in the Hijri calendar ({todayHijri.year} – {todayHijri.year + 1} AH).
             </p>
@@ -374,9 +374,9 @@ export default function HijriConverter() {
 
       {/* ── 12 Islamic Months Reference Table ─────────────────────── */}
       <div className="bg-white border border-[var(--border)] rounded-3xl p-6 sm:p-8 shadow-sm">
-        <h3 className="font-serif text-xl font-bold text-[var(--charcoal)] mb-4">
+        <h2 className="font-serif text-xl font-bold text-[var(--charcoal)] mb-4">
           The 12 Islamic Hijri Months in Order
-        </h3>
+        </h2>
         <p className="text-xs text-[var(--slate)] mb-6">
           The Islamic calendar consists of 12 lunar months totaling 354 or 355 days per year. Four of these months are
           designated as sacred (Al-Ashhur Al-Hurum) in the Holy Quran (Surah At-Tawbah 9:36).

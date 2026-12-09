@@ -124,7 +124,7 @@ export const QAIDA_WORKSHEETS: QaidaWorksheetMeta[] = [
   {
     slug: "arabic-letters-tracing",
     title: "Arabic Letters Tracing Worksheet — Printable Alphabet PDF",
-    metaTitle: "Arabic Letters Tracing Worksheet — Printable Alphabet PDF",
+    metaTitle: "Arabic Letters Tracing Worksheet — Free PDF",
     description:
       "Download free printable Arabic alphabet tracing worksheets for kids. Practice stroke order, dot placement, and letter shapes for all 28 Arabic letters.",
     keywords: [
@@ -214,7 +214,7 @@ export const QAIDA_WORKSHEETS: QaidaWorksheetMeta[] = [
   {
     slug: "madd-worksheet",
     title: "Madd Letters Worksheet — Free Printable Noorani Qaida PDF",
-    metaTitle: "Madd Letters Worksheet — Free Printable Noorani Qaida PDF",
+    metaTitle: "Madd Letters Worksheet — Free Noorani Qaida PDF",
     description:
       "Printable Noorani Qaida Madd worksheet covering Alif, Waw, and Yaa long vowels. Features 2-count elongation exercises, circling drills, and reading prompts.",
     keywords: [

@@ -4,7 +4,7 @@ import CTAForm from "@/components/CTAForm";
 import InlineTrialCTA from "@/components/InlineTrialCTA";
 import { ORGANIZATION_REF } from "@/lib/organizationSchema";
 import { CheckCircle, Users, Clock, BookOpen, Award, Video, UserCheck } from "lucide-react";
-import { PRICING_PLANS, SERVICE_FACTS, TRIAL, TRIAL_OFFER } from "@/lib/academyFacts";
+import { SERVICE_FACTS, TRIAL, TRIAL_OFFER, TUTOR_FACTS } from "@/lib/academyFacts";
 import { serializeJsonLd } from "@/lib/jsonLd";
 import { buildStandardCourseJsonLd } from "@/lib/courseJsonLd";
 
@@ -14,10 +14,10 @@ const pageUrl = "https://www.noorpath.online/one-on-one-quran-classes";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "One-on-One Quran Classes Online — Private Tutor | NoorPath Academy",
+    absolute: "Private Quran Tutor Online – One-to-One Classes | NoorPath",
   },
   description:
-    "Private one-on-one Quran classes online with a live tutor: Qaida, Tajweed and Hifz for kids and adults. 3 free trial sessions, no credit card.",
+    "Learn with a private Quran tutor online, one-to-one and live. Qaida, Tajweed and Hifz for children and adults. Book 3 free trial sessions.",
   keywords: [
     "one-on-one quran classes",
     "1-to-1 quran classes",
@@ -30,16 +30,16 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: pageUrl },
   openGraph: {
-    title: "One-on-One Quran Classes Online | NoorPath Academy",
+    title: "Private Quran Tutor Online – One-to-One Classes | NoorPath",
     description:
-      "Live private 1-to-1 Quran lessons with tutor matching. Free 30-minute trial — no credit card required.",
+      `Live private 1-to-1 Quran lessons with tutor matching. ${TRIAL_OFFER}, no credit card required.`,
     url: pageUrl,
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "One-on-One Quran Classes — NoorPath Academy" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "One-on-One Quran Classes | NoorPath Academy",
-    description: "Private 1-to-1 online Quran tutoring for kids and adults. Free trial.",
+    title: "Private Quran Tutor Online | NoorPath Academy",
+    description: `Private 1-to-1 online Quran tutoring for kids and adults. ${TRIAL_OFFER}.`,
     images: ["/og-image.png"],
   },
 };
@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     q: "How much do one-on-one Quran classes cost?",
-    a: `Plans start from $${PRICING_PLANS[0].monthlyPriceUsd}/month for ${PRICING_PLANS[0].sessionsPerWeek} session per week. The first ${TRIAL.classes} ${TRIAL.durationMinutes}-minute trial sessions are free and require no credit card.`,
+    a: `Plans depend on how many lessons per week you choose and are listed on the NoorPath pricing page. The first ${TRIAL_OFFER} are free and need no credit card, so you can judge the tutor before choosing a plan.`,
   },
   {
     q: "How do I book a private Quran trial?",
@@ -75,7 +75,7 @@ const benefits = [
   { icon: <UserCheck size={22} />, title: "Undivided tutor attention", desc: "Every correction and tip is for your learner — not split across a group." },
   { icon: <Clock size={22} />, title: "Schedule matching", desc: "Share preferred windows; available tutor options are confirmed after your request." },
   { icon: <BookOpen size={22} />, title: "Personal learning plan", desc: "Qaida, Tajweed, or Hifz focus is set after assessing the learner's starting level." },
-  { icon: <Award size={22} />, title: "Experienced tutors", desc: "Tutors are selected for accurate recitation and teaching experience. Not comfortable? We change the tutor immediately." },
+  { icon: <Award size={22} />, title: "Experienced tutors", desc: `Tutors are selected for accurate recitation and teaching experience. ${TUTOR_FACTS.rematch}` },
   { icon: <Video size={22} />, title: "Live online lessons", desc: "Interactive video lessons — not pre-recorded courses alone." },
   { icon: <Users size={22} />, title: "Kids and adults", desc: "Matching considers age, confidence, and whether you prefer a male or female tutor." },
 ];
@@ -90,9 +90,6 @@ const jsonLd = {
       url: pageUrl,
       workload: "PT30M",
       availableLanguage: ["English", "Urdu", "Arabic"],
-      price: PRICING_PLANS[0].monthlyPriceUsd,
-      priceCurrency: "USD",
-      priceUrl: "https://www.noorpath.online/pricing",
     }),
     {
       "@type": "Service",
@@ -106,9 +103,10 @@ const jsonLd = {
       url: pageUrl,
       offers: {
         "@type": "Offer",
-        price: String(PRICING_PLANS[0].monthlyPriceUsd),
-        priceCurrency: "USD",
-        description: `Starting from $${PRICING_PLANS[0].monthlyPriceUsd}/month. Free ${TRIAL.durationMinutes}-minute trial request.`,
+        price: String(TRIAL.price),
+        priceCurrency: TRIAL.priceCurrency,
+        category: "Free trial",
+        description: `${TRIAL_OFFER}; no credit card required; ${TRIAL.availabilityNote}`,
       },
     },
     {
@@ -123,7 +121,7 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://www.noorpath.online" },
-        { "@type": "ListItem", position: 2, name: "One-on-One Quran Classes", item: pageUrl },
+        { "@type": "ListItem", position: 2, name: "Private Quran Tutor", item: pageUrl },
       ],
     },
   ],
@@ -139,21 +137,18 @@ export default function OneOnOneQuranClassesPage() {
           <nav aria-label="Breadcrumb" style={{ marginBottom: 16 }}>
             <Link href="/" style={{ color: "var(--gold-lt)", fontSize: ".85rem" }}>Home</Link>
             <span style={{ color: "rgba(255,255,255,.4)", margin: "0 8px" }}>›</span>
-            <span style={{ color: "rgba(255,255,255,.6)", fontSize: ".85rem" }}>One-on-One Quran Classes</span>
+            <span style={{ color: "rgba(255,255,255,.6)", fontSize: ".85rem" }}>Private Quran Tutor</span>
           </nav>
-          <h1>One-on-One Quran Classes Online</h1>
+          <h1>Private Quran Tutor Online: One-to-One Classes</h1>
           <p>
-            Private <strong style={{ color: "var(--gold-lt)" }}>1-to-1 Quran lessons</strong> with a live tutor —
+            A <strong style={{ color: "var(--gold-lt)" }}>private Quran tutor</strong> teaches one learner at a time, live online —
             Qaida, Tajweed, or Hifz for kids and adults.{" "}
-            <strong style={{ color: "var(--gold-lt)" }}>Free {TRIAL.durationMinutes}-minute trial, no credit card.</strong>
+            <strong style={{ color: "var(--gold-lt)" }}>{TRIAL.classes} free trial sessions, no credit card.</strong>
           </p>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 24, alignItems: "center" }}>
-            <Link href="/free-quran-classes-online" className="btn-primary-np">Book Free Trial →</Link>
-            <Link href="/pricing" className="btn-outline-np" style={{ color: "#fff", borderColor: "rgba(255,255,255,.5)" }}>
-              See Pricing
-            </Link>
-            <Link href="/online-quran-classes" className="btn-outline-np" style={{ color: "#fff", borderColor: "rgba(255,255,255,.5)" }}>
-              All Classes
+            <a href="#cta" className="btn-primary-np">Book {TRIAL.classes} Free Trial Sessions →</a>
+            <Link href="/online-quran-classes" style={{ color: "#fff", fontWeight: 600, fontSize: ".92rem", textDecoration: "underline", textUnderlineOffset: 4 }}>
+              Compare all classes
             </Link>
           </div>
         </div>
@@ -163,18 +158,13 @@ export default function OneOnOneQuranClassesPage() {
         <div className="max-w-[1200px] mx-auto px-4">
           <div style={{ background: "rgba(10,110,79,.06)", borderLeft: "4px solid var(--emerald)", borderRadius: 12, padding: "20px 26px", marginBottom: 28, fontSize: ".95rem", lineHeight: 1.75, color: "#374151" }}>
             <strong style={{ color: "var(--emerald)" }}>Quick answer: </strong>
-            NoorPath offers <strong>one-on-one Quran classes</strong> (private 1-to-1 online tutoring). Lessons are live,
-            tutor-matched, and start with a free trial so you can assess the fit before choosing a plan.{" "}
-            <a href="/free-quran-classes-online" style={{ color: "var(--emerald)", fontWeight: 700 }}>Book free trial →</a>
+            NoorPath Academy (noorpath.online) matches each learner with a <strong>private Quran tutor</strong> for live
+            one-to-one online lessons. You start with {TRIAL_OFFER}, so you can judge the tutor before choosing a plan.{" "}
+            <a href="#cta" style={{ color: "var(--emerald)", fontWeight: 700 }}>Book the free trial →</a>
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
-            {[
-              { value: SERVICE_FACTS[0].value, label: SERVICE_FACTS[0].label },
-              { value: SERVICE_FACTS[1].value, label: SERVICE_FACTS[1].label },
-              { value: "1-to-1", label: "Private lesson format" },
-              { value: `${TRIAL.durationMinutes} min`, label: "Free trial request" },
-            ].map((s) => (
+            {SERVICE_FACTS.map((s) => (
               <div key={s.label} style={{ textAlign: "center", background: "var(--ivory)", border: "1px solid var(--border)", borderRadius: 14, padding: "22px 12px" }}>
                 <div style={{ fontSize: "1.55rem", fontWeight: 800, color: "var(--emerald)", lineHeight: 1.2 }}>{s.value}</div>
                 <div style={{ fontSize: ".78rem", color: "var(--muted)", marginTop: 4 }}>{s.label}</div>
@@ -184,7 +174,7 @@ export default function OneOnOneQuranClassesPage() {
 
           <div style={{ textAlign: "center", marginBottom: 40 }}>
             <span className="section-eyebrow">Private tutoring</span>
-            <h2 className="section-title">Why Choose <em className="accent">1-to-1 Quran Classes</em></h2>
+            <h2 className="section-title">Why a <em className="accent">Private Quran Tutor</em></h2>
             <p className="section-desc center">
               Group classes move at the average pace. Private online Quran tutoring lets the tutor pause, repeat, and correct until your learner is ready.
             </p>
@@ -205,12 +195,12 @@ export default function OneOnOneQuranClassesPage() {
             <InlineTrialCTA
               placement="course-top"
               title="Try a private Quran lesson free"
-              subtitle={`Name, WhatsApp or email, and preferred time — free ${TRIAL.durationMinutes}-minute trial.`}
+              subtitle={`Name, WhatsApp or email, and preferred time — ${TRIAL_OFFER}.`}
             />
           </div>
 
           <h2 style={{ fontFamily: "var(--font-playfair), serif", fontSize: "1.5rem", textAlign: "center", marginBottom: 24 }}>
-            Subjects Available in Private Lessons
+            What One-to-One Lessons Cover
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mb-16">
             {[
@@ -235,6 +225,56 @@ export default function OneOnOneQuranClassesPage() {
             ))}
           </div>
 
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+            <div className="content-card">
+              <h2 style={{ fontFamily: "var(--font-playfair), serif", fontSize: "1.35rem", marginBottom: 14 }}>How We Match Your Private Tutor</h2>
+              <ol style={{ margin: 0, paddingLeft: 20, color: "var(--muted)", fontSize: ".9rem", lineHeight: 1.75 }}>
+                <li>You tell us who is learning, their level, the subject and your preferred times.</li>
+                <li>NoorPath suggests a tutor for that level and time window, male or female as you prefer.</li>
+                <li>You meet the tutor in {TRIAL_OFFER}, live and one-to-one.</li>
+                <li>You choose a plan only if the fit is right. {TUTOR_FACTS.rematch}</li>
+              </ol>
+            </div>
+            <div className="content-card">
+              <h2 style={{ fontFamily: "var(--font-playfair), serif", fontSize: "1.35rem", marginBottom: 14 }}>Private Tutor vs a Tutor Directory</h2>
+              <ul style={{ margin: 0, paddingLeft: 20, color: "var(--muted)", fontSize: ".9rem", lineHeight: 1.75 }}>
+                <li><strong>Selection:</strong> on a directory you judge each profile yourself. {TUTOR_FACTS.credentials}</li>
+                <li><strong>Continuity:</strong> one academy arranges lessons, rescheduling and tutor changes, so you are not starting a new search if a tutor leaves.</li>
+                <li><strong>Progress:</strong> enrolled families use the NoorPath parent portal to follow homework and attendance.</li>
+              </ul>
+            </div>
+            <div className="content-card">
+              <h2 style={{ fontFamily: "var(--font-playfair), serif", fontSize: "1.35rem", marginBottom: 14 }}>Lessons in Your Time Zone</h2>
+              <p style={{ color: "var(--muted)", fontSize: ".9rem", lineHeight: 1.75, marginBottom: 12 }}>
+                Lessons are online, so the slot is arranged in your local time after school, in the evening or at weekends. Share your time zone when you book; {TRIAL.availabilityNote.toLowerCase()}
+              </p>
+              <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
+                {[
+                  ["/locations/online-quran-classes-uk", "United Kingdom"],
+                  ["/locations/online-quran-classes-usa", "United States"],
+                  ["/locations/online-quran-classes-australia", "Australia"],
+                  ["/locations/online-quran-classes-canada", "Canada"],
+                ].map(([href, label]) => (
+                  <Link key={href} href={href} style={{ color: "var(--emerald)", fontWeight: 600, fontSize: ".88rem" }}>
+                    Private Quran tutor in {label} →
+                  </Link>
+                ))}
+              </div>
+            </div>
+            <div className="content-card">
+              <h2 style={{ fontFamily: "var(--font-playfair), serif", fontSize: "1.35rem", marginBottom: 14 }}>Safety and Privacy in One-to-One Lessons</h2>
+              <ul style={{ margin: 0, paddingLeft: 20, color: "var(--muted)", fontSize: ".9rem", lineHeight: 1.75 }}>
+                <li>For children, a parent or guardian books the trial and stays the main contact.</li>
+                <li>Parents may stay present or nearby during the lesson.</li>
+                <li>Lessons are not recorded or shared without the participants&apos; and the parent&apos;s permission.</li>
+                <li>If anything feels wrong, pause the lesson and contact NoorPath.</li>
+              </ul>
+              <p style={{ marginTop: 12, marginBottom: 0, fontSize: ".88rem" }}>
+                <Link href="/safeguarding" style={{ color: "var(--emerald)", fontWeight: 600 }}>Read the full parent safety guidance →</Link>
+              </p>
+            </div>
+          </div>
+
           <h2 style={{ fontFamily: "var(--font-playfair), serif", fontSize: "1.6rem", textAlign: "center", marginBottom: 28 }}>
             Frequently Asked Questions
           </h2>
@@ -254,10 +294,11 @@ export default function OneOnOneQuranClassesPage() {
             <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
               {[
                 ["/online-quran-classes", "Online Quran Classes Hub"],
-                ["/pricing", "Pricing"],
+                ["/quran-teacher-online", "Online Quran Teacher"],
+                ["/female-quran-teacher-online", "Female Quran Teacher"],
                 ["/our-tutors", "Our Tutors"],
-                ["/free-quran-classes-online", "Free Quran Classes"],
-                ["/learn-quran-online", "Learn Quran Online"],
+                ["/safeguarding", "Parent Safety Guidance"],
+                ["/pricing", "Pricing"],
               ].map(([href, label]) => (
                 <Link key={href} href={href} style={{ color: "var(--emerald)", fontWeight: 600, fontSize: ".88rem", textDecoration: "none" }}>
                   → {label}
@@ -273,7 +314,7 @@ export default function OneOnOneQuranClassesPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 style={{ fontFamily: "var(--font-playfair), serif", color: "#fff", fontSize: "2rem", marginBottom: 16 }}>
-                Book Your Private<br /><em style={{ color: "var(--gold-lt)" }}>1-to-1 Trial Sessions</em>
+                Book {TRIAL.classes} Free Trial Sessions<br /><em style={{ color: "var(--gold-lt)" }}>with a Private Tutor</em>
               </h2>
               <p style={{ color: "rgba(255,255,255,.75)", marginBottom: 20 }}>
                 No credit card required. Request {TRIAL_OFFER}, one-on-one, and assess tutor fit before choosing a plan.

@@ -322,7 +322,7 @@ export const wazaifDemandBlogContent: Record<string, { style: string; content: s
 </div>
 
 <div class="key-takeaways">
-  <h3>Key Takeaways</h3>
+  <h2>Key Takeaways</h2>
   <ul>
     <li>Found in Surah Aal Imran (3:173) as the believers' response to intimidating news.</li>
     <li>Proclaims unwavering tawakkul: that Allah's guardianship is completely sufficient.</li>
@@ -404,7 +404,7 @@ export const wazaifDemandBlogContent: Record<string, { style: string; content: s
           </ul>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Hasbunallahu wa ni'mal wakeel (Surah Aal Imran 3:173) means 'Allah is sufficient for us, and He is the best Disposer of affairs.' Recite this powerful declaration during hardship and anxiety, placing complete trust in Allah while taking lawful practical action.</p>
           </div>
 
@@ -428,7 +428,7 @@ export const wazaifDemandBlogContent: Record<string, { style: string; content: s
           <details class="faq-acc"><summary>Can I write it and keep it with me?<span>+</span></summary>
             <p>Many people keep a note as a reminder. The point is remembrance and trust, not treating a paper as a charm that works without belief and effort.</p>
           <div class="highlight-box">
-            <p><strong>Learn Quran Recitation with Certified Tutors:</strong> If you are working on your pronunciation of Quranic phrases, start with our <a href="/noorani-qaida">interactive Noorani Qaida for kids</a> guide or explore personalized 1-on-1 tutoring via <a href="/locations/online-quran-classes-uk">online Quran classes UK</a> and <a href="/locations/online-quran-classes-usa">online Quran classes USA</a> with free trial lessons.</p>
+            <p><strong>Learn Quran Recitation with Experienced Tutors:</strong> If you are working on your pronunciation of Quranic phrases, start with our <a href="/noorani-qaida">interactive Noorani Qaida for kids</a> guide or explore personalized 1-on-1 tutoring via <a href="/locations/online-quran-classes-uk">online Quran classes UK</a> and <a href="/locations/online-quran-classes-usa">online Quran classes USA</a> with free trial lessons.</p>
           </div>
           <p>Hasbunallah is the believer’s calm sentence when the world feels loud — Allah is enough.</p>`,
   },

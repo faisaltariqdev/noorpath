@@ -33,6 +33,7 @@ export default function LazyPreviewVideo({
 
     // Fallback for environments without IntersectionObserver.
     if (typeof IntersectionObserver === "undefined") {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- browser-only state read after mount
       setShouldLoad(true);
       return;
     }

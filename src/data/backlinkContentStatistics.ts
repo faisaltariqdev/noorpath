@@ -30,7 +30,7 @@ export const backlinkContentStatistics: Record<
 </div>
 
 <div class="key-takeaways">
-  <h3>Key Takeaways</h3>
+  <h2>Key Takeaways</h2>
   <ul>
     <li>UK 2021 Census counts 3.9 million Muslims (6.5% of England &amp; Wales residents).</li>
     <li>US Pew Research survey records adult Muslim religious identity at approximately 1.2%.</li>
@@ -258,7 +258,7 @@ export const backlinkContentStatistics: Record<
 </div>
 
 <div class="tldr-box">
-  <h3>TL;DR</h3>
+  <h2>TL;DR</h2>
   <p>The UK Census officially records 3.9 million Muslims (6.5% of England and Wales), while Pew Research estimates 1.2% of US adults identify as Muslim. Because one is an official decennial census and the other an adult sample survey, they represent parallel demographic benchmarks rather than direct transatlantic equivalents.</p>
 </div>
 

@@ -658,7 +658,7 @@ function NewMuslimFirstSteps() {
 }
 
 export const learnQuranAsRevert: Omit<KeywordLandingPageProps, "canonicalPath"> & { keywords: string[]; metaTitle: string; metaDescription: string } = {
-  metaTitle: "Quran Classes for Reverts & New Muslims — Online 1-on-1 | NoorPath",
+  metaTitle: "Quran Classes for Reverts & New Muslims (1-on-1) | NoorPath",
   metaDescription:
     "Online Quran classes for reverts and new Muslims: learn to read from the Arabic alphabet, then Al-Fatiha and the surahs for salah, with a patient English-speaking tutor. 3 free trials.",
   keywords: [

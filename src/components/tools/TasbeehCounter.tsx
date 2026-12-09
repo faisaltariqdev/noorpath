@@ -39,6 +39,7 @@ export default function TasbeehCounter() {
   useEffect(() => {
     try {
       const savedTally = localStorage.getItem("noorpath_tasbeeh_tally");
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- browser-only state read after mount
       if (savedTally) setTotalTally(Number(savedTally));
     } catch {
       // ignore
@@ -369,9 +370,9 @@ export default function TasbeehCounter() {
         <div className="lg:col-span-5 space-y-6">
           <div className="bg-white border border-[var(--border)] rounded-3xl p-6 sm:p-7 shadow-sm">
             <div className="flex items-center justify-between gap-2 mb-4 pb-3 border-b border-[rgba(0,0,0,0.06)]">
-              <h3 className="font-serif text-lg font-bold text-[var(--charcoal)] m-0">
+              <h2 className="font-serif text-lg font-bold text-[var(--charcoal)] m-0">
                 {activeDhikr.name}
-              </h3>
+              </h2>
               <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-[rgba(10,110,79,0.1)] text-[var(--emerald)]">
                 {activeDhikr.defaultTarget} Times
               </span>
@@ -418,9 +419,9 @@ export default function TasbeehCounter() {
           {/* Custom Dhikr Input Form (when selected) */}
           {selectedDhikrId === "custom" && (
             <div className="bg-white border border-[var(--border)] rounded-3xl p-6 shadow-sm space-y-3">
-              <h4 className="font-serif text-sm font-bold text-[var(--charcoal)]">
+              <h3 className="font-serif text-sm font-bold text-[var(--charcoal)]">
                 Configure Custom Dhikr
-              </h4>
+              </h3>
               <div>
                 <label className="block text-xs font-bold text-[var(--slate)] mb-1">Title / Name</label>
                 <input

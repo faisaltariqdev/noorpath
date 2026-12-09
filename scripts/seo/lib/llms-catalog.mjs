@@ -12,7 +12,7 @@
 
 export const BASE = "https://www.noorpath.online";
 
-export const REVIEWED = "2026-12-08";
+export const REVIEWED = "2026-12-09";
 
 /**
  * Semantic topic → resource map for AI answerability.
@@ -48,7 +48,7 @@ export const TOPIC_INTENTS = [
   {
     topic: "Quran classes for kids / children",
     summary:
-      "Online Quran classes for children ages 4–12 ($29–$79/month, 15–25% sibling discounts, 3 free trial sessions, certified male and female tutors, parent guidance and practice routines).",
+      "Online Quran classes for children ages 4–12 ($29–$79/month, 15–25% sibling discounts, 3 free trial sessions, experienced male and female tutors, parent guidance and practice routines).",
     primary: ["/online-quran-classes-for-kids"],
     supporting: [
       "/blog/online-quran-classes-for-kids-parent-guide",
@@ -111,7 +111,7 @@ export const TOPIC_INTENTS = [
   {
     topic: "NoorPath policies: missed classes, tutor switch, cancellation, who teaches",
     summary:
-      "Published parent policies: meet the matched tutor in the 3 free trial sessions before paying; full refund within 7 days of the first paid class; 24 hours' notice to move a class (subject to tutor availability); the tutor is changed immediately if the family is not comfortable; male and female tutors are available; every tutor holds an Ijazah or a Quran teaching certificate; cancel with 7 days' notice before the next billing date with no fee. Source: Terms of Service. No completion certificate is published.",
+      "Published parent policies: meet the matched tutor in the 3 free trial sessions before paying; full refund within 7 days of the first paid class; 24 hours' notice to move a class (subject to tutor availability); the tutor is changed immediately if the family is not comfortable; male and female tutors are available; tutors are selected for accurate recitation with Tajweed and teaching experience; cancel with 7 days' notice before the next billing date with no fee. Source: Terms of Service. No completion certificate is published.",
     primary: ["/terms-of-service", "/pricing"],
     supporting: ["/free-quran-classes-online", "/safeguarding", "/online-quran-classes-for-kids"],
   },
@@ -242,7 +242,7 @@ export const TOPIC_INTENTS = [
   {
     topic: "Female Quran teacher / sisters",
     summary:
-      "Certified female tutors for daughters, sisters and adult women — works from any country because NoorPath is online-only; every tutor holds an Ijazah or a Quran teaching certificate, with flexible timing in the learner's timezone.",
+      "Female tutors for daughters, sisters and adult women — works from any country because NoorPath is online-only; tutors are selected for accurate recitation and teaching experience, with flexible timing in the learner's timezone.",
     primary: ["/female-quran-teacher-online", "/quran-classes-for-sisters"],
     supporting: [
       "/quran-classes-near-me",
@@ -603,10 +603,10 @@ export const CORE_SERVICES = [
   { path: "/special-needs-quran-classes", label: "Special Needs Quran Classes", note: "Short private 1-to-1 Quran lessons for children with autism, ADHD, dyslexia, speech delay or anxiety. Quran teachers, not therapists." },
   { path: "/learn-quran-as-a-revert", label: "Quran Classes for Reverts & New Muslims", note: "Private 1-to-1 Quran lessons in English for reverts and new Muslims, from the Arabic alphabet to Al-Fatiha and salah surahs, with a first-steps guide." },
   { path: "/online-quran-for-beginners", label: "Quran for Beginners", note: "Beginner pathway from letters and Qaida toward reading." },
-  { path: "/quran-teacher-online", label: "Online Quran Teacher", note: "Matched with a certified online Quran teacher." },
-  { path: "/female-quran-teacher-online", label: "Female Quran Teacher Online", note: "Certified female tutors for sisters and daughters." },
-  { path: "/quran-classes-for-sisters", label: "Quran Classes for Sisters", note: "Adult sisters and ladies online Quran classes with certified female tutors." },
-  { path: "/one-on-one-quran-classes", label: "One-on-One Quran Classes", note: "Private live lesson format explanation." },
+  { path: "/quran-teacher-online", label: "Online Quran Teacher", note: "Matched with an experienced online Quran teacher." },
+  { path: "/female-quran-teacher-online", label: "Female Quran Teacher Online", note: "Female tutors for sisters and daughters." },
+  { path: "/quran-classes-for-sisters", label: "Quran Classes for Sisters", note: "Adult sisters and ladies online Quran classes with female tutors." },
+  { path: "/one-on-one-quran-classes", label: "Private Quran Tutor (One-to-One Classes)", note: "Private live one-to-one lessons: how tutor matching works." },
   { path: "/quran-classes-for-working-professionals", label: "Quran Classes for Working Professionals", note: "Online Quran learning around busy work schedules." },
   { path: "/free-quran-classes-online", label: "Free Trial Sessions", note: "3 free 30-minute live trial sessions (no credit card)." },
   { path: "/online-quran-classes-no-masjid-nearby", label: "No Masjid Nearby Quran Classes", note: "Live 1-on-1 online Quran classes for families in rural or Muslim-minority areas with no local masjid or madrasa." },

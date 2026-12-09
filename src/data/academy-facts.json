@@ -1,0 +1,49 @@
+{
+  "_comment": "Single source of owner-confirmed NoorPath facts. Read by src/lib/academyFacts.ts (website) and scripts/seo/generate-llms-txt.mjs (llms.txt). Change a fact here only after the owner confirms it.",
+  "reviewed": "2026-12-09",
+  "name": "NoorPath Academy",
+  "website": "https://www.noorpath.online",
+  "contact": {
+    "email": "info@noorpath.online",
+    "whatsappUrl": "https://wa.me/923124877906"
+  },
+  "serviceModel": "Online only: live one-to-one video lessons; no campus, branch or home visits.",
+  "learners": "Children from age 4, teenagers and adults, including complete beginners.",
+  "enrolledStudentsDisplay": "1,000+",
+  "trial": {
+    "classes": 3,
+    "durationMinutes": 30,
+    "price": 0,
+    "priceCurrency": "USD",
+    "requiresCreditCard": false,
+    "availabilityNote": "Tutor availability is confirmed after your request."
+  },
+  "refundWindowDays": 7,
+  "cancellationNoticeDays": 7,
+  "rescheduleNoticeHours": 24,
+  "tutor": {
+    "credentials": "NoorPath tutors are selected for accurate Quran recitation with Tajweed and for experience teaching children and adults, and parents can ask about a tutor's background before the trial.",
+    "femaleTutors": "Female tutors are available for sisters, daughters and young children.",
+    "rematch": "If you or your child are not comfortable with the tutor, NoorPath changes the tutor immediately."
+  },
+  "safeguarding": [
+    "For children, a parent or guardian books the trial and stays the main contact.",
+    "Parents may stay present or nearby during the lesson.",
+    "Lessons are not recorded or shared without the participants' and the parent's permission."
+  ],
+  "familyDiscounts": [
+    { "siblings": "2 siblings", "discountPercent": 15 },
+    { "siblings": "3 siblings", "discountPercent": 20 },
+    { "siblings": "4+ siblings", "discountPercent": 25 }
+  ],
+  "pricingPlans": [
+    { "name": "Starter", "monthlyPriceUsd": 29, "sessionsPerMonth": 4, "sessionsPerWeek": 1, "sessionMinutes": 30, "description": "A weekly one-to-one lesson for learners beginning Qaida or Quran reading." },
+    { "name": "Standard", "monthlyPriceUsd": 49, "sessionsPerMonth": 8, "sessionsPerWeek": 2, "sessionMinutes": 45, "description": "Two one-to-one lessons each week for learners who want a steady routine." },
+    { "name": "Intensive", "monthlyPriceUsd": 79, "sessionsPerMonth": 16, "sessionsPerWeek": 4, "sessionMinutes": 60, "description": "Four one-to-one lessons each week for learners who need more lesson time." }
+  ],
+  "notClaimed": [
+    "No completion certificate and no completion-date promise are published.",
+    "NoorPath does not claim that every tutor holds an Ijazah or a specific certificate.",
+    "The only refund is the 7-day refund after the first paid class."
+  ]
+}

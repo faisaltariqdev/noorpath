@@ -87,7 +87,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Allahu Akbar (the Takbir) means "Allah is the Greatest" or "Allah is Greater than all things."</li>
               <li>It initiates every unit of Salah (Takbirat al-Ihram) and marks transitions between prayer postures.</li>
@@ -187,12 +187,12 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <p>No. While it is central to Salah, Muslims also say it in the Adhan, on Eid, during dhikr after prayer, when seeing something amazing, and in any moment of glorifying Allah.</p>
           </details>
           <details class="faq-acc"><summary>How can children learn daily Islamic phrases and prayers?<span>+</span></summary>
-            <p>NoorPath Academy provides interactive one-on-one classes in Noorani Qaida and Salah memorization with certified native tutors.</p>
+            <p>NoorPath Academy provides interactive one-on-one classes in Noorani Qaida and Salah memorization with experienced native tutors.</p>
           </details>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
-            <p>Allahu Akbar translates to "Allah is the Greatest," serving as a constant reminder that the Creator is superior to every obstacle, fear, or ambition. Central to daily worship, it opens every Salah, echoes across the globe in the Adhan, and anchors daily remembrance. NoorPath Academy helps children and adult learners master Islamic prayers and Quranic recitation with certified Tajweed teachers.</p>
+            <h2>TL;DR</h2>
+            <p>Allahu Akbar translates to "Allah is the Greatest," serving as a constant reminder that the Creator is superior to every obstacle, fear, or ambition. Central to daily worship, it opens every Salah, echoes across the globe in the Adhan, and anchors daily remembrance. NoorPath Academy helps children and adult learners master Islamic prayers and Quranic recitation with experienced Tajweed teachers.</p>
           </div>
 
           <div class="highlight-box">
@@ -217,7 +217,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>La ilaha illallah is the supreme declaration of Tawheed upon which the entire Islamic faith is established.</li>
               <li>It combines total negation of false worship with absolute affirmation of devotion to Allah alone.</li>
@@ -390,7 +390,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </details>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>La ilaha illallah translates to "There is no deity worthy of worship except Allah," representing the core pillar of Islamic monotheism. By rejecting all false deities and committing devotion solely to the Creator, it serves as the believer's greatest dhikr and gateway to salvation. NoorPath Academy provides dedicated online Quran and Islamic studies instruction to help families learn sacred words with authentic understanding.</p>
           </div>
 
@@ -916,7 +916,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Surah Al-Ikhlas is the 112th chapter of the Quran, delivering the definitive theological definition of Allah's absolute Oneness.</li>
               <li>Its recitation carries the divine reward equivalent to reciting one-third of the entire Holy Quran.</li>
@@ -1007,7 +1007,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </details>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Surah Al-Ikhlas encapsulates the core doctrine of Islamic monotheism across four concise, rhythmic verses that reject all forms of polytheism and partnership with Allah. Awarded the spiritual merit of one-third of the Quran, it offers daily divine protection and eternal salvation when recited with sincerity. NoorPath Academy provides interactive Noorani Qaida, Tajweed, and Hifz courses to help learners master Surah Ikhlas and the 4 Quls.</p>
           </div>
 
@@ -1153,7 +1153,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Chapter 56 of the Quran consists of 96 verses revealed in Makkah within Juz 27.</li>
               <li>Reciting it nightly is a cherished Sunnah practice linked to protection from financial poverty.</li>
@@ -1164,7 +1164,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Surah Al-Waqiah (Chapter 56) is renowned for fostering financial barakah, safeguarding against hardship, and detailing the reality of the Akhirah. Reciting its 96 verses every night after Maghrib or Isha trains the believer's heart in genuine tawakkul. Study its verses and master correct tajweed with expert tutors at NoorPath Academy.</p>
           </div>
 
@@ -1250,7 +1250,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             </details>
             <details class="faq-acc">
               <summary>How can I learn to recite Surah Waqiah with proper Tajweed?</summary>
-              <p>You can master the pronunciation of Surah Waqiah through live one-on-one classes at NoorPath Academy under the guidance of certified Quran and Tajweed teachers.</p>
+              <p>You can master the pronunciation of Surah Waqiah through live one-on-one classes at NoorPath Academy under the guidance of experienced Quran and Tajweed teachers.</p>
             </details>
           </div>`,
   },
@@ -1570,7 +1570,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </ul>
 
           <div class="gold-box">
-            <strong>Why pronunciation matters:</strong> Several Arabic letters sound similar to a beginner (like س / ص, or ت / ط). If a child learns them incorrectly, it affects their Quran recitation for years. A certified tutor listens live and corrects gently — the safest way to build a strong foundation.
+            <strong>Why pronunciation matters:</strong> Several Arabic letters sound similar to a beginner (like س / ص, or ت / ط). If a child learns them incorrectly, it affects their Quran recitation for years. An experienced tutor listens live and corrects gently — the safest way to build a strong foundation.
           </div>
 
           <div class="highlight-box">
@@ -1658,7 +1658,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
               <li>The Six Kalimas are a teaching set of statements drawn from the <strong>Quran and authentic Hadith</strong>, traditionally taught to children to build their belief.</li>
               <li>They move step by step — from <strong>declaring faith</strong> to <strong>glorifying Allah</strong>, <strong>affirming His Oneness</strong>, <strong>asking forgiveness</strong>, and finally <strong>rejecting shirk and disbelief</strong>.</li>
               <li>Memorisation time varies; use short practice sessions and prioritise accurate pronunciation over speed.</li>
-              <li>Correct Arabic <strong>pronunciation (Tajweed)</strong> matters — a certified tutor prevents mistakes that are hard to fix later.</li>
+              <li>Correct Arabic <strong>pronunciation (Tajweed)</strong> matters — an experienced tutor prevents mistakes that are hard to fix later.</li>
             </ul>
           </div>
 
@@ -1763,7 +1763,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </ol>
 
           <div class="gold-box">
-            <strong>Get the pronunciation right from day one.</strong> The most common problem parents face is a child memorising a Kalima with incorrect Arabic sounds that become very hard to fix later. A certified tutor listens live and corrects gently in real time. See our <a href="/blog/how-to-teach-quran-to-kids">guide on teaching Quran to kids</a>, explore <a href="/courses/noorani-qaida-online">Noorani Qaida online</a> to build strong Arabic reading, or <a href="/blog/duas-for-kids-to-memorize">20 essential duas for kids</a> to memorise next.
+            <strong>Get the pronunciation right from day one.</strong> The most common problem parents face is a child memorising a Kalima with incorrect Arabic sounds that become very hard to fix later. An experienced tutor listens live and corrects gently in real time. See our <a href="/blog/how-to-teach-quran-to-kids">guide on teaching Quran to kids</a>, explore <a href="/courses/noorani-qaida-online">Noorani Qaida online</a> to build strong Arabic reading, or <a href="/blog/duas-for-kids-to-memorize">20 essential duas for kids</a> to memorise next.
           </div>
 
           <div class="highlight-box">
@@ -1957,7 +1957,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <details class="faq-acc">
             <summary>Can my daughter learn with a female Quran teacher online? <span>+</span></summary>
-            <p>Yes. Online learning lets you request a certified female tutor (Ustadha/Hafiza) for your daughter, regardless of where you live in the UK. She teaches 1-on-1 with the same curriculum, timings and pricing as any other class. Simply request a female teacher when booking your free trial.</p>
+            <p>Yes. Online learning lets you request an experienced female tutor (Ustadha/Hafiza) for your daughter, regardless of where you live in the UK. She teaches 1-on-1 with the same curriculum, timings and pricing as any other class. Simply request a female teacher when booking your free trial.</p>
           </details>
 
           <details class="faq-acc">
@@ -2120,7 +2120,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div style="background:linear-gradient(135deg,#0a3d28,var(--emerald));border-radius:16px;padding:32px;text-align:center;margin:44px 0;">
             <h3 style="font-family:var(--font-playfair),serif;color:#fff;font-size:1.6rem;margin-bottom:12px;">Learn Arabic &amp; Understand the Quran</h3>
-            <p style="color:rgba(255,255,255,.82);margin-bottom:24px;line-height:1.7;max-width:560px;margin-left:auto;margin-right:auto;">Understanding these phrases is the first step. Learn to read the Quran in its original language with a certified tutor — free 30-minute trial.</p>
+            <p style="color:rgba(255,255,255,.82);margin-bottom:24px;line-height:1.7;max-width:560px;margin-left:auto;margin-right:auto;">Understanding these phrases is the first step. Learn to read the Quran in its original language with an experienced tutor — free 30-minute trial.</p>
             <a href="/free-quran-classes-online" style="background:var(--gold);color:var(--charcoal);font-weight:700;padding:13px 28px;border-radius:10px;text-decoration:none;font-size:.95rem;">Start 3 Free Trial Sessions →</a>
           </div>
 
@@ -2212,7 +2212,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div style="background:linear-gradient(135deg,#0a3d28,var(--emerald));border-radius:16px;padding:32px;text-align:center;margin:44px 0;">
             <h3 style="font-family:var(--font-playfair),serif;color:#fff;font-size:1.6rem;margin-bottom:12px;">Learn to Recite &amp; Understand the Quran</h3>
-            <p style="color:rgba(255,255,255,.82);margin-bottom:24px;line-height:1.7;max-width:560px;margin-left:auto;margin-right:auto;">Deepen your connection with Allah — learn Quran and Arabic with a certified tutor. Free 30-minute trial, no credit card.</p>
+            <p style="color:rgba(255,255,255,.82);margin-bottom:24px;line-height:1.7;max-width:560px;margin-left:auto;margin-right:auto;">Deepen your connection with Allah — learn Quran and Arabic with an experienced tutor. Free 30-minute trial, no credit card.</p>
             <a href="/free-quran-classes-online" style="background:var(--gold);color:var(--charcoal);font-weight:700;padding:13px 28px;border-radius:10px;text-decoration:none;font-size:.95rem;">Start 3 Free Trial Sessions →</a>
           </div>
 
@@ -2253,7 +2253,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Jazakallah Khair means "May Allah reward you with goodness" in Arabic supplication.</li>
               <li>The Sunnah response is Wa Iyyak for males, Wa Iyyaki for females, and Wa Iyyakum for groups.</li>
@@ -2264,8 +2264,8 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
-            <p>Jazakallah Khair (جزاك الله خيرا) translates to "May Allah reward you with goodness" and is the highest form of Islamic gratitude. When someone thanks you with this prayer, respond with Wa Iyyak (male), Wa Iyyaki (female), or Wa Iyyakum (plural). Learn conversational Islamic etiquette and Quranic Arabic with NoorPath Academy's certified tutors.</p>
+            <h2>TL;DR</h2>
+            <p>Jazakallah Khair (جزاك الله خيرا) translates to "May Allah reward you with goodness" and is the highest form of Islamic gratitude. When someone thanks you with this prayer, respond with Wa Iyyak (male), Wa Iyyaki (female), or Wa Iyyakum (plural). Learn conversational Islamic etiquette and Quranic Arabic with NoorPath Academy's experienced tutors.</p>
           </div>
 
           <div class="word-hero">
@@ -2403,7 +2403,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <div style="background:linear-gradient(135deg,#072b1d,#0a6e4f);border-radius:16px;padding:32px 24px;color:#fff;margin:36px 0;box-shadow:0 8px 24px rgba(10,110,79,.18);">
             <div style="display:inline-block;background:var(--gold);color:var(--charcoal);font-size:.75rem;font-weight:800;padding:4px 12px;border-radius:20px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:12px;">Live 1-on-1 Quran &amp; Arabic Tuition</div>
             <h3 style="font-family:var(--font-playfair),serif;color:#fff;font-size:1.55rem;margin:0 0 10px;">Want Your Child to Recite the Quran &amp; Daily Duas with Confidence?</h3>
-            <p style="color:rgba(255,255,255,.9);font-size:.95rem;line-height:1.7;max-width:640px;margin:0 0 20px;">NoorPath Academy matches students with certified Quran &amp; Tajweed tutors for personalized, timezone-friendly lessons. Try 3 free 30-minute classes with no credit card required.</p>
+            <p style="color:rgba(255,255,255,.9);font-size:.95rem;line-height:1.7;max-width:640px;margin:0 0 20px;">NoorPath Academy matches students with experienced Quran &amp; Tajweed tutors for personalized, timezone-friendly lessons. Try 3 free 30-minute classes with no credit card required.</p>
             <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:16px;">
               <a href="/free-quran-classes-online" style="background:var(--gold);color:var(--charcoal);font-weight:800;padding:12px 24px;border-radius:8px;text-decoration:none;font-size:.92rem;display:inline-block;">Book 3 Free Classes →</a>
               <span style="font-size:.85rem;color:rgba(255,255,255,.8);">· No card required · Flexible scheduling</span>
@@ -2489,7 +2489,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div style="background:linear-gradient(135deg,#0a3d28,var(--emerald));border-radius:16px;padding:32px;text-align:center;margin:44px 0;">
             <h3 style="font-family:var(--font-playfair),serif;color:#fff;font-size:1.6rem;margin-bottom:12px;">Learn to Recite Surah Mulk Correctly</h3>
-            <p style="color:rgba(255,255,255,.82);margin-bottom:24px;line-height:1.7;max-width:560px;margin-left:auto;margin-right:auto;">Recite and memorize Surah Al-Mulk with proper Tajweed under a certified tutor. 3 free 30-minute trial sessions.</p>
+            <p style="color:rgba(255,255,255,.82);margin-bottom:24px;line-height:1.7;max-width:560px;margin-left:auto;margin-right:auto;">Recite and memorize Surah Al-Mulk with proper Tajweed under an experienced tutor. 3 free 30-minute trial sessions.</p>
             <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
               <a href="/free-quran-classes-online" style="background:var(--gold);color:var(--charcoal);font-weight:700;padding:13px 28px;border-radius:10px;text-decoration:none;font-size:.95rem;">Book a Free Trial →</a>
               <a href="/hifz-quran-online" style="background:rgba(255,255,255,.12);color:#fff;font-weight:600;padding:13px 24px;border-radius:10px;text-decoration:none;font-size:.92rem;border:1px solid rgba(255,255,255,.3);">Hifz Program</a>
@@ -2576,7 +2576,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>The Prophet ﷺ taught "Allahumma inni a'udhu bika minal-hammi wal-hazan" for anxiety and grief.</li>
               <li>"Hasbunallahu wa ni'mal-wakil" and Yunus's dua provide immediate tranquility during overwhelming panic attacks.</li>
@@ -2587,8 +2587,8 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
-            <p>Islam offers comprehensive spiritual remedies for mental distress, led by the Bukhari supplication against worry (hamm) and grief (hazan). Consistently reciting Sunnah duas morning and evening shifts emotional burdens to Allah while grounding your thoughts. Connect with NoorPath Academy's certified instructors to recite the Quran with peaceful Tajweed and build lasting tranquility.</p>
+            <h2>TL;DR</h2>
+            <p>Islam offers comprehensive spiritual remedies for mental distress, led by the Bukhari supplication against worry (hamm) and grief (hazan). Consistently reciting Sunnah duas morning and evening shifts emotional burdens to Allah while grounding your thoughts. Connect with NoorPath Academy's experienced instructors to recite the Quran with peaceful Tajweed and build lasting tranquility.</p>
           </div>
 
           <div class="toc-box">
@@ -2849,22 +2849,22 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <div class="routine-grid">
             <div class="routine-card">
               <div class="routine-time">☀️ After Fajr (Morning)</div>
-              <h4>Morning Adhkar</h4>
+              <h3>Morning Adhkar</h3>
               <p>Recite Ayatul Kursi, the comprehensive dua (#1), and "Hasbunallah" (#2) x7. This sets a calm tone before the day's stress begins.</p>
             </div>
             <div class="routine-card">
               <div class="routine-time">🌆 After Asr / Maghrib (Evening)</div>
-              <h4>Evening Adhkar</h4>
+              <h3>Evening Adhkar</h3>
               <p>Repeat the same morning set. The Prophet ﷺ specifically prescribed these duas for morning and evening protection.</p>
             </div>
             <div class="routine-card">
               <div class="routine-time">😰 In the Moment</div>
-              <h4>When Anxiety Hits</h4>
+              <h3>When Anxiety Hits</h3>
               <p>Quietly repeat "La hawla wa la quwwata illa billah" (#15) or the dua of Yunus (#5) until your breathing slows.</p>
             </div>
             <div class="routine-card">
               <div class="routine-time">🌙 Before Sleep</div>
-              <h4>Night Protection</h4>
+              <h3>Night Protection</h3>
               <p>Ayatul Kursi + the three Quls, then the sleep dua (#10). This directly targets night-time anxiety and racing thoughts.</p>
             </div>
           </div>
@@ -2916,7 +2916,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <!-- =================== CTA =================== -->
           <div style="background:linear-gradient(135deg,#0a3d28,var(--emerald));border-radius:16px;padding:32px;text-align:center;margin:44px 0;">
             <h3 style="font-family:var(--font-playfair),serif;color:#fff;font-size:1.6rem;margin-bottom:12px;">Find Peace Through a Deeper Connection with the Quran</h3>
-            <p style="color:rgba(255,255,255,.82);margin-bottom:24px;line-height:1.7;max-width:560px;margin-left:auto;margin-right:auto;">The Quran is described as a healing for what is in the hearts (10:57). Learning to recite and understand it with presence is one of the most powerful long-term remedies for a restless heart. NoorPath Academy offers structured 1-on-1 classes in <a href="/courses/noorani-qaida-online" style="color:var(--gold);text-decoration:underline;font-weight:700;">Noorani Qaida online</a>, <a href="/courses/tajweed-classes-online" style="color:var(--gold);text-decoration:underline;font-weight:700;">Tajweed classes online</a>, and adult recitation. Start with 3 free 30-minute trial sessions with a certified tutor.</p>
+            <p style="color:rgba(255,255,255,.82);margin-bottom:24px;line-height:1.7;max-width:560px;margin-left:auto;margin-right:auto;">The Quran is described as a healing for what is in the hearts (10:57). Learning to recite and understand it with presence is one of the most powerful long-term remedies for a restless heart. NoorPath Academy offers structured 1-on-1 classes in <a href="/courses/noorani-qaida-online" style="color:var(--gold);text-decoration:underline;font-weight:700;">Noorani Qaida online</a>, <a href="/courses/tajweed-classes-online" style="color:var(--gold);text-decoration:underline;font-weight:700;">Tajweed classes online</a>, and adult recitation. Start with 3 free 30-minute trial sessions with an experienced tutor.</p>
             <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
               <a href="/free-quran-classes-online" style="background:var(--gold);color:var(--charcoal);font-weight:700;padding:13px 28px;border-radius:10px;text-decoration:none;font-size:.95rem;">Start 3 Free Trial Sessions →</a>
               <a href="/online-quran-for-beginners" style="background:rgba(255,255,255,.12);color:#fff;font-weight:600;padding:13px 24px;border-radius:10px;text-decoration:none;font-size:.92rem;border:1px solid rgba(255,255,255,.3);">Quran for Beginners</a>
@@ -2981,7 +2981,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Asmaul Husna refers to the 99 Most Beautiful Names describing Allah's divine perfections.</li>
               <li>Authentic hadith in Bukhari guarantees Paradise for whoever memorizes, understands, and acts upon them.</li>
@@ -2992,7 +2992,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>The 99 Names of Allah (Asmaul Husna) encapsulate the Creator's supreme attributes, from all-encompassing mercy (Ar-Rahman) to absolute sovereignty (Al-Malik). Reciting and meditating upon these 99 names deepens personal spirituality and grants admission into Paradise as promised in authentic hadith. Join NoorPath Academy's interactive courses to master Arabic pronunciation and memorize the divine names systematically.</p>
           </div>
 
@@ -3915,7 +3915,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div class="highlight-box" style="margin-top:32px;">
             <strong>Learn Asmaul Husna, Tajweed &amp; Quran at NoorPath Academy</strong><br>
-            NoorPath Academy matches students of all ages with certified native tutors for 1-on-1 personalized lessons. Build strong Quranic foundations in our <a href="/courses/noorani-qaida-online" style="color:var(--emerald);font-weight:700;">Noorani Qaida course</a>, refine your pronunciation with <a href="/courses/tajweed-classes-online" style="color:var(--emerald);font-weight:700;">Tajweed classes online</a>, or explore our comprehensive <a href="/courses/islamic-studies-online" style="color:var(--emerald);font-weight:700;">Islamic Studies classes</a>.<br><br>
+            NoorPath Academy matches students of all ages with experienced native tutors for 1-on-1 personalized lessons. Build strong Quranic foundations in our <a href="/courses/noorani-qaida-online" style="color:var(--emerald);font-weight:700;">Noorani Qaida course</a>, refine your pronunciation with <a href="/courses/tajweed-classes-online" style="color:var(--emerald);font-weight:700;">Tajweed classes online</a>, or explore our comprehensive <a href="/courses/islamic-studies-online" style="color:var(--emerald);font-weight:700;">Islamic Studies classes</a>.<br><br>
             <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Start with 3 free trial sessions →</a> &nbsp;|&nbsp;
             <a href="/online-quran-classes-for-kids" style="color:var(--emerald);font-weight:700;">Quran classes for kids →</a> &nbsp;|&nbsp;
             <a href="/hifz-quran-online" style="color:var(--emerald);font-weight:700;">Online Hifz program →</a>
@@ -4004,7 +4004,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Alhamdulillah means "All praise and gratitude belong to Allah" in Islamic terminology.</li>
               <li>The Prophet ﷺ taught that saying Alhamdulillah fills the believer's scale of good deeds completely.</li>
@@ -4015,7 +4015,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Alhamdulillah (الحمد لله) is the foundational Islamic phrase expressing profound gratitude and declaring that all perfection belongs to Allah alone. It serves as a spiritual compass across moments of joy, trials, and daily routines like sneezing or finishing a meal. Discover how to pronounce and live Quranic supplications with NoorPath Academy's accredited Quran instructors.</p>
           </div>
 
@@ -4247,7 +4247,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="highlight-box" style="margin-top:32px;">
-            <strong>Teach your children the language of gratitude from day one.</strong> At NoorPath Academy, our certified tutors teach Alhamdulillah, daily Sunnah duas, and Quran recitation with Tajweed. Build a complete foundation with our <a href="/courses/noorani-qaida-online" style="color:var(--emerald);font-weight:700;">Noorani Qaida course</a> or <a href="/courses/tajweed-classes-online" style="color:var(--emerald);font-weight:700;">online Tajweed classes</a>. <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Start with 3 free trial sessions →</a> &nbsp;|&nbsp; <a href="/pricing" style="color:var(--emerald);font-weight:700;">See pricing plans →</a>
+            <strong>Teach your children the language of gratitude from day one.</strong> At NoorPath Academy, our experienced tutors teach Alhamdulillah, daily Sunnah duas, and Quran recitation with Tajweed. Build a complete foundation with our <a href="/courses/noorani-qaida-online" style="color:var(--emerald);font-weight:700;">Noorani Qaida course</a> or <a href="/courses/tajweed-classes-online" style="color:var(--emerald);font-weight:700;">online Tajweed classes</a>. <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Start with 3 free trial sessions →</a> &nbsp;|&nbsp; <a href="/pricing" style="color:var(--emerald);font-weight:700;">See pricing plans →</a>
           </div>
         </div>
 
@@ -4335,7 +4335,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Astaghfirullah translates directly to "I seek forgiveness from Allah" in Arabic supplication.</li>
               <li>Prophet Muhammad ﷺ recited istighfar at least 70 to 100 times every day.</li>
@@ -4346,7 +4346,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Astaghfirullah (أستغفر الله) is the essential Islamic prayer for seeking divine pardon, removing emotional guilt, and welcoming barakah into one's life. The Prophet ﷺ modeled making istighfar up to 100 times daily as a means of constant spiritual purification. Learn to pronounce and integrate authentic prophetic prayers with personalized guidance from NoorPath Academy tutors.</p>
           </div>
 
@@ -4629,7 +4629,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Ayatul Kursi is verse 255 of Surah Al-Baqarah and the greatest verse in the Holy Quran.</li>
               <li>Reciting it after each obligatory Salah guarantees admission to Paradise upon passing away.</li>
@@ -4640,7 +4640,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Ayatul Kursi (آية الكرسي — Quran 2:255) is the crowning verse of the Holy Quran, revered for detailing Allah's omnipotent majesty and offering divine sanctuary. Sincere daily recitation after each prayer and before bedtime guards believers from physical and spiritual afflictions. Master its precise tajweed rules and memorize it confidently with dedicated tutors at NoorPath Academy.</p>
           </div>
 
@@ -4922,7 +4922,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div style="background:linear-gradient(135deg,#0a3d28,var(--emerald));border-radius:16px;padding:32px;margin:40px 0;">
             <h3 style="font-family:var(--font-playfair),serif;color:#fff;font-size:1.4rem;margin-bottom:10px;">Learn to Recite Ayatul Kursi with Correct Tajweed at NoorPath Academy</h3>
-            <p style="color:rgba(255,255,255,.82);margin-bottom:20px;line-height:1.7;">NoorPath Academy pairs students with certified Quran tutors for 1-on-1 personalized lessons. Learn correct letter articulation from the foundation in our <a href="/courses/noorani-qaida-online" style="color:var(--gold);text-decoration:underline;">Noorani Qaida course</a>, perfect your recitation with <a href="/courses/tajweed-classes-online" style="color:var(--gold);text-decoration:underline;">Tajweed classes online</a>, or memorize key surahs in our <a href="/hifz-quran-online" style="color:var(--gold);text-decoration:underline;">online Hifz program</a>.</p>
+            <p style="color:rgba(255,255,255,.82);margin-bottom:20px;line-height:1.7;">NoorPath Academy pairs students with experienced Quran tutors for 1-on-1 personalized lessons. Learn correct letter articulation from the foundation in our <a href="/courses/noorani-qaida-online" style="color:var(--gold);text-decoration:underline;">Noorani Qaida course</a>, perfect your recitation with <a href="/courses/tajweed-classes-online" style="color:var(--gold);text-decoration:underline;">Tajweed classes online</a>, or memorize key surahs in our <a href="/hifz-quran-online" style="color:var(--gold);text-decoration:underline;">online Hifz program</a>.</p>
             <div style="display:flex;gap:12px;flex-wrap:wrap;">
               <a href="/courses/tajweed-classes-online" style="background:var(--gold);color:var(--charcoal);font-weight:700;padding:12px 24px;border-radius:10px;text-decoration:none;font-size:.92rem;">Start our Tajweed Course →</a>
               <a href="/online-quran-classes-for-kids" style="background:rgba(255,255,255,.12);color:#fff;font-weight:600;padding:12px 20px;border-radius:10px;text-decoration:none;font-size:.88rem;border:1px solid rgba(255,255,255,.3);">Kids Quran Classes — Free Trial</a>
@@ -4992,7 +4992,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <div class="benefit-num">2</div>
             <div>
               <h2 style="margin:0 0 8px;font-size:1.1rem;">Access to the World's Best Tutors</h2>
-              <p style="margin:0;color:var(--muted);font-size:.92rem;">Online learning removes geographic limitations. Your child can learn from a certified Hafiz in Pakistan, an Egyptian Tajweed specialist, or a renowned Arabic scholar — regardless of where you live in Canada, UK, or USA.</p>
+              <p style="margin:0;color:var(--muted);font-size:.92rem;">Online learning removes geographic limitations. Your child can learn from an experienced Hafiz in Pakistan, an Egyptian Tajweed specialist, or a renowned Arabic scholar — regardless of where you live in Canada, UK, or USA.</p>
             </div>
           </div>
 
@@ -5024,7 +5024,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <div class="benefit-num">6</div>
             <div>
               <h2 style="margin:0 0 8px;font-size:1.1rem;">Female Tutors Available for Girls</h2>
-              <p style="margin:0;color:var(--muted);font-size:.92rem;">Many families prefer female tutors for their daughters. Online academies offer certified female Quran tutors — something traditional local madrassas often cannot provide, especially in smaller cities.</p>
+              <p style="margin:0;color:var(--muted);font-size:.92rem;">Many families prefer female tutors for their daughters. Online academies offer experienced female Quran tutors — something traditional local madrassas often cannot provide, especially in smaller cities.</p>
             </div>
           </div>
 
@@ -5210,7 +5210,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <ol>
             <li><strong>Start Quran immersion at home</strong> — play recitation, make dua visible in your lifestyle</li>
             <li><strong>At age 4–5:</strong> Enroll in structured classes starting with Noorani Qaida</li>
-            <li><strong>Choose a qualified tutor</strong> — certified, patient, experienced with young children</li>
+            <li><strong>Choose a qualified tutor</strong> — experienced, patient, experienced with young children</li>
             <li><strong>Set a consistent daily schedule</strong> — same time every day builds habit</li>
             <li><strong>Celebrate progress</strong> — reward every milestone, no matter how small</li>
           </ol>
@@ -5218,6 +5218,15 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <div class="highlight-box">
             <strong>Start with a Free Trial:</strong> Not sure which level is right for your child? At NoorPath Academy, we assess your child's level in the <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">3 free 30-minute trial sessions</a> and recommend the perfect starting point — no pressure, no payment required.
           </div>
+
+          <h2 id="first-month">What the first month looks like at each age</h2>
+          <ul>
+            <li><strong>Ages 4–5:</strong> short lessons, a few Arabic letters at a time, lots of repetition and praise. Parents sit nearby and repeat the same letters for a few minutes each day.</li>
+            <li><strong>Ages 6–9:</strong> steady progress through the Noorani Qaida letter shapes, joining and short vowels, with a small amount of home practice most days.</li>
+            <li><strong>Ages 10 and above:</strong> faster progress through Qaida because reading and focus are stronger; many move on to joined reading sooner.</li>
+            <li><strong>Teens and adults:</strong> the same route from letters to reading, at a pace set by the learner's own time and practice.</li>
+          </ul>
+          <p>Whatever the age, a parent can see how the child responds in the <a href="/free-quran-classes-online">3 free 30-minute trial sessions</a> before choosing a plan. The free <a href="/noorani-qaida/games">Noorani Qaida games</a> are a gentle way to keep letters fresh between lessons.</p>
 
           <h2>Common Questions (FAQ)</h2>
 
@@ -6237,7 +6246,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <h2>Conclusion</h2>
           <p>Teaching your child the Quran is one of the greatest acts of love and worship a parent can perform. Start early, stay consistent, make it joyful, and choose the right tutor.</p>
-          <p>If you're looking for a certified online Quran tutor for your child, <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:600;">NoorPath Academy offers 3 free 30-minute trial sessions</a> — no payment required. See the difference a qualified, caring tutor makes.</p>
+          <p>If you're looking for an experienced online Quran tutor for your child, <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:600;">NoorPath Academy offers 3 free 30-minute trial sessions</a> — no payment required. See the difference a qualified, caring tutor makes.</p>
 
           <div class="highlight-box" style="margin-top:32px;">
             <strong>Ready to begin?</strong> <a href="/free-quran-classes-online" style="color:var(--emerald);">Request your child's 3 free trial sessions</a> and discuss an available tutor match. JazakAllah Khair.
@@ -6910,7 +6919,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Mashallah translates to "What Allah has willed," acknowledging divine will behind every worldly blessing.</li>
               <li>Directly revealed in Quran Surah Al-Kahf (18:39) regarding gratitude for gardens and material prosperity.</li>
@@ -6921,7 +6930,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Mashallah (ما شاء الله) expresses adoration, humility, and submission to the divine will when observing joy or excellence. By uttering this phrase, Muslims attribute prosperity to Allah and deflect the spiritual harms of jealousy and the evil eye. Learn proper Quranic etiquette and Arabic recitation with expert teachers at NoorPath Academy.</p>
           </div>
           <p>This guide explains the exact Arabic meaning of Mashallah, when to say it correctly, its Quranic origin, and why scholars recommend it as protection from the evil eye.</p>
@@ -7210,7 +7219,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
     </div>
 
     <div class="key-takeaways">
-      <h3>Key Takeaways</h3>
+      <h2>Key Takeaways</h2>
       <ul>
         <li>Belief in Qiyamah (the Day of Judgment) is one of the six essential pillars of Islamic faith.</li>
         <li>Minor signs encompass widespread societal, moral, and technological shifts foretold in authentic hadith.</li>
@@ -7221,7 +7230,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
     </div>
 
     <div class="tldr-box">
-      <h3>TL;DR</h3>
+      <h2>TL;DR</h2>
       <p>Prophet Muhammad ﷺ outlined minor and major signs of Qiyamah to guide believers and awaken spiritual consciousness before the Day of Judgment. While numerous minor signs have materialized in modern history, the ten catastrophic major signs remain pending. Strengthen your faith, Quranic literacy, and Islamic studies with verified educators at NoorPath Academy.</p>
     </div>
 
@@ -8350,7 +8359,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <p>Reading about Tajweed rules helps, but <strong>Tajweed must be learned orally</strong> — through listening to a qualified teacher and being corrected in real time. No book or video can fully replace a live teacher.</p>
 
           <div class="highlight-box">
-            <strong>The best approach:</strong> Take live 1-on-1 online Tajweed classes with a certified tutor who holds an Ijazah chain. At <strong>NoorPath Academy</strong>, our tutors not only know the rules — they have the experience to identify and correct your specific pronunciation errors.
+            <strong>The best approach:</strong> Take live 1-on-1 online Tajweed classes with an experienced tutor. At <strong>NoorPath Academy</strong>, our tutors not only know the rules — they have the experience to identify and correct your specific pronunciation errors.
             <br><br>
             <a href="/learn-tajweed-online" style="color:var(--emerald);font-weight:700;">View our Tajweed course →</a>
           </div>
@@ -8370,7 +8379,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="highlight-box">
-            Ready to master Tajweed with a certified tutor? <a href="/learn-tajweed-online" style="color:var(--emerald);font-weight:700;">Start our online Tajweed course</a> at NoorPath Academy — free 30-minute trial, no payment required. See <a href="/pricing" style="color:var(--emerald);font-weight:600;">lesson plans and pricing</a>.
+            Ready to master Tajweed with an experienced tutor? <a href="/learn-tajweed-online" style="color:var(--emerald);font-weight:700;">Start our online Tajweed course</a> at NoorPath Academy — free 30-minute trial, no payment required. See <a href="/pricing" style="color:var(--emerald);font-weight:600;">lesson plans and pricing</a>.
           </div>
         </div>
 
@@ -8562,7 +8571,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 </ul>
 
 <div class="highlight-box" style="background:rgba(201,146,42,.08);border-color:var(--gold);">
-  <strong>📚 Learn to pray Salah correctly with a certified tutor</strong><br/>
+  <strong>📚 Learn to pray Salah correctly with an experienced tutor</strong><br/>
   Our tutors teach Wudu, Salah, Tajweed and Islamic studies to children and adults. <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Book your 3 free 30-minute trial sessions →</a>
 </div>
     `,
@@ -8975,7 +8984,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Inshallah translates directly to "If Allah wills" or "God willing" in English.</li>
               <li>Directly commanded in Surah Al-Kahf (18:23-24) whenever committing to future actions.</li>
@@ -8986,7 +8995,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Inshallah (إِنْ شَاءَ اللَّهُ) is a fundamental Islamic phrase asserting that no future promise or ambition unfolds without Allah's sovereign decree. Derived from explicit Quranic guidance in Surah Al-Kahf, it grounds daily conversations in spiritual mindfulness and reliability. Explore conversational Islamic phrases and Tajweed recitation with NoorPath Academy's native Arabic tutors.</p>
           </div>
 
@@ -9650,7 +9659,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Bismillah means "In the name of Allah, the Most Gracious, the Most Merciful" in English.</li>
               <li>Recited before everyday actions like eating, drinking, reading, and performing daily tasks to invite barakah.</li>
@@ -9661,7 +9670,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Bismillah (بِسْمِ اللَّهِ) is the universal Islamic opening invocation that dedicates all permissible human efforts to the Creator. Reciting it before meals, studies, or daily routines brings divine blessing (barakah) and safeguards believers from distraction. Learn authentic Arabic pronunciation and foundational Quranic skills with accredited instructors at NoorPath Academy.</p>
           </div>
 
@@ -9880,19 +9889,19 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Full Quran memorization typically spans 2 to 4 years based on daily dedication and revision.</li>
               <li>The traditional Sabaq (new), Sabqi (recent), and Manzil (past) cycle ensures permanent retention.</li>
               <li>Committing to half a page daily results in completion in roughly three to four years.</li>
               <li>Adults can successfully complete Hifz through flexible schedules and structured one-on-one online coaching.</li>
-              <li>NoorPath Academy provides certified Hafiz tutors with customized pacing and daily retention tracking.</li>
+              <li>NoorPath Academy provides experienced Hafiz tutors with customized pacing and daily retention tracking.</li>
             </ul>
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
-            <p>Memorizing the entire 604-page Quran requires between two and five years of disciplined study, balancing new memorization with continuous revision. Utilizing the proven Sabaq, Sabqi, and Manzil framework prevents forgetting previous chapters. Start your journey with tailored one-on-one mentorship from certified Hafiz instructors at NoorPath Academy.</p>
+            <h2>TL;DR</h2>
+            <p>Memorizing the entire 604-page Quran requires between two and five years of disciplined study, balancing new memorization with continuous revision. Utilizing the proven Sabaq, Sabqi, and Manzil framework prevents forgetting previous chapters. Start your journey with tailored one-on-one mentorship from experienced Hafiz instructors at NoorPath Academy.</p>
           </div>
 
           <div class="stat-row">
@@ -9956,7 +9965,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             </div>
           </div>
 
-          <p>Without the Sabaq-Sabqi-Manzil system, students forget rapidly. The brain naturally discards information not reinforced — the Quran is no exception. A certified Hafiz tutor structures each session so all three layers happen every day. This is why a <strong>qualified tutor is non-negotiable</strong> for successful Hifz — not just for teaching, but for accountability and revision scheduling.</p>
+          <p>Without the Sabaq-Sabqi-Manzil system, students forget rapidly. The brain naturally discards information not reinforced — the Quran is no exception. An experienced Hafiz tutor structures each session so all three layers happen every day. This is why a <strong>qualified tutor is non-negotiable</strong> for successful Hifz — not just for teaching, but for accountability and revision scheduling.</p>
 
           <h2>How does online Hifz compare to traditional madrassa formats?</h2>
 
@@ -9992,7 +10001,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
           <div class="mistake-card">
             <div class="mistake-num">2</div>
-            <div><strong>No Qualified Tutor</strong> — Self-taught Hifz without a certified Hafiz tutor leads to pronunciation errors becoming permanent. A tutor also provides accountability — without which most students slow down and eventually stop.</div>
+            <div><strong>No Qualified Tutor</strong> — Self-taught Hifz without an experienced Hafiz tutor leads to pronunciation errors becoming permanent. A tutor also provides accountability — without which most students slow down and eventually stop.</div>
           </div>
           <div class="mistake-card">
             <div class="mistake-num">3</div>
@@ -10033,7 +10042,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div class="cta-inline">
             <div>
-              <h3>Start Hifz with a Certified Hafiz Tutor</h3>
+              <h3>Start Hifz with a Experienced Hafiz Tutor</h3>
               <p>1-on-1 live sessions — kids &amp; adults — structured Sabaq-Sabqi-Manzil system. Free trial.</p>
             </div>
             <a href="/hifz-quran-online">Book Free Hifz Trial →</a>

@@ -134,7 +134,7 @@ export default async function NooraniQaidaGuidePage({ params }: Props) {
           <h1 style={{ maxWidth: 850 }}>{guide.title}</h1>
           <p>{guide.description}</p>
 
-          {(guide as any).answerBox && (
+          {(guide as { answerBox?: string }).answerBox && (
             <div
               className="np-quick-answer"
               style={{
@@ -161,7 +161,7 @@ export default async function NooraniQaidaGuidePage({ params }: Props) {
               >
                 Direct Answer
               </div>
-              <p style={{ margin: 0, fontWeight: 500 }}>{(guide as any).answerBox}</p>
+              <p style={{ margin: 0, fontWeight: 500 }}>{(guide as { answerBox?: string }).answerBox}</p>
             </div>
           )}
 

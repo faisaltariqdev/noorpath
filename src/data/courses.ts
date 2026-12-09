@@ -17,6 +17,12 @@ export interface Course {
   sessionsPerWeek: string;
   keywords: string[];
   faqs: CourseFaq[];
+  /** Optional page title (≤ 65 chars); defaults to "<title> | NoorPath Academy". */
+  metaTitle?: string;
+  /** Optional meta description; defaults to a templated sentence. */
+  metaDescription?: string;
+  /** Optional extra content sections shown after "About This Course". */
+  extraSections?: { heading: string; body: string }[];
 }
 
 export const courses: Course[] = [
@@ -25,6 +31,22 @@ export const courses: Course[] = [
     icon: "📖",
     title: "Noorani Qaida Online",
     shortTitle: "Noorani Qaida",
+    metaTitle: "Noorani Qaida Online Classes with a Live Teacher | NoorPath",
+    metaDescription: "One-to-one Noorani Qaida classes online for children aged 4+ and adult beginners. Follow the 11-module path with a live teacher. 3 free trial sessions.",
+    extraSections: [
+      {
+        heading: "Who This Course Is For",
+        body: "Children from age 4 who are starting the Arabic letters, older children who learned some Qaida but need their sounds corrected, and adults who never learned to read the Quran. No Arabic background is needed.",
+      },
+      {
+        heading: "How Lessons Use the Interactive Qaida",
+        body: "The teacher follows the same 11 modules as NoorPath's free interactive Noorani Qaida. In the live lesson the teacher listens and corrects each sound; between lessons the child can replay letters, tracing and games on the free hub, so practice at home matches what was taught.",
+      },
+      {
+        heading: "What Progress Parents See",
+        body: "Parents of enrolled children can follow homework, attendance and teacher notes in the NoorPath parent portal, and can ask the teacher at any time which module the child is on and what to practise next.",
+      },
+    ],
     desc: "Live beginner lessons supported by NoorPath’s 11-module interactive Qaida reference — Arabic letters, pronunciation guidance, games, and reading foundations.",
     fullDesc: "Noorani Qaida provides a structured foundation for students beginning their Quran learning journey. Live lessons can cover Arabic letters, vowel signs (Harakat), Tanwin, Sukoon, Shaddah, Madd, joining, pronunciation points (Makharij), and foundational word reading. NoorPath’s separate interactive reference supports ages 3–12 with open modules, practice activities, games, progress, and adult guidance; live classes are available by request from age 4.",
     features: ["28 Arabic letters and joining forms", "Makharij and pronunciation guidance", "Harakat, Tanwin, Sukoon, Shaddah, and Madd", "Interactive practice, games, progress, and rewards", "Live class requests for children from age 4"],

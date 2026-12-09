@@ -13,6 +13,7 @@ import {
 import { QAIDA_WORKSHEETS } from "@/data/noorani-qaida/worksheets";
 import { validateQaidaContent } from "@/data/noorani-qaida/validate";
 import ParentShareButtons from "@/components/noorani-qaida/ParentShareButtons";
+import QaidaTeacherPanel from "@/components/noorani-qaida/QaidaTeacherPanel";
 import QaidaGamesWorksheetsGrid from "@/components/noorani-qaida/QaidaGamesWorksheetsGrid";
 import {
   QAIDA_BASE_URL,
@@ -234,6 +235,7 @@ export default function NooraniQaidaHubPage() {
                 </Link>
               ))}
             </div>
+            <QaidaTeacherPanel />
           </section>
 
           <section id="arabic-alphabet" className="qaida-section" aria-labelledby="alphabet-heading">

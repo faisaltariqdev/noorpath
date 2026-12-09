@@ -8,7 +8,7 @@ import {
 } from "@/lib/organizationSchema";
 import { PRIORITY_MARKETS } from "@/lib/geoSeo";
 import { CheckCircle, Star, Shield, Clock, Users, Award } from "lucide-react";
-import { PRICING_PLANS, TRIAL, TRIAL_OFFER } from "@/lib/academyFacts";
+import { TRIAL, TRIAL_OFFER, TUTOR_FACTS } from "@/lib/academyFacts";
 import CTAForm from "@/components/CTAForm";
 
 export const revalidate = false;
@@ -89,11 +89,11 @@ const faqs = [
   },
   {
     q: "What happens during the free trial?",
-    a: `The ${TRIAL_OFFER} introduce the proposed tutor, review the learner’s starting point, include short sample lessons and discuss possible next steps. They cost $${TRIAL.price}, require no credit card and do not guarantee a recurring slot until availability is confirmed.`,
+    a: `The ${TRIAL_OFFER} introduce the proposed tutor, review the learner’s starting point, include short sample lessons and discuss possible next steps. They are free, require no credit card and do not guarantee a recurring slot until availability is confirmed.`,
   },
   {
     q: "How much does an online Quran teacher cost?",
-    a: `Published plans currently start at $${PRICING_PLANS[0].monthlyPriceUsd} per month for ${PRICING_PLANS[0].sessionsPerMonth} sessions of ${PRICING_PLANS[0].sessionMinutes} minutes. Families should check the pricing page for current plan details and published currency before enrolling.`,
+    a: `The cost depends on how many lessons per week you choose. Current plans are listed on the NoorPath pricing page. The first ${TRIAL_OFFER} are free and need no credit card.`,
   },
   {
     q: "How quickly will I learn with an online Quran teacher?",
@@ -121,7 +121,7 @@ const jsonLd = {
         "@type": "Offer",
         price: String(TRIAL.price),
         priceCurrency: TRIAL.priceCurrency,
-        description: `${TRIAL.durationMinutes}-minute trial; no credit card required; tutor availability confirmed after request`,
+        description: `${TRIAL_OFFER}; no credit card required; tutor availability confirmed after request`,
         url: `${BASE_URL}/free-quran-classes-online`,
       },
       termsOfService: `${BASE_URL}/terms-of-service`,
@@ -193,7 +193,7 @@ export default function QuranTeacherOnlinePage() {
               </div>
               {/* Trust bar */}
               <div style={{ display: "flex", gap: 24, marginTop: 32, flexWrap: "wrap" }}>
-                {["✅ 1-to-1 Lessons", `✅ ${TRIAL.durationMinutes}-Minute Free Trial`, "✅ Female Tutor Requests", "✅ Kids & Adults", "✅ Timezone Matching"].map((t) => (
+                {["✅ 1-to-1 Lessons", `✅ ${TRIAL.classes} Free Trial Sessions`, "✅ Female Tutor Requests", "✅ Kids & Adults", "✅ Timezone Matching"].map((t) => (
                   <span key={t} style={{ color: "rgba(255,255,255,.8)", fontSize: ".83rem" }}>{t}</span>
                 ))}
               </div>
@@ -222,7 +222,7 @@ export default function QuranTeacherOnlinePage() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { icon: <Award size={28} />, title: "Experienced Tutors", desc: "Tutors are selected for accurate recitation and teaching experience. Not comfortable? We change the tutor immediately." },
+              { icon: <Award size={28} />, title: "Experienced Tutors", desc: `Tutors are selected for accurate recitation and teaching experience. ${TUTOR_FACTS.rematch}` },
               { icon: <Shield size={28} />, title: "Clear Tutor Details", desc: "Ask about the proposed tutor's background, subject focus, and teaching approach before choosing a plan." },
               { icon: <Users size={28} />, title: "Female Tutor Requests", desc: "Sisters and families may request a female Quran teacher. Matching is subject to the requested subject and schedule." },
               { icon: <Clock size={28} />, title: "Timezone Matching", desc: "Share your timezone and preferred lesson windows; available options are confirmed after your request." },
@@ -263,6 +263,44 @@ export default function QuranTeacherOnlinePage() {
           <p style={{ textAlign: "center", color: "var(--muted)", marginTop: 24, fontSize: ".9rem" }}>
             Tutor availability is confirmed after you submit your preferences.
           </p>
+        </div>
+      </section>
+
+      {/* How teachers are chosen and what happens in lesson one */}
+      <section style={{ padding: "72px 0", background: "var(--ivory)" }}>
+        <div className="max-w-[1200px] mx-auto px-4">
+          <div style={{ textAlign: "center", marginBottom: 40 }}>
+            <h2 style={{ fontFamily: "'Playfair Display',serif", fontSize: "clamp(1.8rem,3vw,2.2rem)", color: "var(--charcoal)" }}>
+              How NoorPath Chooses Your Quran Teacher
+            </h2>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="content-card">
+              <h3 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.1rem", color: "var(--charcoal)", marginBottom: 10 }}>How teachers are selected</h3>
+              <p style={{ color: "var(--muted)", fontSize: ".9rem", lineHeight: 1.7, margin: 0 }}>
+                {TUTOR_FACTS.credentials} See the <Link href="/our-tutors" style={{ color: "var(--emerald)", fontWeight: 600 }}>tutors page</Link> for how matching works.
+              </p>
+            </div>
+            <div className="content-card">
+              <h3 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.1rem", color: "var(--charcoal)", marginBottom: 10 }}>Male and female teachers</h3>
+              <p style={{ color: "var(--muted)", fontSize: ".9rem", lineHeight: 1.7, margin: 0 }}>
+                {TUTOR_FACTS.femaleTutors} Ask for a male or female teacher when you book. Read more about a{" "}
+                <Link href="/female-quran-teacher-online" style={{ color: "var(--emerald)", fontWeight: 600 }}>female Quran teacher online</Link>.
+              </p>
+            </div>
+            <div className="content-card">
+              <h3 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.1rem", color: "var(--charcoal)", marginBottom: 10 }}>What the teacher does in the first lesson</h3>
+              <p style={{ color: "var(--muted)", fontSize: ".9rem", lineHeight: 1.7, margin: 0 }}>
+                The teacher listens to the learner read or recognise letters, checks their starting level, teaches a short sample lesson and suggests where to begin. The {TRIAL_OFFER} give you time to see the teacher&apos;s manner and pace.
+              </p>
+            </div>
+            <div className="content-card">
+              <h3 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.1rem", color: "var(--charcoal)", marginBottom: 10 }}>Giving feedback or changing teacher</h3>
+              <p style={{ color: "var(--muted)", fontSize: ".9rem", lineHeight: 1.7, margin: 0 }}>
+                Tell NoorPath on WhatsApp or email what is or is not working. {TUTOR_FACTS.rematch}
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -377,7 +415,7 @@ export default function QuranTeacherOnlinePage() {
             Request Your Online Quran Teacher
           </h2>
           <p style={{ color: "rgba(255,255,255,.75)", marginBottom: 28, maxWidth: 520, margin: "0 auto 28px" }}>
-            One-to-one live classes. Free {TRIAL.durationMinutes}-minute trial
+            One-to-one live classes. {TRIAL.classes} free {TRIAL.durationMinutes}-minute trial sessions
             with no credit card. Tutor availability is confirmed after your
             request.
           </p>

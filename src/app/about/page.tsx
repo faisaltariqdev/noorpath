@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ORGANIZATION_ID } from "@/lib/organizationSchema";
 import { Award, Users, Globe, Heart, Landmark, Sprout, TrendingUp, CheckCircle, Shield, BookOpen, Clock, GraduationCap } from "lucide-react";
 import { FAMILY_DISCOUNTS, SERVICE_FACTS, TRIAL_OFFER } from "@/lib/academyFacts";
+import AcademyFactsBlock from "@/components/AcademyFactsBlock";
 
 export const revalidate = false;
 
@@ -107,6 +108,8 @@ export default function AboutPage() {
       </div>
 
       {/* Stats */}
+      <AcademyFactsBlock />
+
       <section style={{ background: "var(--ivory)", padding: "48px 0", borderBottom: "1px solid var(--border)" }}>
         <div className="max-w-[1200px] mx-auto px-4">
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-6 text-center">
