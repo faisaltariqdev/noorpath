@@ -1,7 +1,4 @@
-"use client";
-
-import type { AnchorHTMLAttributes, MouseEvent, ReactNode } from "react";
-import { trackWhatsAppClick } from "@/lib/trackWhatsAppClick";
+import type { AnchorHTMLAttributes, ReactNode } from "react";
 
 type Props = Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "href"> & {
   href: string;
@@ -9,16 +6,12 @@ type Props = Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "href"> & {
 };
 
 /**
- * WhatsApp anchor that fires GA4 + Meta click tracking without delaying navigation.
+ * WhatsApp anchor. Click tracking is handled once, site-wide, by the
+ * document-level listener in TrackingConsent, so this stays a plain link.
  */
-export default function WhatsAppLink({ href, children, onClick, ...rest }: Props) {
-  function handleClick(e: MouseEvent<HTMLAnchorElement>) {
-    trackWhatsAppClick();
-    onClick?.(e);
-  }
-
+export default function WhatsAppLink({ href, children, ...rest }: Props) {
   return (
-    <a href={href} onClick={handleClick} {...rest}>
+    <a href={href} {...rest}>
       {children}
     </a>
   );
