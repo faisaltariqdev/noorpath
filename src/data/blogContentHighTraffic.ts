@@ -45,12 +45,12 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
     content: `<p>Parents searching for a <strong>female Quran teacher for kids</strong> want three things: a safe learning space for daughters, a patient Hafiza who understands children, and correct Tajweed from day one. Online 1-on-1 classes make that combination available in every timezone — including UK after-school hours.</p>
 
           <figure class="article-figure">
-            <img src="/marketing/female-hafiza-tutor.jpg" alt="Certified female Hafiza tutor teaching a girl Quran online via Zoom" width="1200" height="800" loading="eager" />
+            <img src="/marketing/female-hafiza-tutor.jpg" alt="Experienced female Hafiza tutor teaching a girl Quran online via Zoom" width="1200" height="800" loading="eager" />
             <figcaption>A private Zoom class with a Hafiza tutor — parents can observe from the same room.</figcaption>
           </figure>
 
           <div class="highlight-box">
-            <strong>Quick answer:</strong> Yes — you can book a certified <strong>female Quran teacher (Hafiza)</strong> for girls ages 4–12 for live Zoom classes. Sessions are private, parent-monitored, and cover Noorani Qaida through Hifz. <a href="/female-quran-teacher-online">See female tutors</a> or <a href="/online-quran-classes-for-kids">book a kids free trial</a> and request a female teacher.
+            <strong>Quick answer:</strong> Yes — you can book an experienced <strong>female Quran teacher (Hafiza)</strong> for girls ages 4–12 for live Zoom classes. Sessions are private, parent-monitored, and cover Noorani Qaida through Hifz. <a href="/female-quran-teacher-online">See female tutors</a> or <a href="/online-quran-classes-for-kids">book a kids free trial</a> and request a female teacher.
           </div>
 
           <div class="stat-row">
@@ -276,7 +276,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           <p>If they are not ready, start with <a href="/courses/noorani-qaida-online">Noorani Qaida</a> or regular <a href="/online-quran-classes-for-kids">kids Quran classes</a> first.</p>
 
           <div class="gold-box">
-            <strong>Female Hifz tutors:</strong> Daughters can memorise with a certified Hafiza. Request “female Hifz tutor” on your trial form — see <a href="/blog/female-quran-teacher-for-kids">female Quran teacher for kids</a>.
+            <strong>Female Hifz tutors:</strong> Daughters can memorise with an experienced Hafiza. Request “female Hifz tutor” on your trial form — see <a href="/blog/female-quran-teacher-for-kids">female Quran teacher for kids</a>.
           </div>
 
           <div class="highlight-box">
@@ -781,6 +781,18 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           <h2 id="worth">Are online Quran classes cheaper than local madrasas?</h2>
           <p>In-person and online Quran tutoring costs vary by country, tutor, lesson length and format. Online one-to-one classes remove travel and may offer more scheduling options. Compare the current lesson frequency, duration and full monthly price before choosing — read the full comparison in <a href="/blog/benefits-of-online-quran-classes">benefits of online Quran classes</a>.</p>
 
+          <h2 id="compare-quotes">How to compare two quotes fairly</h2>
+          <p>A lower monthly figure is not always the cheaper option. Before choosing, put each quote on the same footing:</p>
+          <ol>
+            <li><strong>Count live one-to-one minutes.</strong> Multiply lessons per week by lesson length and by four. A 30-minute lesson twice a week is 240 minutes a month.</li>
+            <li><strong>Check whether the lesson is truly one-to-one.</strong> A shared or group lesson gives each learner far less correction time.</li>
+            <li><strong>Ask what happens when a lesson is missed.</strong> How much notice is needed to move a class, and is a missed class made up?</li>
+            <li><strong>Read the refund and cancellation terms.</strong> Know the notice period and whether any fees are paid in advance.</li>
+            <li><strong>Confirm the trial teacher is the paid teacher.</strong> A good trial means little if a different tutor takes over after payment.</li>
+            <li><strong>Ask about sibling pricing.</strong> Families with two or more learners often pay less per child.</li>
+          </ol>
+          <p>NoorPath publishes these terms openly: a full refund within 7 days of the first paid class, 24 hours' notice to move a class, and 7 days' notice to cancel before the next billing date. Current plans are on the <a href="/pricing">pricing page</a>.</p>
+
           <h2 id="faq">Frequently asked questions about online Quran class pricing</h2>
           <details class="faq-acc">
             <summary>How much do online Quran classes cost per month?<span>+</span></summary>
@@ -788,7 +800,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           </details>
           <details class="faq-acc">
             <summary>Why do Hifz memorization classes cost more?<span>+</span></summary>
-            <p>Hifz programs require 4 to 5 weekly sessions with certified Hafiz tutors, demanding significantly more dedicated one-on-one instruction time.</p>
+            <p>Hifz programs require 4 to 5 weekly sessions with experienced Hafiz tutors, demanding significantly more dedicated one-on-one instruction time.</p>
           </details>
           <details class="faq-acc">
             <summary>Are online Quran classes cheaper than private home tutors?<span>+</span></summary>
@@ -796,7 +808,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           </details>
           <details class="faq-acc">
             <summary>Does NoorPath Academy offer a free trial?<span>+</span></summary>
-            <p>Yes, NoorPath Academy provides 3 free 30-minute trial sessions with a certified tutor without requiring any credit card details.</p>
+            <p>Yes, NoorPath Academy provides 3 free 30-minute trial sessions with an experienced tutor without requiring any credit card details.</p>
           </details>
 
           <div class="tldr-box">
@@ -856,7 +868,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           </ul>
 
           <h2 id="women">For sisters: female tutors available</h2>
-          <p>Many women prefer learning with a female teacher. Certified <a href="/female-quran-teacher-online">Hafiza tutors</a> teach adult sisters in fully private sessions — mornings, evenings or weekends in your timezone.</p>
+          <p>Many women prefer learning with a female teacher. Experienced <a href="/female-quran-teacher-online">Hafiza tutors</a> teach adult sisters in fully private sessions — mornings, evenings or weekends in your timezone.</p>
 
           <h2 id="reward">The reward of the struggling reader</h2>
           <div class="verse-card">
@@ -928,7 +940,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
     content: `<p>Between school, soccer practice and the 40-minute drive to the nearest masjid, American Muslim parents know the struggle: <strong>consistent Quran education is hard to maintain in the USA</strong>. Weekend Islamic school covers two hours a week; kids forget by Wednesday. This guide shows how online 1-on-1 Quran classes fit US schedules and timezones, what they cost, and the safety checklist to use before booking anything.</p>
 
           <div class="highlight-box">
-            <strong>Quick answer:</strong> Yes — kids across all US timezones (EST, CST, MST, PST) get live 1-on-1 Quran classes after school or on weekends, with certified male or <a href="/female-quran-teacher-online">female tutors</a>. Typical cost: <strong>$35–$80/month</strong>. <a href="/online-quran-classes-for-kids">Book a free 30-minute kids trial</a>.
+            <strong>Quick answer:</strong> Yes — kids across all US timezones (EST, CST, MST, PST) get live 1-on-1 Quran classes after school or on weekends, with experienced male or <a href="/female-quran-teacher-online">female tutors</a>. Typical cost: <strong>$35–$80/month</strong>. <a href="/online-quran-classes-for-kids">Book a free 30-minute kids trial</a>.
           </div>
 
           <div class="stat-row">
@@ -983,7 +995,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
   },
   "how-to-choose-online-quran-teacher": {
     style: S,
-    content: `<p>Online academies may use phrases such as "certified tutors" and "best Quran teachers" without showing evidence for the specific tutor offered. This <strong>12-point checklist</strong> explains how to ask for relevant credentials, what to assess in a trial class, and which pricing or safeguarding gaps need clarification.</p>
+    content: `<p>Online academies may use phrases such as "experienced tutors" and "best Quran teachers" without showing evidence for the specific tutor offered. This <strong>12-point checklist</strong> explains how to ask for relevant credentials, what to assess in a trial class, and which pricing or safeguarding gaps need clarification.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> A good online Quran teacher has (1) verifiable certification, (2) teaches 1-on-1 with live correction, (3) offers a free trial, (4) sends written progress reports, and (5) works under an academy with clear safety rules. Test all five in the <a href="/free-quran-classes-online">3 free trial sessions</a> before paying anyone.
@@ -1024,6 +1036,18 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
             <tr><td>Contacts your child outside class hours</td><td>Safety violation — leave immediately</td></tr>
             <tr><td>No progress reports, only "he's doing great"</td><td>You cannot verify months of fees</td></tr>
           </table>
+
+          <h2 id="noorpath-answers">How NoorPath answers this checklist</h2>
+          <p>We publish what we can stand behind, so you can compare us against the checklist above:</p>
+          <ul>
+            <li><strong>Tutors:</strong> NoorPath tutors are selected for accurate Quran recitation with Tajweed and for experience teaching children and adults. Ask about your proposed tutor's background before the trial.</li>
+            <li><strong>Trial:</strong> 3 free 30-minute trial sessions, live and one-to-one, with no credit card.</li>
+            <li><strong>Female tutors:</strong> available for sisters, daughters and young children.</li>
+            <li><strong>Changing tutor:</strong> if you or your child are not comfortable with the tutor, NoorPath changes the tutor immediately.</li>
+            <li><strong>Children's lessons:</strong> a parent or guardian books the trial and stays the main contact, and parents may stay present or nearby during lessons.</li>
+            <li><strong>Refunds:</strong> a full refund if you ask within 7 days of the first paid class.</li>
+          </ul>
+          <p>We do not claim that every tutor holds an Ijazah or a specific certificate. See <a href="/our-tutors">how our tutors are chosen</a> or <a href="/free-quran-classes-online">book the free trial</a>.</p>
 
           <h2 id="questions">7 questions to ask in the first conversation</h2>
           <ol>
@@ -1132,7 +1156,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           <div class="audio-card">
             <div style="font-size:2rem;line-height:1;">🎧</div>
             <div>
-              <strong>Audio &amp; Pronunciation Guide:</strong> Listen and repeat each phrase slowly to master the soft and heavy throat letters. Strengthen letter recognition with our <a href="/courses/noorani-qaida-online">Noorani Qaida online</a> foundation course, play our free <a href="/noorani-qaida/games">Noorani Qaida Games &amp; Quizzes</a> to practice letter sounds and vowels, and learn letter articulation points in the <a href="/noorani-qaida/tajweed/makharij">Makharij Pronunciation Guide</a>. For personalized feedback, explore our certified <a href="/courses/tajweed-classes-online">Tajweed classes online</a> at NoorPath Academy for families worldwide.
+              <strong>Audio &amp; Pronunciation Guide:</strong> Listen and repeat each phrase slowly to master the soft and heavy throat letters. Strengthen letter recognition with our <a href="/courses/noorani-qaida-online">Noorani Qaida online</a> foundation course, play our free <a href="/noorani-qaida/games">Noorani Qaida Games &amp; Quizzes</a> to practice letter sounds and vowels, and learn letter articulation points in the <a href="/noorani-qaida/tajweed/makharij">Makharij Pronunciation Guide</a>. For personalized feedback, explore our experienced <a href="/courses/tajweed-classes-online">Tajweed classes online</a> at NoorPath Academy for families worldwide.
             </div>
           </div>
 
@@ -1195,7 +1219,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           <div style="background:linear-gradient(135deg,#072b1d,#0a6e4f);border-radius:16px;padding:32px 24px;color:#fff;margin:36px 0;box-shadow:0 8px 24px rgba(10,110,79,.18);">
             <div style="display:inline-block;background:var(--gold);color:var(--charcoal);font-size:.75rem;font-weight:800;padding:4px 12px;border-radius:20px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:12px;">Live 1-on-1 Salah &amp; Quran Tutoring</div>
             <h3 style="font-family:var(--font-playfair),serif;color:#fff;font-size:1.55rem;margin:0 0 10px;">Build Salah Fluency &amp; Quran Pronunciation for Your Family</h3>
-            <p style="color:rgba(255,255,255,.9);font-size:.95rem;line-height:1.7;max-width:640px;margin:0 0 20px;">Reciting Attahiyat, Tashahhud, and Surahs correctly is a lifelong foundation. NoorPath Academy provides certified native tutors for kids and adults with live pronunciation correction. Book 3 free 30-minute trial sessions.</p>
+            <p style="color:rgba(255,255,255,.9);font-size:.95rem;line-height:1.7;max-width:640px;margin:0 0 20px;">Reciting Attahiyat, Tashahhud, and Surahs correctly is a lifelong foundation. NoorPath Academy provides experienced native tutors for kids and adults with live pronunciation correction. Book 3 free 30-minute trial sessions.</p>
             <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:16px;">
               <a href="/free-quran-classes-online" style="background:var(--gold);color:var(--charcoal);font-weight:800;padding:12px 24px;border-radius:8px;text-decoration:none;font-size:.92rem;display:inline-block;">Book 3 Free Classes →</a>
               <span style="font-size:.85rem;color:rgba(255,255,255,.8);">· No card required · Flexible timezone slots</span>
@@ -1220,12 +1244,12 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
             <p>The final Tashahhud sitting is essential in every prayer. Follow your madhab and teacher for rulings on the first sitting in longer prayers.</p>
           </details>
           <details class="faq-acc"><summary>How can beginners learn proper Tashahhud pronunciation?<span>+</span></summary>
-            <p>Beginners can learn proper pronunciation through certified Tajweed teachers at NoorPath Academy who provide one-on-one live feedback.</p>
+            <p>Beginners can learn proper pronunciation through experienced Tajweed teachers at NoorPath Academy who provide one-on-one live feedback.</p>
           </details>
 
           <div class="tldr-box">
             <h3>TL;DR</h3>
-            <p>Attahiyat, or Tashahhud, is the sacred recitation uttered while sitting in Salah that glorifies Allah and proclaims the Shahada. Originating from the Prophet's ﷺ heavenly journey, it must be recited in every two-rakat and final prayer sitting. NoorPath Academy provides certified Tajweed tutors to help students master its proper Arabic pronunciation.</p>
+            <p>Attahiyat, or Tashahhud, is the sacred recitation uttered while sitting in Salah that glorifies Allah and proclaims the Shahada. Originating from the Prophet's ﷺ heavenly journey, it must be recited in every two-rakat and final prayer sitting. NoorPath Academy provides experienced Tajweed tutors to help students master its proper Arabic pronunciation.</p>
           </div>
 
           <p>Related: <a href="/blog/darood-sharif">Durood Ibrahim</a> · <a href="/blog/how-to-pray-salah-step-by-step">How to pray salah</a> · <a href="/female-quran-teacher-online">Female Quran teacher online</a></p>`,
@@ -1247,7 +1271,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
 
           <div class="audio-card">
             <strong>Pronunciation &amp; Audio Guide:</strong>
-            <p>Listen and perfect your pronunciation of the Sunnah travel dua with certified Quran tutors at NoorPath Academy. Learn essential supplications with our <a href="/courses/noorani-qaida-online">Noorani Qaida online</a> course, master Tajweed rules with our <a href="/courses/tajweed-classes-online">Tajweed classes online</a>, or explore vowel rules in the <a href="/noorani-qaida/lessons/fatha">Fatha lesson guide</a>.</p>
+            <p>Listen and perfect your pronunciation of the Sunnah travel dua with experienced Quran tutors at NoorPath Academy. Learn essential supplications with our <a href="/courses/noorani-qaida-online">Noorani Qaida online</a> course, master Tajweed rules with our <a href="/courses/tajweed-classes-online">Tajweed classes online</a>, or explore vowel rules in the <a href="/noorani-qaida/lessons/fatha">Fatha lesson guide</a>.</p>
           </div>
 
           <div class="pdf-download-card">
@@ -1488,7 +1512,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
 
           <div class="tldr-box">
             <h3>TL;DR</h3>
-            <p>Inna lillahi wa inna ilayhi rajiun (Istirja') is the Quranic response to death, bereavement, and hardships, reminding believers that all life belongs to Allah. Uttering it brings divine blessings, mercy, and compensation for lost blessings. NoorPath Academy teaches students Quran recitation, Tajweed, and foundational Islamic knowledge with certified instructors.</p>
+            <p>Inna lillahi wa inna ilayhi rajiun (Istirja') is the Quranic response to death, bereavement, and hardships, reminding believers that all life belongs to Allah. Uttering it brings divine blessings, mercy, and compensation for lost blessings. NoorPath Academy teaches students Quran recitation, Tajweed, and foundational Islamic knowledge with experienced instructors.</p>
           </div>
 
           <div class="gold-box">

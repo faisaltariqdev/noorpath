@@ -47,7 +47,7 @@ export const prayerRecitationBlogContent: Record<string, { style: string; conten
 
 <div class="audio-card">
   <strong>Pronunciation &amp; Audio Guide:</strong>
-  <p>Master the exact Arabic pronunciation and Tajweed of Dua-e-Masura with native Arabic and certified Quran tutors at NoorPath Academy. Learn proper articulation of letters through <a href="/courses/tajweed-classes-online">online Tajweed classes</a>, practice reading foundations with our free <a href="/noorani-qaida/games">Noorani Qaida Games &amp; Quizzes</a>, master <a href="/noorani-qaida">Noorani Qaida</a>, and practice throat letters with our <a href="/noorani-qaida/tajweed/makharij">Makharij guide</a>.</p>
+  <p>Master the exact Arabic pronunciation and Tajweed of Dua-e-Masura with native Arabic and experienced Quran tutors at NoorPath Academy. Learn proper articulation of letters through <a href="/courses/tajweed-classes-online">online Tajweed classes</a>, practice reading foundations with our free <a href="/noorani-qaida/games">Noorani Qaida Games &amp; Quizzes</a>, master <a href="/noorani-qaida">Noorani Qaida</a>, and practice throat letters with our <a href="/noorani-qaida/tajweed/makharij">Makharij guide</a>.</p>
 </div>
 
 <div class="pdf-download-card">

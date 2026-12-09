@@ -428,7 +428,7 @@ export const wazaifDemandBlogContent: Record<string, { style: string; content: s
           <details class="faq-acc"><summary>Can I write it and keep it with me?<span>+</span></summary>
             <p>Many people keep a note as a reminder. The point is remembrance and trust, not treating a paper as a charm that works without belief and effort.</p>
           <div class="highlight-box">
-            <p><strong>Learn Quran Recitation with Certified Tutors:</strong> If you are working on your pronunciation of Quranic phrases, start with our <a href="/noorani-qaida">interactive Noorani Qaida for kids</a> guide or explore personalized 1-on-1 tutoring via <a href="/locations/online-quran-classes-uk">online Quran classes UK</a> and <a href="/locations/online-quran-classes-usa">online Quran classes USA</a> with free trial lessons.</p>
+            <p><strong>Learn Quran Recitation with Experienced Tutors:</strong> If you are working on your pronunciation of Quranic phrases, start with our <a href="/noorani-qaida">interactive Noorani Qaida for kids</a> guide or explore personalized 1-on-1 tutoring via <a href="/locations/online-quran-classes-uk">online Quran classes UK</a> and <a href="/locations/online-quran-classes-usa">online Quran classes USA</a> with free trial lessons.</p>
           </div>
           <p>Hasbunallah is the believer’s calm sentence when the world feels loud — Allah is enough.</p>`,
   },

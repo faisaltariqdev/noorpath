@@ -304,9 +304,9 @@ export const blogPosts: BlogPost[] = [
       "safe quran learning for kids", "quran education technology", "parent portal quran progress",
     ],
     excerpt:
-      "NoorPath Academy is redefining online Quran learning with a People-First approach, certified tutors, and dedicated tools like the Parent Portal. Discover our mission to provide authentic, safe, and effective education to Muslim families worldwide.",
+      "NoorPath Academy is redefining online Quran learning with a People-First approach, experienced tutors, and dedicated tools like the Parent Portal. Discover our mission to provide authentic, safe, and effective education to Muslim families worldwide.",
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
-    coverImage: "/marketing/noorpath-vision.jpg",
+    coverImage: "/marketing/family-evening-quran.jpg",
   },
   {
     slug: "female-quran-teacher-for-kids",
@@ -978,6 +978,7 @@ export const blogPosts: BlogPost[] = [
     description: "What is the best age to start Quran classes? Expert guide covering ages 3-14, developmental readiness, and how to begin Quran education for your child.",
     category: "Parenting & Education",
     date: "2025-09-01",
+    updatedAt: "2026-12-09",
     readTime: "8 min",
     keywords: ["best age to start quran","when to start quran learning","quran for kids age"],
     excerpt: "Most Islamic scholars recommend starting Quran learning between ages 4-7. But the right age depends on your child's readiness. Here's the complete expert guide.",
@@ -1281,7 +1282,7 @@ export const blogPosts: BlogPost[] = [
       "Online Quran classes typically cost $4–$25 per class. 2026 breakdown per hour and per month, kids vs adults, Hifz vs Tajweed, sibling discounts and free trials.",
     category: "Quran Learning",
     date: "2026-07-14",
-    updatedAt: "2026-11-03",
+    updatedAt: "2026-12-09",
     readTime: "11 min",
     keywords: [
       "online quran classes cost", "how much do online quran classes cost", "quran teacher price per hour",
@@ -1357,7 +1358,7 @@ export const blogPosts: BlogPost[] = [
       "How to choose an online Quran teacher: a 12-point checklist — Ijazah, trial class tests, Tajweed accuracy, child safety, pricing traps and red flags.",
     category: "Quran Learning",
     date: "2026-07-14",
-    updatedAt: "2026-07-14",
+    updatedAt: "2026-12-09",
     readTime: "11 min",
     keywords: [
       "how to choose online quran teacher", "best online quran teacher", "online quran teacher checklist",
@@ -1490,7 +1491,7 @@ export const blogPosts: BlogPost[] = [
       "How long does Noorani Qaida take for kids? Realistic 3–9 month timelines by age, what 'finished' should mean, weekly plans and when to slow down.",
     category: "Parenting & Education",
     date: "2026-07-17",
-    updatedAt: "2026-07-17",
+    updatedAt: "2026-12-09",
     readTime: "11 min",
     keywords: [
       "how long does noorani qaida take", "how long to learn noorani qaida", "noorani qaida duration",

@@ -104,6 +104,15 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
             <p style="margin-bottom:0;"><a href="/free-quran-classes-online">Book a free trial</a> · <a href="/noorani-qaida/games">Free Qaida games</a> · <a href="/courses/noorani-qaida-online">Noorani Qaida course</a> · <a href="/online-quran-classes-for-kids">Kids Quran classes</a> · <a href="/locations/online-quran-classes-uk">online Qaida classes for UK families</a></p>
           </div>
 
+          <h2 id="parent-check">A five-minute check parents can do every two weeks</h2>
+          <p>You do not need to read Arabic yourself to see whether your child is moving forward. Every two weeks, ask your child to:</p>
+          <ol>
+            <li>Read the last page they finished, without the teacher's help.</li>
+            <li>Name three letters you point to at random on that page.</li>
+            <li>Read one line from an earlier lesson, to check it has not been forgotten.</li>
+          </ol>
+          <p>If they read the old line comfortably but struggle with the new page, the pace is right. If the old line is shaky, ask the tutor to slow down and revise. With NoorPath, parents can ask the tutor directly about progress and what to practise at home.</p>
+
           <h2 id="faq">FAQs — how long Noorani Qaida takes</h2>
           <details class="faq-acc"><summary>Can a child finish Noorani Qaida in one month?<span>+</span></summary><p>Rarely with lasting accuracy. A month of daily intensive work might cover early lessons for an older, focused learner, but most children need months of repetition for stable makharij and joining. Fast finishes often need rework later.</p></details>
           <details class="faq-acc"><summary>Is online Noorani Qaida slower than a local madrasah?<span>+</span></summary><p>Not inherently. One-to-one online lessons often move faster than large groups because every minute is spent on your child. Progress depends on frequency, home practice, and teacher quality — not the building.</p></details>
@@ -2713,7 +2722,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
             <p>No honest academy can guarantee every preferred minute. Share preferred GST windows; confirmation happens after tutor matching.</p>
           </details>
           <details class="faq-acc"><summary>Can we request a female tutor for our daughter?<span>+</span></summary>
-            <p>Yes. Female tutors are available — state the preference when booking. Every NoorPath tutor holds an Ijazah or a Quran teaching certificate.</p>
+            <p>Yes. Female tutors are available — state the preference when booking. NoorPath tutors are selected for accurate Quran recitation with Tajweed and teaching experience.</p>
           </details>
           <details class="faq-acc"><summary>What if our child falls behind after summer travel?<span>+</span></summary>
             <p>Restart with review-only lessons for one to two weeks. Do not leap to new pages out of guilt.</p>
