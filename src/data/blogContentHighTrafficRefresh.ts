@@ -272,7 +272,7 @@ export const highTrafficRefreshBlogContent: Record<string, { style: string; cont
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Rabbana atina fid-dunya from Surah Al-Baqarah (2:201) was the most frequent supplication of the Prophet Muhammad ﷺ.</li>
               <li>"Hasanah" in this life encompasses health, lawful provision, righteous companions, beneficial knowledge, and spiritual contentment.</li>
@@ -365,7 +365,7 @@ export const highTrafficRefreshBlogContent: Record<string, { style: string; cont
           </details>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Rabbana atina fid dunya (Quran 2:201) is Islam's most comprehensive supplication, asking Allah for holistic goodness in this life, eternal Paradise in the Hereafter, and rescue from Hellfire. Recited frequently by the Prophet ﷺ, it balances worldly needs with ultimate spiritual success. NoorPath Academy provides dedicated Tajweed and Quran memorization classes to help students master Quranic prayers with authentic pronunciation.</p>
           </div>
 
@@ -381,7 +381,7 @@ export const highTrafficRefreshBlogContent: Record<string, { style: string; cont
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Sayyid al-Istighfar is the supreme prophetic supplication combining monotheism, gratitude, humility, and seeking forgiveness.</li>
               <li>Sincere Tawbah requires four core pillars: stopping the sin, feeling remorse, resolving not to repeat, and restoring rights.</li>
@@ -464,7 +464,7 @@ export const highTrafficRefreshBlogContent: Record<string, { style: string; cont
           </details>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Seeking forgiveness through Istighfar and Sayyid al-Istighfar purifies the believer's heart and opens the doors of Allah's boundless mercy. Authentic repentance requires stopping the wrongdoing, genuine remorse, and firm resolve never to return to the sin. NoorPath Academy provides comprehensive Quran classes with Tajweed and Islamic studies for students worldwide.</p>
           </div>
 
@@ -480,7 +480,7 @@ export const highTrafficRefreshBlogContent: Record<string, { style: string; cont
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Ghusl is mandatory after marital intimacy, ejaculation, menstruation (hayd), and postnatal bleeding (nifas).</li>
               <li>Core obligations require sincere intention and ensuring clean water covers every inch of skin and hair.</li>
@@ -572,7 +572,7 @@ export const highTrafficRefreshBlogContent: Record<string, { style: string; cont
           </details>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Ghusl is the Islamic full-body ritual purification required after major impurity such as janabah or the completion of menses before prayer is valid. Its core requirements are sincere intention and ensuring clean water reaches all parts of the body and hair roots. NoorPath Academy provides interactive Quran courses, Tajweed training, and essential Islamic fiqh guidance for learners worldwide.</p>
           </div>
 
@@ -588,7 +588,7 @@ export const highTrafficRefreshBlogContent: Record<string, { style: string; cont
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>The Talbiyah is the defining anthem of Hajj and Umrah, recited continuously once entering the sacred Ihram.</li>
               <li>"Labbaik" translates to "Here I am at Your service," directly answering the ancient call of Prophet Ibrahim (AS).</li>
@@ -678,7 +678,7 @@ export const highTrafficRefreshBlogContent: Record<string, { style: string; cont
           </details>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Labbaik Allahumma labbaik is the pilgrim's devotional cry of total submission and monotheism during Hajj and Umrah. Uttered while in the state of Ihram, it responds to Allah's divine invitation and affirms that all praise, blessing, and sovereignty belong to Him alone. NoorPath Academy provides interactive online Quran classes, Noorani Qaida, and Tajweed tutoring for families preparing for pilgrimage.</p>
           </div>
 

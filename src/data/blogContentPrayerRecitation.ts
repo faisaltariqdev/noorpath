@@ -36,7 +36,7 @@ export const prayerRecitationBlogContent: Record<string, { style: string; conten
 </div>
 
 <div class="key-takeaways">
-  <h3>Key Takeaways</h3>
+  <h2>Key Takeaways</h2>
   <ul>
     <li>Recited in the final sitting of Salah after Tashahhud and Durood Ibrahim.</li>
     <li>Authentic supplication taught by Prophet Muhammad ﷺ to Abu Bakr As-Siddiq (Bukhari).</li>
@@ -193,7 +193,7 @@ export const prayerRecitationBlogContent: Record<string, { style: string; conten
           <p><strong>Reciting the duas of salah correctly starts with reading Arabic properly.</strong> Children can learn with <a href="/online-quran-classes-for-kids">online Quran classes for kids</a>, and adults who never learned can begin with <a href="/online-quran-for-beginners">Quran lessons for beginners</a>.</p>
           <h2 id="faq">Frequently asked questions</h2>
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Dua-e-Masura is the Sunnah supplication recited in the final sitting of Salah immediately after Tashahhud and Durood Ibrahim before making salam. Taught by the Prophet ﷺ to Abu Bakr (ra), it asks Allah for comprehensive forgiveness and mercy.</p>
           </div>
 
@@ -325,7 +325,7 @@ export const prayerRecitationBlogContent: Record<string, { style: string; conten
 </div>
 
 <div class="key-takeaways">
-  <h3>Key Takeaways</h3>
+  <h2>Key Takeaways</h2>
   <ul>
     <li>Triggered when reciting or hearing any of the 14–15 marked sajdah verses.</li>
     <li>Main Sunnah dua proclaims devotion to the Creator who formed sight and hearing.</li>
@@ -422,7 +422,7 @@ export const prayerRecitationBlogContent: Record<string, { style: string; conten
           <p>Additional calm repetition on day 6 should focus on clarity of each word, not on increasing speed or volume.</p>
           <p>Additional calm repetition on day 7 should focus on clarity of each word, not on increasing speed or volume.</p>
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Sajdah Tilawat is the prostration of recitation performed upon reading or hearing marked sajdah verses in the Quran. Recite 'Sajada wajhiya lilladhi khalaqahu...' or the familiar sajdah tasbeeh, expressing physical humility before Allah.</p>
           </div>
 

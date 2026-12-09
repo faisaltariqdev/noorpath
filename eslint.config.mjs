@@ -14,6 +14,8 @@ const eslintConfig = defineConfig([
     "worker/**",
     "build/**",
     "next-env.d.ts",
+    // Local one-off scripts (not tracked in git).
+    "scratch/**",
   ]),
 ]);
 

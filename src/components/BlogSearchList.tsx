@@ -56,9 +56,14 @@ export default function BlogSearchList({ posts }: { posts: BlogListItem[] }) {
   const [category, setCategory] = useState("All");
   const [visibleCount, setVisibleCount] = useState(36);
 
-  useEffect(() => {
+  const changeQuery = (q: string) => {
+    setQuery(q);
     setVisibleCount(36);
-  }, [query, category]);
+  };
+  const changeCategory = (c: string) => {
+    setCategory(c);
+    setVisibleCount(36);
+  };
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -79,7 +84,7 @@ export default function BlogSearchList({ posts }: { posts: BlogListItem[] }) {
   return (
     <>
       <Suspense fallback={null}>
-        <QueryParamSync onQuery={setQuery} />
+        <QueryParamSync onQuery={changeQuery} />
       </Suspense>
 
       {/* Search + category bar */}
@@ -92,7 +97,7 @@ export default function BlogSearchList({ posts }: { posts: BlogListItem[] }) {
               <input
                 type="search"
                 value={query}
-                onChange={(e) => setQuery(e.target.value)}
+                onChange={(e) => changeQuery(e.target.value)}
                 placeholder="Search articles — e.g. dua, tajweed, hifz…"
                 aria-label="Search blog articles"
                 style={{
@@ -103,7 +108,7 @@ export default function BlogSearchList({ posts }: { posts: BlogListItem[] }) {
               />
               {query && (
                 <button
-                  onClick={() => setQuery("")}
+                  onClick={() => changeQuery("")}
                   aria-label="Clear search"
                   style={{ position: "absolute", right: 10, top: "50%", transform: "translateY(-50%)", background: "none", border: "none", cursor: "pointer", color: "var(--muted)", padding: 4, display: "flex" }}
                 >
@@ -116,7 +121,7 @@ export default function BlogSearchList({ posts }: { posts: BlogListItem[] }) {
               {CATEGORIES.map((cat) => (
                 <button
                   key={cat}
-                  onClick={() => setCategory(cat)}
+                  onClick={() => changeCategory(cat)}
                   style={{
                     background: category === cat ? "var(--emerald)" : "rgba(10,110,79,.07)",
                     border: "1px solid rgba(10,110,79,.18)", borderRadius: 50, padding: "5px 14px",

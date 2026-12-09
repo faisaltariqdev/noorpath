@@ -168,7 +168,7 @@ export default function QuranClassesForSistersPage() {
               <div key={f.title} className="content-card" style={{ display: "flex", gap: 16 }}>
                 <div style={{ color: "var(--emerald)", flexShrink: 0 }}>{f.icon}</div>
                 <div>
-                  <h3 style={{ fontFamily: "var(--font-playfair), serif", fontSize: ".97rem", fontWeight: 700, marginBottom: 6 }}>{f.title}</h3>
+                  <p style={{ fontFamily: "var(--font-playfair), serif", fontSize: ".97rem", fontWeight: 700, marginBottom: 6, color: "var(--charcoal)" }}>{f.title}</p>
                   <p style={{ color: "var(--muted)", fontSize: ".87rem", lineHeight: 1.6, margin: 0 }}>{f.desc}</p>
                 </div>
               </div>

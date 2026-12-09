@@ -95,6 +95,8 @@ export const diasporaEuropeBlogContent: Record<string, { style: string; content:
           <h2 id="closing">A closing encouragement for diaspora parents</h2>
           <p>You are not failing because your evenings look different from a childhood in another country. You are succeeding when Quran remains present, kind and accurate inside a Western week. Protect the slot, protect the child’s dignity, and let literacy grow the way good reading always grows — steadily, with the right guide.</p>
 
+          <p><strong>More for families in Europe:</strong> <a href="/blog/muslim-families-europe-balance-school-quran">balancing school and Quran learning in Europe</a> and <a href="/blog/timezone-friendly-quran-classes-uk-europe">timezone-friendly Quran classes for the UK and Europe</a>.</p>
+
           <h2 id="faq">FAQ</h2>
           <details class="faq-acc"><summary>Can my child become Quran-literate if we only speak English at home?<span>+</span></summary><p>Yes. Parental Arabic fluency helps with encouragement, but live tutor correction and short daily practice matter more. Many Western children learn to read Quran accurately in English-speaking homes.</p></details>
           <details class="faq-acc"><summary>How many evenings per week are enough alongside school?<span>+</span></summary><p>For most children, two or three live lessons plus brief home review works well. If school is intense, keep the live lessons and shorten home practice before cancelling tuition.</p></details>
@@ -237,6 +239,8 @@ export const diasporaEuropeBlogContent: Record<string, { style: string; content:
 
           <h2 id="closing-trust">Closing</h2>
           <p>Living abroad does not mean accepting mystery tutors. It means building a short evidence trail: safeguarding page, tutor matching clarity, observed trial, written plan. That process is how diaspora parents sleep at night.</p>
+
+          <p><strong>Related guides:</strong> <a href="/blog/timezone-friendly-quran-classes-uk-europe">timezone-friendly Quran classes for the UK and Europe</a> and <a href="/blog/muslim-families-europe-balance-school-quran">balancing school and Quran learning in Europe</a>.</p>
 
           <h2 id="faq">FAQ</h2>
           <details class="faq-acc"><summary>Is an online Quran teacher safe for my child abroad?<span>+</span></summary><p>It can be when you use known platforms, observe lessons, keep young learners in shared spaces, and enrol with academies that publish safeguarding expectations. Read <a href="/safeguarding">NoorPath’s safeguarding page</a> and ask practical questions before paying.</p></details>

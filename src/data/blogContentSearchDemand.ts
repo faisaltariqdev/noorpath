@@ -380,7 +380,7 @@ export const searchDemandBlogContent: Record<string, { style: string; content: s
 </div>
 
 <div class="key-takeaways">
-  <h3>Key Takeaways</h3>
+  <h2>Key Takeaways</h2>
   <ul>
     <li>Authentic supplication from Sahih al-Bukhari and Muslim for illness and pain.</li>
     <li>Proclaims Allah alone as Ash-Shafi (The Ultimate Healer).</li>
@@ -441,7 +441,7 @@ export const searchDemandBlogContent: Record<string, { style: string; content: s
           <p>Children can learn “Allahumma Rabban-naas…” in pieces. Correct Arabic sounds matter — parents who want help can book a gentle class: <a href="/free-quran-classes-online">free trial</a> · <a href="/blog/duas-for-kids-to-memorize">duas for kids</a>.</p>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>The authentic dua for a sick person is 'Allahumma Rabban-naas, adhhibil-ba's, washfi antash-Shaafi...' from Sahih al-Bukhari. Islam pairs sincere supplication with professional medical care, encouraging believers to seek healing from Allah.</p>
           </div>
 
@@ -468,7 +468,7 @@ export const searchDemandBlogContent: Record<string, { style: string; content: s
 </div>
 
 <div class="key-takeaways">
-  <h3>Key Takeaways</h3>
+  <h2>Key Takeaways</h2>
   <ul>
     <li>Means "May Allah bless you" — asking Allah to place divine barakah in someone's life.</li>
     <li>Common forms include <em>Barakallahu feek</em> (singular) and <em>Barakallahu feekum</em> (plural).</li>
@@ -554,7 +554,7 @@ export const searchDemandBlogContent: Record<string, { style: string; content: s
           <p>Children should know they are making a dua, not copying a social-media sticker. Practise Arabic sounds kindly at NoorPath Academy — <a href="/blog/arabic-alphabet-for-kids">Arabic alphabet for kids</a> · <a href="/free-quran-classes-online">free Quran trial</a>.</p>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Barakallah (بَارَكَ ٱللَّٰهُ) means 'May Allah bless you' and is used to invoke divine abundance, protection, and gratitude. Reply with 'Wa feek barakallah' to reciprocate the supplication warmly.</p>
           </div>
 

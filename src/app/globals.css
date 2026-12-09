@@ -1960,6 +1960,7 @@ pre { max-width: 100%; }
   padding: 20px 24px;
   margin: 20px 0 28px;
 }
+.key-takeaways h2,
 .key-takeaways h3 {
   color: var(--charcoal);
   font-size: 1.1rem;
@@ -1984,6 +1985,7 @@ pre { max-width: 100%; }
   padding: 20px 24px;
   margin: 28px 0;
 }
+.tldr-box h2,
 .tldr-box h3 {
   color: #92600e;
   font-size: 1.05rem;

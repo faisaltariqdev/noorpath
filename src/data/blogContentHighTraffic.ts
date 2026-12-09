@@ -727,7 +727,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Prices vary widely between academies; compare the cost per lesson and the lesson length, not just the monthly fee.</li>
               <li>Specialized tracks like Hifz and advanced Tajweed cost more due to tutor qualifications and intensive schedules.</li>
@@ -812,7 +812,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           </details>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Online Quran class prices vary widely between academies. NoorPath's published plans are ${NOORPATH_MONTHLY} a month — about ${NOORPATH_PER_LESSON} per one-to-one lesson. Costs depend on instructor certification, frequency, and whether you enroll in Noorani Qaida, Tajweed, or intensive Hifz. NoorPath Academy provides transparent monthly plans and 3 free 30-minute trial sessions.</p>
           </div>
 
@@ -1138,7 +1138,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Attahiyat is recited during the middle and final sitting postures of every obligatory and voluntary Salah.</li>
               <li>The text originates from the sacred Mi'raj dialogue between Allah, the Prophet ﷺ, and the angels.</li>
@@ -1248,7 +1248,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           </details>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Attahiyat, or Tashahhud, is the sacred recitation uttered while sitting in Salah that glorifies Allah and proclaims the Shahada. Originating from the Prophet's ﷺ heavenly journey, it must be recited in every two-rakat and final prayer sitting. NoorPath Academy provides experienced Tajweed tutors to help students master its proper Arabic pronunciation.</p>
           </div>
 
@@ -1261,7 +1261,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Recite Safar ki dua after settling into your vehicle seat, preceded by Bismillah and threefold Takbir.</li>
               <li>The Quranic verse reminds travelers that human mobility relies entirely on Allah's divine facilitation.</li>
@@ -1427,7 +1427,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           </details>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Safar ki dua is the prophetic supplication recited when embarking on journeys by car, plane, or train to seek Allah's divine protection. Originating from Surah Az-Zukhruf, it humbles the heart and acknowledges that our safe travel and final return belong solely to Allah. NoorPath Academy helps students master essential daily duas and Tajweed through personalized online lessons.</p>
           </div>
 
@@ -1442,7 +1442,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Istirja' originates from Surah Al-Baqarah (2:156) as the ultimate Islamic expression of patience during grief.</li>
               <li>Reciting it with sincerity earns three divine promises: blessings, mercy, and true spiritual guidance from Allah.</li>
@@ -1511,7 +1511,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           </details>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Inna lillahi wa inna ilayhi rajiun (Istirja') is the Quranic response to death, bereavement, and hardships, reminding believers that all life belongs to Allah. Uttering it brings divine blessings, mercy, and compensation for lost blessings. NoorPath Academy teaches students Quran recitation, Tajweed, and foundational Islamic knowledge with experienced instructors.</p>
           </div>
 
@@ -1605,7 +1605,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>The Islamic Hijri calendar consists of 12 lunar months totaling approximately 354 or 355 days annually.</li>
               <li>Four sacred months (Muharram, Rajab, Dhul Qa'dah, Dhul Hijjah) prohibit warfare and multiply good deeds.</li>
@@ -1669,7 +1669,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           </details>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>The Islamic calendar consists of twelve lunar months beginning with Muharram and ending with Dhul Hijjah. Because it follows the moon, the Hijri year is 11 days shorter than the solar year, causing holy observances like Ramadan and Hajj to shift annually across seasons. NoorPath Academy provides structured Islamic studies and online Quran tutoring to help students of all ages build strong spiritual literacy.</p>
           </div>
 

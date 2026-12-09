@@ -195,9 +195,9 @@ function StepCard({
           </span>
           <div className="flex items-center gap-2">
             <span className="text-[var(--emerald)]">{icon}</span>
-            <h3 className="font-serif text-[1.1rem] font-bold text-[var(--charcoal)] m-0">
+            <h2 className="font-serif text-[1.1rem] font-bold text-[var(--charcoal)] m-0">
               {title}
-            </h3>
+            </h2>
           </div>
           {badgeText && (
             <span className="hidden sm:inline-block text-[0.7rem] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-[rgba(201,146,42,0.12)] text-[var(--gold)]">
@@ -292,6 +292,7 @@ export default function ZakatCalculator() {
   }, []);
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- browser-only state read after mount
     return fetchPrices(currency);
   }, [currency, fetchPrices]);
 
@@ -815,9 +816,9 @@ Calculated privately via https://www.noorpath.online/tools/zakat-calculator`;
             <div className="flex items-center justify-between gap-2 mb-4 pb-3 border-b border-[rgba(255,255,255,0.12)]">
               <div className="flex items-center gap-2">
                 <Scale size={18} className="text-[var(--gold-lt)]" />
-                <h3 className="font-serif text-lg font-bold text-white m-0">
+                <h2 className="font-serif text-lg font-bold text-white m-0">
                   Zakat Summary
-                </h3>
+                </h2>
               </div>
               <span className="text-[0.72rem] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-[rgba(255,255,255,0.12)] text-[var(--gold-lt)]">
                 {displayCurrency}
@@ -972,12 +973,12 @@ Calculated privately via https://www.noorpath.online/tools/zakat-calculator`;
           {/* Itemized Calculation Ledger */}
           {hasEntries && (
             <div className="mt-5 bg-white border border-[var(--border)] rounded-2xl p-4 sm:p-5 shadow-[var(--shadow-sm)]">
-              <h4 className="font-serif text-sm font-bold text-[var(--charcoal)] mb-3 pb-2 border-b border-[rgba(0,0,0,0.06)] flex items-center justify-between">
+              <h3 className="font-serif text-sm font-bold text-[var(--charcoal)] mb-3 pb-2 border-b border-[rgba(0,0,0,0.06)] flex items-center justify-between">
                 <span>Calculated Line Items</span>
                 <span className="text-xs font-sans text-[var(--muted)] font-normal">
                   {result.lines.filter((l) => l.amount > 0).length} items active
                 </span>
-              </h4>
+              </h3>
               <ul className="space-y-2 m-0 p-0 list-none text-xs">
                 {result.lines
                   .filter((l) => l.amount > 0 || l.key === "retirement")

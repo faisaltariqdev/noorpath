@@ -26,6 +26,7 @@ export default function HolyQuranPublicReader({ ayahs, currentPara }: HolyQuranP
       const raw = window.localStorage.getItem(PREFS_KEY);
       if (!raw) return;
       const parsed = JSON.parse(raw) as { layout?: string; hidden?: boolean };
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- browser-only state read after mount
       if (parsed.layout === "page" || parsed.layout === "line") setLayout(parsed.layout);
       if (parsed.hidden === true) setHidden(true);
     } catch {

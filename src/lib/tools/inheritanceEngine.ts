@@ -79,7 +79,7 @@ export function calculateIslamicInheritance(
 
   // Step 2: Wasiyyah (Bequest) - Shariah limit is maximum 1/3 of remaining
   const maxWasiyyahAllowed = estateAfterDebts / 3;
-  let requestedWasiyyah = Math.max(estate.wasiyyahBequests || 0, 0);
+  const requestedWasiyyah = Math.max(estate.wasiyyahBequests || 0, 0);
   let isWasiyyahExceeded = false;
   let wasiyyahCappedAmount = requestedWasiyyah;
 

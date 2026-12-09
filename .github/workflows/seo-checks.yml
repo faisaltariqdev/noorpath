@@ -26,6 +26,27 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      # ── Code checks (fast, before the build) ──────────────────────────────
+      - name: Lint (errors fail the job)
+        run: npx eslint . --quiet
+
+      - name: Type check
+        run: npx tsc --noEmit -p .
+
+      - name: Tracking and fact tests
+        run: |
+          npm run test:tracking
+          npm run test:facts
+
+      - name: llms.txt is up to date
+        run: |
+          node scripts/seo/generate-llms-txt.mjs
+          git diff --exit-code -- public/llms.txt public/llms-full.txt || {
+            echo "::error::public/llms*.txt is out of date. Run: node scripts/seo/generate-llms-txt.mjs";
+            exit 1;
+          }
+          npm run seo:llms:validate
+
       - name: Build
         run: npm run build
 

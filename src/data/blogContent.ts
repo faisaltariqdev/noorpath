@@ -87,7 +87,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Allahu Akbar (the Takbir) means "Allah is the Greatest" or "Allah is Greater than all things."</li>
               <li>It initiates every unit of Salah (Takbirat al-Ihram) and marks transitions between prayer postures.</li>
@@ -191,7 +191,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </details>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Allahu Akbar translates to "Allah is the Greatest," serving as a constant reminder that the Creator is superior to every obstacle, fear, or ambition. Central to daily worship, it opens every Salah, echoes across the globe in the Adhan, and anchors daily remembrance. NoorPath Academy helps children and adult learners master Islamic prayers and Quranic recitation with experienced Tajweed teachers.</p>
           </div>
 
@@ -217,7 +217,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>La ilaha illallah is the supreme declaration of Tawheed upon which the entire Islamic faith is established.</li>
               <li>It combines total negation of false worship with absolute affirmation of devotion to Allah alone.</li>
@@ -390,7 +390,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </details>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>La ilaha illallah translates to "There is no deity worthy of worship except Allah," representing the core pillar of Islamic monotheism. By rejecting all false deities and committing devotion solely to the Creator, it serves as the believer's greatest dhikr and gateway to salvation. NoorPath Academy provides dedicated online Quran and Islamic studies instruction to help families learn sacred words with authentic understanding.</p>
           </div>
 
@@ -916,7 +916,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Surah Al-Ikhlas is the 112th chapter of the Quran, delivering the definitive theological definition of Allah's absolute Oneness.</li>
               <li>Its recitation carries the divine reward equivalent to reciting one-third of the entire Holy Quran.</li>
@@ -1007,7 +1007,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </details>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Surah Al-Ikhlas encapsulates the core doctrine of Islamic monotheism across four concise, rhythmic verses that reject all forms of polytheism and partnership with Allah. Awarded the spiritual merit of one-third of the Quran, it offers daily divine protection and eternal salvation when recited with sincerity. NoorPath Academy provides interactive Noorani Qaida, Tajweed, and Hifz courses to help learners master Surah Ikhlas and the 4 Quls.</p>
           </div>
 
@@ -1153,7 +1153,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Chapter 56 of the Quran consists of 96 verses revealed in Makkah within Juz 27.</li>
               <li>Reciting it nightly is a cherished Sunnah practice linked to protection from financial poverty.</li>
@@ -1164,7 +1164,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Surah Al-Waqiah (Chapter 56) is renowned for fostering financial barakah, safeguarding against hardship, and detailing the reality of the Akhirah. Reciting its 96 verses every night after Maghrib or Isha trains the believer's heart in genuine tawakkul. Study its verses and master correct tajweed with expert tutors at NoorPath Academy.</p>
           </div>
 
@@ -2253,7 +2253,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Jazakallah Khair means "May Allah reward you with goodness" in Arabic supplication.</li>
               <li>The Sunnah response is Wa Iyyak for males, Wa Iyyaki for females, and Wa Iyyakum for groups.</li>
@@ -2264,7 +2264,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Jazakallah Khair (جزاك الله خيرا) translates to "May Allah reward you with goodness" and is the highest form of Islamic gratitude. When someone thanks you with this prayer, respond with Wa Iyyak (male), Wa Iyyaki (female), or Wa Iyyakum (plural). Learn conversational Islamic etiquette and Quranic Arabic with NoorPath Academy's experienced tutors.</p>
           </div>
 
@@ -2576,7 +2576,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>The Prophet ﷺ taught "Allahumma inni a'udhu bika minal-hammi wal-hazan" for anxiety and grief.</li>
               <li>"Hasbunallahu wa ni'mal-wakil" and Yunus's dua provide immediate tranquility during overwhelming panic attacks.</li>
@@ -2587,7 +2587,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Islam offers comprehensive spiritual remedies for mental distress, led by the Bukhari supplication against worry (hamm) and grief (hazan). Consistently reciting Sunnah duas morning and evening shifts emotional burdens to Allah while grounding your thoughts. Connect with NoorPath Academy's experienced instructors to recite the Quran with peaceful Tajweed and build lasting tranquility.</p>
           </div>
 
@@ -2849,22 +2849,22 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <div class="routine-grid">
             <div class="routine-card">
               <div class="routine-time">☀️ After Fajr (Morning)</div>
-              <h4>Morning Adhkar</h4>
+              <h3>Morning Adhkar</h3>
               <p>Recite Ayatul Kursi, the comprehensive dua (#1), and "Hasbunallah" (#2) x7. This sets a calm tone before the day's stress begins.</p>
             </div>
             <div class="routine-card">
               <div class="routine-time">🌆 After Asr / Maghrib (Evening)</div>
-              <h4>Evening Adhkar</h4>
+              <h3>Evening Adhkar</h3>
               <p>Repeat the same morning set. The Prophet ﷺ specifically prescribed these duas for morning and evening protection.</p>
             </div>
             <div class="routine-card">
               <div class="routine-time">😰 In the Moment</div>
-              <h4>When Anxiety Hits</h4>
+              <h3>When Anxiety Hits</h3>
               <p>Quietly repeat "La hawla wa la quwwata illa billah" (#15) or the dua of Yunus (#5) until your breathing slows.</p>
             </div>
             <div class="routine-card">
               <div class="routine-time">🌙 Before Sleep</div>
-              <h4>Night Protection</h4>
+              <h3>Night Protection</h3>
               <p>Ayatul Kursi + the three Quls, then the sleep dua (#10). This directly targets night-time anxiety and racing thoughts.</p>
             </div>
           </div>
@@ -2981,7 +2981,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Asmaul Husna refers to the 99 Most Beautiful Names describing Allah's divine perfections.</li>
               <li>Authentic hadith in Bukhari guarantees Paradise for whoever memorizes, understands, and acts upon them.</li>
@@ -2992,7 +2992,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>The 99 Names of Allah (Asmaul Husna) encapsulate the Creator's supreme attributes, from all-encompassing mercy (Ar-Rahman) to absolute sovereignty (Al-Malik). Reciting and meditating upon these 99 names deepens personal spirituality and grants admission into Paradise as promised in authentic hadith. Join NoorPath Academy's interactive courses to master Arabic pronunciation and memorize the divine names systematically.</p>
           </div>
 
@@ -4004,7 +4004,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Alhamdulillah means "All praise and gratitude belong to Allah" in Islamic terminology.</li>
               <li>The Prophet ﷺ taught that saying Alhamdulillah fills the believer's scale of good deeds completely.</li>
@@ -4015,7 +4015,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Alhamdulillah (الحمد لله) is the foundational Islamic phrase expressing profound gratitude and declaring that all perfection belongs to Allah alone. It serves as a spiritual compass across moments of joy, trials, and daily routines like sneezing or finishing a meal. Discover how to pronounce and live Quranic supplications with NoorPath Academy's accredited Quran instructors.</p>
           </div>
 
@@ -4335,7 +4335,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Astaghfirullah translates directly to "I seek forgiveness from Allah" in Arabic supplication.</li>
               <li>Prophet Muhammad ﷺ recited istighfar at least 70 to 100 times every day.</li>
@@ -4346,7 +4346,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Astaghfirullah (أستغفر الله) is the essential Islamic prayer for seeking divine pardon, removing emotional guilt, and welcoming barakah into one's life. The Prophet ﷺ modeled making istighfar up to 100 times daily as a means of constant spiritual purification. Learn to pronounce and integrate authentic prophetic prayers with personalized guidance from NoorPath Academy tutors.</p>
           </div>
 
@@ -4629,7 +4629,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Ayatul Kursi is verse 255 of Surah Al-Baqarah and the greatest verse in the Holy Quran.</li>
               <li>Reciting it after each obligatory Salah guarantees admission to Paradise upon passing away.</li>
@@ -4640,7 +4640,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Ayatul Kursi (آية الكرسي — Quran 2:255) is the crowning verse of the Holy Quran, revered for detailing Allah's omnipotent majesty and offering divine sanctuary. Sincere daily recitation after each prayer and before bedtime guards believers from physical and spiritual afflictions. Master its precise tajweed rules and memorize it confidently with dedicated tutors at NoorPath Academy.</p>
           </div>
 
@@ -6919,7 +6919,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Mashallah translates to "What Allah has willed," acknowledging divine will behind every worldly blessing.</li>
               <li>Directly revealed in Quran Surah Al-Kahf (18:39) regarding gratitude for gardens and material prosperity.</li>
@@ -6930,7 +6930,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Mashallah (ما شاء الله) expresses adoration, humility, and submission to the divine will when observing joy or excellence. By uttering this phrase, Muslims attribute prosperity to Allah and deflect the spiritual harms of jealousy and the evil eye. Learn proper Quranic etiquette and Arabic recitation with expert teachers at NoorPath Academy.</p>
           </div>
           <p>This guide explains the exact Arabic meaning of Mashallah, when to say it correctly, its Quranic origin, and why scholars recommend it as protection from the evil eye.</p>
@@ -7219,7 +7219,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
     </div>
 
     <div class="key-takeaways">
-      <h3>Key Takeaways</h3>
+      <h2>Key Takeaways</h2>
       <ul>
         <li>Belief in Qiyamah (the Day of Judgment) is one of the six essential pillars of Islamic faith.</li>
         <li>Minor signs encompass widespread societal, moral, and technological shifts foretold in authentic hadith.</li>
@@ -7230,7 +7230,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
     </div>
 
     <div class="tldr-box">
-      <h3>TL;DR</h3>
+      <h2>TL;DR</h2>
       <p>Prophet Muhammad ﷺ outlined minor and major signs of Qiyamah to guide believers and awaken spiritual consciousness before the Day of Judgment. While numerous minor signs have materialized in modern history, the ten catastrophic major signs remain pending. Strengthen your faith, Quranic literacy, and Islamic studies with verified educators at NoorPath Academy.</p>
     </div>
 
@@ -8984,7 +8984,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Inshallah translates directly to "If Allah wills" or "God willing" in English.</li>
               <li>Directly commanded in Surah Al-Kahf (18:23-24) whenever committing to future actions.</li>
@@ -8995,7 +8995,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Inshallah (إِنْ شَاءَ اللَّهُ) is a fundamental Islamic phrase asserting that no future promise or ambition unfolds without Allah's sovereign decree. Derived from explicit Quranic guidance in Surah Al-Kahf, it grounds daily conversations in spiritual mindfulness and reliability. Explore conversational Islamic phrases and Tajweed recitation with NoorPath Academy's native Arabic tutors.</p>
           </div>
 
@@ -9659,7 +9659,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Bismillah means "In the name of Allah, the Most Gracious, the Most Merciful" in English.</li>
               <li>Recited before everyday actions like eating, drinking, reading, and performing daily tasks to invite barakah.</li>
@@ -9670,7 +9670,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Bismillah (بِسْمِ اللَّهِ) is the universal Islamic opening invocation that dedicates all permissible human efforts to the Creator. Reciting it before meals, studies, or daily routines brings divine blessing (barakah) and safeguards believers from distraction. Learn authentic Arabic pronunciation and foundational Quranic skills with accredited instructors at NoorPath Academy.</p>
           </div>
 
@@ -9889,7 +9889,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="key-takeaways">
-            <h3>Key Takeaways</h3>
+            <h2>Key Takeaways</h2>
             <ul>
               <li>Full Quran memorization typically spans 2 to 4 years based on daily dedication and revision.</li>
               <li>The traditional Sabaq (new), Sabqi (recent), and Manzil (past) cycle ensures permanent retention.</li>
@@ -9900,7 +9900,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Memorizing the entire 604-page Quran requires between two and five years of disciplined study, balancing new memorization with continuous revision. Utilizing the proven Sabaq, Sabqi, and Manzil framework prevents forgetting previous chapters. Start your journey with tailored one-on-one mentorship from experienced Hafiz instructors at NoorPath Academy.</p>
           </div>
 

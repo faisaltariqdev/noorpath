@@ -322,7 +322,7 @@ export const wazaifDemandBlogContent: Record<string, { style: string; content: s
 </div>
 
 <div class="key-takeaways">
-  <h3>Key Takeaways</h3>
+  <h2>Key Takeaways</h2>
   <ul>
     <li>Found in Surah Aal Imran (3:173) as the believers' response to intimidating news.</li>
     <li>Proclaims unwavering tawakkul: that Allah's guardianship is completely sufficient.</li>
@@ -404,7 +404,7 @@ export const wazaifDemandBlogContent: Record<string, { style: string; content: s
           </ul>
 
           <div class="tldr-box">
-            <h3>TL;DR</h3>
+            <h2>TL;DR</h2>
             <p>Hasbunallahu wa ni'mal wakeel (Surah Aal Imran 3:173) means 'Allah is sufficient for us, and He is the best Disposer of affairs.' Recite this powerful declaration during hardship and anxiety, placing complete trust in Allah while taking lawful practical action.</p>
           </div>
 
