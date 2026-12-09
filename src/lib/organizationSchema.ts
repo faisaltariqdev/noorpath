@@ -67,14 +67,8 @@ export function getOrganizationJsonLd() {
         "@type": "EducationalOrganization",
         "@id": ORGANIZATION_ID,
         name: "NoorPath Academy",
-        alternateName: [
-          "NoorPath",
-          "Noor Path",
-          "Noor Path Academy",
-          "NoorPath Online Quran Academy",
-          "noorpath",
-          "noorpath.online",
-        ],
+        // Only names that point at this site; generic "NoorPath"/"Noor Path" are used by other businesses.
+        alternateName: ["NoorPath Online Quran Academy", "noorpath.online"],
         url: BASE_URL,
         logo: {
           "@type": "ImageObject",
@@ -88,7 +82,7 @@ export function getOrganizationJsonLd() {
         description:
           "NoorPath Online Quran Academy (also known as NoorPath Academy) provides live one-to-one online Quran learning for children and adults, including Noorani Qaida, Tajweed, Hifz, Arabic and Islamic studies. Enrolled families can use an interactive learning platform and secure Parent Portal for learning activities, homework, attendance and progress. Official website: https://www.noorpath.online.",
         disambiguatingDescription:
-          "Official site: www.noorpath.online. Online-only Quran academy with live remote classes worldwide. Not affiliated with noor-path.com, noorpath.net app products, or other similarly named academies. No physical campus or walk-in branches.",
+          "Official site: www.noorpath.online. Online-only Quran academy with live one-to-one remote classes worldwide. No physical campus or walk-in branches.",
         founder: { "@id": FOUNDER_PERSON_ID },
         knowsAbout: [
           "Online Quran learning",
@@ -267,15 +261,9 @@ export function getOrganizationJsonLd() {
         // Prefer "NoorPath Academy" over bare "NoorPath" to reduce collision with
         // unrelated noorpath.net apps (Google site-name docs: unique, concise, consistent).
         name: "NoorPath Academy",
-        alternateName: [
-          "NoorPath",
-          "Noor Path",
-          "Noor Path Academy",
-          "NoorPath Online Quran Academy",
-          "noorpath.online",
-        ],
+        alternateName: ["NoorPath Online Quran Academy", "noorpath.online"],
         description:
-          "Official website of NoorPath Online Quran Academy (www.noorpath.online) — live one-to-one online Quran learning and Quran classes. Online only; no campus. Not affiliated with noor-path.com.",
+          "Official website of NoorPath Online Quran Academy (www.noorpath.online) — live one-to-one online Quran learning and Quran classes. Online only; no campus.",
         publisher: { "@id": ORGANIZATION_ID },
         about: { "@id": ORGANIZATION_ID },
         // Primary hubs mirrored in main nav — structure signal only; sitelinks remain automated.

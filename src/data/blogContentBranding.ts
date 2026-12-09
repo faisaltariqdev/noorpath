@@ -16,14 +16,14 @@ export const brandingVisibilityBlogContent = {
     content: `<p>In an era where digital education is transforming how we learn, <strong>NoorPath Academy</strong> stands at the forefront of a movement to make authentic, high-quality Quranic education accessible to every Muslim family, regardless of their location. Founded on the principles of pedagogical excellence and spiritual integrity, NoorPath is more than just an online school—it is a bridge connecting the timeless wisdom of the Quran with the modern learner.</p>
 
       <div class="highlight-box">
-        <strong>Our Mission:</strong> To provide a safe, structured, and highly effective online environment where students of all ages can master Quranic recitation (Tajweed), memorization (Hifz), and understanding under the guidance of certified experts.
+        <strong>Our Mission:</strong> To provide a safe, structured, and highly effective online environment where students of all ages can master Quranic recitation (Tajweed), memorization (Hifz), and understanding under the guidance of experienced teachers.
       </div>
 
       <h2 id="why-noorpath">Why NoorPath Academy is Different</h2>
       <p>The landscape of online Quran learning is vast, but NoorPath Academy distinguishes itself through a "People-First" approach. We believe that technology should enhance, not replace, the traditional teacher-student bond (Suhbah). Every aspect of our platform, from the <strong>Parent Portal</strong> to our rigorous tutor selection process, is designed to ensure that the learner's progress and well-being are the top priorities.</p>
 
-      <h3>1. Certified & Vetted Tutors</h3>
-      <p>We don't just hire teachers; we partner with educators who possess not only the formal qualifications (Ijazah) but also the patience and pedagogical skill required for online instruction. Our tutors hold an Ijazah or a Quran teaching certificate, and use our NoorPath curriculum.</p>
+      <h3>1. Experienced, Matched Tutors</h3>
+      <p>We don't just hire teachers; we select tutors for accurate recitation with Tajweed and the patience and teaching skill required for online instruction, and they use our NoorPath curriculum.</p>
 
       <h3>2. Transparency via the Parent Portal</h3>
       <p>One of the biggest challenges in online education is tracking progress. NoorPath solves this with a dedicated Parent Portal. Parents can see daily progress, homework assignments, attendance records, quizzes and teacher reports, keeping them fully engaged in their child's spiritual journey.</p>

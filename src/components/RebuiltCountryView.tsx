@@ -647,7 +647,7 @@ export default function RebuiltCountryView({ data, pageUrl }: Props) {
                   <span style={{ fontWeight: 700, fontSize: ".88rem", color: "var(--emerald, #0a6e4f)" }}>Our Student Commitment</span>
                 </div>
                 <p style={{ fontSize: ".82rem", color: "var(--slate, #334155)", margin: 0, lineHeight: 1.6 }}>
-                  Every tutor holds verified Ijazah or Quran teaching credentials. If you are not satisfied with your tutor match, we will change tutors immediately or issue a full refund within 7 days.
+                  Tutors are selected for accurate recitation and teaching experience. If you are not comfortable with your tutor match, we change the tutor immediately, and a full refund is available if you ask within 7 days of your first paid class.
                 </p>
               </div>
             </div>

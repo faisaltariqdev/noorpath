@@ -10,7 +10,7 @@ export const countryGuidesEuropeOman: Record<string, CountryGuideContent> = {
     country: "Italy",
     title: "Online Quran Classes in Italy: Muslim Family & Parent Guide",
     description:
-      "Guide for Muslim families in Italy seeking live online Quran classes — CET/CEST local timings (Rome, Milan, Turin), certified tutors, female teacher requests, and a free trial path.",
+      "Guide for Muslim families in Italy seeking live online Quran classes — CET/CEST local timings (Rome, Milan, Turin), experienced tutors, female teacher requests, and a free trial path.",
     reviewedDate: "28 September 2026",
     sections: [
       {
@@ -20,7 +20,7 @@ export const countryGuidesEuropeOman: Record<string, CountryGuideContent> = {
           "Yes, particularly for families seeking live 1-on-1 lessons tailored to Italian school schedules across Rome, Milan, Turin, and regional towns where local madrasah access may be limited.",
         paragraphs: [
           "Muslim families in Italy — including Pakistani, Moroccan, Egyptian, Bangladeshi, and Arab diaspora communities — often face significant commuting times to attend local Islamic cultural centres or weekend madrasahs in metropolitan areas like Milan, Rome, Brescia, or Turin. In smaller towns, structured Islamic educational options are frequently unavailable.",
-          "NoorPath provides live remote 1-on-1 tuition directly from home, eliminating transport barriers while offering personalised Tajweed and Noorani Qaida instruction under certified native and fluent tutors.",
+          "NoorPath provides live remote 1-on-1 tuition directly from home, eliminating transport barriers while offering personalised Tajweed and Noorani Qaida instruction under experienced native and fluent tutors.",
         ],
         bullets: [
           "1-on-1 live lessons on the Italian clock (CET in winter, CEST in summer).",
@@ -79,12 +79,12 @@ export const countryGuidesEuropeOman: Record<string, CountryGuideContent> = {
           "Families choose online Quran classes to secure high-quality 1-on-1 tutoring that fits around demanding Belgian school hours in Brussels, Antwerp, Ghent, and Wallonia without weekend travel stress.",
         paragraphs: [
           "With substantial Muslim communities across Brussels, Flanders, and Wallonia, demand for quality Quran teachers often exceeds weekend madrasah capacity. Large class sizes in community centres can mean a child recites for only 3–5 minutes per session.",
-          "With NoorPath’s 1-on-1 live format, the student has 100% of the certified teacher’s attention for the entire 30 or 45-minute lesson, accelerating pronunciation correction and memorisation.",
+          "With NoorPath’s 1-on-1 live format, the student has 100% of the experienced teacher’s attention for the entire 30 or 45-minute lesson, accelerating pronunciation correction and memorisation.",
         ],
         bullets: [
           "100% individual attention throughout every session.",
           "Scheduling aligned with Belgian school timetables (CET/CEST).",
-          "English, Arabic, and Urdu-speaking certified tutors.",
+          "English, Arabic, and Urdu-speaking experienced tutors.",
           "Female Quran tutors available for sisters and children.",
         ],
       },
@@ -110,21 +110,21 @@ export const countryGuidesEuropeOman: Record<string, CountryGuideContent> = {
     country: "Switzerland",
     title: "Online Quran Classes in Switzerland: Family Guide (Zurich, Geneva, Basel)",
     description:
-      "Live 1-on-1 online Quran classes for Muslim families in Switzerland — Zurich, Geneva, Basel, Lausanne, Bern. CET/CEST flexible scheduling, certified teachers, and free 30-min trial.",
+      "Live 1-on-1 online Quran classes for Muslim families in Switzerland — Zurich, Geneva, Basel, Lausanne, Bern. CET/CEST flexible scheduling, experienced teachers, and free 30-min trial.",
     reviewedDate: "28 September 2026",
     sections: [
       {
         id: "switzerland-fit",
         heading: "Are online Quran classes available across Swiss cantons?",
         directAnswer:
-          "Yes, NoorPath serves families across German, French, and Italian cantons including Zurich, Geneva, Basel, Lausanne, Bern, and Lucerne with certified 1-on-1 online tutors.",
+          "Yes, NoorPath serves families across German, French, and Italian cantons including Zurich, Geneva, Basel, Lausanne, Bern, and Lucerne with experienced 1-on-1 online tutors.",
         paragraphs: [
-          "Muslim families and international expats living in Switzerland often find few English- or bilingual-friendly Quran schools near their cantons. Online one-to-one tutoring brings qualified, vetted teachers directly into the home via Zoom or Google Meet.",
+          "Muslim families and international expats living in Switzerland often find few English- or bilingual-friendly Quran schools near their cantons. Online one-to-one tutoring brings experienced teachers directly into the home via Zoom or Google Meet.",
           "Lessons are conducted in English, Arabic, or Urdu, ensuring children understand Tajweed terminology clearly while learning.",
         ],
         bullets: [
           "Individual lessons from the comfort of home in Switzerland.",
-          "Tutors verified for safeguarding, character, and Tajweed Ijazah.",
+          "Tutors selected for accurate recitation with Tajweed and teaching experience.",
           "Flexible rescheduling options for busy Swiss academic calendars.",
           "No credit card required for the 30-minute evaluation session.",
         ],
@@ -139,7 +139,7 @@ export const countryGuidesEuropeOman: Record<string, CountryGuideContent> = {
         ],
         relatedLinks: [
           { href: "/courses", label: "Complete Course Catalog" },
-          { href: "/our-tutors", label: "Meet Our Certified Quran Tutors" },
+          { href: "/our-tutors", label: "Meet Our Experienced Quran Tutors" },
           { href: "/safeguarding", label: "Child Safeguarding Standards" },
         ],
       },
@@ -151,7 +151,7 @@ export const countryGuidesEuropeOman: Record<string, CountryGuideContent> = {
     country: "Oman",
     title: "Online Quran Classes in Oman: Muscat, Salalah & Expat Guide",
     description:
-      "Live 1-on-1 online Quran classes in the Sultanate of Oman (Muscat, Salalah, Sohar). Gulf Standard Time (GST UTC+4) scheduling, certified native & English-speaking tutors, free trial.",
+      "Live 1-on-1 online Quran classes in the Sultanate of Oman (Muscat, Salalah, Sohar). Gulf Standard Time (GST UTC+4) scheduling, experienced native & English-speaking tutors, free trial.",
     reviewedDate: "28 September 2026",
     sections: [
       {

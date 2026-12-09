@@ -115,7 +115,7 @@ export default function FounderPage() {
                 </p>
                 <p style={{ color: "var(--muted)", lineHeight: 1.8, marginBottom: 16 }}>
                   Under his leadership, NoorPath has grown into a trusted platform where students from the UK, USA, 
-                  Canada, and beyond connect with certified tutors. His approach focuses on <strong>"People-First Content"</strong> 
+                  Canada, and beyond connect with experienced tutors. His approach focuses on <strong>&quot;People-First Content&quot;</strong>{" "}
                   and pedagogical excellence, ensuring that every learner — from a 4-year-old child starting 
                   Noorani Qaida to an adult returning to the Quran — receives personalized, effective instruction.
                 </p>

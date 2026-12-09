@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import PublicShell from "@/components/PublicShell";
-import { SOCIAL_PROFILES, TRUSTPILOT } from "@/lib/academyFacts";
 
 // Enforce build-time prerendering across the App Router.
 // Any server-only dynamic usage will now fail fast during build.
@@ -159,35 +158,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="dns-prefetch" href="//www.googletagmanager.com" />
         <link rel="dns-prefetch" href="//connect.facebook.net" />
 
-        {/* Organization structured data — appears on every page */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "EducationalOrganization",
-              "@id": "https://www.noorpath.online/#organization",
-              name: "NoorPath Academy",
-              url: "https://www.noorpath.online",
-              logo: "https://www.noorpath.online/logo.png",
-              description:
-                "Online Quran academy offering Noorani Qaida, Hifz, Tajweed and Quran reading classes for kids and adults worldwide.",
-              sameAs: [
-                SOCIAL_PROFILES.facebook,
-                SOCIAL_PROFILES.instagram,
-                SOCIAL_PROFILES.tiktok,
-                SOCIAL_PROFILES.youtube,
-                TRUSTPILOT.url,
-              ],
-              contactPoint: {
-                "@type": "ContactPoint",
-                contactType: "customer support",
-                email: "support@noorpath.online",
-                availableLanguage: ["English", "Urdu", "Arabic"],
-              },
-            }),
-          }}
-        />
       </head>
       <body>
         <PublicShell>{children}</PublicShell>

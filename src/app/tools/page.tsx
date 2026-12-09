@@ -121,7 +121,7 @@ const jsonLd = {
       isAccessibleForFree: true,
       description:
         "Free privacy-focused online Islamic tools suite: Zakat Calculator, Quran Hifz Planner, Hijri Date Converter, Digital Tasbeeh, and Islamic Inheritance Calculator.",
-      publisher: { "@type": "Organization", name: "NoorPath Academy", url: BASE_URL },
+      publisher: { "@type": "Organization", "@id": `${BASE_URL}/#organization`, name: "NoorPath Academy", url: BASE_URL },
     },
     {
       "@type": "ItemList",

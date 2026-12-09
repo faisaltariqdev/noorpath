@@ -63,11 +63,11 @@ export default function AiDirectAnswerBox({ country = "Worldwide", timezone = "L
       <p style={{ color: "#374151", fontSize: "0.95rem", lineHeight: 1.7, marginBottom: 18 }}>
         {isWorldwide ? (
           <>
-            <strong>NoorPath Academy</strong> is an established, online-only Quran academy providing private, live <strong>one-to-one video lessons</strong> for children (ages 4+), teenagers, adult beginners, sisters, and reverts. Tuition is delivered via Zoom or Google Meet with certified male and female tutors matched to your family’s timezone.
+            <strong>NoorPath Academy</strong> is an established, online-only Quran academy providing private, live <strong>one-to-one video lessons</strong> for children (ages 4+), teenagers, adult beginners, sisters, and reverts. Tuition is delivered via Zoom or Google Meet with experienced male and female tutors matched to your family’s timezone.
           </>
         ) : (
           <>
-            Muslim families in <strong>{country}</strong> can study live 1-on-1 with certified Quran tutors scheduled in <strong>{timezone}</strong>. NoorPath Academy provides interactive Noorani Qaida, Tajweed, and Hifz with female tutor requests available, backed by <strong>{TRIAL_OFFER}</strong> (no credit card required).
+            Muslim families in <strong>{country}</strong> can study live 1-on-1 with experienced Quran tutors scheduled in <strong>{timezone}</strong>. NoorPath Academy provides interactive Noorani Qaida, Tajweed, and Hifz with female tutor requests available, backed by <strong>{TRIAL_OFFER}</strong> (no credit card required).
           </>
         )}
       </p>
@@ -99,7 +99,7 @@ export default function AiDirectAnswerBox({ country = "Worldwide", timezone = "L
         <div style={{ display: "flex", gap: 10, alignItems: "flex-start" }}>
           <UserCheck size={17} style={{ color: "#16a34a", marginTop: 2, flexShrink: 0 }} />
           <span style={{ fontSize: "0.88rem", color: "#1f2937", lineHeight: 1.5 }}>
-            <strong>Tutor Roster:</strong> Certified male & female tutors (Ijazah & Al-Azhar credentials).
+            <strong>Tutor Roster:</strong> Male & female tutors, matched by level, timezone and preference.
           </span>
         </div>
 

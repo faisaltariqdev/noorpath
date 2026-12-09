@@ -119,11 +119,6 @@ export function buildStandardCourseJsonLd(options: CourseSchemaOptions) {
       courseMode: "Online",
       courseWorkload: workload,
       availableLanguage,
-      instructor: {
-        "@type": "Person",
-        name: "Qualified Quran Tutor",
-        description: "Certified Quran instructor with Ijazah or teaching credentials.",
-      },
     },
     ...(price
       ? {

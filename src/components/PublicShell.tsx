@@ -15,6 +15,7 @@ export default function PublicShell({ children }: { children: React.ReactNode })
       <WhatsAppFloat />
       <MobileStickyActionBar />
       <TrackingConsent />
+      <OrganizationJsonLd />
     </>
   );
 }

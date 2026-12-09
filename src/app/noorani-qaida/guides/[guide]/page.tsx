@@ -288,7 +288,7 @@ export default async function NooraniQaidaGuidePage({ params }: Props) {
             links={[
               { href: QAIDA_BASE_PATH, label: "Interactive Noorani Qaida Hub", description: "Explore the full 11-module curriculum map and letter index." },
               { href: `${QAIDA_BASE_PATH}/games/letter-matching`, label: "Arabic Letter Matching Game", description: "Practise letter recognition on your phone." },
-              { href: "/courses/noorani-qaida-online", label: "Live Noorani Qaida Online Classes", description: "1-on-1 personalized lessons with certified live tutors." },
+              { href: "/courses/noorani-qaida-online", label: "Live Noorani Qaida Online Classes", description: "1-on-1 personalized lessons with experienced live tutors." },
               { href: `${QAIDA_BASE_PATH}/games`, label: "All Free Games", description: "Browse letter, harakat, and progress quizzes." },
             ]}
           />
@@ -299,7 +299,7 @@ export default async function NooraniQaidaGuidePage({ params }: Props) {
 
           <QaidaCourseCta
             title="Practice with a live Noorani Qaida teacher — Book a free trial"
-            description="Guides establish clarity. Pronunciation needs a trained teacher listening live. Book 3 free 30-minute 1-on-1 trial sessions with a patient, certified tutor in your timezone — no credit card needed."
+            description="Guides establish clarity. Pronunciation needs a trained teacher listening live. Book 3 free 30-minute 1-on-1 trial sessions with a patient, experienced tutor in your timezone — no credit card needed."
           />
         </div>
       </div>

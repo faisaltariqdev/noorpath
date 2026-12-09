@@ -78,7 +78,7 @@ export function QaidaCallout({
 
 export function QaidaCourseCta({
   title = "Want guided Noorani Qaida lessons?",
-  description = `Book ${TRIAL_OFFER}, live and 1-to-1, for ages 4+ with a certified tutor. Female tutors available, no credit card.`,
+  description = `Book ${TRIAL_OFFER}, live and 1-to-1, for ages 4+ with an experienced tutor. Female tutors available, no credit card.`,
 }: {
   title?: string;
   description?: string;

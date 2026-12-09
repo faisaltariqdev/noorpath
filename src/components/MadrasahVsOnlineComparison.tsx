@@ -33,7 +33,7 @@ export default function MadrasahVsOnlineComparison() {
       metric: "Female Tutors for Girls & Sisters",
       icon: HeartHandshake,
       localMadrasah: "Rare or unavailable in most Western weekend schools and masjids",
-      noorpathOnline: "Available on demand — certified female Quran scholars & Hafizas",
+      noorpathOnline: "Available on demand — female Quran tutors on request",
       localPositive: false,
       onlinePositive: true,
     },

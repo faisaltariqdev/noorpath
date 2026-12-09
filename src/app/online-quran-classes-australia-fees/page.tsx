@@ -33,7 +33,7 @@ const config: FeesPageConfig = {
     },
     {
       title: "Tutor credentials",
-      text: "Ask to see the tutor's Ijazah or teaching certificate before you commit. Every NoorPath tutor holds an Ijazah or a Quran teaching certificate, and parents can ask to see it.",
+      text: "Ask to see the tutor's Ijazah or teaching certificate before you commit. NoorPath tutors are selected for accurate Quran recitation with Tajweed and for experience teaching children and adults, and parents can ask about a tutor's background before the trial.",
     },
     {
       title: "Your state's time zone",

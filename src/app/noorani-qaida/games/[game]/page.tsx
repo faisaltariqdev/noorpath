@@ -73,7 +73,7 @@ export default async function NooraniQaidaGamePage({ params }: Props) {
   const primaryInternalLinks = [
     { href: QAIDA_BASE_PATH, label: "Interactive Noorani Qaida Hub", description: "Explore the full 11-module curriculum map and letter index." },
     { href: relatedGame.href, label: relatedGame.title, description: relatedGame.summary },
-    { href: "/courses/noorani-qaida-online", label: "Online Noorani Qaida Classes", description: "1-on-1 personalized lessons with certified live tutors." },
+    { href: "/courses/noorani-qaida-online", label: "Online Noorani Qaida Classes", description: "1-on-1 personalized lessons with experienced live tutors." },
   ];
 
   const jsonLd = {

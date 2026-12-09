@@ -98,7 +98,7 @@ export const PRIORITY_MARKETS: readonly PriorityMarket[] = [
     content: {
       metadataTitle: `Online Quran Classes UK — ${TRIAL.classes} Free Trials | NoorPath Academy`,
       metadataDescription:
-        `Live 1-on-1 Quran classes for UK families. GMT/BST-friendly times, certified tutors, from ≈£23/mo. ${TRIAL.classes} free ${TRIAL.durationMinutes}-min trial classes, no credit card.`,
+        `Live 1-on-1 Quran classes for UK families. GMT/BST-friendly times, experienced tutors, from ≈£23/mo. ${TRIAL.classes} free ${TRIAL.durationMinutes}-min trial classes, no credit card.`,
       heading: "Online Quran Classes in the United Kingdom",
       introduction:
         "Families across the UK can request live one-to-one Quran tuition online, with lesson planning around the school week and local GMT or BST time.",
@@ -132,7 +132,7 @@ export const PRIORITY_MARKETS: readonly PriorityMarket[] = [
     content: {
       metadataTitle: `Online Quran Classes USA — ${TRIAL.classes} Free Trials | NoorPath Academy`,
       metadataDescription:
-        `One-on-one online Quran classes for American kids & adults. After-school & weekend slots, certified tutors. ${TRIAL.classes} free trials, no credit card.`,
+        `One-on-one online Quran classes for American kids & adults. After-school & weekend slots, experienced tutors. ${TRIAL.classes} free trials, no credit card.`,
       heading: "Online Quran Classes in the United States",
       introduction:
         "Families in the United States can request live one-on-one Quran lessons online without adding another commute to the school week — before-school mornings, after-school evenings or weekend windows in the learner's own time zone, from Noorani Qaida through Tajweed and Hifz.",
@@ -230,7 +230,7 @@ export const PRIORITY_MARKETS: readonly PriorityMarket[] = [
     content: {
       metadataTitle: `Online Quran Classes Australia — ${TRIAL.classes} Free Trials | NoorPath`,
       metadataDescription:
-        `1-on-1 live Quran classes for Australian kids & adults. AEST-friendly scheduling, certified tutors. Start with ${TRIAL.classes} free trial classes.`,
+        `1-on-1 live Quran classes for Australian kids & adults. AEST-friendly scheduling, experienced tutors. Start with ${TRIAL.classes} free trial classes.`,
       heading: "Online Quran Classes in Australia",
       introduction:
         "Families in Australia can request live online Quran tuition planned around their state’s time zone, school hours, and daylight-saving arrangements — from Noorani Qaida through Tajweed and Hifz.",
@@ -649,7 +649,7 @@ export const PRIORITY_MARKETS: readonly PriorityMarket[] = [
     content: {
       metadataTitle: `Online Quran Classes Finland — ${TRIAL.classes} Free Trials | NoorPath`,
       metadataDescription:
-        `Live 1-on-1 Quran classes for Finnish kids & adults. EET/EEST evenings & weekends, certified tutors. ${TRIAL.classes} free trial classes, no credit card.`,
+        `Live 1-on-1 Quran classes for Finnish kids & adults. EET/EEST evenings & weekends, experienced tutors. ${TRIAL.classes} free trial classes, no credit card.`,
       heading: "Online Quran Classes in Finland",
       introduction:
         "Muslim families in Finland — including Helsinki, Espoo, Vantaa and other cities — can request live one-to-one online Quran classes for children and adults when local options are thin. NoorPath teaches online only and does not operate a Finnish campus.",
@@ -683,7 +683,7 @@ export const PRIORITY_MARKETS: readonly PriorityMarket[] = [
     content: {
       metadataTitle: `Online Quran Classes Denmark — ${TRIAL.classes} Free Trials | NoorPath`,
       metadataDescription:
-        `Live 1-on-1 Quran classes for Danish kids & adults. CET/CEST evenings & weekends, certified tutors. ${TRIAL.classes} free trial classes, no credit card.`,
+        `Live 1-on-1 Quran classes for Danish kids & adults. CET/CEST evenings & weekends, experienced tutors. ${TRIAL.classes} free trial classes, no credit card.`,
       heading: "Online Quran Classes in Denmark",
       introduction:
         "Muslim families in Denmark — including Copenhagen, Aarhus, Odense and other cities — can request live one-to-one online Quran classes, including weekend windows when weekdays are full. NoorPath teaches online only and does not operate a Danish campus.",
@@ -716,7 +716,7 @@ export const PRIORITY_MARKETS: readonly PriorityMarket[] = [
     content: {
       metadataTitle: `Online Quran Classes Spain — ${TRIAL.classes} Free Trials | NoorPath`,
       metadataDescription:
-        `Live 1-on-1 Quran classes for Spanish families. CET/CEST evenings & weekends, certified tutors. ${TRIAL.classes} free trial classes, no credit card.`,
+        `Live 1-on-1 Quran classes for Spanish families. CET/CEST evenings & weekends, experienced tutors. ${TRIAL.classes} free trial classes, no credit card.`,
       heading: "Online Quran Classes in Spain",
       introduction:
         "Muslim families in Spain — including Madrid, Barcelona, Valencia, Seville and Málaga — can request live one-to-one online Quran classes when local after-school options are limited or travel is hard. Request a female Quran teacher when preferred. NoorPath teaches online only and does not operate a Spanish campus.",
@@ -931,7 +931,7 @@ export const PRIORITY_MARKETS: readonly PriorityMarket[] = [
     billingCurrency: { code: "PKR", name: "Pakistani rupees" },
     timezone: "PKT (UTC+5)",
     schedulingGuidance:
-      "Request evening or weekend lessons in PKT. Qualified male and female teachers with Ijazah and Wifaq-ul-Madaris certification.",
+      "Request evening or weekend lessons in PKT. Male and female teachers selected for accurate recitation and teaching experience.",
     keywordClusters: [
       "online quran classes pakistan",
       "quran tutor pakistan",
@@ -942,9 +942,9 @@ export const PRIORITY_MARKETS: readonly PriorityMarket[] = [
       "quran teacher islamabad",
     ],
     content: {
-      metadataTitle: "Online Quran Classes Pakistan — Certified Tutors & Free Trial | NoorPath",
+      metadataTitle: "Online Quran Classes Pakistan — Experienced Tutors & Free Trial | NoorPath",
       metadataDescription:
-        "Live 1-on-1 online Quran classes in Pakistan: Noorani Qaida, Tajweed and Hifz with certified Huffaz and female teachers in PKT. Free 30-minute trial.",
+        "Live 1-on-1 online Quran classes in Pakistan: Noorani Qaida, Tajweed and Hifz with experienced Huffaz and female teachers in PKT. Free 30-minute trial.",
       heading: "Online Quran Classes in Pakistan",
       introduction:
         "Families in Lahore, Karachi, Islamabad, Rawalpindi and across Pakistan can request live 1-to-1 Quran tuition with qualified Huffaz and Tajweed teachers.",
@@ -1078,7 +1078,7 @@ export const PRIORITY_MARKETS: readonly PriorityMarket[] = [
         "Live 1-to-1 online Quran classes in Switzerland for kids & adults: Noorani Qaida, Tajweed & Hifz in CET. Zurich & Geneva slots. Free 30-min trial, no card.",
       heading: "Online Quran Classes in Switzerland",
       introduction:
-        "Muslim families and expats in Zurich, Geneva, Basel, Lausanne and Bern can request live private one-to-one online Quran classes with English-speaking certified tutors in CET/CEST.",
+        "Muslim families and expats in Zurich, Geneva, Basel, Lausanne and Bern can request live private one-to-one online Quran classes with English-speaking experienced tutors in CET/CEST.",
       localPlanning:
         "Share preferred CET/CEST evening windows, school schedules, and tutor preferences. Exact recurring appointments confirmed after trial matching.",
     },

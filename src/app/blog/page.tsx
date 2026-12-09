@@ -36,7 +36,7 @@ const blogJsonLd = {
       name: "NoorPath Academy Islamic Blog",
       description: "Expert-written Islamic articles on Quran learning, Tajweed, duas for kids, and Islamic parenting.",
       url: "https://www.noorpath.online/blog",
-      publisher: { "@type": "Organization", name: "NoorPath Academy", url: "https://www.noorpath.online" },
+      publisher: { "@type": "Organization", "@id": "https://www.noorpath.online/#organization", name: "NoorPath Academy", url: "https://www.noorpath.online" },
     },
     {
       "@type": "BreadcrumbList",

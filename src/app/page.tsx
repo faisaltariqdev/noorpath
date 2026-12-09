@@ -45,12 +45,12 @@ export const metadata: Metadata = {
     absolute: "Online Quran Classes for Kids & Adults | NoorPath Academy",
   },
   description:
-    `Live 1-on-1 online Quran classes for kids & adults. Noorani Qaida, Tajweed & Hifz with certified tutors. ${TRIAL.classes} free trial sessions, no credit card. From $${PRICING_PLANS[0].monthlyPriceUsd}/mo.`,
+    `Live 1-on-1 online Quran classes for kids & adults. Noorani Qaida, Tajweed & Hifz with experienced tutors. ${TRIAL.classes} free trial sessions, no credit card. From $${PRICING_PLANS[0].monthlyPriceUsd}/mo.`,
   // No trailing slash — consistent with trailingSlash:false in next.config.ts
   alternates: { canonical: "https://www.noorpath.online" },
   openGraph: {
     title: "Online Quran Classes for Kids & Adults | NoorPath Academy",
-    description: `Live 1-on-1 online Quran classes for kids & adults. Noorani Qaida, Tajweed & Hifz with certified tutors. ${TRIAL.classes} free trial sessions, no credit card. From $${PRICING_PLANS[0].monthlyPriceUsd}/mo.`,
+    description: `Live 1-on-1 online Quran classes for kids & adults. Noorani Qaida, Tajweed & Hifz with experienced tutors. ${TRIAL.classes} free trial sessions, no credit card. From $${PRICING_PLANS[0].monthlyPriceUsd}/mo.`,
     url: "https://www.noorpath.online",
     type: "website",
     siteName: "NoorPath Academy",
@@ -233,7 +233,7 @@ export default function HomePage() {
               </p>
 
               <div style={{ display: "flex", flexWrap: "wrap", gap: 10, marginBottom: 24 }}>
-                {[["🎥","Live 1-to-1 Lessons"],["👩‍🏫","Certified Female Tutors"],["⏰","Timezone-Based Matching"]].map(([icon, label]) => (
+                {[["🎥","Live 1-to-1 Lessons"],["👩‍🏫","Experienced Female Tutors"],["⏰","Timezone-Based Matching"]].map(([icon, label]) => (
                   <span key={label} style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(255,255,255,.07)", border: "1px solid rgba(255,255,255,.14)", borderRadius: 50, padding: "5px 13px", color: "rgba(255,255,255,.9)", fontSize: ".78rem" }}
                     dangerouslySetInnerHTML={{ __html: `${icon} ${label}` }}
                   />
