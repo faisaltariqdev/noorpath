@@ -118,37 +118,15 @@ export default function TrackingConsent() {
       )}
 
       {choice === null || settingsOpen ? (
+        // Compact sheet: on phones it sits above the sticky WhatsApp / Book bar so both stay usable.
         <div
           role="dialog"
           aria-label="Cookie preferences"
           aria-live="polite"
-          style={{
-            position: "fixed",
-            left: 16,
-            right: 16,
-            bottom: 16,
-            zIndex: 11000,
-            maxWidth: 680,
-            margin: "0 auto",
-            background: "#fff",
-            color: "var(--charcoal)",
-            border: "1px solid var(--border)",
-            borderRadius: 14,
-            padding: "18px 20px",
-            boxShadow: "0 10px 35px rgba(0,0,0,.18)",
-          }}
+          className="np-consent"
         >
-          <div style={{ fontWeight: 700, marginBottom: 6 }}>
-            Your privacy choices
-          </div>
-          <p
-            style={{
-              color: "var(--muted)",
-              fontSize: ".84rem",
-              lineHeight: 1.6,
-              margin: "0 0 14px",
-            }}
-          >
+          <div className="np-consent-title">Your privacy choices</div>
+          <p className="np-consent-text">
             NoorPath uses essential storage for your preferences. With your
             permission, we also use Google, Meta and TikTok tools to understand visits
             and measure enquiries. Read our{" "}
@@ -157,34 +135,18 @@ export default function TrackingConsent() {
             </Link>
             .
           </p>
-          <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+          <div className="np-consent-actions">
             <button
               type="button"
               onClick={() => saveChoice("analytics")}
-              style={{
-                background: "var(--emerald)",
-                color: "#fff",
-                border: 0,
-                borderRadius: 9,
-                padding: "10px 16px",
-                fontWeight: 700,
-                cursor: "pointer",
-              }}
+              className="np-consent-btn np-consent-accept"
             >
               Accept analytics
             </button>
             <button
               type="button"
               onClick={() => saveChoice("essential")}
-              style={{
-                background: "#fff",
-                color: "var(--charcoal)",
-                border: "1px solid var(--border)",
-                borderRadius: 9,
-                padding: "10px 16px",
-                fontWeight: 600,
-                cursor: "pointer",
-              }}
+              className="np-consent-btn np-consent-essential"
             >
               Essential only
             </button>
@@ -194,19 +156,7 @@ export default function TrackingConsent() {
         <button
           type="button"
           onClick={() => setSettingsOpen(true)}
-          style={{
-            position: "fixed",
-            left: 12,
-            bottom: 12,
-            zIndex: 1000,
-            background: "#fff",
-            color: "var(--muted)",
-            border: "1px solid var(--border)",
-            borderRadius: 8,
-            padding: "6px 9px",
-            fontSize: ".7rem",
-            cursor: "pointer",
-          }}
+          className="np-consent-settings"
         >
           Cookie settings
         </button>

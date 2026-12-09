@@ -28,21 +28,24 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const course = getCourse(slug);
   if (!course) return {};
-  const description = `${course.title} for ${course.age}. Live one-to-one online lessons, schedule matching and a free trial request.`;
+  const description =
+    course.metaDescription ??
+    `${course.title} for ${course.age}. Live one-to-one online lessons, schedule matching and a free trial request.`;
+  const pageTitle = course.metaTitle ?? `${course.title} | NoorPath Academy`;
   return {
-    title: absolutePageTitle(`${course.title} | NoorPath Academy`),
+    title: absolutePageTitle(pageTitle),
     description,
     keywords: course.keywords,
     alternates: { canonical: `https://www.noorpath.online/courses/${slug}` },
     openGraph: {
-      title: `${course.title} | NoorPath Academy`,
+      title: pageTitle,
       description,
       url: `https://www.noorpath.online/courses/${slug}`,
       images: [{ url: "/og-image.png", width: 1200, height: 630, alt: course.title }],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${course.title} | NoorPath Academy`,
+      title: pageTitle,
       description: course.desc,
       images: ["/og-image.png"],
     },
@@ -174,6 +177,15 @@ export default async function CourseDetailPage({ params }: Props) {
                 </h2>
                 <p style={{ color: "var(--muted)", lineHeight: 1.8, fontSize: "1.05rem" }}>{course.fullDesc}</p>
               </div>
+
+              {course.extraSections?.map((section) => (
+                <div key={section.heading} className="content-card" style={{ marginBottom: 28 }}>
+                  <h2 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.4rem", color: "var(--charcoal)", marginBottom: 14 }}>
+                    {section.heading}
+                  </h2>
+                  <p style={{ color: "var(--muted)", lineHeight: 1.8, fontSize: "1rem", margin: 0 }}>{section.body}</p>
+                </div>
+              ))}
 
               <InlineTrialCTA
                 placement="course-top"

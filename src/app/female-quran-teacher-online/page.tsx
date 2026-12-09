@@ -38,7 +38,7 @@ import { toWeeklyWorkload } from "@/lib/jsonLd";
 export const revalidate = false;
 
 const PAGE_URL = `${BASE_URL}/female-quran-teacher-online`;
-const META_TITLE = "Female Quran Teacher Online | Classes for Kids & Sisters – NoorPath";
+const META_TITLE = "Female Quran Teacher Online for Kids & Sisters | NoorPath";
 const META_DESCRIPTION =
   "Learn Quran online with a female teacher at NoorPath Academy. One-to-one lessons for children and sisters, flexible timings and a free trial.";
 const HERO_IMAGE = {
@@ -632,6 +632,10 @@ export default function FemaleQuranTeacherPage() {
                 </Link>
                 , taught one-to-one.
               </p>
+              <h3 style={{ fontSize: "1.05rem", fontWeight: 700, margin: "18px 0 6px" }}>How female tutors are chosen</h3>
+              <p style={{ color: "var(--muted)", fontSize: ".92rem", lineHeight: 1.7, margin: 0 }}>
+                {TUTOR_FACTS.credentials} {TUTOR_FACTS.rematch}
+              </p>
             </div>
             <div style={{ position: "relative", aspectRatio: "3 / 2", borderRadius: 20, overflow: "hidden" }}>
               <Image
@@ -753,8 +757,7 @@ export default function FemaleQuranTeacherPage() {
             ))}
           </ol>
           <p style={{ color: "var(--muted)", fontSize: ".9rem", lineHeight: 1.7, marginTop: 20 }}>
-            After the trial, plans start from ${PRICING_PLANS[0].monthlyPriceUsd}/month for{" "}
-            {PRICING_PLANS[0].sessionsPerWeek} lesson per week.{" "}
+            After the trial, you choose how many lessons per week suit the learner.{" "}
             <Link href="/pricing" style={{ color: "var(--emerald)", fontWeight: 700 }}>
               Compare plans and pricing
             </Link>
@@ -769,7 +772,7 @@ export default function FemaleQuranTeacherPage() {
         <div className="max-w-[1200px] mx-auto px-4">
           <span className="section-eyebrow">Scheduling</span>
           <h2 id="female-timings-heading" className="section-title">
-            Flexible <em className="accent">international timings</em>
+            Lesson times for <em className="accent">UK, US and Australian families</em>
           </h2>
           <p className="section-desc" style={{ maxWidth: 760 }}>
             Share your preferred windows in your local time. Exact female tutor availability is confirmed for each

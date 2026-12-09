@@ -1,55 +1,55 @@
 import React from "react";
 import Link from "next/link";
 import { Check, X, Sparkles, Clock, ShieldCheck, HeartHandshake, Car, Users, Calendar } from "lucide-react";
-import { PRICING_PLANS } from "@/lib/academyFacts";
+import { TRIAL } from "@/lib/academyFacts";
 
 export default function MadrasahVsOnlineComparison() {
   const comparisonRows = [
     {
       metric: "1-on-1 Dedicated Attention",
       icon: Users,
-      localMadrasah: "2 to 3 minutes per student (teacher divided among 20–30 noisy kids)",
-      noorpathOnline: "100% private 1-on-1 (full 30 minutes focused exclusively on your child)",
+      localMadrasah: "Teacher attention is shared across the whole class",
+      noorpathOnline: "Private one-to-one: the whole lesson is focused on your child",
       localPositive: false,
       onlinePositive: true,
     },
     {
       metric: "Daily Travel & Commute Time",
       icon: Car,
-      localMadrasah: "40–60 minutes lost in traffic, parking rush, and bad winter weather",
-      noorpathOnline: "0 minutes commute. Join instantly from the comfort and warmth of your home",
+      localMadrasah: "Travel time to and from class, in all weather",
+      noorpathOnline: "No commute: join the lesson from home",
       localPositive: false,
       onlinePositive: true,
     },
     {
       metric: "Parent Supervision & Peace of Mind",
       icon: ShieldCheck,
-      localMadrasah: "Wait in parking lot or leave child unattended in crowded hall",
-      noorpathOnline: "Sit comfortably beside your child or monitor lessons with complete safeguarding",
+      localMadrasah: "Parents usually wait outside or return at pick-up time",
+      noorpathOnline: "Parents can stay beside or near their child during the lesson",
       localPositive: false,
       onlinePositive: true,
     },
     {
       metric: "Female Tutors for Girls & Sisters",
       icon: HeartHandshake,
-      localMadrasah: "Rare or unavailable in most Western weekend schools and masjids",
-      noorpathOnline: "Available on demand — female Quran tutors on request",
+      localMadrasah: "Depends on which teachers the local class has",
+      noorpathOnline: "Female Quran tutors available on request, subject to schedule",
       localPositive: false,
       onlinePositive: true,
     },
     {
       metric: "Flexible Scheduling & Rescheduling",
       icon: Calendar,
-      localMadrasah: "Rigid fixed schedule; missed classes due to sickness or exams are lost",
-      noorpathOnline: "Choose times that fit your family schedule; easily reschedule with prior notice",
+      localMadrasah: "Fixed class timetable for the whole group",
+      noorpathOnline: "Times arranged around your family; classes can be moved with 24 hours' notice",
       localPositive: false,
       onlinePositive: true,
     },
     {
       metric: "Progress Tracking & Reports",
       icon: Clock,
-      localMadrasah: "Rarely any written progress reports or individual feedback",
-      noorpathOnline: "Digital Parent Portal with lesson notes, Tajweed mastery tracking, and attendance",
+      localMadrasah: "Feedback depends on the class and teacher",
+      noorpathOnline: "Parent portal for enrolled families with homework and attendance",
       localPositive: false,
       onlinePositive: true,
     },
@@ -80,7 +80,7 @@ export default function MadrasahVsOnlineComparison() {
             Local Mosque Madrasah vs. <span style={{ color: "var(--emerald)" }}>NoorPath 1-on-1 Online</span>
           </h2>
           <p style={{ color: "var(--muted)", fontSize: "1rem", lineHeight: 1.6 }}>
-            Why hundreds of families in the UK, USA, Canada, Australia, and Europe choose NoorPath&apos;s private live classes over traditional crowded weekend schools.
+            How private live lessons at home compare with a traditional weekend class, so you can choose what suits your child.
           </p>
         </div>
 
@@ -157,10 +157,12 @@ export default function MadrasahVsOnlineComparison() {
                   marginBottom: 6,
                 }}
               >
-                💡 Save $100+/Month on Travel Costs & 12+ Hours in the Car
+                💡 No School Run: Lessons Happen at Home
               </h3>
               <p style={{ color: "var(--slate)", fontSize: "0.92rem", lineHeight: 1.6 }}>
-                Driving to a local weekend mosque 3 days a week costs an average of $80–$140/month in petrol, wear-and-tear, plus hours sitting in cold parking lots. NoorPath classes start at just <strong>${PRICING_PLANS[0].monthlyPriceUsd}/month</strong> with 100% dedicated 1-on-1 tutoring from your living room.
+                There is no drive to a weekend class and no waiting outside. Your child learns one-to-one with a live
+                tutor from home, at a time arranged around your family&apos;s week. Current plans are on the{" "}
+                <Link href="/pricing" style={{ color: "var(--emerald)", fontWeight: 700 }}>pricing page</Link>.
               </p>
             </div>
             <div className="text-center md:text-right">
@@ -172,7 +174,7 @@ export default function MadrasahVsOnlineComparison() {
                   boxShadow: "0 4px 14px rgba(10, 110, 79, 0.3)",
                 }}
               >
-                <span>Book Free 30-Min Trial</span>
+                <span>Book {TRIAL.classes} Free Trial Sessions</span>
                 <span className="text-amber-300">→</span>
               </Link>
               <div className="text-xs text-slate-500 mt-2">

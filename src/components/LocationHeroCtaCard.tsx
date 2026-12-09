@@ -6,9 +6,11 @@ import { CONTACT, PRICING_PLANS, TRIAL, WHATSAPP_TRIAL_MESSAGE } from "@/lib/aca
 interface Props {
   whatsappText?: string;
   isNorthAmerica?: boolean;
+  /** Hide the "From $X/month" line (commercial landing pages keep prices on /pricing only). */
+  hidePrice?: boolean;
 }
 
-export default function LocationHeroCtaCard({ whatsappText, isNorthAmerica: northAmericaPage }: Props) {
+export default function LocationHeroCtaCard({ whatsappText, isNorthAmerica: northAmericaPage, hidePrice = false }: Props) {
   const isNorthAmerica = Boolean(northAmericaPage) && CONTACT.usaLineActive;
   const whatsappUrl = `${CONTACT.whatsappUrl}?text=${encodeURIComponent(
     whatsappText ?? WHATSAPP_TRIAL_MESSAGE,
@@ -22,8 +24,12 @@ export default function LocationHeroCtaCard({ whatsappText, isNorthAmerica: nort
         </span>
         <span className="location-hero-cta-divider" aria-hidden="true">·</span>
         <span>No Credit Card</span>
-        <span className="location-hero-cta-divider" aria-hidden="true">·</span>
-        <span>From ${PRICING_PLANS[0].monthlyPriceUsd}/month</span>
+        {!hidePrice && (
+          <>
+            <span className="location-hero-cta-divider" aria-hidden="true">·</span>
+            <span>From ${PRICING_PLANS[0].monthlyPriceUsd}/month</span>
+          </>
+        )}
         {isNorthAmerica && (
           <>
             <span className="location-hero-cta-divider" aria-hidden="true">·</span>

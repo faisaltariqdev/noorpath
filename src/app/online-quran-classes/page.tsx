@@ -11,7 +11,7 @@ import LocationHeroCtaCard from "@/components/LocationHeroCtaCard";
 import { BASE_URL, ORGANIZATION_REF } from "@/lib/organizationSchema";
 import { getCountryHubHreflang, PRIORITY_MARKETS } from "@/lib/geoSeo";
 import { CheckCircle, Clock, Users, Award, Video, Shield, Lock } from "lucide-react";
-import { PRICING_PLANS, TRIAL } from "@/lib/academyFacts";
+import { PRICING_PLANS, TRIAL, TRIAL_OFFER } from "@/lib/academyFacts";
 
 export const revalidate = false;
 
@@ -179,7 +179,7 @@ export default function OnlineQuranClassesPage() {
             <Link href="/courses" className="btn-outline-np" style={{ color: "#fff", borderColor: "rgba(255,255,255,.5)" }}>View All Courses</Link>
           </div>
           <div style={{ marginTop: 28 }}>
-            <LocationHeroCtaCard whatsappText="Assalamu Alaikum, I want to book the free online Quran trial sessions. Please share tutor availability and the next steps." />
+            <LocationHeroCtaCard hidePrice whatsappText="Assalamu Alaikum, I want to book the free online Quran trial sessions. Please share tutor availability and the next steps." />
           </div>
         </div>
       </div>
@@ -187,6 +187,27 @@ export default function OnlineQuranClassesPage() {
       {/* AI Search / GEO Direct Answer Box */}
       <section style={{ maxWidth: 1200, margin: "32px auto 0", padding: "0 16px" }}>
         <AiDirectAnswerBox country="Worldwide" timezone="Your Local Time" />
+      </section>
+
+      {/* Find your path */}
+      <section style={{ maxWidth: 1200, margin: "32px auto 0", padding: "0 16px" }}>
+        <div style={{ background: "var(--ivory)", border: "1px solid var(--border)", borderRadius: 16, padding: "22px 26px" }}>
+          <h2 style={{ fontFamily: "var(--font-playfair), serif", fontSize: "1.25rem", color: "var(--charcoal)", marginBottom: 14 }}>Find Your Path</h2>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">
+            {[
+              ["/online-quran-classes-for-kids", "Classes for kids"],
+              ["/online-quran-classes-for-adults", "Classes for adults"],
+              ["/female-quran-teacher-online", "Female teacher"],
+              ["/one-on-one-quran-classes", "Private Quran tutor"],
+              ["/courses/noorani-qaida-online", "Noorani Qaida"],
+              ["/learn-tajweed-online", "Tajweed"],
+            ].map(([href, label]) => (
+              <Link key={href} href={href} style={{ display: "block", background: "#fff", border: "1px solid var(--border)", borderRadius: 10, padding: "10px 12px", color: "var(--emerald)", fontWeight: 600, fontSize: ".88rem", textDecoration: "none" }}>
+                {label} →
+              </Link>
+            ))}
+          </div>
+        </div>
       </section>
 
       {/* Features */}
@@ -275,12 +296,12 @@ export default function OnlineQuranClassesPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 style={{ fontFamily: "'Playfair Display',serif", color: "#fff", fontSize: "2.2rem", marginBottom: 16 }}>
-                Book Your Free 30-Minute<br />
+                Book Your {TRIAL.classes} Free<br />
                 <em style={{ color: "var(--gold-lt)" }}>Trial Sessions Today</em>
               </h2>
               <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
                 {[
-                  [<CheckCircle size={18} key="1" />, "Free 30-minute trial — no credit card needed"],
+                  [<CheckCircle size={18} key="1" />, `${TRIAL_OFFER} — no credit card needed`],
                   [<Video size={18} key="2" />, "Live 1-on-1 lesson with the proposed tutor match"],
                   [<Lock size={18} key="3" />, "Privacy and trial terms linked before submission"],
                 ].map(([icon, text]) => (

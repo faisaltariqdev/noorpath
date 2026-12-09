@@ -7,7 +7,8 @@ import {
   QAIDA_GAMES_HUB_FAQS,
 } from "@/data/noorani-qaida";
 import ParentShareButtons from "@/components/noorani-qaida/ParentShareButtons";
-import { TRIAL, TRIAL_OFFER } from "@/lib/academyFacts";
+import { CONTACT, TRIAL, TRIAL_OFFER } from "@/lib/academyFacts";
+import WhatsAppLink from "@/components/WhatsAppLink";
 import QaidaGamesWorksheetsGrid from "@/components/noorani-qaida/QaidaGamesWorksheetsGrid";
 import {
   QAIDA_BASE_URL,
@@ -134,6 +135,9 @@ export default function NooraniQaidaGamesHubPage() {
             and a parent progress checklist. Built for phones, short sessions, and calm practice between live lessons —
             without replacing a teacher for pronunciation correction.
           </p>
+          <p style={{ marginTop: 12 }}>
+            <a href="#play" style={{ color: "var(--gold-lt)", fontWeight: 700 }}>Play now ↓</a>
+          </p>
         </div>
       </header>
 
@@ -163,7 +167,7 @@ export default function NooraniQaidaGamesHubPage() {
             </ul>
           </section>
 
-          <section className="qaida-section" aria-labelledby="games-list-heading">
+          <section id="play" className="qaida-section" aria-labelledby="games-list-heading">
             <span className="qaida-eyebrow">Choose a game</span>
             <h2 id="games-list-heading">Playable Noorani Qaida activities</h2>
             <p>
@@ -189,6 +193,18 @@ export default function NooraniQaidaGamesHubPage() {
               Games help with recognising letters, but pronunciation needs someone listening. NoorPath&apos;s{" "}
               <Link href="/online-quran-classes-for-kids">online Quran classes for kids</Link> are live and one-to-one,
               starting with Noorani Qaida, and the first {TRIAL_OFFER} need no credit card.
+            </p>
+            <p>
+              Parents: want a teacher to check progress? See{" "}
+              <Link href="/courses/noorani-qaida-online">Noorani Qaida online classes</Link> or{" "}
+              <WhatsAppLink
+                href={`${CONTACT.whatsappUrl}?text=${encodeURIComponent("Assalamu Alaikum. My child is practising with the NoorPath Qaida games. I would like a teacher to check progress and book the free trial sessions.")}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                ask on WhatsApp
+              </WhatsAppLink>
+              .
             </p>
             <p>
               <a href="#qaida-trial" className="btn-primary-np">Start {TRIAL.classes} Free Trial Sessions</a>
