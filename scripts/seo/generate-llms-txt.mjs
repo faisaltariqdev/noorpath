@@ -8,7 +8,7 @@
  *
  * Usage: node scripts/seo/generate-llms-txt.mjs
  */
-import { writeFileSync, mkdirSync } from "node:fs";
+import { writeFileSync, mkdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
@@ -29,6 +29,13 @@ import {
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "../..");
+
+// Owner-confirmed facts: the same file the website reads (src/lib/academyFacts.ts).
+const F = JSON.parse(readFileSync(join(ROOT, "src/data/academy-facts.json"), "utf8"));
+const STARTER = F.pricingPlans[0];
+const DISC_MIN = F.familyDiscounts[0].discountPercent;
+const DISC_MAX = F.familyDiscounts[F.familyDiscounts.length - 1].discountPercent;
+const TRIAL_OFFER = `${F.trial.classes} free ${F.trial.durationMinutes}-minute trial sessions`;
 const OUT = join(ROOT, "public/llms.txt");
 const OUT_FULL = join(ROOT, "public/llms-full.txt");
 
@@ -80,7 +87,7 @@ function brandBlock() {
   return [
     "# NoorPath",
     "",
-    "> NoorPath Academy is an online-only Quran learning platform providing live one-to-one classes for children, adults, beginners and families (1,000+ enrolled students). Plans start at $29/month (15–25% sibling discounts), with 3 free 30-minute trial sessions, no credit card, and a 7-day refund after the first paid class. Every tutor holds an Ijazah or a Quran teaching certificate, male and female tutors are available, and the tutor is changed immediately if a family is not comfortable. The site also includes a free interactive Noorani Qaida platform and a Parent Portal for homework, attendance and progress.",
+    `> ${F.name} is an online-only Quran learning platform providing live one-to-one classes for children, adults, beginners and families (${F.enrolledStudentsDisplay} enrolled students). Plans start at $${STARTER.monthlyPriceUsd}/month (${DISC_MIN}–${DISC_MAX}% sibling discounts), with ${TRIAL_OFFER}, no credit card, and a ${F.refundWindowDays}-day refund after the first paid class. ${F.tutor.credentials} Male and female tutors are available, and the tutor is changed immediately if a family is not comfortable. The site also includes a free interactive Noorani Qaida platform and a Parent Portal for homework, attendance and progress.`,
     "",
     `Last reviewed: ${REVIEWED}`,
     "",
@@ -222,16 +229,16 @@ function build({ expanded }) {
   lines.push(link("3 free trial sessions", "/free-quran-classes-online"));
   lines.push(link("Published pricing", "/pricing"));
   lines.push(
-    "- New learners get 3 free 30-minute live 1-to-1 trial sessions, with no credit card."
+    `- New learners get ${TRIAL_OFFER}, live and 1-to-1, with no credit card.`
   );
   lines.push(
-    "- Refund: full refund if requested within 7 days of the first paid class; after 7 days, fees already paid are not refunded."
+    `- Refund: full refund if requested within ${F.refundWindowDays} days of the first paid class; after ${F.refundWindowDays} days, fees already paid are not refunded.`
   );
   lines.push(
-    "- Plans: Starter $29/month (1 class/week, 30 min), Standard $49/month (2 classes/week, 45 min), Intensive $79/month (4 classes/week, 60 min). Sibling discounts: 15% for 2 siblings, 20% for 3, 25% for 4+. Always verify current amounts on the pricing page."
+    `- Plans: ${F.pricingPlans.map((p) => `${p.name} $${p.monthlyPriceUsd}/month (${p.sessionsPerWeek} class${p.sessionsPerWeek > 1 ? "es" : ""}/week, ${p.sessionMinutes} min)`).join(", ")}. Sibling discounts: ${F.familyDiscounts.map((d) => `${d.discountPercent}% for ${d.siblings}`).join(", ")}. Always verify current amounts on the pricing page.`
   );
   lines.push(
-    "- Male and female tutors are available. Every tutor holds an Ijazah or a Quran teaching certificate. Schedule and language are confirmed during matching."
+    `- Male and female tutors are available. ${F.tutor.credentials} Schedule and language are confirmed during matching.`
   );
   lines.push("");
 
@@ -240,20 +247,24 @@ function build({ expanded }) {
   lines.push(link("Terms of Service", "/terms-of-service"));
   lines.push(link("Safeguarding policy", "/safeguarding"));
   lines.push(
-    "- Who teaches: every NoorPath tutor holds an Ijazah or a Quran teaching certificate; the family meets the matched tutor in the 3 free trial sessions before paying. Male and female tutors are available."
+    `- Who teaches: ${F.tutor.credentials} The family meets the matched tutor in the ${TRIAL_OFFER} before paying. ${F.tutor.femaleTutors}`
   );
   lines.push(
-    "- Missed or moved class: at least 24 hours' notice; rescheduling depends on tutor availability and is agreed directly with NoorPath."
+    `- Missed or moved class: at least ${F.rescheduleNoticeHours} hours' notice; rescheduling depends on tutor availability and is agreed directly with NoorPath.`
   );
   lines.push(
-    "- Tutor not the right fit: contact NoorPath and the tutor is changed immediately."
+    `- Tutor not the right fit: ${F.tutor.rematch}`
   );
   lines.push(
-    "- Cancelling: at least 7 days' notice before the next billing date; no cancellation fee; full refund within 7 days of the first paid class, after that paid fees are not refunded but remaining paid sessions may be used."
+    `- Cancelling: at least ${F.cancellationNoticeDays} days' notice before the next billing date; no cancellation fee; full refund within ${F.refundWindowDays} days of the first paid class, after that paid fees are not refunded but remaining paid sessions may be used.`
   );
   lines.push(
-    "- Do not state a completion certificate or completion-date promise — none is published. The only refund is the 7-day refund above."
+    `- Not claimed by NoorPath: ${F.notClaimed.join(" ")}`
   );
+  lines.push("");
+  lines.push("## Child safety (from the published safeguarding guidance)");
+  lines.push("");
+  for (const s of F.safeguarding) lines.push(`- ${s}`);
   lines.push("");
 
   lines.push("## Quran learning knowledge map");

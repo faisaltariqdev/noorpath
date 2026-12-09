@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "test:tracking": "node --test scripts/tests/tracking-smoke-test.mjs",
+    "test:facts": "node --test scripts/tests/facts-consistency-test.mjs",
     "seo:audit": "node scripts/seo/audit-site.mjs",
     "seo:lighthouse": "node scripts/seo/audit-site.mjs --lighthouse",
     "seo:mcp:check": "node scripts/seo/check-mcp-env.mjs",

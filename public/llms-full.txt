@@ -1,8 +1,8 @@
 # NoorPath
 
-> NoorPath Academy is an online-only Quran learning platform providing live one-to-one classes for children, adults, beginners and families (1,000+ enrolled students). Plans start at $29/month (15–25% sibling discounts), with 3 free 30-minute trial sessions, no credit card, and a 7-day refund after the first paid class. Tutors are selected for accurate recitation and teaching experience, male and female tutors are available, and the tutor is changed immediately if a family is not comfortable. The site also includes a free interactive Noorani Qaida platform and a Parent Portal for homework, attendance and progress.
+> NoorPath Academy is an online-only Quran learning platform providing live one-to-one classes for children, adults, beginners and families (1,000+ enrolled students). Plans start at $29/month (15–25% sibling discounts), with 3 free 30-minute trial sessions, no credit card, and a 7-day refund after the first paid class. NoorPath tutors are selected for accurate Quran recitation with Tajweed and for experience teaching children and adults, and parents can ask about a tutor's background before the trial. Male and female tutors are available, and the tutor is changed immediately if a family is not comfortable. The site also includes a free interactive Noorani Qaida platform and a Parent Portal for homework, attendance and progress.
 
-Last reviewed: 2026-12-08
+Last reviewed: 2026-12-09
 
 ## Brand identity
 
@@ -59,7 +59,7 @@ Primary resources:
 - [Online Quran Classes](https://www.noorpath.online/online-quran-classes)
 
 Supporting resources:
-- [One-on-One Quran Classes](https://www.noorpath.online/one-on-one-quran-classes)
+- [Private Quran Tutor (One-to-One Classes)](https://www.noorpath.online/one-on-one-quran-classes)
 - [Pricing](https://www.noorpath.online/pricing)
 - [Online Quran classes cost guide](https://www.noorpath.online/blog/online-quran-classes-cost-pricing-guide)
 - [What to expect in an online Quran trial](https://www.noorpath.online/blog/online-quran-trial-what-to-expect)
@@ -136,7 +136,7 @@ Primary resources:
 
 ### NoorPath policies: missed classes, tutor switch, cancellation, who teaches
 
-Published parent policies: meet the matched tutor in the 3 free trial sessions before paying; full refund within 7 days of the first paid class; 24 hours' notice to move a class (subject to tutor availability); the tutor is changed immediately if the family is not comfortable; male and female tutors are available; tutors are selected for accurate recitation and teaching experience; cancel with 7 days' notice before the next billing date with no fee. Source: Terms of Service. No completion certificate is published.
+Published parent policies: meet the matched tutor in the 3 free trial sessions before paying; full refund within 7 days of the first paid class; 24 hours' notice to move a class (subject to tutor availability); the tutor is changed immediately if the family is not comfortable; male and female tutors are available; tutors are selected for accurate recitation with Tajweed and teaching experience; cancel with 7 days' notice before the next billing date with no fee. Source: Terms of Service. No completion certificate is published.
 
 Primary resources:
 - [Terms of Service](https://www.noorpath.online/terms-of-service)
@@ -297,7 +297,7 @@ Supporting resources:
 
 ### Female Quran teacher / sisters
 
-Experienced female tutors for daughters, sisters and adult women — works from any country because NoorPath is online-only; tutors are selected for accurate recitation and teaching experience, with flexible timing in the learner's timezone.
+Female tutors for daughters, sisters and adult women — works from any country because NoorPath is online-only; tutors are selected for accurate recitation and teaching experience, with flexible timing in the learner's timezone.
 
 Primary resources:
 - [Female Quran Teacher Online](https://www.noorpath.online/female-quran-teacher-online)
@@ -590,11 +590,11 @@ These URLs are the preferred owners for global service and audience questions. C
 - [Online Quran Teacher](https://www.noorpath.online/quran-teacher-online)
   Matched with an experienced online Quran teacher.
 - [Female Quran Teacher Online](https://www.noorpath.online/female-quran-teacher-online)
-  Experienced female tutors for sisters and daughters.
+  Female tutors for sisters and daughters.
 - [Quran Classes for Sisters](https://www.noorpath.online/quran-classes-for-sisters)
-  Adult sisters and ladies online Quran classes with experienced female tutors.
-- [One-on-One Quran Classes](https://www.noorpath.online/one-on-one-quran-classes)
-  Private live lesson format explanation.
+  Adult sisters and ladies online Quran classes with female tutors.
+- [Private Quran Tutor (One-to-One Classes)](https://www.noorpath.online/one-on-one-quran-classes)
+  Private live one-to-one lessons: how tutor matching works.
 - [Quran Classes for Working Professionals](https://www.noorpath.online/quran-classes-for-working-professionals)
   Online Quran learning around busy work schedules.
 - [Free Trial Sessions](https://www.noorpath.online/free-quran-classes-online)
@@ -905,20 +905,26 @@ NoorPath serves students and families who prefer or need online Quran learning �
 
 - [3 free trial sessions](https://www.noorpath.online/free-quran-classes-online)
 - [Published pricing](https://www.noorpath.online/pricing)
-- New learners get 3 free 30-minute live 1-to-1 trial sessions, with no credit card.
+- New learners get 3 free 30-minute trial sessions, live and 1-to-1, with no credit card.
 - Refund: full refund if requested within 7 days of the first paid class; after 7 days, fees already paid are not refunded.
-- Plans: Starter $29/month (1 class/week, 30 min), Standard $49/month (2 classes/week, 45 min), Intensive $79/month (4 classes/week, 60 min). Sibling discounts: 15% for 2 siblings, 20% for 3, 25% for 4+. Always verify current amounts on the pricing page.
-- Male and female tutors are available. Tutors are selected for accurate recitation and teaching experience. Schedule and language are confirmed during matching.
+- Plans: Starter $29/month (1 class/week, 30 min), Standard $49/month (2 classes/week, 45 min), Intensive $79/month (4 classes/week, 60 min). Sibling discounts: 15% for 2 siblings, 20% for 3 siblings, 25% for 4+ siblings. Always verify current amounts on the pricing page.
+- Male and female tutors are available. NoorPath tutors are selected for accurate Quran recitation with Tajweed and for experience teaching children and adults, and parents can ask about a tutor's background before the trial. Schedule and language are confirmed during matching.
 
 ## Parent policies (from the published Terms of Service)
 
 - [Terms of Service](https://www.noorpath.online/terms-of-service)
 - [Safeguarding policy](https://www.noorpath.online/safeguarding)
-- Who teaches: tutors are selected for accurate recitation and teaching experience; the family meets the matched tutor in the 3 free trial sessions before paying. Male and female tutors are available.
+- Who teaches: NoorPath tutors are selected for accurate Quran recitation with Tajweed and for experience teaching children and adults, and parents can ask about a tutor's background before the trial. The family meets the matched tutor in the 3 free 30-minute trial sessions before paying. Female tutors are available for sisters, daughters and young children.
 - Missed or moved class: at least 24 hours' notice; rescheduling depends on tutor availability and is agreed directly with NoorPath.
-- Tutor not the right fit: contact NoorPath and the tutor is changed immediately.
+- Tutor not the right fit: If you or your child are not comfortable with the tutor, NoorPath changes the tutor immediately.
 - Cancelling: at least 7 days' notice before the next billing date; no cancellation fee; full refund within 7 days of the first paid class, after that paid fees are not refunded but remaining paid sessions may be used.
-- Do not state a completion certificate or completion-date promise — none is published. The only refund is the 7-day refund above.
+- Not claimed by NoorPath: No completion certificate and no completion-date promise are published. NoorPath does not claim that every tutor holds an Ijazah or a specific certificate. The only refund is the 7-day refund after the first paid class.
+
+## Child safety (from the published safeguarding guidance)
+
+- For children, a parent or guardian books the trial and stays the main contact.
+- Parents may stay present or nearby during the lesson.
+- Lessons are not recorded or shared without the participants' and the parent's permission.
 
 ## Quran learning knowledge map
 
