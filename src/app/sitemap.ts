@@ -1,3 +1,4 @@
+import { NOINDEX_BLOG_SLUGS, NOINDEX_LOCATION_SLUGS } from "@/data/noindex";
 import type { MetadataRoute } from "next";
 import { blogPosts } from "@/data/blog";
 import { courses } from "@/data/courses";
@@ -261,7 +262,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "monthly" as const,
   }));
 
-  const locationPages: MetadataRoute.Sitemap = locations.map((l) => ({
+  const locationPages: MetadataRoute.Sitemap = locations
+    .filter((l) => !NOINDEX_LOCATION_SLUGS.has(l.slug))
+    .map((l) => ({
     url: `${BASE}/locations/${l.slug}`,
     lastModified: l.slug === "online-quran-classes-malaysia"
       ? NEW_MUSLIM_MALAYSIA_STAMP
@@ -283,7 +286,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "weekly" as const,
   }));
 
-  const blogPages: MetadataRoute.Sitemap = blogPosts.map((p) => {
+  const blogPages: MetadataRoute.Sitemap = blogPosts
+    .filter((p) => !NOINDEX_BLOG_SLUGS.has(p.slug))
+    .map((p) => {
     const raw = p.updatedAt ?? p.date;
     const lastModified = Number.isFinite(Date.parse(raw)) ? new Date(raw) : SITE_CONTENT_STAMP;
     const isCommercial = COMMERCIAL_BLOG_SLUGS.has(p.slug);

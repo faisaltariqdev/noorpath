@@ -23,12 +23,9 @@ export interface City {
  * real, verifiable local content.
  */
 export const INDEXABLE_CITY_SLUGS = new Set<string>([
-  "london", "birmingham", "glasgow", "los-angeles",
-  "manchester", "new-york", "houston", "chicago", "toronto", "dubai",
-  "sydney", "melbourne", "dublin", "riyadh", "karachi", "lahore",
-  // restored: real Search Console clicks/impressions (8 Dec 2026)
-  "mumbai", "abuja", "doha", "auckland", "hyderabad",
-  "perth", "winnipeg", "mississauga",
+  "london", "birmingham", "glasgow", "los-angeles", "mumbai",
+  // 11 Dec 2026 (owner decision, phase 9 audit): 19 template cities moved to
+  // noindex; together they brought ~13 clicks Sep–Nov 2026.
 ]);
 
 const baseCities: City[] = [

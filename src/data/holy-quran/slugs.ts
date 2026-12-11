@@ -37,11 +37,12 @@ export function revelationLabel(type: Surah["type"]): "Makki" | "Madani" {
   return type === "Meccan" ? "Makki" : "Madani";
 }
 
-export const HOLY_QURAN_INDEXABLE_PATHS: string[] = [
-  HOLY_QURAN_BASE_PATH,
-  ...SURAHS.map((surah) => surahPath(surah.number)),
-  ...PARAS.map((para) => paraPath(para.number)),
-];
+/**
+ * Only the reader hub is indexed. Surah and para pages stay live for readers but
+ * are noindex (owner decision, 11 Dec 2026): the same text is on much larger
+ * Quran sites, and Sep–Nov 2026 they brought 2 clicks across 144 pages.
+ */
+export const HOLY_QURAN_INDEXABLE_PATHS: string[] = [HOLY_QURAN_BASE_PATH];
 
 function aliasSlug(alias: string): string {
   return toSurahSlug(alias);

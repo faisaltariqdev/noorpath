@@ -1,3 +1,4 @@
+import { NOINDEX_BLOG_SLUGS, NOINDEX_ROBOTS } from "@/data/noindex";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
@@ -194,6 +195,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       : 800
     : 630;
   return {
+    ...(NOINDEX_BLOG_SLUGS.has(slug) ? { robots: NOINDEX_ROBOTS } : {}),
     title: { absolute: post.title },
     description: post.description,
     keywords: post.keywords,
