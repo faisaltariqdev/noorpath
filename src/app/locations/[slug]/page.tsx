@@ -1,3 +1,4 @@
+import { NOINDEX_LOCATION_SLUGS, NOINDEX_ROBOTS } from "@/data/noindex";
 import { strengthenGeoTitle } from "@/lib/geoTitle";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -53,7 +54,13 @@ export async function generateStaticParams() {
   return locations.map((l) => ({ slug: l.slug }));
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+export async function generateMetadata(props: Props): Promise<Metadata> {
+  const { slug } = await props.params;
+  const meta = await baseMetadata(props);
+  return NOINDEX_LOCATION_SLUGS.has(slug) ? { ...meta, robots: NOINDEX_ROBOTS } : meta;
+}
+
+async function baseMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const loc = getLocation(slug);
   if (!loc) return {};
