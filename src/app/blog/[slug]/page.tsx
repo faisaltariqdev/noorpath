@@ -470,7 +470,7 @@ export default async function BlogPostPage({ params }: Props) {
               </div>
               <div>
                 {post.guestAuthorUrl ? (
-                  <a href={post.guestAuthorUrl} style={{ color: "#fff", fontWeight: 600, fontSize: ".87rem", textDecoration: "none" }}>
+                  <a href={post.guestAuthorUrl} rel="sponsored nofollow noopener" style={{ color: "#fff", fontWeight: 600, fontSize: ".87rem", textDecoration: "none" }}>
                     {post.author}
                   </a>
                 ) : (
@@ -818,7 +818,7 @@ export default async function BlogPostPage({ params }: Props) {
                     </p>
                     <p style={{ margin: "10px 0 0", color: "var(--muted)", fontSize: ".88rem", lineHeight: 1.7 }}>
                       About the author: visit {post.author} at{" "}
-                      <a href={post.guestAuthorUrl} style={{ color: "var(--emerald)", fontWeight: 600 }}>
+                      <a href={post.guestAuthorUrl} rel="sponsored nofollow noopener" style={{ color: "var(--emerald)", fontWeight: 600 }}>
                         {post.guestAuthorUrl.replace(/^https?:\/\//, "").replace(/\/$/, "")}
                       </a>
                       .

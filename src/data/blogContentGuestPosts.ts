@@ -30,11 +30,11 @@ export const guestPostBlogContent: Record<string, { style: string; content: stri
           <h2 id="consistent-worship-routine">5. Helps Build a Consistent Worship Routine</h2>
           <p>Consistency is an important part of developing good habits. Reading a small portion of the Quran every day can be easier to maintain than trying to read a large amount occasionally.</p>
           <p>Choose a realistic daily target based on your schedule. Some people may read a few pages, while others may aim for a longer portion.</p>
-          <p>A simple <a href="https://onlinequranclasess.com/ramadan-timetable/">Ramadan timetable</a> can help organise Quran reading alongside prayer, fasting, work, study, rest, and other responsibilities.</p>
+          <p>A simple <a href="https://onlinequranclasess.com/ramadan-timetable/" rel="sponsored nofollow noopener">Ramadan timetable</a> can help organise Quran reading alongside prayer, fasting, work, study, rest, and other responsibilities.</p>
           <h2 id="family-routine">6. Create a Meaningful Ramadan Routine for Families</h2>
           <p>Ramadan can be a wonderful opportunity for families to develop a shared Quran-reading routine. Parents can encourage children to read age-appropriate portions and discuss simple lessons from what they have learned.</p>
           <p>Families can also set aside a few minutes after a prayer for Quran recitation. This makes reading the Quran a natural part of family life.</p>
-          <p>For families looking for structured religious learning, <a href="https://onlinequranclasess.com/">Online Quran classes for kids</a> in the UK can also provide children with regular guidance while they continue practicing at home during Ramadan.</p>
+          <p>For families looking for structured religious learning, <a href="https://onlinequranclasess.com/" rel="sponsored nofollow noopener">Online Quran classes for kids</a> in the UK can also provide children with regular guidance while they continue practicing at home during Ramadan.</p>
           <h2 id="understanding-the-quran">7. Encourages Understanding of the Quran</h2>
           <p>Reading the Quran every day allows you to improve your understanding gradually. You do not have to rush through the pages.</p>
           <p>Try reading the translation alongside the Arabic text when needed. You can also study reliable explanations to understand the context and lessons of verses.</p>
@@ -61,7 +61,7 @@ export const guestPostBlogContent: Record<string, { style: string; content: stri
   "why-online-quran-classes-are-ideal-for-busy-muslim-families": {
     style: S,
     content: `<p>In today's busy world, many Muslim families find it difficult to make time for Quran learning. Parents have work, children go to school, and everyone has different daily responsibilities. Finding time to visit a mosque or Islamic center for Quran lessons can sometimes be a challenge.</p>
-          <p>But learning the Quran does not have to be difficult. With <a href="https://learnqurancentre.co.uk/">online Quran classes</a>, families can learn the Quran from the comfort of their homes and make Islamic education a part of their daily routine.</p>
+          <p>But learning the Quran does not have to be difficult. With <a href="https://learnqurancentre.co.uk/" rel="sponsored nofollow noopener">online Quran classes</a>, families can learn the Quran from the comfort of their homes and make Islamic education a part of their daily routine.</p>
           <p>Online Quran learning has become a popular choice for parents, children, and adults who want to stay connected with the Quran while managing their busy lives.</p>
           <p>Let's explore why online Quran classes are an ideal choice for busy Muslim families.</p>
 
@@ -149,7 +149,7 @@ export const guestPostBlogContent: Record<string, { style: string; content: stri
           <p>A trusted online Quran academy should provide qualified teachers, a supportive learning environment, and a clear learning plan for each student.</p>
 
           <h2 id="learn-quran-centre">Learn Quran Centre: Making Quran Learning Easier for Families</h2>
-          <p><a href="https://learnqurancentre.co.uk/">Learn Quran Centre</a> is an online Quran academy that helps children and adults learn the Quran from home.</p>
+          <p><a href="https://learnqurancentre.co.uk/" rel="sponsored nofollow noopener">Learn Quran Centre</a> is an online Quran academy that helps children and adults learn the Quran from home.</p>
           <p>The academy offers online Quran classes for students at different learning levels, including beginners who want to start with Noorani Qaida and students who want to improve their Tajweed, Quran reading, or memorization.</p>
           <p>With flexible class timings and guidance from online Quran teachers, families can make Quran learning part of their daily lives.</p>
           <p>Learn Quran Centre also offers a 3-day free trial so families can experience the classes and teaching methods before enrolling.</p>
@@ -166,7 +166,7 @@ export const guestPostBlogContent: Record<string, { style: string; content: stri
           <h2 id="quranic-unity">Quranic Unity and Pilgrimage Rituals</h2>
           <p>Hajj is an obligation for every adult Muslim who is able to make the journey (Quran 3:97), but its meaning goes far beyond fulfilling a duty. It is worship that shapes character and turns a person towards what is good. It is an act of equality, a source of unity, and a reminder of what truly matters in this life. It is also da'wah — a message shown through action rather than words.</p>
           <p>The Quran tells us that Allah made people into nations and tribes so that they may know one another, and that the most noble in His sight is the most righteous (Quran 49:13). Hajj puts that verse into practice. It also answers the command to <em>hold firmly to the rope of Allah all together and not be divided</em> (Quran 3:103).</p>
-          <p>To stay spiritually connected for the rest of the year, <a href="https://www.bismillahtours.com/umrah-packages.html">Umrah packages</a> from the USA offer a chance to take part in a highly recommended pilgrimage to the sacred cities. Hajj bears witness to the oneness of Allah and to what it means to be fully human.</p>
+          <p>To stay spiritually connected for the rest of the year, <a href="https://www.bismillahtours.com/umrah-packages.html" rel="sponsored nofollow noopener">Umrah packages</a> from the USA offer a chance to take part in a highly recommended pilgrimage to the sacred cities. Hajj bears witness to the oneness of Allah and to what it means to be fully human.</p>
 
           <h3 id="journey-of-faith">Hajj: A Journey of Faith and Significance</h3>
           <p>Hajj is more than a journey. It follows in the footsteps of the Prophets. It brings the believer close to the story of Prophet Ibrāhīm (peace be upon him), his wife Hājar and their son Ismā'īl, and to the example of Prophet Muhammad ﷺ, who taught the rites of Hajj. Every ritual retells that story of sacrifice, faith and submission: walking between Ṣafā and Marwah (sa'i) recalls Hājar's search for water for her baby, and circling the Ka'bah (ṭawāf) gathers every pilgrim around the House that Ibrāhīm and Ismā'īl raised.</p>
@@ -192,7 +192,7 @@ export const guestPostBlogContent: Record<string, { style: string; content: stri
           <p>The end of Hajj is only the beginning. Pilgrims return transformed, not only in name but in outlook. They are encouraged to carry the spirit of Hajj into daily life: humility, honesty and kindness; leaving pride and shallowness behind; and becoming an example to others — da'wah by deed.</p>
 
           <h2 id="conclusion">Conclusion</h2>
-          <p>Hajj brings the pilgrim back to what is real. Leaving home, comfort and wealth behind is where the journey of spiritual awakening begins. For many, it is the fulfilment of a lifelong intention, and <a href="https://www.bismillahtours.com/umrah-from-atlanta.html">Umrah packages from Atlanta</a> are one convenient way to arrange a pilgrimage to the sacred cities.</p>
+          <p>Hajj brings the pilgrim back to what is real. Leaving home, comfort and wealth behind is where the journey of spiritual awakening begins. For many, it is the fulfilment of a lifelong intention, and <a href="https://www.bismillahtours.com/umrah-from-atlanta.html" rel="sponsored nofollow noopener">Umrah packages from Atlanta</a> are one convenient way to arrange a pilgrimage to the sacred cities.</p>
           <p>The shared experience of the pilgrimage unites the Muslim community as a whole. It encourages brotherhood, good manners, cooperation, humility and self-restraint. Pilgrims return home renewed in faith and commitment, ready to live its lessons every day.</p>`,
   },
   "quran-during-ramadan-umrah": {
@@ -249,7 +249,7 @@ export const guestPostBlogContent: Record<string, { style: string; content: stri
 
           <h2 id="prepare">6. Prepare Before Travelling to Makkah</h2>
           <p>Good preparation can make your Ramadan Umrah experience more organised. Before departure, establish a Quran reading routine at home so that you are familiar with your daily target.</p>
-          <p>If you are planning your <a href="https://www.bismillahtravel.co.uk/ramadan-umrah-packages.html">Ramadan Umrah Journey</a>, consider the following preparations:</p>
+          <p>If you are planning your <a href="https://www.bismillahtravel.co.uk/ramadan-umrah-packages.html" rel="sponsored nofollow noopener">Ramadan Umrah Journey</a>, consider the following preparations:</p>
           <ul>
             <li>Download a reliable Quran application for offline reading.</li>
             <li>Keep a small notebook to record your daily progress.</li>
@@ -273,7 +273,7 @@ export const guestPostBlogContent: Record<string, { style: string; content: stri
 
           <h2 id="final-thoughts">Final Thoughts</h2>
           <p>Completing the Quran during Ramadan while performing Umrah is a rewarding personal goal that requires preparation, consistency, and realistic expectations. By dividing your recitation into manageable portions, making the most of your time at Masjid al-Haram and balancing Quran reading with other acts of worship, you can make meaningful progress throughout the blessed month.</p>
-          <p>If you are planning your Umrah journey from the UK, <a href="https://www.bismillahtravel.co.uk/">Bismillah Travel</a> can help you consider your accommodation and other travel arrangements. Having your trip well organised can allow you to spend more time focusing on your worship and making the most of your spiritual journey.</p>
+          <p>If you are planning your Umrah journey from the UK, <a href="https://www.bismillahtravel.co.uk/" rel="sponsored nofollow noopener">Bismillah Travel</a> can help you consider your accommodation and other travel arrangements. Having your trip well organised can allow you to spend more time focusing on your worship and making the most of your spiritual journey.</p>
           <p>Ultimately, keep your intention sincere, recite at a comfortable pace, and use this blessed month to strengthen your connection with the Quran. May Allah accept your efforts, grant you a blessed Umrah, and make it a spiritually rewarding experience. Ameen.</p>`,
   },
   "ramadan-umrah-checklist": {
@@ -341,7 +341,7 @@ export const guestPostBlogContent: Record<string, { style: string; content: stri
 
           <h3 id="book-early">Book Your Ramadan Umrah Tickets Early</h3>
           <p>Ramadan is one of the busiest periods for Muslims travelling to Saudi Arabia. Many UK pilgrims begin planning several months ahead to secure suitable flights and accommodation.</p>
-          <p>If you are travelling from London, Manchester, Birmingham or another UK city, researching <a href="https://makkahtravel.co.uk/ramadan-umrah-packages"><strong>Ramadan Umrah Tickets</strong></a> early can help you compare departure dates, flight schedules and baggage allowances. Early booking may also provide greater flexibility when selecting travel arrangements that suit your budget.</p>
+          <p>If you are travelling from London, Manchester, Birmingham or another UK city, researching <a href="https://makkahtravel.co.uk/ramadan-umrah-packages" rel="sponsored nofollow noopener"><strong>Ramadan Umrah Tickets</strong></a> early can help you compare departure dates, flight schedules and baggage allowances. Early booking may also provide greater flexibility when selecting travel arrangements that suit your budget.</p>
           <p>Before confirming your tickets, consider whether the flight is direct or connecting, the arrival time, airport transfers and cancellation conditions. Families travelling with children or elderly relatives should also consider journey duration and convenience.</p>
 
           <h3 id="accommodation">Choose Suitable Accommodation</h3>
@@ -400,7 +400,7 @@ export const guestPostBlogContent: Record<string, { style: string; content: stri
           <p>Check airline baggage restrictions before packing.</p>
 
           <h2 id="umrah-packages-2027">8. Consider Suitable Umrah Packages for 2027</h2>
-          <p>For British Muslims planning a future pilgrimage, preparing early can make the journey more organised. Researching <a href="https://makkahtravel.co.uk/umrah-packages-2027"><strong>Umrah packages 2027</strong></a> can help you compare flights, accommodation and transport arrangements before making a decision.</p>
+          <p>For British Muslims planning a future pilgrimage, preparing early can make the journey more organised. Researching <a href="https://makkahtravel.co.uk/umrah-packages-2027" rel="sponsored nofollow noopener"><strong>Umrah packages 2027</strong></a> can help you compare flights, accommodation and transport arrangements before making a decision.</p>
           <p>A suitable package may include return flights from the UK, hotels in Makkah and Madinah, airport transfers, visa assistance where applicable and guided Umrah support.</p>
           <p>Before paying a deposit, check the travel company's credentials and read the booking conditions carefully. UK travellers should also verify whether the provider has the appropriate ATOL protection for the arrangements being sold, where applicable.</p>
           <p>Compare hotel distances, included meals, transfer arrangements, cancellation policies and any additional charges. Understanding what is included will help you avoid unexpected expenses.</p>
@@ -541,7 +541,7 @@ export const guestPostBlogContent: Record<string, { style: string; content: stri
 
           <p>For Muslims living in the United Kingdom, travelling to Makkah during Ramadan requires thoughtful preparation. Because Ramadan is a popular time for Umrah, flights, accommodation, and transport can become highly competitive.</p>
 
-          <p>Planning a <a href="https://www.hajjumrahhub.co.uk/umrah-in-ramadan.html">Ramadan Umrah journey</a> from UK in advance can help pilgrims organise their travel while keeping their attention on worship rather than last-minute arrangements.</p>
+          <p>Planning a <a href="https://www.hajjumrahhub.co.uk/umrah-in-ramadan.html" rel="sponsored nofollow noopener">Ramadan Umrah journey</a> from UK in advance can help pilgrims organise their travel while keeping their attention on worship rather than last-minute arrangements.</p>
 
           <p>Here are some important considerations:</p>
 
@@ -569,7 +569,7 @@ export const guestPostBlogContent: Record<string, { style: string; content: stri
 
           <p>Flight arrangements are another important part of planning a Ramadan pilgrimage. Muslims travelling from the UK should compare airlines, departure airports, baggage allowances, transit times, and arrival options before booking.</p>
 
-          <p>Searching for <a href="https://www.hajjumrahhub.co.uk/umrah-packages-2027.html">Umrah flight tickets 2027</a> early can help travellers explore available routes and plan their journey around their preferred Ramadan dates.</p>
+          <p>Searching for <a href="https://www.hajjumrahhub.co.uk/umrah-packages-2027.html" rel="sponsored nofollow noopener">Umrah flight tickets 2027</a> early can help travellers explore available routes and plan their journey around their preferred Ramadan dates.</p>
 
           <p>When comparing flights, consider the following factors:</p>
 
@@ -664,7 +664,7 @@ export const guestPostBlogContent: Record<string, { style: string; content: stri
     style: S,
     content: `<p>Makkah is the holiest city in Islam and a destination that holds immense spiritual significance for Muslims around the world. For Muslims living in Canada, travelling to Makkah for Umrah or Hajj is often a lifelong dream and an opportunity to strengthen their relationship with Allah Almighty. Beyond performing Tawaf around the Holy Kaaba and offering prayers at Masjid al-Haram, pilgrims can explore several historical Islamic locations connected to the life of Prophet Muhammad ﷺ, his companions, and the early Muslim community. These landmarks preserve important memories of Islam's beginnings and offer valuable lessons about faith, patience, sacrifice, and devotion.</p>
 
-          <p>For Canadian Muslims planning their spiritual journey, exploring Makkah's Islamic heritage can make the experience even more meaningful. Choosing suitable <a href="https://www.kaabahtours.com/umrah-packages.html">Umrah Packages from Canada</a> can help pilgrims organise their flights, accommodation, transportation, and other essential arrangements before departure. Whether travelling from Toronto, Vancouver, Calgary, Ottawa, or Montreal, proper preparation lets Canadian pilgrims spend more time focusing on worship and exploring the historical significance of this blessed city.</p>
+          <p>For Canadian Muslims planning their spiritual journey, exploring Makkah's Islamic heritage can make the experience even more meaningful. Choosing suitable <a href="https://www.kaabahtours.com/umrah-packages.html" rel="sponsored nofollow noopener">Umrah Packages from Canada</a> can help pilgrims organise their flights, accommodation, transportation, and other essential arrangements before departure. Whether travelling from Toronto, Vancouver, Calgary, Ottawa, or Montreal, proper preparation lets Canadian pilgrims spend more time focusing on worship and exploring the historical significance of this blessed city.</p>
 
           <h2 id="why-should-canadian-muslims-explore-the-historical-sites-of-makkah">Why Should Canadian Muslims Explore the Historical Sites of Makkah?</h2>
 
@@ -822,7 +822,7 @@ export const guestPostBlogContent: Record<string, { style: string; content: stri
 
           <p>Some historical sites are located outside central Makkah and require additional transportation. A knowledgeable tour guide can explain their historical backgrounds and help you understand their significance.</p>
 
-          <p>Selecting a reliable <a href="https://www.kaabahtours.com/">Umrah Travel agency</a> can also simplify hotel bookings, airport transfers, local transportation, and other arrangements for Canadian families and first-time pilgrims.</p>
+          <p>Selecting a reliable <a href="https://www.kaabahtours.com/" rel="sponsored nofollow noopener">Umrah Travel agency</a> can also simplify hotel bookings, airport transfers, local transportation, and other arrangements for Canadian families and first-time pilgrims.</p>
 
           <h2 id="conclusion">Conclusion</h2>
 

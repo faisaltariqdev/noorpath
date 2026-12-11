@@ -66,3 +66,19 @@ test("built commercial pages show no monthly prices", { skip: !existsSync(OUT) &
     for (const re of BANNED) assert.doesNotMatch(text, re, `${page}: ${re}`);
   }
 });
+
+// Guest posts must not pass ranking credit: every outside link (except scholarly
+// citations on quran.com / sunnah.com) needs rel="sponsored nofollow".
+test("guest post outside links are sponsored/nofollow", () => {
+  const s = read("src/data/blogContentGuestPosts.ts");
+  const bad = [...s.matchAll(/<a\b[^>]*>/g)]
+    .map((m) => m[0])
+    .filter((tag) => /href="https?:\/\//.test(tag))
+    .filter((tag) => !/href="https?:\/\/(www\.)?(noorpath\.online|quran\.com|sunnah\.com)/.test(tag))
+    .filter((tag) => !/rel="[^"]*\bsponsored\b[^"]*\bnofollow\b/.test(tag));
+  assert.deepEqual(bad, [], "guest post links without rel=\"sponsored nofollow\"");
+  const page = read("src/app/blog/[slug]/page.tsx");
+  const bylines = [...page.matchAll(/<a href=\{post\.guestAuthorUrl\}[^>]*>/g)].map((m) => m[0]);
+  assert.ok(bylines.length > 0, "guest author byline link not found");
+  for (const tag of bylines) assert.match(tag, /rel="sponsored nofollow/);
+});
