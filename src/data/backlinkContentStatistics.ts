@@ -120,6 +120,7 @@ export const backlinkContentStatistics: Record<
 
 <a class="download-link" href="/resources/muslim-population-uk-usa.csv" download>Download the source table as CSV</a>
 <p class="small-note">Retrieval date for the linked ONS and Pew pages: 15 July 2026. Check the source pages for revisions before reusing the dataset.</p>
+<p class="small-note">Licence: this NoorPath compilation is shared under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a>. You may reuse it with credit to NoorPath Academy (noorpath.online). The underlying figures stay subject to the original sources' terms: ONS (Open Government Licence) and Pew Research Center.</p>
 
 <h2 id="what-the-uk-number-says">What does the England and Wales census data reveal about Muslim demographics?</h2>
 <p>The ONS religion bulletin for Census 2021 reports 3.9 million people identifying as Muslim, equal to 6.5% of the population of England and Wales. Both parts matter. The count is the published number for the category, while the percentage places that category within the census population. Neither part should be silently expanded beyond the geography named by the source.</p>
@@ -320,6 +321,7 @@ export const backlinkContentStatistics: Record<
 
 <a class="download-link" href="/resources/internet-access-nine-markets.csv" download>Download the source-precision data as CSV</a>
 <p class="small-note">World Bank glossary and API retrieved 15 July 2026. The CSV is intended to retain the stated values and years rather than values rounded for page display.</p>
+<p class="small-note">Licence: this NoorPath compilation is shared under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a>. You may reuse it with credit to NoorPath Academy (noorpath.online). The underlying figures stay subject to the original sources' terms: World Bank (CC BY 4.0).</p>
 
 <h2 id="indicator-meaning">What IT.NET.USER.ZS measures</h2>
 <p>The World Bank indicator is named “Individuals using the Internet (% of population).” For this reference, internet use means individuals who used the internet from any location in the last three months. The unit is a percentage of population. The measure concerns people and recent use; it should not be renamed “households with broadband” or “broadband coverage.” Those are different concepts with different denominators and collection requirements.</p>

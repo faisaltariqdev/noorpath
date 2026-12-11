@@ -353,6 +353,8 @@ export default async function BlogPostPage({ params }: Props) {
               ),
               variableMeasured: asset.datasetMetadata.variableMeasured,
               isAccessibleForFree: true,
+              license: "https://creativecommons.org/licenses/by/4.0/",
+              creditText: "NoorPath Academy (noorpath.online)",
               distribution: {
                 "@type": "DataDownload",
                 encodingFormat: "text/csv",
