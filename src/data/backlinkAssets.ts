@@ -37,7 +37,7 @@ const DATE = "2026-07-15";
 const CATEGORY = "Quran Learning Resources";
 const AUTHOR = "Faisal Tariq";
 const AUTHOR_TITLE = "Founder";
-const AUTHOR_SLUG = "founder";
+const AUTHOR_SLUG = "faisal-tariq";
 
 const ONS_CENSUS_RELIGION_URL =
   "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/bulletins/religionenglandandwales/census2021";
@@ -335,7 +335,7 @@ export const backlinkAssets: BacklinkAsset[] = [
   },
   {
     slug: "quran-memorization-retention-research",
-    title: "Quran Memorization Retention Research",
+    title: "Quran Memorization Retention: What the Research Says",
     description:
       "Review spacing, retrieval practice and sleep research that may inform Quran memorization while recognising limits in direct evidence.",
     category: CATEGORY,

@@ -285,6 +285,16 @@ export default function NooraniQaidaHubPage() {
                 </Link>
               ))}
             </div>
+            <h3 style={{ marginTop: "1.5rem" }}>All {QAIDA_LESSONS.length} lessons in order</h3>
+            <ol style={{ columns: "16rem", columnGap: "2rem", marginTop: ".75rem", paddingLeft: "1.25rem" }}>
+              {QAIDA_LESSONS.map((topic) => (
+                <li key={topic.slug} style={{ marginBottom: ".35rem" }}>
+                  <Link href={`${QAIDA_BASE_PATH}/lessons/${topic.slug}`} style={{ color: "var(--emerald)", fontWeight: 600 }}>
+                    {topic.title}
+                  </Link>
+                </li>
+              ))}
+            </ol>
             <div style={{ textAlign: "center", marginTop: "1.25rem" }}>
               <Link href={`${QAIDA_BASE_PATH}/lessons/fatha`} style={{ color: "var(--emerald)", fontWeight: 700, fontSize: ".95rem", textDecoration: "none" }}>
                 Start Interactive Lessons Step-by-Step (Lesson 1: Fatha) →
@@ -297,7 +307,7 @@ export default function NooraniQaidaHubPage() {
             <h2 id="tajweed-heading">Foundational Tajweed topics</h2>
             <div className="qaida-grid qaida-grid-topics">
               {QAIDA_TAJWEED_TOPICS.slice(0, 4).map((topic) => (
-                <Link key={topic.slug} href={`${QAIDA_BASE_PATH}/tajweed/${topic.slug}`} className="qaida-card">
+                <Link key={topic.slug} href={`${QAIDA_BASE_PATH}/tajweed#${topic.slug}`} className="qaida-card">
                   <span className="arabic" lang="ar" dir="rtl" style={{ color: "var(--emerald)", fontSize: "1.5rem" }}>{topic.arabicTitle}</span>
                   <h3>{topic.title}</h3>
                   <p>{topic.summary}</p>

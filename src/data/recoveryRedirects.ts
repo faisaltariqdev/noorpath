@@ -29,6 +29,19 @@ export const RECOVERY_REDIRECTS: Record<string, string> = {
   ...letterRedirects,
   // Phase 1c: template city page with no unique local content -> country hub.
   "/online-quran-classes/abuja": "/locations/online-quran-classes-nigeria",
+  // Phase 2a: thin posts published 8 Dec 2026 that split the jazakallah queries. Their
+  // unique parts (Arabic for a woman/group, pronunciation, other replies) moved to the winner.
+  "/blog/jazakallah-khair-reply": "/blog/jazakallah-khair-meaning",
+  "/blog/jazakallah-khair-in-arabic": "/blog/jazakallah-khair-meaning",
+  // Phase 2a: /author/founder was a byte-identical copy of the founder's author page.
+  "/author/founder": "/author/faisal-tariq",
+  // Phase 2a: seven near-duplicate single-rule Tajweed pages -> one Tajweed basics page.
+  ...Object.fromEntries(
+    ["makharij", "noon-sakinah-tanween", "meem-sakinah", "madd", "qalqalah", "ghunnah", "waqf"].map((rule) => [
+      `/noorani-qaida/tajweed/${rule}`,
+      "/noorani-qaida/tajweed",
+    ]),
+  ),
 };
 
 /** Phase 1b: thin native-language pages (English lessons only), no traffic and no backlinks. */

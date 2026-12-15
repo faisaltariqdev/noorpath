@@ -1059,6 +1059,8 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </ul>
           <p>You may repeat Istikhara up to seven days if the matter remains unclear — some scholars cite the narration of Anas (رضي الله عنه) encouraging repetition.</p>
 
+          <p>Deciding on a marriage proposal? See <a href="/blog/istikhara-for-marriage-step-by-step">Istikhara for marriage, step by step</a>, which walks through praying it for a specific proposal.</p>
+
           <h2 id="conditions">Etiquettes for the best result</h2>
           <ul>
             <li>Pray with full conviction that Allah will choose what is best.</li>
@@ -2112,6 +2114,15 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <strong>Why learn these phrases?</strong> These are not just words — each one is a form of dhikr (remembrance of Allah) that carries reward and keeps the heart connected to Allah throughout the day. The Prophet ﷺ said the words most beloved to Allah are four: Subhanallah, Alhamdulillah, La ilaha illallah, and Allahu Akbar. (Sahih Muslim 2137)
           </div>
 
+          <h3>More phrase guides</h3>
+          <ul>
+            <li><a href="/blog/assalamu-alaikum-meaning-and-reply">Assalamu alaikum: meaning and reply</a></li>
+            <li><a href="/blog/barakallah-meaning">Barakallah: meaning and reply</a></li>
+            <li><a href="/blog/ameen-meaning-in-islam">Ameen: meaning in Islam</a></li>
+            <li><a href="/blog/la-hawla-wa-la-quwwata-illallah-meaning">La hawla wa la quwwata illa billah: meaning</a></li>
+            <li><a href="/blog/fi-amanillah-meaning">Fi amanillah: meaning</a></li>
+          </ul>
+
           <h2>Frequently Asked Questions</h2>
           <details class="faq-acc"><summary>What are the most common Islamic phrases? <span>+</span></summary><p>The most common Islamic phrases are: Bismillah (in the name of Allah), Alhamdulillah (all praise to Allah), Subhanallah (glory be to Allah), Allahu Akbar (Allah is the Greatest), Mashallah (what Allah has willed), Inshallah (if Allah wills), Astaghfirullah (I seek Allah's forgiveness), JazakAllah Khair (may Allah reward you), and Assalamu Alaikum (peace be upon you).</p></details>
           <details class="faq-acc"><summary>What do Muslims say to praise Allah? <span>+</span></summary><p>Muslims praise Allah with four beloved phrases: Subhanallah (glory be to Allah), Alhamdulillah (all praise to Allah), La ilaha illallah (there is no god but Allah), and Allahu Akbar (Allah is the Greatest). The Prophet ﷺ said these are the most beloved words to Allah (Sahih Muslim 2137). Together they are known as the "four pillars of dhikr."</p></details>
@@ -2290,7 +2301,6 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <h2 id="reply-table">How do you reply to Jazakallah Khair in Arabic and English?</h2>
-          <p>See also: <a href="/blog/jazakallah-khair-reply">full reply guide (man, woman, group)</a> and <a href="/blog/jazakallah-khair-in-arabic">jazakallah khair in Arabic with pronunciation</a>.</p>
           <table class="np-table">
             <thead>
               <tr><th>Person You Are Replying To</th><th>Arabic Response</th><th>Transliteration</th><th>English Meaning</th></tr>
@@ -2303,6 +2313,26 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
               <tr><td>Formal Sunnah Alternative</td><td>وَأَنْتُمْ فَجَزَاكُمُ اللَّهُ خَيْرًا</td><td>Wa antum fa jazakumullahu khairan</td><td>And may Allah reward you with good too</td></tr>
             </tbody>
           </table>
+
+          <h2 id="in-arabic">How do you write Jazakallah Khair in Arabic for a man, a woman or a group?</h2>
+          <p>The dua itself changes its ending depending on who you are thanking, in the same way the reply does.</p>
+          <table class="np-table">
+            <thead>
+              <tr><th>Thanking</th><th>Arabic</th><th>Transliteration</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>A man</td><td>جَزَاكَ اللَّهُ خَيْرًا</td><td>Jazākallāhu khairan</td></tr>
+              <tr><td>A woman</td><td>جَزَاكِ اللَّهُ خَيْرًا</td><td>Jazākillāhu khairan</td></tr>
+              <tr><td>A group</td><td>جَزَاكُمُ اللَّهُ خَيْرًا</td><td>Jazākumullāhu khairan</td></tr>
+            </tbody>
+          </table>
+
+          <h3 id="pronounce">How to pronounce it</h3>
+          <ul>
+            <li>Say it in five beats: <strong>ja-zaa-kal-laa-hu khai-ran</strong>. Stretch the long “aa” in <em>jazaa</em> and in <em>Allah</em>.</li>
+            <li>The “kh” in <em>khairan</em> is a rough sound from the back of the throat, close to the “ch” in the Scottish word “loch”. It is not an English “k”.</li>
+            <li>For a woman the “ka” becomes “ki” (<em>jazaki</em>); for a group it becomes “kum” (<em>jazakum</em>).</li>
+          </ul>
 
           <h2 id="variants">What are the common spelling variants of Jazakallah?</h2>
           <p>You may see this gratitude dua written in various forms across digital searches: <strong>Jazakallah</strong>, <strong>JazakAllah</strong>, <strong>Jazak Allah</strong>, <strong>Jazakallahu Khairan</strong>, <strong>Jazak Allahu Khair</strong>, and <strong>JazakiAllah</strong> (feminine). The most complete and grammatically sunnah form is <em>JazakAllahu Khairan</em>.</p>
@@ -2388,6 +2418,14 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
               </tbody>
             </table>
           </div>
+
+          <h3 id="other-replies">Other replies you may hear</h3>
+          <p>There is no single required wording for the reply. Besides <em>wa iyyak</em>, people commonly say:</p>
+          <ul>
+            <li><strong>“Ameen”</strong>, because <em>jazakallahu khairan</em> is itself a dua. Adding <em>wa iyyak</em> makes the reply more complete.</li>
+            <li><strong>“Barakallahu feek”</strong> (بَارَكَ اللَّهُ فِيكَ), “May Allah bless you.” See <a href="/blog/barakallah-meaning">barakallah meaning</a>.</li>
+            <li><strong>“Afwan”</strong>, the everyday Arabic for “you are welcome”.</li>
+          </ul>
 
           <div class="gold-box">
             <strong>Common spelling variations:</strong> JazakAllah, Jazak Allah, JazakAllahu Khairan, Jazakumullah Khair — these are all transliterations of the same Arabic phrase. "JazakAllahu Khairan" is the most complete and grammatically correct form.

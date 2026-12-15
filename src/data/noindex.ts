@@ -19,6 +19,8 @@ export const NOINDEX_BLOG_SLUGS = new Set<string>([
   "ramadan-umrah-checklist",
   "ramadan-in-makkah",
   "historical-islamic-sites-to-visit-in-makkah",
+  // 15 Dec 2026 (recovery phase 2b): off the academy's teaching topic; no impressions in 3 months.
+  "islamic-dream-interpretation",
 ]);
 
 export const NOINDEX_ROBOTS = { index: false, follow: true } as const;

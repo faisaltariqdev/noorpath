@@ -18,6 +18,7 @@
     "seo:schema": "node scripts/seo/validate-schema-inventory.mjs",
     "seo:faq-honesty": "node scripts/seo/validate-blog-faq-honesty.mjs",
     "seo:links": "node scripts/seo/check-internal-links.mjs",
+    "seo:recovery-guard": "node scripts/seo/check-built-recovery.mjs",
     "seo:hooks": "node scripts/seo/install-git-hooks.mjs",
     "seo:gsc:enable": "node scripts/seo/enable-gsc-mcp.mjs",
     "seo:all": "node scripts/seo/seo-agent.mjs && node scripts/seo/validate-schema-inventory.mjs && node scripts/seo/audit-site.mjs",

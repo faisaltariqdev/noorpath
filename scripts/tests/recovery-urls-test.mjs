@@ -18,7 +18,7 @@ const slugsIn = (file) => [...read(file).matchAll(/^\s+"?slug"?:\s*"([a-z0-9-]+)
 
 // recoveryRedirects.ts is plain data; pull the literals out without a TS loader.
 const recoverySrc = read("src/data/recoveryRedirects.ts");
-const GONE_PATHS = [...recoverySrc.slice(recoverySrc.indexOf("GONE_PATHS")).matchAll(/"(\/[a-z0-9-]+)"/g)].map((m) => m[1]);
+const GONE_PATHS = [...recoverySrc.slice(recoverySrc.indexOf("export const GONE_PATHS")).matchAll(/"(\/[a-z0-9-]+)"/g)].map((m) => m[1]);
 const families = [...recoverySrc.matchAll(/"([a-z0-9-]+)": \[([^\]]+)\]/g)].map((m) => ({
   family: m[1],
   letters: [...m[2].matchAll(/"([a-z]+)"/g)].map((x) => x[1]),
@@ -70,6 +70,14 @@ test("Abuja city page is gone from the city list and from links", () => {
   }
 });
 
+test("footer links only to indexable city pages", () => {
+  const indexable = read("src/data/cities.ts").match(/INDEXABLE_CITY_SLUGS = new Set<string>\(\[\s*([^\]]+)\]/)[1];
+  const allowed = new Set([...indexable.matchAll(/"([a-z-]+)"/g)].map((m) => m[1]));
+  const linked = [...read("src/components/Footer.tsx").matchAll(/"\/online-quran-classes\/([a-z-]+)"/g)].map((m) => m[1]);
+  assert.ok(linked.length > 0);
+  assert.deepEqual(linked.filter((s) => !allowed.has(s)), [], "footer links to noindex city pages");
+});
+
 const OUT = process.env.FACTS_OUT_DIR;
 test("built _redirects has the recovery 301s and no 410 path", { skip: !OUT && "FACTS_OUT_DIR not set" }, () => {
   const redirects = readFileSync(join(OUT, "_redirects"), "utf8");
@@ -80,6 +88,21 @@ test("built _redirects has the recovery 301s and no 410 path", { skip: !OUT && "
     assert.ok(existsSync(join(OUT, `noorani-qaida/arabic-letters/${family}.html`)) || existsSync(join(OUT, `noorani-qaida/arabic-letters/${family}/index.html`)), `${family} page not built`);
   }
   assert.match(redirects, /^\/online-quran-classes\/abuja \/locations\/online-quran-classes-nigeria 301$/m);
+  for (const [from, to] of [
+    ["/blog/jazakallah-khair-reply", "/blog/jazakallah-khair-meaning"],
+    ["/blog/jazakallah-khair-in-arabic", "/blog/jazakallah-khair-meaning"],
+    ["/author/founder", "/author/faisal-tariq"],
+    ["/noorani-qaida/tajweed/makharij", "/noorani-qaida/tajweed"],
+    ["/noorani-qaida/tajweed/waqf", "/noorani-qaida/tajweed"],
+  ]) {
+    assert.ok(redirects.split("\n").includes(`${from} ${to} 301`), `missing 301 ${from} -> ${to}`);
+    assert.ok(!existsSync(join(OUT, `${from.slice(1)}.html`)), `${from} still built`);
+  }
+  // No redirect may point at another redirect or at a 410 page.
+  const rules = redirects.split("\n").filter((l) => / 301$/.test(l) && !l.includes("*")).map((l) => l.split(" "));
+  const sources = new Set(rules.map(([f]) => f));
+  const chains = rules.filter(([, t]) => sources.has(t.split("#")[0]) || GONE_PATHS.includes(t));
+  assert.deepEqual(chains, [], "redirect chains");
   for (const p of GONE_PATHS) {
     assert.ok(!existsSync(join(OUT, `${p.slice(1)}.html`)) && !existsSync(join(OUT, p.slice(1), "index.html")), `${p} still built`);
   }

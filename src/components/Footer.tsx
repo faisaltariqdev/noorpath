@@ -56,19 +56,14 @@ const priorityCountries = [
   { href: "/locations/online-quran-classes-saudi-arabia", label: "🇸🇦 Saudi Arabia" },
 ];
 
+// Only indexable city pages are linked sitewide (recovery phase 2d). Noindex city pages are
+// reached through their country hub instead; scripts/tests/recovery-urls-test.mjs checks this.
 const popularCities = [
   { href: "/online-quran-classes/london", label: "🇬🇧 London" },
   { href: "/online-quran-classes/birmingham", label: "🇬🇧 Birmingham" },
-  { href: "/online-quran-classes/manchester", label: "🇬🇧 Manchester" },
-  { href: "/online-quran-classes/new-york", label: "🇺🇸 New York" },
-  { href: "/online-quran-classes/toronto", label: "🇨🇦 Toronto" },
-  { href: "/online-quran-classes/sydney", label: "🇦🇺 Sydney" },
-  { href: "/online-quran-classes/mississauga", label: "🇨🇦 Mississauga" },
-  { href: "/online-quran-classes/brampton", label: "🇨🇦 Brampton" },
-  { href: "/online-quran-classes/calgary", label: "🇨🇦 Calgary" },
-  { href: "/online-quran-classes/washington-dc", label: "🇺🇸 Washington DC" },
-  { href: "/online-quran-classes/brisbane", label: "🇦🇺 Brisbane" },
-  { href: "/online-quran-classes/perth", label: "🇦🇺 Perth" },
+  { href: "/online-quran-classes/glasgow", label: "🇬🇧 Glasgow" },
+  { href: "/online-quran-classes/los-angeles", label: "🇺🇸 Los Angeles" },
+  { href: "/online-quran-classes/mumbai", label: "🇮🇳 Mumbai" },
 ];
 
 export default function Footer() {

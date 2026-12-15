@@ -22,7 +22,7 @@ export interface BlogPost {
 
 const AUTHOR = "Faisal Tariq";
 const AUTHOR_TITLE = "Islamic Education Specialist & Quran Learning Expert";
-const AUTHOR_SLUG = "founder";
+const AUTHOR_SLUG = "faisal-tariq";
 
 export const blogPosts: BlogPost[] = [
   ...backlinkAssets,
@@ -50,32 +50,6 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min",
     keywords: ["ameen meaning", "ameen meaning in islam", "amin meaning in islam", "ameen after fatiha", "what does ameen mean"],
     excerpt: "What ameen means, when Muslims say it and how to pronounce it correctly.",
-    author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
-  },
-  {
-    slug: "jazakallah-khair-reply",
-    title: "Reply to Jazakallah Khair: Man, Woman & Group",
-    description:
-      "How to reply to jazakallah khair: wa iyyak, wa iyyaki for a woman, and fuller duas, with Arabic and transliteration.",
-    category: "Dhikr & Duas",
-    date: "2026-12-08",
-    updatedAt: "2026-12-08",
-    readTime: "3 min",
-    keywords: ["jazakallah reply", "reply to jazakallah khair", "jazakallah khairan reply", "reply to jazakallah khair to female", "wa iyyak meaning"],
-    excerpt: "The reply to jazakallah khair for a man, a woman and a group.",
-    author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
-  },
-  {
-    slug: "jazakallah-khair-in-arabic",
-    title: "Jazakallah Khair in Arabic: Writing & Pronunciation",
-    description:
-      "Jazakallah khair in Arabic for a man, woman and group, with transliteration, pronunciation tips and the correct reply.",
-    category: "Dhikr & Duas",
-    date: "2026-12-08",
-    updatedAt: "2026-12-08",
-    readTime: "3 min",
-    keywords: ["jazakallah khair in arabic", "jazakallah in arabic", "jazak allah khair in arabic", "jazakallah khairan in arabic", "jazakallah arabic writing"],
-    excerpt: "Jazakallah khair written in Arabic with pronunciation for a man, woman and group.",
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {
@@ -238,7 +212,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "sayyidul-istighfar-arabic-english",
-    title: "Sayyidul Istighfar — Arabic, Transliteration, English & Virtue",
+    title: "Sayyidul Istighfar: Arabic, Transliteration and English",
     description:
       "Sayyidul Istighfar, the master dua for forgiveness (Sahih al-Bukhari): full Arabic, easy transliteration, English meaning, its reward and when to recite it.",
     category: "Dhikr & Duas",
@@ -257,7 +231,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "manzil-dua-protection-ruqyah",
-    title: "Manzil Dua — Quranic Verses for Protection & Ruqyah",
+    title: "Manzil Dua: Quran Verses for Protection and Ruqyah",
     description:
       "Manzil dua: 33 Quranic verses recited for protection and ruqyah. Which verses it contains, how and when to recite it, and the correct belief behind it.",
     category: "Dhikr & Duas",
@@ -347,7 +321,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dua-for-success-exams",
-    title: "Dua for Success & Exams — Powerful Duas from Quran & Sunnah",
+    title: "Dua for Success in Exams in Arabic and English",
     description: "Dua for success in exams and studies from the Quran and Sunnah, including Rabbi zidni ilma — Arabic, transliteration, English meaning and a pre-exam routine.",
     category: "Dhikr & Duas",
     date: "2026-07-13",
@@ -383,7 +357,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "rabbana-atina-fid-dunya",
-    title: "Rabbana Atina Fid Dunya (2:201) — Full Arabic, English & Meaning",
+    title: "Rabbana Atina Fid Dunya Hasanah: Arabic and Meaning",
     description: "Quran 2:201 Rabbana Atina Fid Dunya — Arabic, transliteration, English meaning, word-by-word explanation, and when to recite this dua.",
     category: "Dhikr & Duas",
     date: "2026-07-13",
@@ -401,7 +375,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dua-for-forgiveness-istighfar",
-    title: "Dua for Forgiveness (Istighfar) — Best Duas, Arabic & English",
+    title: "Dua for Forgiveness (Istighfar) in Arabic and English",
     description: "Best dua for forgiveness in Islam — Sayyid al-Istighfar, Astaghfirullah and Quranic duas in Arabic and English, how often to recite and sincere Tawbah.",
     category: "Dhikr & Duas",
     date: "2026-07-13",
@@ -419,7 +393,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-to-do-ghusl-step-by-step",
-    title: "How to Do Ghusl Step by Step — Complete Guide (Men & Women)",
+    title: "Ghusl Steps for Men and Women: How to Do Ghusl",
     description: "How to do ghusl step by step according to the Sunnah: intention, washing order, what invalidates it, differences for men and women, and common mistakes.",
     category: "Salah & Worship",
     date: "2026-07-13",
@@ -436,7 +410,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "labbaik-allahumma-labbaik",
-    title: "Labbaik Allahumma Labbaik — Meaning, Arabic & Talbiyah Explained",
+    title: "Labbaik Allahumma Labbaik: Talbiyah Meaning in English",
     description: "Labbaik Allahumma labbaik meaning in English — the Talbiyah of Hajj and Umrah, with full Arabic, transliteration, word-by-word meaning and when to recite it.",
     category: "Islamic Knowledge",
     date: "2026-07-13",
@@ -546,7 +520,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "evil-eye-dua-nazar-ruqyah",
-    title: "Evil Eye Dua (Nazar) — Protection, Ruqyah, Symptoms & Surahs",
+    title: "Dua for Nazar (Evil Eye) in Arabic and English",
     description: "Evil eye (nazar) dua for protection in Islam: Ruqyah from the Quran (Ayatul Kursi, Al-Falaq, An-Nas), symptoms, what to say when admiring, and protecting kids.",
     category: "Dhikr & Duas",
     date: "2026-07-10",
@@ -658,7 +632,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "tahajjud-prayer",
-    title: "Tahajjud Prayer — How to Pray, Best Time, Rakats & Benefits",
+    title: "How to Pray Tahajjud: Time, Rakats and Step by Step",
     description: "How to pray Tahajjud: the best time, how many rakats, a step-by-step method, duas to make and its benefits from the Quran and Hadith.",
     category: "Salah & Worship",
     date: "2026-07-09",
@@ -863,7 +837,7 @@ export const blogPosts: BlogPost[] = [
       "Jazakallah Khair = 'May Allah reward you with good'. Reply: Wa iyyak (to a man), Wa iyyaki (to a woman), Wa iyyakum (group). Arabic and when to say it.",
     category: "Dhikr & Duas",
     date: "2026-07-03",
-    updatedAt: "2026-11-03",
+    updatedAt: "2026-12-15",
     readTime: "7 min",
     keywords: [
       "jazakallah khair meaning", "jazakallah meaning", "jazakallah khair", "jazakallahu khairan meaning",
@@ -951,7 +925,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "ayatul-kursi-arabic-english-benefits",
-    title: "Ayatul Kursi in Arabic & English — Meaning & Benefits",
+    title: "Ayatul Kursi in Arabic and English: Text, Meaning, Benefits",
     description: "Read Ayatul Kursi in Arabic with English translation, transliteration, meaning, word-by-word explanation, benefits and when to recite it.",
     category: "Quran",
     date: "2025-08-01",
@@ -1063,7 +1037,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "mashallah-meaning",
-    title: "Mashallah Meaning in English — When to Say It & How to Reply",
+    title: "Mashallah Meaning and Mashallah Barakallahu Feek",
     description: "Mashallah (ما شاء الله) means 'What Allah has willed'. When to say it, how to reply, what 'Mashallah Barakallahu feek' means, and its link to the evil eye.",
     category: "Dhikr & Duas",
     date: "2025-12-10",
@@ -1131,7 +1105,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "surah-al-fatiha-arabic-english",
-    title: "Surah Al-Fatiha: Arabic Text, English Translation & Meaning",
+    title: "Surah Al-Fatiha: Arabic, English Translation and Meaning",
     description: "Complete Surah Al-Fatiha guide: full Arabic text, word-by-word English translation, tafsir, virtues, and how it is the cornerstone of every salah.",
     category: "Quran Learning",
     date: "2026-04-10",
@@ -1142,7 +1116,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "best-online-quran-academy-guide",
-    title: "Best Online Quran Academy 2026 — How to Choose & What to Look For",
+    title: "How to Choose an Online Quran Academy: What to Check",
     description: "How to choose the best online Quran academy: compare tutor credentials, safeguarding, lesson format, pricing, trial terms and red flags before you pay.",
     category: "Online Learning",
     date: "2026-05-01",
@@ -1175,7 +1149,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "online-quran-classes-for-kids-parent-guide",
-    title: "Best Online Quran Classes for Kids — 2026 Parent Guide",
+    title: "Online Quran Classes for Kids: A Parent's Guide",
     description: "Choosing online Quran classes for kids: a safety checklist, how to vet tutors, what monthly fees usually cover and how to judge the curriculum.",
     category: "Online Learning",
     date: "2026-06-24",
@@ -1229,7 +1203,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "inshallah-meaning-in-english",
-    title: "Inshallah Meaning — If Allah Wills (Arabic + FAQ)",
+    title: "Inshallah Meaning in English, Arabic Spelling and Usage",
     description:
       "Inshallah means “If Allah wills” (إن شاء الله). When to say it, how to reply, Inshallah vs Mashallah, and its Quran source (18:23–24).",
     category: "Dhikr & Duas",
@@ -1277,7 +1251,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "online-quran-classes-cost-pricing-guide",
-    title: "Online Quran Classes Cost in 2026: Monthly & Hourly Price Guide",
+    title: "Online Quran Classes Cost: What Affects the Price",
     description:
       "Online Quran classes typically cost $4–$25 per class. 2026 breakdown per hour and per month, kids vs adults, Hifz vs Tajweed, sibling discounts and free trials.",
     category: "Quran Learning",
@@ -1429,7 +1403,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "inna-lillahi-wa-inna-ilayhi-rajiun-meaning",
-    title: "Inna Lillahi Wa Inna Ilayhi Rajiun Meaning — When to Say It",
+    title: "Inna Lillahi Wa Inna Ilayhi Rajiun: Meaning and Arabic",
     description:
       "Inna lillahi wa inna ilayhi rajiun means 'Indeed we belong to Allah, and to Him we return' (Quran 2:156). When to say it, how to reply and the dua for loss.",
     category: "Islamic Knowledge",
@@ -1467,7 +1441,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "islamic-months-names-in-order",
-    title: "12 Islamic Months in Order — Names, Meanings & Key Dates",
+    title: "Islamic Months Names in Order: All 12 Hijri Months",
     description:
       "All 12 Islamic months in order, Muharram to Dhul Hijjah, with Arabic names, meanings, the four sacred months and key dates like Ramadan, Eid, Ashura and Hajj.",
     category: "Islamic Knowledge",
@@ -1678,7 +1652,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dua-before-school-for-kids",
-    title: "Dua Before School for Kids: Arabic, English & Morning Routine",
+    title: "Dua Before School for Kids in Arabic and English",
     description:
       "Best short dua before school for kids: leaving-home Sunnah, Rabbi zidni ilma, 2-minute morning routine, age tips, and a parent prayer for the school day.",
     category: "Dhikr & Duas",
@@ -2680,7 +2654,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dua-for-sick-person-arabic-english",
-    title: "Dua for Sick Person — Arabic, English & Prophetic Shifa Duas",
+    title: "Dua for a Sick Person in Arabic and English",
     description:
       "Dua for a sick person in Islam: the Allahumma Rabban-nas shifa dua, a dua for pain and what to say when visiting the sick — in Arabic and English.",
     category: "Dhikr & Duas",
@@ -2723,7 +2697,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-to-do-tayammum-step-by-step",
-    title: "How to Do Tayammum Step by Step — Dry Ablution Guide",
+    title: "Tayammum Steps: How to Perform Tayammum Correctly",
     description:
       "How to do tayammum step by step: when it is allowed, clean-earth method, what ends tayammum, illness/travel notes, and how it relates to wudu and ghusl.",
     category: "Prayer & Worship",

@@ -783,8 +783,6 @@ export const BLOG_CLUSTERS = [
       { slug: "assalamu-alaikum-meaning-and-reply", label: "Assalamu alaikum meaning and reply" },
       { slug: "ameen-meaning-in-islam", label: "Ameen meaning" },
       { slug: "fi-amanillah-meaning", label: "Fi amanillah meaning" },
-      { slug: "jazakallah-khair-reply", label: "Reply to jazakallah khair" },
-      { slug: "jazakallah-khair-in-arabic", label: "Jazakallah khair in Arabic" },
       { slug: "dua-for-success-exams", label: "Dua for success and exams" },
       { slug: "dua-for-marriage", label: "Dua for marriage" },
       { slug: "rabbana-atina-fid-dunya", label: "Rabbana Atina Fid Dunya" },

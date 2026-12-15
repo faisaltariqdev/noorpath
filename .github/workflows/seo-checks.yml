@@ -58,6 +58,16 @@ jobs:
       - name: SEO agent
         run: npm run seo:agent
 
+      # Search-recovery guard on the Cloudflare static export: sitemap has no noindex/410/redirected
+      # URL, home/nav/footer link only to indexable pages, no hidden text, no broken internal links.
+      # Also checks the built _redirects. Reads files only; nothing is submitted to Search Console.
+      - name: Recovery guard (static export)
+        run: |
+          node scripts/cloudflare-build.mjs
+          OUT="$(node -p "require('os').tmpdir()")/noorpath-cf-build/out"
+          node scripts/seo/check-built-recovery.mjs "$OUT"
+          FACTS_OUT_DIR="$OUT" npm run test:recovery
+
       # Orphan budget is a ratchet: lower it as orphans are fixed, never raise it.
       # Any newly broken internal link fails regardless of this number.
       - name: Internal link integrity

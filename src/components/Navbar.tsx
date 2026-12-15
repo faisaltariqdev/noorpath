@@ -18,7 +18,6 @@ const primaryLinks = [
 
 /* Grouped under a "More" dropdown */
 const moreLinks = [
-  { href: "/holy-quran/para/1", label: "📖 Holy Quran Reader" },
   { href: "/tools", label: "🧮 Islamic Tools & Calculators" },
   { href: "/noorani-qaida", label: "Noorani Qaida" },
   { href: "/online-quran-classes-for-kids", label: "Kids Classes" },
@@ -56,8 +55,8 @@ const countryGroups: { region: string; countries: [slug: string, label: string][
     region: "Asia & Africa",
     countries: [
       ["pakistan", "Pakistan"], ["india", "India"], ["bangladesh", "Bangladesh"], ["indonesia", "Indonesia"],
-      ["malaysia", "Malaysia"], ["singapore", "Singapore"], ["hong-kong", "Hong Kong"], ["nigeria", "Nigeria"],
-      ["south-africa", "South Africa"], ["japan", "Japan"], ["china", "China"], ["russia", "Russia"],
+      ["malaysia", "Malaysia"], ["singapore", "Singapore"], ["nigeria", "Nigeria"], ["south-africa", "South Africa"],
+      // Hong Kong, Japan, China and Russia hubs are noindex (Dec 2026), so they are not in the menu.
     ],
   },
 ];
