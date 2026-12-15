@@ -1156,7 +1156,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           <div class="audio-card">
             <div style="font-size:2rem;line-height:1;">🎧</div>
             <div>
-              <strong>Audio &amp; Pronunciation Guide:</strong> Listen and repeat each phrase slowly to master the soft and heavy throat letters. Strengthen letter recognition with our <a href="/courses/noorani-qaida-online">Noorani Qaida online</a> foundation course, play our free <a href="/noorani-qaida/games">Noorani Qaida Games &amp; Quizzes</a> to practice letter sounds and vowels, and learn letter articulation points in the <a href="/noorani-qaida/tajweed/makharij">Makharij Pronunciation Guide</a>. For personalized feedback, explore our experienced <a href="/courses/tajweed-classes-online">Tajweed classes online</a> at NoorPath Academy for families worldwide.
+              <strong>Audio &amp; Pronunciation Guide:</strong> Listen and repeat each phrase slowly to master the soft and heavy throat letters. Strengthen letter recognition with our <a href="/courses/noorani-qaida-online">Noorani Qaida online</a> foundation course, play our free <a href="/noorani-qaida/games">Noorani Qaida Games &amp; Quizzes</a> to practice letter sounds and vowels, and learn letter articulation points in the <a href="/noorani-qaida/tajweed#makharij">Makharij Pronunciation Guide</a>. For personalized feedback, explore our experienced <a href="/courses/tajweed-classes-online">Tajweed classes online</a> at NoorPath Academy for families worldwide.
             </div>
           </div>
 

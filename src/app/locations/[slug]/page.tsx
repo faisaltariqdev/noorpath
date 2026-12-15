@@ -57,7 +57,9 @@ export async function generateStaticParams() {
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const { slug } = await props.params;
   const meta = await baseMetadata(props);
-  return NOINDEX_LOCATION_SLUGS.has(slug) ? { ...meta, robots: NOINDEX_ROBOTS } : meta;
+  if (!NOINDEX_LOCATION_SLUGS.has(slug)) return meta;
+  // Noindex hubs: no hreflang either (they are not part of the indexable cluster).
+  return { ...meta, robots: NOINDEX_ROBOTS, alternates: { canonical: meta.alternates?.canonical } };
 }
 
 async function baseMetadata({ params }: Props): Promise<Metadata> {

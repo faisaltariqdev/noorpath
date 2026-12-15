@@ -204,7 +204,7 @@ export const countryLandingPages: Record<RebuiltCountrySlug, CountryLandingPageD
     h1: "Online Quran Classes in United Kingdom — 1-on-1 Noorani Qaida, Hifz & Tajweed",
     metaTitle: "Online Quran Classes in United Kingdom | 1-on-1 Noorani Qaida & Hifz — NoorPath",
     metaDescription:
-      "Live 1-on-1 online Quran classes in the UK in GMT/BST. From £23/mo with certified tutors. After-school slots & 3 free trial sessions available.",
+      "Live 1-on-1 online Quran classes in the UK in GMT/BST. From £23/mo. After-school slots & 3 free trial sessions available.",
     answerBox:
       "NoorPath provides live one-to-one online Quran classes for Muslim children and adults across the United Kingdom. Covering Noorani Qaida, Tajweed, and Hifz, lessons are scheduled in local GMT/BST after school and on weekends. Families can choose certified male or female tutors and start with 3 free trial sessions.",
     timingsSlots: [
@@ -327,7 +327,7 @@ export const countryLandingPages: Record<RebuiltCountrySlug, CountryLandingPageD
     h1: "Online Quran Classes in United States — 1-on-1 Noorani Qaida, Hifz & Tajweed",
     metaTitle: "Online Quran Classes in United States | 1-on-1 Noorani Qaida & Hifz — NoorPath",
     metaDescription:
-      "Live 1-on-1 online Quran classes in the USA across ET/CT/PT timezones. From $29/mo with certified tutors. Noorani Qaida, Tajweed & free trial.",
+      "Live 1-on-1 online Quran classes in the USA across ET/CT/PT timezones. From $29/mo. Noorani Qaida, Tajweed & free trial.",
     answerBox:
       "NoorPath delivers live 1-on-1 online Quran classes for Muslim children, adults, and reverts throughout the United States. Spanning Noorani Qaida, Tajweed, and Hifz memorization, sessions are matched to your local timezone across ET, CT, MT, and PT. Start with 3 free 30-minute trial sessions without entering credit card details.",
     timingsSlots: [
@@ -789,7 +789,7 @@ export const countryLandingPages: Record<RebuiltCountrySlug, CountryLandingPageD
     ],
     cityLinks: [
       { name: "Lagos Online Quran Classes", url: "/online-quran-classes/lagos" },
-      { name: "Abuja Online Quran Classes", url: "/online-quran-classes/abuja" },
+      { name: "Abuja Online Quran Classes", url: "/locations/online-quran-classes-nigeria" },
     ],
   },
 
@@ -803,7 +803,7 @@ export const countryLandingPages: Record<RebuiltCountrySlug, CountryLandingPageD
     h1: "Online Quran Classes in Qatar — 1-on-1 Noorani Qaida, Hifz & Tajweed",
     metaTitle: "Online Quran Classes in Qatar | 1-on-1 Noorani Qaida & Hifz — NoorPath",
     metaDescription:
-      "1-on-1 online Quran classes in Qatar in AST (UTC+3). From QAR 106/mo with certified tutors. Friday-Saturday weekend timings & free trial.",
+      "1-on-1 online Quran classes in Qatar in AST (UTC+3). From QAR 106/mo. Friday-Saturday weekend timings & free trial.",
     answerBox:
       "NoorPath provides live one-to-one online Quran classes for Muslim children and adults residing in Qatar. Offering Noorani Qaida, Tajweed, and Hifz memorization in AST (UTC+3), lessons fit around international school hours and the Friday–Saturday weekend. Book 3 free trial sessions without credit card details.",
     timingsSlots: [
@@ -917,7 +917,7 @@ export const countryLandingPages: Record<RebuiltCountrySlug, CountryLandingPageD
     h1: "Online Quran Classes in Canada — 1-on-1 Noorani Qaida, Hifz & Tajweed",
     metaTitle: "Online Quran Classes in Canada | 1-on-1 Noorani Qaida & Hifz — NoorPath",
     metaDescription:
-      "Live 1-on-1 online Quran classes in Canada in EST/PST. From CA$40/mo with certified tutors. Winter-friendly after-school slots & free trial.",
+      "Live 1-on-1 online Quran classes in Canada in EST/PST. From CA$40/mo. Winter-friendly after-school slots & free trial.",
     answerBox:
       "NoorPath offers live 1-on-1 online Quran classes for Muslim children, adults, and families across Canada. Covering Noorani Qaida, Tajweed, and Hifz across Eastern and Pacific time zones, our lessons eliminate winter driving to weekend madrasas. Book 3 free 30-minute trial sessions with no credit card required.",
     timingsSlots: [

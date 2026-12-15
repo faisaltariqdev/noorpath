@@ -480,11 +480,10 @@ export const TOPIC_INTENTS = [
   {
     topic: "Nigeria online Quran classes (WAT)",
     summary:
-      "Nigeria hub for live one-to-one online Quran classes with WAT after-school planning, Lagos and Abuja city guides, and female tutor requests.",
+      "Nigeria hub for live one-to-one online Quran classes with WAT after-school planning, a Lagos city guide, and female tutor requests.",
     primary: ["/locations/online-quran-classes-nigeria"],
     supporting: [
       "/online-quran-classes/lagos",
-      "/online-quran-classes/abuja",
       "/noorani-qaida",
       "/female-quran-teacher-online",
       "/free-quran-classes-online",
@@ -589,7 +588,6 @@ export const INDEXABLE_CITIES = [
   { path: "/online-quran-classes/lahore", label: "Lahore", country: "Pakistan" },
   { path: "/online-quran-classes/mumbai", label: "Mumbai", country: "India" },
   { path: "/online-quran-classes/hyderabad", label: "Hyderabad", country: "India" },
-  { path: "/online-quran-classes/abuja", label: "Abuja", country: "Nigeria" },
   { path: "/online-quran-classes/doha", label: "Doha", country: "Qatar" },
   { path: "/online-quran-classes/auckland", label: "Auckland", country: "New Zealand" },
 ];
@@ -650,11 +648,6 @@ export const COURSES = [
 ];
 
 export const ABOUT_TRUST = [
-  { path: "/koraanin-opetus-verkossa", label: "Koraanin opetus verkossa (Finnish)" },
-  { path: "/online-koranundervisning", label: "Online koranundervisning (Danish)" },
-  { path: "/clases-de-coran-online", label: "Clases de Corán online (Spanish)" },
-  { path: "/corsi-di-corano-online", label: "Corsi di Corano online (Italian)" },
-  { path: "/cours-de-coran-en-ligne", label: "Cours de Coran en ligne (French)" },
   { path: "/about", label: "About NoorPath" },
   { path: "/contact", label: "Contact" },
   { path: "/founder", label: "Founder" },
@@ -790,8 +783,6 @@ export const BLOG_CLUSTERS = [
       { slug: "assalamu-alaikum-meaning-and-reply", label: "Assalamu alaikum meaning and reply" },
       { slug: "ameen-meaning-in-islam", label: "Ameen meaning" },
       { slug: "fi-amanillah-meaning", label: "Fi amanillah meaning" },
-      { slug: "jazakallah-khair-reply", label: "Reply to jazakallah khair" },
-      { slug: "jazakallah-khair-in-arabic", label: "Jazakallah khair in Arabic" },
       { slug: "dua-for-success-exams", label: "Dua for success and exams" },
       { slug: "dua-for-marriage", label: "Dua for marriage" },
       { slug: "rabbana-atina-fid-dunya", label: "Rabbana Atina Fid Dunya" },

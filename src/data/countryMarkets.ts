@@ -2104,7 +2104,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       ],
       cityLinks: [
         { label: "Lagos", href: "/online-quran-classes/lagos" },
-        { label: "Abuja", href: "/online-quran-classes/abuja" },
+        { label: "Abuja", href: "/locations/online-quran-classes-nigeria" },
         { label: "Kano", href: "/online-quran-classes/kano" },
         { label: "Port Harcourt", href: "/online-quran-classes/port-harcourt" },
       ],

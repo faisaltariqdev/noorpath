@@ -1,14 +1,11 @@
 import Link from "next/link";
 import { BookOpen } from "lucide-react";
-import { surahPath, paraPath } from "@/data/holy-quran";
 
+// The individual Surah and Para reader pages are noindex (Dec 2026), so the home page links to
+// the indexable /holy-quran index instead of straight to reader pages.
 const links = [
-  { href: surahPath(36), label: "Surah Yaseen" },
-  { href: surahPath(67), label: "Surah Al-Mulk" },
-  { href: surahPath(18), label: "Surah Al-Kahf" },
-  { href: surahPath(1), label: "Surah Al-Fatiha" },
-  { href: paraPath(30), label: "Para 30 · Juz Amma" },
-  { href: "/holy-quran", label: "All 114 Surahs" },
+  { href: "/holy-quran#surahs-heading", label: "All 114 Surahs" },
+  { href: "/holy-quran#paras-heading", label: "All 30 Paras" },
 ];
 
 export default function HolyQuranPublicSection() {
@@ -20,7 +17,7 @@ export default function HolyQuranPublicSection() {
           Read the <em className="accent">Holy Quran</em> online
         </h2>
         <p style={{ maxWidth: 680, color: "var(--muted)", lineHeight: 1.7, marginBottom: 22 }}>
-          Open any Surah or Para in verified Uthmani Arabic — including Yaseen — without creating an account.
+          Open any Surah or Para in verified Uthmani Arabic, including Yaseen, Al-Mulk, Al-Kahf and Juz Amma, without creating an account.
           Live classes remain a separate path if you want a teacher.
         </p>
         <div style={{ display: "flex", flexWrap: "wrap", gap: 10, marginBottom: 22 }}>
@@ -30,7 +27,7 @@ export default function HolyQuranPublicSection() {
             </Link>
           ))}
         </div>
-        <Link href="/holy-quran/para/1" className="btn-primary-np">
+        <Link href="/holy-quran" className="btn-primary-np">
           <BookOpen size={16} aria-hidden="true" /> Open Holy Quran reader
         </Link>
       </div>

@@ -407,8 +407,6 @@ export default async function BlogPostPage({ params }: Props) {
     "bismillah-meaning-in-english": "Want to read Arabic yourself, or teach your child?",
     "assalamu-alaikum-meaning-and-reply": "Want your child to greet and make dua in correct Arabic?",
     "ameen-meaning-in-islam": "Want your child to say duas and ameen with correct Arabic?",
-    "jazakallah-khair-reply": "Want to say these duas in correct Arabic?",
-    "jazakallah-khair-in-arabic": "Want to read Arabic confidently?",
     "fi-amanillah-meaning": "Want your child to learn everyday duas in correct Arabic?",
     "la-ilaha-illallah-meaning": "Want to read Arabic yourself, or teach your child?",
     "what-is-wazifa-in-islam": "Want to read the Quran properly yourself?",
@@ -724,7 +722,7 @@ export default async function BlogPostPage({ params }: Props) {
                         <span style={{ color: "var(--charcoal)", fontSize: ".92rem", lineHeight: 1.5 }}>
                           <strong>{ctaQuestion}</strong>{" "}
                           {ctaIsContextual ? "A live tutor can listen and correct you. " : ""}
-                          {TRIAL_OFFER} with a certified tutor — no card.
+                          {TRIAL_OFFER} with a live tutor — no card.
                         </span>
                         <a
                           href="#book-trial"
@@ -939,7 +937,7 @@ export default async function BlogPostPage({ params }: Props) {
               Start Your Child&apos;s Quran Journey
             </h2>
             <p style={{ color: "rgba(255,255,255,.78)", fontSize: "1.05rem", marginBottom: 28, lineHeight: 1.65 }}>
-              3 free 30-minute trial classes · No credit card · Live one-to-one lessons with certified tutors
+              3 free 30-minute trial classes · No credit card · Live one-to-one lessons with a tutor
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", alignItems: "center", gap: 14 }}>
               <Link href="/free-quran-classes-online" className="btn-primary-np">

@@ -237,7 +237,7 @@ const otherRegions = [
   { href: "/locations/online-quran-classes-hong-kong", label: "Hong Kong" },
   { href: "/locations/online-quran-classes-nigeria", label: "Nigeria" },
   { href: "/online-quran-classes/lagos", label: "Lagos" },
-  { href: "/online-quran-classes/abuja", label: "Abuja" },
+  { href: "/locations/online-quran-classes-nigeria", label: "Abuja" },
   { href: "/online-quran-classes/port-harcourt", label: "Port Harcourt" },
 ];
 

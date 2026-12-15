@@ -775,7 +775,7 @@ export const countryGuidesAsiaAfrica: Record<string, CountryGuideContent> = {
         ],
         relatedLinks: [
           { href: "/online-quran-classes/lagos", label: "Online Quran classes in Lagos" },
-          { href: "/online-quran-classes/abuja", label: "Online Quran classes in Abuja" },
+          { href: "/locations/online-quran-classes-nigeria", label: "Online Quran classes in Abuja" },
           { href: "/online-quran-classes/port-harcourt", label: "Online Quran classes in Port Harcourt" },
           { href: "/online-quran-classes/kano", label: "Online Quran classes in Kano" },
         ],

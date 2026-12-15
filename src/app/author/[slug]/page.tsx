@@ -47,11 +47,10 @@ const AUTHORS_DATA: Record<
   },
 };
 
-// Also support "founder" slug by aliasing to "faisal-tariq"
-AUTHORS_DATA["founder"] = AUTHORS_DATA["faisal-tariq"];
+// /author/founder was an identical copy; it now 301s here (src/data/recoveryRedirects.ts).
 
 export async function generateStaticParams() {
-  return [{ slug: "faisal-tariq" }, { slug: "founder" }];
+  return [{ slug: "faisal-tariq" }];
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

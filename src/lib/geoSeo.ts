@@ -1,4 +1,5 @@
 import { locations } from "@/data/locations";
+import { NOINDEX_LOCATION_SLUGS } from "@/data/noindex";
 import { TRIAL } from "@/lib/academyFacts";
 
 const SITE_URL = "https://www.noorpath.online";
@@ -1144,8 +1145,13 @@ export function orderByMarketPriority<T extends { slug: string }>(items: readonl
  * Same map is returned for every page (includes self-reference for each hub).
  * x-default → main commercial hub `/online-quran-classes`.
  */
+/** Hubs that take part in hreflang: noindex hubs are left out (an hreflang alternate must be indexable). */
+function hreflangLocations() {
+  return locations.filter((loc) => !NOINDEX_LOCATION_SLUGS.has(loc.slug));
+}
+
 export function getCountryHubHreflang(): Record<string, string> {
-  const entries: [string, string][] = locations.map((loc) => {
+  const entries: [string, string][] = hreflangLocations().map((loc) => {
     const code = LOCATION_HREFLANG_BY_SLUG[loc.slug];
     if (!code) {
       throw new Error(`Missing LOCATION_HREFLANG_BY_SLUG for ${loc.slug}`);
@@ -1162,7 +1168,8 @@ export function verifyLocationHreflangCluster(): { ok: boolean; errors: string[]
   const cluster = getCountryHubHreflang();
   const expectedCodes = new Set<string>(["x-default"]);
 
-  for (const loc of locations) {
+  const clusterLocations = hreflangLocations();
+  for (const loc of clusterLocations) {
     const code = LOCATION_HREFLANG_BY_SLUG[loc.slug];
     if (!code) {
       errors.push(`No hreflang code mapped for ${loc.slug}`);
@@ -1191,11 +1198,16 @@ export function verifyLocationHreflangCluster(): { ok: boolean; errors: string[]
     }
   }
 
-  // Reciprocity: every location slug's code must appear; cluster size = locations + x-default
-  if (Object.keys(cluster).length !== locations.length + 1) {
+  // Reciprocity: every indexable hub's code must appear; cluster size = indexable hubs + x-default
+  if (Object.keys(cluster).length !== clusterLocations.length + 1) {
     errors.push(
-      `Cluster size ${Object.keys(cluster).length} !== locations (${locations.length}) + x-default`,
+      `Cluster size ${Object.keys(cluster).length} !== indexable hubs (${clusterLocations.length}) + x-default`,
     );
+  }
+  for (const slug of NOINDEX_LOCATION_SLUGS) {
+    if (Object.values(cluster).some((url) => url.endsWith(`/locations/${slug}`))) {
+      errors.push(`Noindex hub ${slug} must not be in the hreflang cluster`);
+    }
   }
 
   return { ok: errors.length === 0, errors };

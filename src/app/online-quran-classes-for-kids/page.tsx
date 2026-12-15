@@ -516,7 +516,7 @@ export default function OnlineQuranClassesForKidsPage() {
                 rules (Izhar, Iqlab, Idgham, Ikhfa), and Madd elongation without complicated theoretical jargon.
               </p>
               <div style={{ display: "flex", flexDirection: "column", gap: 6, fontSize: ".85rem" }}>
-                <Link href="/noorani-qaida/tajweed/makharij" style={{ color: "var(--emerald)", fontWeight: 650, textDecoration: "none" }}>
+                <Link href="/noorani-qaida/tajweed#makharij" style={{ color: "var(--emerald)", fontWeight: 650, textDecoration: "none" }}>
                   → Arabic Makharij Pronunciation Guide
                 </Link>
               </div>
