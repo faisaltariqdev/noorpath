@@ -5,6 +5,7 @@ import {
   QAIDA_BASE_PATH,
   QAIDA_GAMES,
   QAIDA_GAMES_HUB_FAQS,
+  letterHref,
 } from "@/data/noorani-qaida";
 import ParentShareButtons from "@/components/noorani-qaida/ParentShareButtons";
 import { CONTACT, TRIAL, TRIAL_OFFER } from "@/lib/academyFacts";
@@ -218,7 +219,7 @@ export default function NooraniQaidaGamesHubPage() {
               <QaidaCallout title="5-minute routine">
                 <p>
                   One known success → one new target → 3–5 game rounds → stop. Pair with the matching{" "}
-                  <Link href={`${QAIDA_BASE_PATH}/arabic-letters/alif`}>letter page</Link> or{" "}
+                  <Link href={letterHref("alif")}>letter page</Link> or{" "}
                   <Link href={`${QAIDA_BASE_PATH}/lessons/fatha`}>Fatha lesson</Link> when you need deeper explanation.
                 </p>
               </QaidaCallout>
@@ -289,8 +290,8 @@ export default function NooraniQaidaGamesHubPage() {
                 { href: `${QAIDA_BASE_PATH}/lessons/quranic-practice`, title: "Quranic practice", text: "Apply Qaida rules to short Quranic words." },
                 { href: `${QAIDA_BASE_PATH}/tajweed/noon-sakinah-tanween`, title: "Noon Sakinah and Tanween", text: "A first look at the rules your child meets next." },
                 { href: `${QAIDA_BASE_PATH}/tajweed/ghunnah`, title: "Ghunnah", text: "The nasal sound, explained for beginners." },
-                { href: `${QAIDA_BASE_PATH}/arabic-letters/sheen`, title: "Letter Sheen", text: "Shape, sound and joining forms." },
-                { href: `${QAIDA_BASE_PATH}/arabic-letters/lam`, title: "Letter Lam", text: "Shape, sound and joining forms." },
+                { href: letterHref("sheen"), title: "Letter Sheen", text: "Shape, sound and joining forms." },
+                { href: letterHref("lam"), title: "Letter Lam", text: "Shape, sound and joining forms." },
                 { href: `${QAIDA_BASE_PATH}/guides/practice`, title: "Daily practice guide", text: "A simple home routine between live lessons." },
               ].map((item) => (
                 <Link key={item.href} href={item.href} className="qaida-card">
@@ -321,7 +322,7 @@ export default function NooraniQaidaGamesHubPage() {
             links={[
               { href: QAIDA_BASE_PATH, label: "Interactive Noorani Qaida hub", description: "Open the full 11-module path and letter index." },
               { href: `${QAIDA_BASE_PATH}/guides/games`, label: "Games teaching guide", description: "How to use games after modelling a skill." },
-              { href: `${QAIDA_BASE_PATH}/arabic-letters/alif`, label: "Start with Alif", description: "Open the first letter reference page." },
+              { href: letterHref("alif"), label: "Start with Alif", description: "Open the first letter family page." },
               { href: `${QAIDA_BASE_PATH}/lessons/fatha`, label: "Fatha lesson", description: "Review the first short vowel before the harakat quiz." },
               { href: "/courses/noorani-qaida-online", label: "Live Noorani Qaida classes", description: "Book one-to-one lessons with tutor matching." },
               {

@@ -37,6 +37,7 @@ jobs:
         run: |
           npm run test:tracking
           npm run test:facts
+          npm run test:recovery
 
       - name: llms.txt is up to date
         run: |

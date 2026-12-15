@@ -656,7 +656,13 @@ const baseCities: City[] = [
 ];
 
 /** Existing city pages plus the Phase 2 city expansion (see citiesNew.ts). */
-export const cities: City[] = [...baseCities, ...newCities];
+/**
+ * City pages removed and 301-redirected to their country hub (recovery phase 1, Dec 2026).
+ * The redirect itself lives in src/data/recoveryRedirects.ts.
+ */
+export const REDIRECTED_CITY_SLUGS = new Set<string>(["abuja"]);
+
+export const cities: City[] = [...baseCities, ...newCities].filter((c) => !REDIRECTED_CITY_SLUGS.has(c.slug));
 
 /** Template city pages excluded from indexing (also drives the generated noindex headers). */
 export const TEMPLATE_CITY_NOINDEX_SLUGS = new Set<string>(

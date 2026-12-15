@@ -178,10 +178,10 @@ export const QAIDA_CONCEPT_GUIDES: QaidaGuide[] = [
       },
       {
         heading: "What NoorPath provides for alphabet practice",
-        body: "The Interactive Noorani Qaida hub includes a full index of 28 Arabic letter guides. Each page covers forms, articulation cues, examples, common confusions, parent and teacher tips, and a find-the-letter interactive practice widget. The free letter matching game on the games hub strengthens name-to-glyph mapping on a phone. These tools are recognition and reference supports. They do not claim automated pronunciation scoring or a complete offline download pack. Live classes remain available when you want guided correction.",
+        body: "The Interactive Noorani Qaida hub groups the 28 Arabic letters into five shape families. Each family page covers, for every letter, forms, articulation cues, examples, common confusions, parent and teacher tips, and a find-the-letter interactive practice widget. The free letter matching game on the games hub strengthens name-to-glyph mapping on a phone. These tools are recognition and reference supports. They do not claim automated pronunciation scoring or a complete offline download pack. Live classes remain available when you want guided correction.",
         points: [
-          "28 letter pages under /noorani-qaida/arabic-letters/",
-          "Find-the-letter practice on each letter page",
+          "Five letter-family pages under /noorani-qaida/arabic-letters/",
+          "Find-the-letter practice for every letter",
           "Free letter matching game",
           "Hub alphabet grid for open navigation",
         ],

@@ -9683,7 +9683,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <div class="audio-card">
             <div style="font-size:2rem;line-height:1;">🎧</div>
             <div>
-              <strong>Audio &amp; Pronunciation Help:</strong> Practice the correct pronunciation of the Basmalah letter by letter. Master Arabic letters from the ground up on our <a href="/noorani-qaida">Interactive Noorani Qaida</a> and learn letter shapes with the <a href="/noorani-qaida/arabic-letters/alif">Noorani Qaida Alif Lesson</a>. For structured memorization, explore our <a href="/hifz-quran-online">Hifz Quran Online Program</a> for learners in <a href="/locations/online-quran-classes-canada">Canada</a> and worldwide.
+              <strong>Audio &amp; Pronunciation Help:</strong> Practice the correct pronunciation of the Basmalah letter by letter. Master Arabic letters from the ground up on our <a href="/noorani-qaida">Interactive Noorani Qaida</a> and learn letter shapes with the <a href="/noorani-qaida/arabic-letters/alif-baa-family">Noorani Qaida Alif Lesson</a>. For structured memorization, explore our <a href="/hifz-quran-online">Hifz Quran Online Program</a> for learners in <a href="/locations/online-quran-classes-canada">Canada</a> and worldwide.
             </div>
           </div>
 

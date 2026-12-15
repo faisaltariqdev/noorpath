@@ -6,9 +6,11 @@ import {
   QAIDA_GAMES,
   QAIDA_GUIDES,
   QAIDA_LESSONS,
-  QAIDA_LETTERS,
+  QAIDA_LETTER_GROUPS,
   QAIDA_MODULES,
   QAIDA_TAJWEED_TOPICS,
+  letterGroupPath,
+  lettersOfGroup,
 } from "@/data/noorani-qaida";
 import { QAIDA_WORKSHEETS } from "@/data/noorani-qaida/worksheets";
 import { validateQaidaContent } from "@/data/noorani-qaida/validate";
@@ -242,28 +244,31 @@ export default function NooraniQaidaHubPage() {
             <span className="qaida-eyebrow">Letter-by-letter reference</span>
             <h2 id="alphabet-heading">Learn all 28 Arabic letters</h2>
             <p>
-              Open any letter to compare its four forms, articulation cue, example, common
-              confusion, writing direction, and age-appropriate home and classroom practice.
+              The 28 letters are grouped into five shape families. Letters in a family share a
+              body and differ by dots or by where they sit on the line, so learning them together
+              trains the details children usually confuse. Each family page covers the four forms,
+              the sound, an example, common confusions, writing and a find-the-letter practice for
+              every letter.
             </p>
-            <div className="qaida-grid qaida-grid-letters" dir="rtl" style={{ marginTop: "1.5rem" }}>
-              {QAIDA_LETTERS.slice(0, 10).map((letter) => (
+            <div className="qaida-grid" style={{ marginTop: "1.5rem" }}>
+              {QAIDA_LETTER_GROUPS.map((group, groupIndex) => (
                 <Link
-                  key={letter.slug}
-                  href={`${QAIDA_BASE_PATH}/arabic-letters/${letter.slug}`}
-                  className="qaida-card qaida-letter-card"
-                  aria-label={`Learn the Arabic letter ${letter.name}`}
+                  key={group.slug}
+                  href={letterGroupPath(group)}
+                  className="qaida-card"
+                  aria-label={`Learn the letter family: ${group.name}`}
                 >
-                  <span className="arabic" lang="ar">{letter.arabic}</span>
-                  <span dir="ltr">
-                    <strong style={{ color: "var(--charcoal)", display: "block" }}>{letter.name}</strong>
-                    <small style={{ color: "var(--muted)" }}>Letter {letter.id} · {letter.sound}</small>
+                  <small style={{ color: "var(--muted)" }}>Family {groupIndex + 1}</small>
+                  <span className="arabic" lang="ar" dir="rtl" style={{ display: "block", fontSize: "1.8rem", letterSpacing: ".12em" }}>
+                    {lettersOfGroup(group).map((letter) => letter.arabic).join(" ")}
                   </span>
+                  <strong style={{ color: "var(--charcoal)", display: "block" }}>{group.name}</strong>
                 </Link>
               ))}
             </div>
             <div style={{ textAlign: "center", marginTop: "1.25rem" }}>
-              <Link href={`${QAIDA_BASE_PATH}/arabic-letters/alif`} style={{ color: "var(--emerald)", fontWeight: 700, fontSize: ".95rem", textDecoration: "none" }}>
-                Start with Letter 1 (Alif) &amp; Learn All 28 Letters Step-by-Step →
+              <Link href={letterGroupPath(QAIDA_LETTER_GROUPS[0])} style={{ color: "var(--emerald)", fontWeight: 700, fontSize: ".95rem", textDecoration: "none" }}>
+                Start with Alif and the Baa family →
               </Link>
             </div>
           </section>

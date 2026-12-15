@@ -2605,7 +2605,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "siblingCities": [
       {
         "city": "Abuja",
-        "url": "/online-quran-classes/abuja"
+        "url": "/locations/online-quran-classes-nigeria"
       },
       {
         "city": "Kano",
@@ -2827,7 +2827,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "siblingCities": [
       {
         "city": "Abuja",
-        "url": "/online-quran-classes/abuja"
+        "url": "/locations/online-quran-classes-nigeria"
       },
       {
         "city": "Lagos",
@@ -2942,7 +2942,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "city": "Abuja",
-        "url": "/online-quran-classes/abuja"
+        "url": "/locations/online-quran-classes-nigeria"
       }
     ],
     "countryLink": {

@@ -101,7 +101,7 @@ export const cityGuidesNigeria: Record<string, CityGuideContent> = {
         ],
         relatedLinks: [
           { href: "/free-quran-classes-online", label: "Free trial details" },
-          { href: "/online-quran-classes/abuja", label: "Online Quran classes in Abuja" },
+          { href: "/locations/online-quran-classes-nigeria", label: "Online Quran classes in Abuja" },
           { href: "/online-quran-classes/port-harcourt", label: "Online Quran classes in Port Harcourt" },
         ],
       },

@@ -1,6 +1,6 @@
 import { QAIDA_GAMES } from "./games";
 import { QAIDA_GUIDES } from "./guides";
-import { QAIDA_LETTERS } from "./letters";
+import { QAIDA_LETTER_GROUPS } from "./letterGroups";
 import { QAIDA_LESSONS, QAIDA_TAJWEED_TOPICS } from "./topics";
 import { QAIDA_WORKSHEETS } from "./worksheets";
 import type { QaidaModule } from "./types";
@@ -8,6 +8,7 @@ import type { QaidaModule } from "./types";
 export * from "./games";
 export * from "./guides";
 export * from "./letters";
+export * from "./letterGroups";
 export * from "./topics";
 export * from "./types";
 export * from "./worksheets";
@@ -62,7 +63,7 @@ export const QAIDA_SCREENSHOTS = {
 
 export const QAIDA_INDEXABLE_PATHS = [
   QAIDA_BASE_PATH,
-  ...QAIDA_LETTERS.map((letter) => `${QAIDA_BASE_PATH}/arabic-letters/${letter.slug}`),
+  ...QAIDA_LETTER_GROUPS.map((group) => `${QAIDA_BASE_PATH}/arabic-letters/${group.slug}`),
   ...QAIDA_LESSONS.map((topic) => `${QAIDA_BASE_PATH}/lessons/${topic.slug}`),
   ...QAIDA_TAJWEED_TOPICS.map((topic) => `${QAIDA_BASE_PATH}/tajweed/${topic.slug}`),
   ...QAIDA_GUIDES.map((guide) => `${QAIDA_BASE_PATH}/guides/${guide.slug}`),

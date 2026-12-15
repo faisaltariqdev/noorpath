@@ -789,7 +789,7 @@ export const countryLandingPages: Record<RebuiltCountrySlug, CountryLandingPageD
     ],
     cityLinks: [
       { name: "Lagos Online Quran Classes", url: "/online-quran-classes/lagos" },
-      { name: "Abuja Online Quran Classes", url: "/online-quran-classes/abuja" },
+      { name: "Abuja Online Quran Classes", url: "/locations/online-quran-classes-nigeria" },
     ],
   },
 

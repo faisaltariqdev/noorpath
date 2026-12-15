@@ -84,6 +84,7 @@ fs.writeFileSync(
   `import { LEGACY_PATHS } from "@/data/legacyPaths";
 import { holyQuranRedirects } from "@/data/holy-quran";
 import { TEMPLATE_CITY_NOINDEX_SLUGS } from "@/data/cities";
+import { RECOVERY_REDIRECTS } from "@/data/recoveryRedirects";
 
 export const dynamic = "force-static";
 
@@ -91,6 +92,7 @@ export function GET() {
   return Response.json({
     legacy: LEGACY_PATHS,
     holyQuran: holyQuranRedirects(),
+    recovery: RECOVERY_REDIRECTS,
     noindexCities: [...TEMPLATE_CITY_NOINDEX_SLUGS],
   });
 }
@@ -136,6 +138,7 @@ const add = (source, destination) => {
   if (source === destination || rules.has(source)) return;
   rules.set(source, destination);
 };
+for (const [from, to] of Object.entries(meta.recovery)) add(from, to);
 for (const [from, to] of Object.entries(meta.legacy)) add(from, to);
 for (const [from, to] of Object.entries(meta.holyQuran)) add(from, to);
 for (const r of configRedirects) {
