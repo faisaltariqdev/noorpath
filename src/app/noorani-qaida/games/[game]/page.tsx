@@ -23,6 +23,20 @@ interface Props {
   params: Promise<{ game: string }>;
 }
 
+/** Each game links to the lesson or letter page that teaches what it practises (recovery phase 3c). */
+const GAME_LESSON: Record<string, { href: string; label: string }> = {
+  "letter-matching": { href: `${QAIDA_BASE_PATH}/arabic-letters/alif-baa-family`, label: "Arabic letter families" },
+  "arabic-letter-sound-quiz": { href: `${QAIDA_BASE_PATH}/arabic-letters/alif-baa-family`, label: "Arabic letter families" },
+  "harakat-quiz": { href: `${QAIDA_BASE_PATH}/lessons/fatha`, label: "Lesson: Fatha and the short vowels" },
+  "tanween-quiz": { href: `${QAIDA_BASE_PATH}/lessons/fathatain`, label: "Lesson: Tanween (double vowels)" },
+  "sukoon-quiz": { href: `${QAIDA_BASE_PATH}/lessons/sukoon`, label: "Lesson: Sukoon" },
+  "shaddah-quiz": { href: `${QAIDA_BASE_PATH}/lessons/shaddah`, label: "Lesson: Shaddah" },
+  "madd-quiz": { href: `${QAIDA_BASE_PATH}/lessons/madd-alif`, label: "Lesson: Madd" },
+  "joining-letters-quiz": { href: `${QAIDA_BASE_PATH}/lessons/joining-letters`, label: "Lesson: Joining letters" },
+  "word-reading-quiz": { href: `${QAIDA_BASE_PATH}/lessons/word-reading`, label: "Lesson: Word reading" },
+  "makharij-quiz": { href: `${QAIDA_BASE_PATH}/tajweed#makharij`, label: "Makharij in Tajweed basics" },
+};
+
 export const dynamicParams = false;
 export const revalidate = false;
 
@@ -70,7 +84,9 @@ export default async function NooraniQaidaGamePage({ params }: Props) {
   const relatedGameSlug = slug === "letter-matching" ? "harakat-quiz" : "letter-matching";
   const relatedGame = QAIDA_GAME_BY_SLUG[relatedGameSlug] || QAIDA_GAMES[0];
 
+  const lesson = GAME_LESSON[game.slug];
   const primaryInternalLinks = [
+    ...(lesson ? [{ href: lesson.href, label: lesson.label, description: "Learn the rule this game practises before playing." }] : []),
     { href: QAIDA_BASE_PATH, label: "Interactive Noorani Qaida Hub", description: "Explore the full 11-module curriculum map and letter index." },
     { href: relatedGame.href, label: relatedGame.title, description: relatedGame.summary },
     { href: "/courses/noorani-qaida-online", label: "Online Noorani Qaida Classes", description: "1-on-1 personalized lessons with experienced live tutors." },

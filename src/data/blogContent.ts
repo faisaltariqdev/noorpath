@@ -2260,7 +2260,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
     .faq-acc p { padding: 16px 20px; margin: 0; color: #374151; font-size: .92rem; line-height: 1.75; border-top: 1px solid var(--border); }
     @media (max-width: 576px) { .word-arabic-hero { font-size: 2.1rem; } }`,
     content: `<div class="answer-box">
-            <strong>Quick Answer:</strong> The Jazakallah Khair meaning in English is "May Allah reward you with goodness" (Arabic: جَزَاكَ ٱللَّٰهُ خَيْرًا, transliteration: Jazāk Allāhu Khayran). It serves as the ultimate Islamic expression of gratitude. To reply, say Wa Iyyak to a brother, Wa Iyyaki to a sister, or Wa Iyyakum to a group, meaning "and unto you as well."
+            <strong>Quick Answer:</strong> The Jazakallah Khair meaning in English is "May Allah reward you with goodness" (Arabic: جَزَاكَ ٱللَّٰهُ خَيْرًا, transliteration: Jazāk Allāhu Khayran). Muslims say it to thank someone by asking Allah to reward them. To reply, say Wa Iyyak to a brother, Wa Iyyaki to a sister, or Wa Iyyakum to a group, meaning "and unto you as well."
           </div>
 
           <div class="key-takeaways">

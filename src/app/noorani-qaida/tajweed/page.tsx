@@ -17,6 +17,7 @@ import {
 // were near-duplicates of each other; they 301 here (see src/data/recoveryRedirects.ts).
 
 const PATH = `${QAIDA_BASE_PATH}/tajweed`;
+const CELL = { padding: ".6rem .75rem", borderBottom: "1px solid var(--border)", textAlign: "left" as const, verticalAlign: "top" as const };
 const URL = `${QAIDA_BASE_URL}/tajweed`;
 const TITLE = "Tajweed Basics for Beginners: 7 Foundation Rules";
 const DESCRIPTION =
@@ -140,17 +141,17 @@ export default function NooraniQaidaTajweedBasicsPage() {
             <span className="qaida-eyebrow">At a glance</span>
             <h2 id="rules-overview-heading">The seven rules and what triggers them</h2>
             <div style={{ overflowX: "auto", marginTop: "1rem" }}>
-              <table className="np-table" style={{ width: "100%" }}>
+              <table style={{ width: "100%", borderCollapse: "collapse", fontSize: ".95rem" }}>
                 <thead>
-                  <tr><th>#</th><th>Rule</th><th>Arabic</th><th>What it covers</th></tr>
+                  <tr>{["#", "Rule", "Arabic", "What it covers"].map((h) => <th key={h} style={{ ...CELL, background: "var(--ivory)" }}>{h}</th>)}</tr>
                 </thead>
                 <tbody>
                   {QAIDA_TAJWEED_TOPICS.map((topic, index) => (
                     <tr key={topic.slug}>
-                      <td>{index + 1}</td>
-                      <td><a href={`#${topic.slug}`}>{topic.title}</a></td>
-                      <td lang="ar" dir="rtl">{topic.arabicTitle}</td>
-                      <td>{topic.summary}</td>
+                      <td style={CELL}>{index + 1}</td>
+                      <td style={CELL}><a href={`#${topic.slug}`} style={{ color: "var(--emerald)", fontWeight: 600 }}>{topic.title}</a></td>
+                      <td style={{ ...CELL, fontSize: "1.15rem", whiteSpace: "nowrap" }} lang="ar" dir="rtl">{topic.arabicTitle}</td>
+                      <td style={CELL}>{topic.summary}</td>
                     </tr>
                   ))}
                 </tbody>
