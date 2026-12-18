@@ -1,7 +1,9 @@
 import type { MetadataRoute } from "next";
 
 // A crawler obeys only its most specific group, so every named group repeats these.
-const PRIVATE_PATHS = ["/api/", "/thank-you"];
+// /thank-you is deliberately NOT blocked: it carries <meta name="robots" content="noindex">, and a
+// robots.txt block stops Google from seeing that tag ("Indexed, though blocked by robots.txt", Dec 2026).
+const PRIVATE_PATHS = ["/api/"];
 
 export default function robots(): MetadataRoute.Robots {
   return {

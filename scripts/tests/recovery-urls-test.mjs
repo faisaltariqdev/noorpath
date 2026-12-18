@@ -78,6 +78,14 @@ test("footer links only to indexable city pages", () => {
   assert.deepEqual(linked.filter((s) => !allowed.has(s)), [], "footer links to noindex city pages");
 });
 
+test("noindex pages are not blocked in robots.txt (Google must be able to read the tag)", () => {
+  const robots = read("src/app/robots.ts");
+  const privatePaths = robots.match(/const PRIVATE_PATHS = \[([^\]]*)\]/)[1];
+  assert.ok(!privatePaths.includes("/thank-you"), "/thank-you is noindex; blocking it hides the tag");
+  const page = [read("src/app/thank-you/page.tsx"), existsSync(join(ROOT, "src/app/thank-you/layout.tsx")) ? read("src/app/thank-you/layout.tsx") : ""].join("\n");
+  assert.match(page, /index:\s*false/, "/thank-you must keep its noindex robots metadata");
+});
+
 const OUT = process.env.FACTS_OUT_DIR;
 test("built _redirects has the recovery 301s and no 410 path", { skip: !OUT && "FACTS_OUT_DIR not set" }, () => {
   const redirects = readFileSync(join(OUT, "_redirects"), "utf8");
