@@ -653,7 +653,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
             <p class="translit">Bismillaahi walajnaa, wa bismillaahi kharajnaa, wa 'alallaahi rabbinaa tawakkalnaa.</p>
             <p class="trans-en"><strong>English:</strong> In the name of Allah we enter, in the name of Allah we leave, and upon our Lord we place our trust.</p>
           </div>
-          <p>Then say salaam to the household. Mentioning Allah's name when entering is also narrated to keep Shaytan outside (Muslim 2018 — regarding eating; scholars extend the principle of naming Allah in daily acts).</p>
+          <p>Then say salaam to the household. Mentioning Allah's name when entering is also narrated to keep Shaytan outside (Muslim 2018, which mentions both entering the home and eating).</p>
 
           <h2 id="kids">Teach children in 3 days</h2>
           <ol>
@@ -680,7 +680,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
 
   "how-to-pray-witr": {
     style: S,
-    content: `<p><strong>Witr</strong> is the odd-numbered prayer performed after Isha. The Prophet ﷺ never abandoned it — even while travelling — and called it a right (haqq) upon every Muslim (Abu Dawud 1416). This guide shows how to pray Witr step by step.</p>
+    content: `<p><strong>Witr</strong> is the odd-numbered prayer performed after Isha. The Prophet ﷺ never abandoned it — even while travelling — and called it a right (haqq) upon every Muslim (Abu Dawud 1422). This guide shows how to pray Witr step by step.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Pray Witr after Isha, before Fajr. Minimum <strong>1 rakat</strong>; most common is <strong>3 rakats</strong>. Include <a href="/blog/dua-e-qunoot-arabic-english">Dua e Qunoot</a> in the final rakat (before or after ruku' depending on madhab). Closely related: <a href="/blog/tahajjud-prayer">Tahajjud</a> — pray Tahajjud first, then Witr last.
@@ -1572,7 +1572,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
             <li>Don't criticise food — the Prophet ﷺ never did; he simply left what he disliked.</li>
             <li>Don't blow on hot food; let it cool.</li>
             <li>Finish your plate — the last morsel carries blessing you can't see.</li>
-            <li>Share: "The food of one is enough for two…" (Bukhari).</li>
+            <li>Share: "The food of one is enough for two…" (Muslim 2059).</li>
           </ul>
 
           <h2 id="kids">Teaching kids the eating duas (the fun way)</h2>

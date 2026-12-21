@@ -724,7 +724,7 @@ export const highTrafficRefreshBlogContent: Record<string, { style: string; cont
             <p class="translit">Bismillaahi walajnaa, wa bismillaahi kharajnaa, wa 'alallaahi rabbinaa tawakkalnaa.</p>
             <p class="trans-en"><strong>English:</strong> In the name of Allah we enter, in the name of Allah we leave, and upon our Lord we place our trust.</p>
           </div>
-          <p>Then say salaam to the household — even if only you or family members are present. Mentioning Allah's name when entering is also narrated to keep Shaytan outside (Muslim 2018 — regarding eating; scholars extend the principle of naming Allah in daily acts).</p>
+          <p>Then say salaam to the household — even if only you or family members are present. Mentioning Allah's name when entering is also narrated to keep Shaytan outside (Muslim 2018, which mentions both entering the home and eating).</p>
 
           <h2 id="la-hawla">Meaning of La hawla in the leaving dua</h2>
           <p>The phrase <em>laa hawla wa laa quwwata illaa billaah</em> declares that no change of condition and no strength exist except by Allah. It pairs perfectly with <em>tawakkaltu 'alallah</em> — you trust Allah and admit that every step outside the door depends on Him. Deep dive: <a href="/blog/la-hawla-wa-la-quwwata-illallah-meaning">La hawla wa la quwwata illallah meaning</a>.</p>
@@ -800,7 +800,7 @@ export const highTrafficRefreshBlogContent: Record<string, { style: string; cont
 
   "how-to-pray-witr": {
     style: S,
-    content: `<p><strong>Witr</strong> is the odd-numbered prayer performed after Isha. The Prophet ﷺ never abandoned it — even while travelling — and called it a right (haqq) upon every Muslim (Abu Dawud 1416). This expanded guide shows how to pray Witr step by step, when to pray it relative to Tahajjud, madhhab differences, and what to do if you miss it.</p>
+    content: `<p><strong>Witr</strong> is the odd-numbered prayer performed after Isha. The Prophet ﷺ never abandoned it — even while travelling — and called it a right (haqq) upon every Muslim (Abu Dawud 1422). This expanded guide shows how to pray Witr step by step, when to pray it relative to Tahajjud, madhhab differences, and what to do if you miss it.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Pray Witr after Isha, before Fajr. Minimum <strong>1 rakat</strong>; most common is <strong>3 rakats</strong>. Include <a href="/blog/dua-e-qunoot-arabic-english">Dua e Qunoot</a> in the final rakat (before or after ruku' depending on madhab). Closely related: <a href="/blog/tahajjud-prayer">Tahajjud</a> — pray Tahajjud first, then Witr last.

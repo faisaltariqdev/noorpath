@@ -8,7 +8,7 @@ export const revalidate = false;
 
 const PATH = "/free-quran-teaching-resources";
 const PAGE_URL = `${BASE_URL}${PATH}`;
-const TITLE = "Free Quran Teaching Resources for Teachers & Mosques | NoorPath";
+const TITLE = "Free Quran Teaching Resources for Teachers | NoorPath";
 const DESCRIPTION =
   "Free Noorani Qaida games, printable worksheets, a Hifz planner and Islamic calculators for madrasah teachers, mosque classes and parents. No login.";
 

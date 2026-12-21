@@ -16,7 +16,7 @@ type Props = {
 const trustItems = [
   { icon: "👨‍👩‍👧", label: `${ENROLLED_STUDENTS_DISPLAY} students` },
   { icon: "✓", label: "No credit card" },
-  { icon: "★", label: `${TRUSTPILOT.score}/5 Trustpilot` },
+  { icon: "★", label: `${TRUSTPILOT.score}/5 Trustpilot (${TRUSTPILOT.reviewCount} reviews)` },
   { icon: "⏱", label: `${TRIAL.classes} free classes` },
 ];
 

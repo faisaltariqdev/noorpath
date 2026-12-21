@@ -364,7 +364,7 @@ export const PRIORITY_MARKETS: readonly PriorityMarket[] = [
     content: {
       metadataTitle: "Online Quran Classes Qatar — Free Trial | NoorPath",
       metadataDescription:
-        "Live 1-to-1 online Quran classes for Doha and Qatar families — AST evenings around school and work, English-language options. Free 30-minute trial, no credit card.",
+        "Live 1-to-1 online Quran classes for Doha and Qatar families — AST evenings around school and work, English-language options. 3 free 30-minute trial classes, no credit card.",
       heading: "Online Quran Classes in Qatar",
       introduction:
         "Families in Qatar can request live one-to-one Quran lessons online, including English-language support for learners in international-school routines.",
@@ -395,7 +395,7 @@ export const PRIORITY_MARKETS: readonly PriorityMarket[] = [
     content: {
       metadataTitle: "Online Quran Classes Kuwait — Free Trial | NoorPath",
       metadataDescription:
-        "Live 1-to-1 online Quran classes for Kuwait families — AST evenings and Friday–Saturday weekend windows, English-language options. Free 30-minute trial, no card.",
+        "Live 1-to-1 online Quran classes for Kuwait families — AST evenings and Friday–Saturday weekend windows, English-language options. 3 free 30-minute trial classes, no card.",
       heading: "Online Quran Classes in Kuwait",
       introduction:
         "Families in Kuwait can request live online Quran tuition for children or adults, with one-to-one teaching planned in Arabia Standard Time.",
@@ -489,7 +489,7 @@ export const PRIORITY_MARKETS: readonly PriorityMarket[] = [
     content: {
       metadataTitle: "Online Quran Classes Netherlands — Free Trial | NoorPath",
       metadataDescription:
-        "Live 1-to-1 online Quran classes for Dutch Muslim families — CET evenings around school, Noorani Qaida to Hifz. Free 30-minute trial, no credit card required.",
+        "Live 1-to-1 online Quran classes for Dutch Muslim families — CET evenings around school, Noorani Qaida to Hifz. 3 free 30-minute trial classes, no credit card required.",
       heading: "Online Quran Classes in the Netherlands",
       introduction:
         "Families in the Netherlands can request live one-to-one Quran tuition online for children and adults, planned around Dutch school hours in CET/CEST — including evening windows that keep evenings predictable for homework and family time.",
@@ -521,7 +521,7 @@ export const PRIORITY_MARKETS: readonly PriorityMarket[] = [
     content: {
       metadataTitle: "Quran Classes in Stockholm & Sweden — Free Trial | NoorPath",
       metadataDescription:
-        "Quran classes in Stockholm and across Sweden: live 1-to-1 online Qaida, Tajweed or Hifz with CET evenings. Free 30-minute trial, no credit card required.",
+        "Quran classes in Stockholm and across Sweden: live 1-to-1 online Qaida, Tajweed or Hifz with CET evenings. 3 free 30-minute trial classes, no credit card required.",
       heading: "Online Quran Classes in Sweden — Including Stockholm",
       introduction:
         "Muslim families in Sweden — including Stockholm, Gothenburg, Malmö and Uppsala — can request live online Quran and Noorani Qaida classes with tutors matched to the learner’s level, with evening CET/CEST times that respect Nordic school and daylight patterns.",

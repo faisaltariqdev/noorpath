@@ -96,7 +96,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     twitter: {
       card: "summary_large_image",
       title: `Online Quran Classes in ${c.city} | NoorPath Academy`,
-      description: `Request live 1-on-1 online Quran lessons in ${c.city} with NoorPath Academy. Free 30-minute trial, no credit card required.`,
+      description: `Request live 1-on-1 online Quran lessons in ${c.city} with NoorPath Academy. 3 free 30-minute trial classes, no credit card required.`,
       images: ["/marketing/family-evening-quran.jpg"],
     },
   };

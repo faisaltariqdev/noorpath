@@ -7,7 +7,7 @@ import { blogPosts, getBlogPost } from "@/data/blog";
 import { blogContent } from "@/data/blogContent";
 import { backlinkAssetContent } from "@/data/backlinkAssetContent";
 import { getBacklinkAsset } from "@/data/backlinkAssets";
-import { ORGANIZATION_ID, ORGANIZATION_REF } from "@/lib/organizationSchema";
+import { FOUNDER_PERSON_ID, ORGANIZATION_ID, ORGANIZATION_REF } from "@/lib/organizationSchema";
 import { faqPageJsonLdFromHtml } from "@/lib/faqFromHtml";
 import { splitArticleHtml } from "@/lib/splitArticleHtml";
 import { TRIAL_OFFER } from "@/lib/academyFacts";
@@ -70,109 +70,6 @@ const supportingResourceLinks: Record<string, string[]> = {
     "arabic-alphabet-for-kids",
     "noorani-qaida-complete-guide",
     "tajweed-rules-complete-guide",
-  ],
-};
-
-const BLOG_HOW_TO_STEPS: Record<string, { name: string; text: string }[]> = {
-  "how-to-do-ghusl-step-by-step": [
-    {
-      name: "Make your intention (Niyyah)",
-      text: "Form the intention in the heart to purify yourself for Allah to remove major impurity. There is no need to utter it aloud.",
-    },
-    {
-      name: "Say Bismillah and wash hands",
-      text: "Say Bismillah and thoroughly wash both hands up to the wrists three times.",
-    },
-    {
-      name: "Wash private parts and impurities",
-      text: "Wash the private parts and remove any physical impurity completely from the body.",
-    },
-    {
-      name: "Perform a complete Wudu",
-      text: "Perform a complete ablution (wudu) as done for daily salah. You may delay washing the feet until the end if water pools on the floor.",
-    },
-    {
-      name: "Pour water over head three times",
-      text: "Pour water over the head three times, rubbing and ensuring water penetrates through the hair to the scalp and roots.",
-    },
-    {
-      name: "Wash the entire body",
-      text: "Wash the entire right side of the body from shoulder to feet, then the left side, ensuring water reaches armpits, navel, skin folds, and between toes.",
-    },
-    {
-      name: "Wash feet",
-      text: "Step aside and wash both feet thoroughly if you delayed them during wudu.",
-    },
-  ],
-  "how-to-do-tayammum-step-by-step": [
-    {
-      name: "Make your intention (Niyyah)",
-      text: "Intend in your heart to purify for prayer using dry earth when water is unavailable, harmful, or out of reach.",
-    },
-    {
-      name: "Say Bismillah",
-      text: "Begin by saying Bismillah (in the name of Allah).",
-    },
-    {
-      name: "Strike clean earth once",
-      text: "Place both palms lightly onto clean earth, stone, or a pure dusty surface.",
-    },
-    {
-      name: "Blow or shake off excess dust",
-      text: "Gently blow on your hands or tap them together to remove excess dust so the wipe is light.",
-    },
-    {
-      name: "Wipe your face",
-      text: "Wipe your entire face once with both hands, covering the same area as in regular wudu.",
-    },
-    {
-      name: "Wipe your hands",
-      text: "Wipe your hands up to the wrists (or elbows according to your school), wiping the right hand with the left, then the left with the right.",
-    },
-  ],
-  "how-to-pray-witr": [
-    {
-      name: "Pray the first two rakats",
-      text: "Pray the first two rakats like a standard sunnah prayer, sitting for tashahhud after the second rakat without making salam.",
-    },
-    {
-      name: "Stand for the third rakat",
-      text: "Stand up for the third rakat, reciting Surah Al-Fatiha followed by another surah or verses from the Quran.",
-    },
-    {
-      name: "Say Takbir and recite Dua e Qunoot",
-      text: "Say Allahu Akbar, raise your hands to your ears as in the opening takbir, fold them, and recite Dua e Qunoot.",
-    },
-    {
-      name: "Complete ruku, sujood, and final salam",
-      text: "Bow into ruku', perform two prostrations (sujood), recite the final tashahhud and salawat, and turn your face right and left for tasleem (salam).",
-    },
-  ],
-  "istikhara-for-marriage-step-by-step": [
-    {
-      name: "Perform Wudu and find a quiet space",
-      text: "Ensure you are in a state of purity with proper wudu, in a clean, quiet space free of distractions.",
-    },
-    {
-      name: "Make sincere intention",
-      text: "Intend in your heart to pray two voluntary rak'ahs of Salatul Istikhara seeking Allah's guidance regarding a specific proposal or marriage partner.",
-    },
-    {
-      name: "Pray two voluntary rak'ahs",
-      text: "Perform two rak'ahs of voluntary prayer (nafl). It is recommended to recite Surah Al-Kafirun in the first and Surah Al-Ikhlas in the second.",
-    },
-    {
-      name: "Praise Allah and send Salawat",
-      text: "After finishing prayer, praise Allah with Hamd and send blessings (Salawat / Durood Ibrahim) upon the Prophet Muhammad ﷺ.",
-    },
-    {
-      name: "Recite the authentic Istikhara Dua",
-      text: "Recite the Prophetic Istikhara dua from Sahih Bukhari, naming the specific person or proposal when reaching 'hadhal-amr' (this matter).",
-    },
-    {
-      name: "Trust Allah and take practical steps",
-      text: "Place your trust in Allah and proceed with wise, practical decision-making. Guidance manifests through ease, clarity, or closed doors rather than dreams.",
-    },
   ],
 };
 
@@ -275,6 +172,7 @@ export default async function BlogPostPage({ params }: Props) {
           ? { "@type": "Organization", name: post.author, url: post.guestAuthorUrl }
           : {
               "@type": "Person",
+              ...(post.author === "Faisal Tariq" ? { "@id": FOUNDER_PERSON_ID } : {}),
               name: post.author,
               jobTitle: post.authorTitle,
               url: "https://www.noorpath.online/author/faisal-tariq",
@@ -318,27 +216,6 @@ export default async function BlogPostPage({ params }: Props) {
               .split(/\s+/).length
           : undefined,
       },
-      ...(BLOG_HOW_TO_STEPS[post.slug]
-        ? [
-            {
-              "@type": "HowTo",
-              "@id": `https://www.noorpath.online/blog/${post.slug}#howto`,
-              name: post.title,
-              description: post.description,
-              inLanguage: post.inLanguage ?? "en",
-              mainEntityOfPage: {
-                "@id": `https://www.noorpath.online/blog/${post.slug}`,
-              },
-              step: BLOG_HOW_TO_STEPS[post.slug].map((step, index) => ({
-                "@type": "HowToStep",
-                position: index + 1,
-                name: step.name,
-                text: step.text,
-                url: `https://www.noorpath.online/blog/${post.slug}#steps`,
-              })),
-            },
-          ]
-        : []),
       ...(asset?.datasetPath && asset.datasetMetadata
         ? [
             {
@@ -831,6 +708,10 @@ export default async function BlogPostPage({ params }: Props) {
                   <img
                     src="/assets/faisal-tariq-founder.png"
                     alt={post.author}
+                    width={64}
+                    height={64}
+                    loading="lazy"
+                    decoding="async"
                     style={{ width: 64, height: 64, borderRadius: "50%", objectFit: "cover", flexShrink: 0, border: "2px solid var(--emerald)" }}
                   />
                   <p style={{ margin: 0, color: "var(--muted)", fontSize: ".88rem", lineHeight: 1.7 }}>
@@ -865,7 +746,7 @@ export default async function BlogPostPage({ params }: Props) {
                   Start Learning Quran Online
                 </h3>
                 <p style={{ color: "rgba(255,255,255,.75)", fontSize: ".83rem", marginBottom: 18, lineHeight: 1.6 }}>
-                  Free 30-minute trial request. No credit card required. Tutor availability is confirmed after your request.
+                  3 free 30-minute trial classes. No credit card required. Tutor availability is confirmed after your request.
                 </p>
                 <Link
                   href="/free-quran-classes-online"

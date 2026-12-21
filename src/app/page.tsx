@@ -258,7 +258,7 @@ export default function HomePage() {
                   `✓ Join ${ENROLLED_STUDENTS_DISPLAY} students`,
                   "✓ No credit card required",
                   `✓ ${TRIAL.classes} free classes`,
-                  `★ ${TRUSTPILOT.score}/5 on Trustpilot`,
+                  `★ ${TRUSTPILOT.score}/5 on Trustpilot (${TRUSTPILOT.reviewCount} reviews)`,
                 ].map((item) => (
                   <span key={item} style={{ color: "rgba(255,255,255,.72)", fontSize: ".78rem", fontWeight: 600 }}>
                     {item}

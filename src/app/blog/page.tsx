@@ -8,7 +8,7 @@ export const revalidate = false;
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Islamic Blog — Quran Learning, Duas & Parent Guides | NoorPath",
+    absolute: "Islamic Blog: Quran Learning, Duas & Parent Guides",
   },
   description:
     "The NoorPath Academy blog for Muslim families: Quran learning tips, authentic duas for kids, Tajweed guides and Islamic parenting, written by Faisal Tariq.",
@@ -83,7 +83,7 @@ export default function BlogPage() {
             <div style={{ width: 48, height: 48, borderRadius: "50%", background: "linear-gradient(135deg,#0a6e4f,#c9922a)", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontWeight: 800, fontSize: "1rem", flexShrink: 0 }}>FT</div>
             <div>
               <div style={{ fontWeight: 700, color: "var(--charcoal)", fontSize: ".93rem" }}>All articles written by <Link href="/founder" style={{ color: "var(--emerald)", textDecoration: "none" }}>Faisal Tariq</Link></div>
-              <div style={{ color: "var(--muted)", fontSize: ".8rem", marginTop: 2 }}>Founder, NoorPath Academy · Islamic Education Specialist · 8+ years experience</div>
+              <div style={{ color: "var(--muted)", fontSize: ".8rem", marginTop: 2 }}>Founder, NoorPath Academy · Islamic Education Specialist · 10+ years experience</div>
             </div>
             <div style={{ marginLeft: "auto", flexShrink: 0, display: "flex", gap: 8 }}>
               <span style={{ background: "rgba(10,110,79,.08)", color: "var(--emerald)", borderRadius: 50, padding: "4px 12px", fontSize: ".74rem", fontWeight: 700 }}>{sorted.length} Articles</span>

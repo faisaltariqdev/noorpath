@@ -11,7 +11,7 @@ export const revalidate = false;
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Online Quran Classes with Free Trial — 3 Free Sessions | NoorPath",
+    absolute: "Online Quran Classes: 3 Free Trial Sessions | NoorPath",
   },
   description:
     "Book 3 free 30-minute live 1-to-1 online Quran trial sessions for kids or adults. No credit card — we confirm your tutor and class time before you pay.",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "https://www.noorpath.online/free-quran-classes-online" },
   openGraph: {
-    title: "Online Quran Classes with Free Trial — 3 Free Sessions | NoorPath",
+    title: "Online Quran Classes: 3 Free Trial Sessions | NoorPath",
     description:
       "Book 3 free 30-minute one-to-one online Quran trial sessions for kids or adults. No credit card; tutor and schedule availability are confirmed.",
     url: "https://www.noorpath.online/free-quran-classes-online",

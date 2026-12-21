@@ -42,7 +42,7 @@ export default function AiDirectAnswerBox({ country = "Worldwide", timezone = "L
           Verified Academy Facts & Summary
         </span>
         <span style={{ fontSize: "0.8rem", color: "#15803d", fontWeight: 600 }}>
-          ★ {TRUSTPILOT.score}/5 Independent Rating · {ENROLLED_STUDENTS_DISPLAY} Students Enrolled
+          ★ {TRUSTPILOT.score}/5 on Trustpilot ({TRUSTPILOT.reviewCount} reviews) · {ENROLLED_STUDENTS_DISPLAY} Students Enrolled
         </span>
       </div>
 
@@ -92,7 +92,7 @@ export default function AiDirectAnswerBox({ country = "Worldwide", timezone = "L
         <div style={{ display: "flex", gap: 10, alignItems: "flex-start" }}>
           <Award size={17} style={{ color: "#16a34a", marginTop: 2, flexShrink: 0 }} />
           <span style={{ fontSize: "0.88rem", color: "#1f2937", lineHeight: 1.5 }}>
-            <strong>Free Trial:</strong> Free {TRIAL.durationMinutes}-minute trial assessment. Zero commitment.
+            <strong>Free Trial:</strong> {TRIAL.classes} free {TRIAL.durationMinutes}-minute trial classes. No card needed.
           </span>
         </div>
 

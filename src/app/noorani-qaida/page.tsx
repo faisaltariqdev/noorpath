@@ -178,6 +178,13 @@ export default function NooraniQaidaHubPage() {
               Children can meet, listen, trace, repeat, play and review, while parents and teachers
               receive practical guidance for the same learning goal.
             </p>
+            <p>
+              These lessons and games are free. For pronunciation checked by a live teacher, see the{" "}
+              <Link href="/courses/noorani-qaida-online" style={{ color: "var(--gold-lt)", fontWeight: 700 }}>
+                one-to-one Noorani Qaida course
+              </Link>
+              .
+            </p>
             <div className="qaida-actions">
               <Link href="#curriculum" className="btn-primary-np">
                 <BookOpen size={17} aria-hidden="true" /> Explore the Curriculum
@@ -355,7 +362,7 @@ export default function NooraniQaidaHubPage() {
             <span className="qaida-eyebrow">Support around the learner</span>
             <h2 id="guides-heading">Guides for parents, teachers, and practice</h2>
             <div className="qaida-grid qaida-grid-topics">
-              {QAIDA_GUIDES.slice(0, 6).map((guide) => (
+              {QAIDA_GUIDES.map((guide) => (
                 <Link key={guide.slug} href={`${QAIDA_BASE_PATH}/guides/${guide.slug}`} className="qaida-card">
                   <h3>{guide.title}</h3>
                   <p>{guide.description}</p>
