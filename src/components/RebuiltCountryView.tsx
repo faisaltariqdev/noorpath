@@ -356,7 +356,7 @@ export default function RebuiltCountryView({ data, pageUrl }: Props) {
                       rel="noopener noreferrer"
                       style={{ fontSize: ".85rem", color: "#007f55", fontWeight: 700, textDecoration: "none" }}
                     >
-                      Read our verified international reviews on Trustpilot ({TRUSTPILOT.score}/5 rating) →
+                      Read our reviews on Trustpilot ({TRUSTPILOT.score}/5 from {TRUSTPILOT.reviewCount} reviews) →
                     </a>
                   </div>
                 </div>

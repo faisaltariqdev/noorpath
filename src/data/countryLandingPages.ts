@@ -575,7 +575,7 @@ export const countryLandingPages: Record<RebuiltCountrySlug, CountryLandingPageD
     h1: "Online Quran Classes in Saudi Arabia — 1-on-1 Noorani Qaida, Hifz & Tajweed",
     metaTitle: "Online Quran Classes in Saudi Arabia | 1-on-1 Noorani Qaida & Hifz — NoorPath",
     metaDescription:
-      "1-on-1 online Quran classes in Saudi Arabia in AST (UTC+3). From SAR 109/mo with certified Ijazah tutors. Friday/Saturday weekend & free trial.",
+      "1-on-1 online Quran classes in Saudi Arabia in AST (UTC+3). From SAR 109/mo with certified tutors. Friday/Saturday weekend & free trial.",
     answerBox:
       "NoorPath provides live 1-on-1 online Quran tuition for children and adults across the Kingdom of Saudi Arabia. Specializing in Noorani Qaida, Tajweed, and Hifz memorization in AST (UTC+3), our classes fit around local prayer times and family life. Book 3 free trial sessions with no credit card required.",
     timingsSlots: [

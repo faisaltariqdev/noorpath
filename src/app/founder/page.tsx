@@ -110,7 +110,7 @@ export default function FounderPage() {
                 <h3 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.2rem", color: "var(--charcoal)", marginBottom: 16 }}>The Story Behind NoorPath</h3>
                 <p style={{ color: "var(--muted)", lineHeight: 1.8, marginBottom: 16 }}>
                   Faisal Tariq is an <strong>Islamic Education Specialist</strong> and the Founder of NoorPath Academy. 
-                  With over <strong>8 years of experience</strong> in digital Islamic education, Faisal has dedicated 
+                  With over <strong>10 years of experience</strong> in digital Islamic education, Faisal has dedicated 
                   his career to making high-quality, authentic Quran learning accessible to Muslim families worldwide.
                 </p>
                 <p style={{ color: "var(--muted)", lineHeight: 1.8, marginBottom: 16 }}>

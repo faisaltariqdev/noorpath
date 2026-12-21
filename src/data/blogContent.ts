@@ -153,7 +153,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <p>The Prophet ﷺ said: <em>"The most beloved words to Allah are four: <strong>Subhanallah</strong>, <strong>Alhamdulillah</strong>, <strong>La ilaha illallah</strong>, and <strong>Allahu Akbar</strong>. It does not matter with which of them you begin."</em></p>
             <p style="margin-bottom:0;"><strong>Source:</strong> Sahih Muslim 2137</p>
           </div>
-          <p>These four phrases form the core of daily dhikr. After every obligatory prayer, the Sunnah is to recite Subhanallah 33 times, Alhamdulillah 33 times, and Allahu Akbar 34 times — totalling 100 remembrances. The Prophet ﷺ said whoever does this, their sins will be forgiven even if they are like the foam of the sea (Sahih Muslim 597).</p>
+          <p>These four phrases form the core of daily dhikr. After every obligatory prayer, the Sunnah is to recite Subhanallah 33 times, Alhamdulillah 33 times and Allahu Akbar 33 times, then complete 100 with "La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa huwa 'ala kulli shay'in qadir". The Prophet ﷺ said whoever does this, their sins will be forgiven even if they are like the foam of the sea (Sahih Muslim 597). Another authentic version has Allahu Akbar 34 times (Sahih Muslim 596).</p>
 
           <h2 id="salah">How is Allahu Akbar used throughout Salah?</h2>
           <p>Every prayer begins with <strong>Takbirat al-Ihram</strong> — raising the hands and saying "Allahu Akbar" to enter the state of prayer. This takbir is repeated when moving from standing to bowing (ruku), from bowing to standing, from standing to prostration (sujood), and between the two sujoods. Learn the full prayer with our <a href="/blog/how-to-pray-salah-step-by-step">step-by-step Salah guide</a>.</p>
@@ -421,7 +421,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <li><strong>Dust the bed</strong> lightly with the edge of your garment</li>
             <li><strong>Lie on your right side</strong> — the Sunnah sleeping position</li>
             <li>Recite <strong>Bismika Allahumma amutu wa ahya</strong></li>
-            <li>Recite <strong><a href="/blog/ayatul-kursi-arabic-english-benefits">Ayatul Kursi</a></strong> (Surah Al-Baqarah 2:255) — Allah appoints a guardian; no Shaytan comes near until morning (Bukhari 5009)</li>
+            <li>Recite <strong><a href="/blog/ayatul-kursi-arabic-english-benefits">Ayatul Kursi</a></strong> (Surah Al-Baqarah 2:255) — Allah appoints a guardian; no Shaytan comes near until morning (Bukhari 2311)</li>
             <li>Recite the <strong><a href="/blog/last-two-ayahs-surah-baqarah">last two ayats of Surah Baqarah</a></strong> — they will be kafat (sufficient) for you (Bukhari 5009)</li>
             <li>Recite <strong>Surah Al-Ikhlas, Al-Falaq and An-Nas</strong> — each once, blow into your palms, and wipe over your body (Bukhari 5017). See our <a href="/blog/4-quls">4 Quls guide</a></li>
           </ol>
@@ -434,7 +434,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <p class="trans-en"><strong>English:</strong> O Allah, protect me from Your punishment on the Day You resurrect Your servants.</p>
           </div>
           <div class="verse-card">
-            <span class="vnum">DUA · Sahih Muslim 2714</span>
+            <span class="vnum">DUA · Sahih al-Bukhari 247 · Sahih Muslim 2710</span>
             <div class="arabic">اللَّهُمَّ أَسْلَمْتُ نَفْسِي إِلَيْكَ، وَفَوَّضْتُ أَمْرِي إِلَيْكَ، وَوَجَّهْتُ وَجْهِي إِلَيْكَ</div>
             <p class="translit">Allaahumma aslamtu nafsee ilayk, wa fawwadtu amree ilayk, wa wajjahtu wajhee ilayk...</p>
             <p class="trans-en"><strong>English:</strong> O Allah, I submit myself to You, entrust my affairs to You, and turn my face to You...</p>
@@ -507,7 +507,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <table class="np-table">
             <tr><th>Action</th><th>Evidence &amp; method</th></tr>
             <tr><td><strong>Say Mashallah</strong></td><td>When admiring anything — "Mashallah, tabarakallah" — acknowledging Allah's will (Quran 18:39). See <a href="/blog/mashallah-meaning">Mashallah meaning guide</a></td></tr>
-            <tr><td><strong>Recite Ayatul Kursi</strong></td><td>Morning, evening and before sleep — protection from Shaytan and harm (Bukhari 5009)</td></tr>
+            <tr><td><strong>Recite Ayatul Kursi</strong></td><td>Morning, evening and before sleep — protection from Shaytan and harm (Bukhari 2311)</td></tr>
             <tr><td><strong>Surah Al-Falaq &amp; An-Nas</strong></td><td>3 times morning and evening; before sleep blown into hands and wiped over body (Abu Dawud 5082, Bukhari 5017)</td></tr>
             <tr><td><strong>Hide blessings</strong></td><td>The Prophet ﷺ hid Hasan and Husayn (رضي الله عنهما) when admiring them, saying protective duas (Bukhari 3371)</td></tr>
             <tr><td><strong>Dua for children</strong></td><td>"U'eedhukuma bi kalimatillahit-tammati min kulli shaytanin wa hammah wa min kulli 'aynin lammah" — I seek protection for you in Allah's perfect words from every devil and harmful eye (Bukhari 3371)</td></tr>
@@ -538,7 +538,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <ul>
             <li>Blue eye amulets (nazar boncugu) with no Quranic basis</li>
             <li>Taweez containing unknown writing or shirk</li>
-            <li>Visiting fortune tellers or magicians — the Prophet ﷺ said this is kufr (Muslim 2230)</li>
+            <li>Visiting fortune tellers or magicians — whoever consults a fortune teller, his prayer is not accepted for forty nights (Muslim 2230), and believing what he says is disbelief (Abu Dawud 3904)</li>
             <li>Believing only objects protect — protection is from Allah alone through His words</li>
           </ul>
 
@@ -615,7 +615,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <p class="translit">Laa ilaaha illallaahu wahdahu laa shareeka lah, lahul-mulku wa lahul-hamdu wa huwa 'alaa kulli shay'in qadeer.</p>
             <p class="trans-en"><strong>English:</strong> There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He is over all things competent.</p>
           </div>
-          <p>Reciting this 100 times daily erases sins even if they are like foam on the sea (Bukhari 6403). See <a href="/blog/la-ilaha-illallah-meaning">La ilaha illallah meaning</a>.</p>
+          <p>Saying this 100 times in a day is equal to freeing ten slaves, earns 100 good deeds, erases 100 sins and protects from Shaytan for that day (Bukhari 6403). See <a href="/blog/la-ilaha-illallah-meaning">La ilaha illallah meaning</a>.</p>
 
           <h3>6. Subhanallah, Alhamdulillah, Allahu Akbar (33 each)</h3>
           <p>The four pillars of dhikr — after Fajr and Maghrib, or after every Salah. Subhanallah 33x, Alhamdulillah 33x, Allahu Akbar 34x. See guides: <a href="/blog/subhanallah-meaning">Subhanallah</a>, <a href="/blog/alhamdulillah-meaning-in-english">Alhamdulillah</a>, <a href="/blog/allahu-akbar-meaning-in-english">Allahu Akbar</a>.</p>
@@ -700,7 +700,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <h2 id="benefits">Benefits of reciting the last two ayats of Surah Baqarah</h2>
           <ul>
-            <li><strong>Night protection</strong> — paired with Ayatul Kursi in the authentic bedtime hadith (Bukhari 5009)</li>
+            <li><strong>Night protection</strong> — the hadith says these two verses are sufficient for whoever recites them at night (Bukhari 5009)</li>
             <li><strong>Forgiveness for forgetfulness and mistakes</strong> — the dua explicitly asks Allah not to hold us accountable for nisyan (forgetting) and khata (errors)</li>
             <li><strong>Relief from unbearable burdens</strong> — Allah only holds us to what is within our capacity (Quran 2:286)</li>
             <li><strong>Complete affirmation of iman</strong> — faith in Allah, angels, books and all messengers without distinction</li>
@@ -2219,7 +2219,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <details class="faq-acc"><summary>When should you say Subhanallah? <span>+</span></summary><p>Say Subhanallah: when you see something amazing or beautiful in Allah's creation, in moments of shock or disbelief, 33 times after each of the five daily prayers as Sunnah tasbeeh, and as general daily dhikr to earn reward and glorify Allah.</p></details>
           <details class="faq-acc"><summary>What is the reward for saying Subhanallah? <span>+</span></summary><p>The Prophet ﷺ said whoever says "Subhanallahi wa bihamdih" 100 times a day will have their sins forgiven even if they are like the foam of the sea (Bukhari 6405). He also described it as light on the tongue but heavy on the scale of good deeds (Bukhari 6682).</p></details>
           <details class="faq-acc"><summary>What is the difference between Subhanallah and Alhamdulillah? <span>+</span></summary><p>Subhanallah (glory be to Allah) declares Allah's perfection and is said in awe. Alhamdulillah (all praise to Allah) expresses gratitude and is said to thank Allah for blessings. One glorifies Allah; the other thanks Him. Both are among the four most beloved phrases to Allah.</p></details>
-          <details class="faq-acc"><summary>How many times should you say Subhanallah after prayer? <span>+</span></summary><p>The Sunnah is to say Subhanallah 33 times after each obligatory prayer, followed by Alhamdulillah 33 times and Allahu Akbar 34 times — totaling 100. The Prophet ﷺ said whoever does this will have their sins forgiven even if they are like the foam of the sea (Sahih Muslim 597).</p></details>
+          <details class="faq-acc"><summary>How many times should you say Subhanallah after prayer? <span>+</span></summary><p>The Sunnah is to say Subhanallah 33 times after each obligatory prayer, followed by Alhamdulillah 33 times and Allahu Akbar 33 times, then "La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa huwa 'ala kulli shay'in qadir" once to complete 100. The Prophet ﷺ said whoever does this will have their sins forgiven even if they are like the foam of the sea (Sahih Muslim 597). Another authentic version has Allahu Akbar 34 times (Sahih Muslim 596).</p></details>
 
           <div style="background:linear-gradient(135deg,#0a3d28,var(--emerald));border-radius:16px;padding:32px;text-align:center;margin:44px 0;">
             <h3 style="font-family:var(--font-playfair),serif;color:#fff;font-size:1.6rem;margin-bottom:12px;">Learn to Recite &amp; Understand the Quran</h3>
@@ -2924,7 +2924,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <details class="faq-acc">
             <summary>What is the most powerful dua for anxiety? <span>+</span></summary>
-            <p>The most comprehensive dua for anxiety is the one the Prophet ﷺ taught Abu Umamah: "Allahumma inni a'udhu bika minal-hammi wal-hazan, wal-'ajzi wal-kasal, wal-bukhli wal-jubn, wa dala'id-dayni wa ghalabatir-rijal" (Sahih al-Bukhari 6369). It asks Allah for refuge from anxiety, grief, weakness, laziness, miserliness, cowardice, debt, and being overpowered — covering both fear of the future and sorrow over the past.</p>
+            <p>The most comprehensive dua for anxiety is the one narrated by Anas ibn Malik: "Allahumma inni a'udhu bika minal-hammi wal-hazan, wal-'ajzi wal-kasal, wal-bukhli wal-jubn, wa dala'id-dayni wa ghalabatir-rijal" (Sahih al-Bukhari 6369). It asks Allah for refuge from anxiety, grief, weakness, laziness, miserliness, cowardice, debt, and being overpowered — covering both fear of the future and sorrow over the past.</p>
           </details>
           <details class="faq-acc">
             <summary>Which dua removes stress and worry instantly? <span>+</span></summary>
@@ -4167,7 +4167,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <div class="when-card">
               <div class="when-emoji">🕌</div>
               <div class="when-title">After Prayer (Salah)</div>
-              <div class="when-hadith">Say Alhamdulillah 33 times after each prayer as part of the post-salah dhikr — alongside Subhanallah (33x) and Allahu Akbar (34x). (Muslim 597)</div>
+              <div class="when-hadith">Say Alhamdulillah 33 times after each prayer as part of the post-salah dhikr — alongside Subhanallah (33x) and Allahu Akbar (34x). (Muslim 596)</div>
             </div>
             <div class="when-card">
               <div class="when-emoji">💬</div>
@@ -5138,8 +5138,8 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
     .age-card { border: 2px solid var(--border); border-radius: 12px; padding: 24px; margin-bottom: 20px; }
     .age-badge { display: inline-block; background: var(--emerald); color: #fff; font-weight: 700; border-radius: 8px; padding: 4px 14px; font-size: .9rem; margin-bottom: 12px; }`,
     content: `<div class="hadith-box">
-            <p style="margin:0;font-size:1.05rem;">"Teach your children three things: the love of your Prophet, the love of his family, and the recitation of the Quran."<br>
-            <span style="font-size:.85rem;opacity:.75;font-style:normal;">— Reported by Al-Tabarani</span></p>
+            <p style="margin:0;font-size:1.05rem;">"The best of you are those who learn the Quran and teach it."<br>
+            <span style="font-size:.85rem;opacity:.75;font-style:normal;">— Sahih al-Bukhari 5027</span></p>
           </div>
 
           <p>One of the most common questions Muslim parents ask is: <strong>"When is the right age to start my child's Quran education?"</strong> The answer is nuanced — it depends on the child, the approach, and what kind of "learning" you mean.</p>
@@ -6253,6 +6253,8 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <h3>Let Them Hear Beautiful Recitation</h3>
           <p>Play recordings of beautiful Quranic recitation by Sheikh Abdul Rahman Al-Sudais, Sheikh Mishary Al-Afasy, or Sheikh Maher Al-Muaiqly during car rides and family time. Children absorb what they hear.</p>
+
+          <p>A good first surah to memorise is Al-Fatiha, because your child will recite it in every prayer. See our step-by-step guide on <a href="/blog/how-to-teach-surah-al-fatiha-to-kids">how to teach Surah Al-Fatiha to kids</a>.</p>
 
           <h2>5. The Role of Parents in Quran Education</h2>
           <p>Even if your child has a professional tutor, your role as a parent is irreplaceable:</p>
@@ -7420,14 +7422,14 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
       <div class="sign-number">1</div>
       <div class="sign-title">Appearance of Imam Mahdi <span class="status-badge status-pending">Not Yet</span></div>
       <p>Imam Mahdi will be a man from the lineage of the Prophet ﷺ — from the family of Fatima RA — who will emerge in a time of great oppression and injustice. He will be recognized in Mecca and people will give him bay'ah (pledge of allegiance) between the Ka'bah and Maqam Ibrahim. He will rule justly, filling the earth with justice after it had been filled with tyranny. He will lead Muslims in prayer when Prophet Isa descends.</p>
-      <div class="sign-hadith">Sahih Muslim, 2907 — "He will be from my family, from the descendants of Fatimah."</div>
+      <div class="sign-hadith">Sunan Abi Dawud, 4284 — "The Mahdi is from my family, from the descendants of Fatimah."</div>
     </div>
 
     <div class="sign-card">
       <div class="sign-number">2</div>
       <div class="sign-title">Emergence of Dajjal (The Antichrist) <span class="status-badge status-pending">Not Yet</span></div>
       <p>Dajjal is described as the greatest trial this world will ever face. He will be a one-eyed man — his right eye will be blind and protruding like a grape, and between his eyes the word "Kafir" (disbeliever) will be written, readable by every believer. He will claim first to be a prophet, then claim to be God. He will have the power to make it rain, cause drought, and will appear to bring people back from the dead. He will travel the world in 40 days — one day like a year, one like a month, one like a week, and the rest like normal days. Only Mecca and Medina will be protected from him.</p>
-      <div class="sign-hadith">Sahih Bukhari, 7131 — "There has been no greater tribulation on earth since Adam was created than the trial of Dajjal."</div>
+      <div class="sign-hadith">Sahih Muslim, 2946 — "There has been no greater tribulation on earth since Adam was created than the trial of Dajjal."</div>
     </div>
 
     <div class="sign-card">
@@ -7649,7 +7651,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="gold-box">
-            <strong>🌟 The Heart of the Quran:</strong> The Prophet ﷺ said: <em>"Everything has a heart, and the heart of the Quran is Surah Yaseen. Whoever reads Surah Yaseen, Allah will record for them the reward of reading the Quran ten times."</em> — (Tirmidhi)
+            <strong>🌟 The Heart of the Quran:</strong> The Prophet ﷺ said: <em>"Everything has a heart, and the heart of the Quran is Surah Yaseen. Whoever reads Surah Yaseen, Allah will record for them the reward of reading the Quran ten times."</em> — (Tirmidhi 2887; many hadith scholars grade this narration as weak)
           </div>
 
           <!-- =================== BENEFITS =================== -->
@@ -7661,7 +7663,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
           <div class="benefit-card">
             <div class="benefit-icon"><i class="fas fa-shield-halved"></i></div>
-            <div><strong>Protection & Forgiveness</strong><br><span style="font-size:.92rem;color:var(--muted);">"Whoever reads Surah Yaseen in a single night seeking Allah's pleasure, Allah will forgive him." — Abu Dawud</span></div>
+            <div><strong>Protection & Forgiveness</strong><br><span style="font-size:.92rem;color:var(--muted);">"Whoever reads Surah Yaseen in a single night seeking Allah's pleasure, Allah will forgive him." — reported in some later collections with chains that scholars grade as weak</span></div>
           </div>
           <div class="benefit-card">
             <div class="benefit-icon"><i class="fas fa-moon"></i></div>
@@ -8231,7 +8233,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div class="faq-item">
             <div class="faq-q"><span>What are the benefits of reading Surah Yaseen?</span> <i class="fas fa-chevron-down"></i></div>
-            <div class="faq-a">The Prophet ﷺ said its recitation equals reading the entire Quran 10 times (Tirmidhi). It is also narrated that "Whoever reads Surah Yaseen in a single night seeking Allah's pleasure, Allah will forgive him" (Abu Dawud). Scholars also recommend it for the dying person, for fulfillment of needs, and as a means of continuous blessings.</div>
+            <div class="faq-a">A narration in Tirmidhi (2887) says its recitation equals reading the entire Quran 10 times; many scholars grade it as weak. It is also narrated that "Whoever reads Surah Yaseen in a single night seeking Allah's pleasure, Allah will forgive him" (reported with chains that scholars grade as weak). Scholars also recommend it for the dying person, for fulfillment of needs, and as a means of continuous blessings.</div>
           </div>
 
           <div class="faq-item">
@@ -8700,7 +8702,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
 <h2>Islamic Quotes on Family</h2>
 <p>The Prophet ﷺ said: <em>"The best of you is the one who is best to his family."</em> — Tirmidhi (Sahih)</p>
-<p>The Prophet ﷺ said: <em>"Paradise lies at the feet of your mother."</em> — Ahmad, Nasai (Sahih)</p>
+<p>The Prophet ﷺ said: <em>"Stay with her, for Paradise is at her feet."</em> — Sunan an-Nasa'i 3104</p>
 <p>Allah says in the Quran (17:23): <em>"Your Lord has decreed that you worship none but Him, and that you be kind to your parents."</em></p>
 
 <h2>Short Islamic Quotes for Sharing</h2>
@@ -9065,19 +9067,19 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <p>The complete meaning: <em>"If Allah wills it, it will happen."</em> When you say Inshallah before a future plan, you are not being uncertain — you are expressing <strong>Islamic humility</strong>: human beings can intend and strive, but only Allah controls outcomes.</p>
 
           <h2>Where does Inshallah appear in the Holy Quran?</h2>
-          <p>Inshallah appears directly in the Quran. One of the most famous examples is when Prophet Ibrahim (Abraham) ﷺ left his wife Hajar and infant Ismail in the desert:</p>
+          <p>Inshallah appears directly in the Quran. One famous example is in the story of Prophet Ibrahim (Abraham) ﷺ and his son Ismail:</p>
 
           <div class="gold-box">
-            <strong>📖 Quran 37:99–100 (context):</strong><br>
-            Ibrahim said to his people: <em>"I will go to my Lord; He will guide me."</em> And when he left them and what they worshipped besides Allah, he said: <strong>"Inshallah, I will be among the righteous."</strong> (إِنْ شَاءَ اللَّهُ مِنَ الصَّالِحِينَ)
+            <strong>📖 Quran 37:102:</strong><br>
+            When Ibrahim told his son about his dream, Ismail replied: <em>"O my father, do as you are commanded. <strong>You will find me, inshallah, among the patient.</strong>"</em> (سَتَجِدُنِي إِن شَاءَ اللَّهُ مِنَ الصَّابِرِينَ)
           </div>
 
-          <p>Another powerful example — Prophet Yusuf (Joseph) ﷺ in prison told his cellmates:</p>
+          <p>Another example — Prophet Yusuf (Joseph) ﷺ welcoming his family to Egypt:</p>
 
           <div class="gold-box">
-            <strong>📖 Quran 12:99–100:</strong><br>
-            <span style="font-family:'Amiri',serif;font-size:1.3rem;direction:rtl;display:block;text-align:right;margin:12px 0;">قَالَ لَا تَثْرِيبَ عَلَيْكُمُ الْيَوْمَ ۖ يَغْفِرُ اللَّهُ لَكُمْ ۖ وَهُوَ أَرْحَمُ الرَّاحِمِينَ</span>
-            When reunited with his family, Yusuf said: <em>"Place my father over my head and bring all of you to me, <strong>inshallah</strong>, safely."</em> (12:100 — إِنْ شَاءَ اللَّهُ)
+            <strong>📖 Quran 12:99:</strong><br>
+            <span style="font-family:'Amiri',serif;font-size:1.3rem;direction:rtl;display:block;text-align:right;margin:12px 0;">ادْخُلُوا مِصْرَ إِن شَاءَ اللَّهُ آمِنِينَ</span>
+            When his parents and brothers arrived, Yusuf said: <em>"Enter Egypt, <strong>if Allah wills</strong>, in safety."</em> (12:99 — إِن شَاءَ اللَّهُ)
           </div>
 
           <h2>When Should You Say Inshallah?</h2>

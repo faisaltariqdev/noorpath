@@ -154,7 +154,6 @@ export default async function LocationDetailPage({ params }: Props) {
   const serviceId = `${pageUrl}#service`;
   const webPageId = `${pageUrl}#webpage`;
   const articleId = `${pageUrl}#guide`;
-  const howToId = `${pageUrl}#howto`;
   const courseId = `${pageUrl}#course`;
   const guideModified = countryGuide
     ? toIsoDateFromReviewed(countryGuide.reviewedDate)
@@ -301,21 +300,6 @@ export default async function LocationDetailPage({ params }: Props) {
               dateModified: guideModified,
               inLanguage: locale,
               about: { "@id": serviceId },
-            },
-            {
-              "@type": "HowTo",
-              "@id": howToId,
-              name: `Book ${loc.country} trial sessions`,
-              description: `Steps to request a live online Quran trial for learners in ${loc.country}, with ${loc.timezone} scheduling confirmed after tutor matching.`,
-              inLanguage: locale,
-              totalTime: "PT30M",
-              step: howToSteps.map((step, index) => ({
-                "@type": "HowToStep",
-                position: index + 1,
-                name: step.name,
-                text: step.text,
-                url: `${pageUrl}#trial-start-steps`,
-              })),
             },
           ]
         : []),
@@ -491,7 +475,7 @@ export default async function LocationDetailPage({ params }: Props) {
                 {[
                   `✓ Join ${ENROLLED_STUDENTS_DISPLAY} students`,
                   "✓ No credit card",
-                  `★ ${TRUSTPILOT.score}/5 Trustpilot`,
+                  `★ ${TRUSTPILOT.score}/5 Trustpilot (${TRUSTPILOT.reviewCount} reviews)`,
                 ].map((item) => (
                   <span
                     key={item}

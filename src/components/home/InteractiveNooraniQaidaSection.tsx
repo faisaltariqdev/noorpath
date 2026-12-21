@@ -156,14 +156,7 @@ const jsonLd = {
         courseWorkload: "Flexible",
       },
     },
-    {
-      "@type": "FAQPage",
-      mainEntity: faqs.map((faq) => ({
-        "@type": "Question",
-        name: faq.question,
-        acceptedAnswer: { "@type": "Answer", text: faq.answer },
-      })),
-    },
+    // FAQPage omitted: the homepage already emits one FAQPage (FaqJsonLd); a second node splits it.
   ],
 };
 

@@ -215,7 +215,7 @@ export default function UkQuranClassesGuide() {
           material and next steps. For Hifz, ask how new work and revision would be balanced.
         </p>
         <p>
-          NoorPath&apos;s trial is currently described as a free 30-minute session without a
+          NoorPath&apos;s trial is currently 3 free 30-minute sessions without a
           credit card. Requesting it does not create a paid subscription, and the preferred tutor
           or time is not confirmed until NoorPath responds. Read the{" "}
           <Link href="/terms-of-service" style={linkStyle}>terms of service</Link> for the current

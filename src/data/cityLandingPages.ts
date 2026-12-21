@@ -107,7 +107,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM GMT / BST",
-        "description": "Our top-requested window for school-age students in London returning from daily classes."
+        "description": "An after-school window for school-age students in London returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -183,7 +183,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Between long Tube commutes, congested school runs across the North and South Circular, and demanding primary school timetables, finding a qualified Quran teacher in London can feel overwhelming. NoorPath provides interactive, private one-on-one lessons for London youth from Tower Hamlets to Brent, ensuring dedicated teacher attention without traveling to an evening madrasa.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in London, taking into account UK National Curriculum school hours, GCSE exam schedules, and British Summer Time shifts. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in London, taking into account UK National Curriculum school hours, GCSE exam schedules, and British Summer Time shifts. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -218,7 +218,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM GMT / BST",
-        "description": "Our top-requested window for school-age students in Birmingham returning from daily classes."
+        "description": "An after-school window for school-age students in Birmingham returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -294,7 +294,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Families across Sparkbrook, Small Heath, Hall Green, and Sutton Coldfield often seek patient female Quran tutors for their daughters. NoorPath's home-based virtual classroom delivers focused, respectful recitation instruction that fits seamlessly into the West Midlands school calendar without rushing through peak Stratford Road traffic.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Birmingham, taking into account West Midlands school finish times, term-time homework, and British holidays. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Birmingham, taking into account West Midlands school finish times, term-time homework, and British holidays. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -313,7 +313,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "h1": "Tajweed Classes for Adults in Manchester — 1-on-1 Online Classes",
     "metaTitle": "Tajweed Classes for Adults in Manchester — 1-on-1 | NoorPath",
     "metaDescription": "Master Quranic Arabic pronunciation with Tajweed classes for adults in Manchester. Private 1-on-1 online evening slots in GMT/BST. Free trial available.",
-    "answerBox": "NoorPath provides structured online Tajweed classes for university students, professionals, and reverts across Greater Manchester. Master Arabic Makharaj, articulation points, and fluent recitation through flexible one-on-one lessons scheduled around your GMT/BST work commitments. Experience our verified teaching approach with 3 free 30-minute trial sessions today.",
+    "answerBox": "NoorPath provides structured online Tajweed classes for university students, professionals, and reverts across Greater Manchester. Master Arabic Makharaj, articulation points, and fluent recitation through flexible one-on-one lessons scheduled around your GMT/BST work commitments. Start with 3 free 30-minute trial sessions today.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Manchester start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Manchester often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
@@ -329,7 +329,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM GMT / BST",
-        "description": "Our top-requested window for school-age students in Manchester returning from daily classes."
+        "description": "An after-school window for school-age students in Manchester returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -405,7 +405,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "From Rusholme and Cheetham Hill to MediaCityUK, Manchester adults frequently balance corporate careers and academic degrees with spiritual growth. Our evening and weekend adult Tajweed program allows learners to correct pronunciation errors in private, receiving real-time phonetic feedback from experienced Qaris at their own pace.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Manchester, taking into account Greater Manchester transport links, university timetables, and professional working hours. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Manchester, taking into account Greater Manchester transport links, university timetables, and professional working hours. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -440,7 +440,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM GMT / BST",
-        "description": "Our top-requested window for school-age students in Leeds returning from daily classes."
+        "description": "An after-school window for school-age students in Leeds returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -516,7 +516,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "For parents living across Harehills, Chapel Allerton, Hyde Park, and Roundhay, coordinating after-school clubs while navigating the Leeds Inner Ring Road is tough. Our private virtual Quran tutors give children focused recitation instruction at home, ensuring no student is left behind in a crowded mosque hall.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Leeds, taking into account West Yorkshire school terms, Leeds primary school finish hours, and holiday breaks. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Leeds, taking into account West Yorkshire school terms, Leeds primary school finish hours, and holiday breaks. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -551,7 +551,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM GMT / BST",
-        "description": "Our top-requested window for school-age students in Leicester returning from daily classes."
+        "description": "An after-school window for school-age students in Leicester returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -627,7 +627,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Leicester is renowned for its vibrant Islamic scholarship and historic masajid across Spinney Hills, Highfields, and Evington. Many local families prefer private female instruction for their daughters to develop confident recitation habits in a calm, focused home setting without the hurry of weekday madrasa runs.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Leicester, taking into account Leicestershire term calendars, after-school Islamic clubs, and GCSE revisions. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Leicester, taking into account Leicestershire term calendars, after-school Islamic clubs, and GCSE revisions. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -662,7 +662,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM GMT / BST",
-        "description": "Our top-requested window for school-age students in Luton returning from daily classes."
+        "description": "An after-school window for school-age students in Luton returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -738,7 +738,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "With many Luton residents commuting daily via Thameslink to central London or working shift patterns near London Luton Airport, attending fixed local evening classes can be impractical. Our online adult Tajweed course offers flexible scheduling from Bury Park to Leagrave, fitting around demanding professional hours.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Luton, taking into account Bedfordshire school hours, commuter schedules into London, and evening availability. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Luton, taking into account Bedfordshire school hours, commuter schedules into London, and evening availability. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -773,7 +773,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM GMT / BST",
-        "description": "Our top-requested window for school-age students in Bradford returning from daily classes."
+        "description": "An after-school window for school-age students in Bradford returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -849,7 +849,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "In Bradford communities from Manningham to Great Horton and BD3, Islamic upbringing is central to family life. While local supplementary schools are widespread, parents increasingly turn to NoorPath for one-to-one tutoring when children need individual phonetics coaching or accelerated Hifz revision that large classes cannot provide.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Bradford, taking into account Bradford primary school schedules, madrasa schedules, and winter daylight hours. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Bradford, taking into account Bradford primary school schedules, madrasa schedules, and winter daylight hours. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -884,7 +884,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM Eastern Time (ET)",
-        "description": "Our top-requested window for school-age students in New York returning from daily classes."
+        "description": "An after-school window for school-age students in New York returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -960,7 +960,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Navigating subway delays, congested expressways, and heavy homework across Queens, Brooklyn, Staten Island, and Long Island makes getting children to an in-person madrasa exhausting. NoorPath brings experienced Quran teachers directly into your living room on Eastern Time, providing uninterrupted recitation practice from home.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in New York, taking into account NYC Department of Education school calendars, regent exams, and after-school sports. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in New York, taking into account NYC Department of Education school calendars, regent exams, and after-school sports. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -995,7 +995,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM Central Time (CT)",
-        "description": "Our top-requested window for school-age students in Houston returning from daily classes."
+        "description": "An after-school window for school-age students in Houston returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -1071,7 +1071,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Across the expansive Houston metropolitan area—from Sugar Land and Katy to Spring and Pearland—families routinely spend an hour driving along I-10 or Beltway 8 for extracurriculars. Our female Quran instructors provide high-caliber, modest 1-on-1 Tajweed lessons directly at home without Texas traffic.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Houston, taking into account ISD school calendars, Houston traffic on I-10 and Beltway 8, and Central Time. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Houston, taking into account ISD school calendars, Houston traffic on I-10 and Beltway 8, and Central Time. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -1090,7 +1090,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     "h1": "Tajweed Classes for Adults in Dallas — 1-on-1 Online Classes",
     "metaTitle": "Tajweed Classes for Adults in Dallas — 1-on-1 | NoorPath",
     "metaDescription": "Private Tajweed classes for adults in Dallas-Fort Worth. 1-on-1 online Quran pronunciation instruction in Central Time (CT). 3 free trial sessions available.",
-    "answerBox": "NoorPath delivers specialized online Tajweed classes for working professionals, university students, and reverts throughout the Dallas-Fort Worth metroplex. Master Arabic Makharaj, phonetic rules, and fluent Quran recitation through customized 1-on-1 lessons scheduled in Central Time (CT). Experience our proven methodology with 3 free 30-minute trial sessions today.",
+    "answerBox": "NoorPath delivers specialized online Tajweed classes for working professionals, university students, and reverts throughout the Dallas-Fort Worth metroplex. Master Arabic Makharaj, phonetic rules, and fluent Quran recitation through customized 1-on-1 lessons scheduled in Central Time (CT). Start with 3 free 30-minute trial sessions today.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Dallas start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
       "adults": "Adult learners in Dallas often want to correct their pronunciation, revise Tajweed rules, or rekindle Quran reading habits after years away. Private 1-on-1 instruction allows adults to practice recitation without hesitation, receiving immediate phonetic feedback at a comfortable, respectful adult pace.",
@@ -1106,7 +1106,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM Central Time (CT)",
-        "description": "Our top-requested window for school-age students in Dallas returning from daily classes."
+        "description": "An after-school window for school-age students in Dallas returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -1182,7 +1182,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "With major Islamic centers and a thriving corporate Muslim community across Plano, Frisco, Irving, and Richardson, Dallas adults value authentic Quranic learning. Our flexible private evening Tajweed classes allow busy professionals to master classical Arabic phonetics and recitation without compromising demanding work schedules.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Dallas, taking into account DFW ISD schedules, corporate working hours in Telecom Corridor, and Central Time. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Dallas, taking into account DFW ISD schedules, corporate working hours in Telecom Corridor, and Central Time. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -1217,7 +1217,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM Central Time (CT)",
-        "description": "Our top-requested window for school-age students in Chicago returning from daily classes."
+        "description": "An after-school window for school-age students in Chicago returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -1293,7 +1293,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "During harsh Chicagoland winters, driving on snow-covered expressways from Bridgeview, Devon Avenue, Naperville, or Schaumburg to an evening Islamic class is challenging. NoorPath provides warm, interactive 1-on-1 instruction right in your living room, keeping your child's daily Quran habit disciplined year-round.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Chicago, taking into account CPS and suburban school districts, winter snow conditions, and Central Time hours. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Chicago, taking into account CPS and suburban school districts, winter snow conditions, and Central Time hours. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -1328,7 +1328,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM Eastern Time (ET)",
-        "description": "Our top-requested window for school-age students in Toronto returning from daily classes."
+        "description": "An after-school window for school-age students in Toronto returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -1404,7 +1404,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Between notorious Highway 401 rush hours and sub-zero winter blizzards across Scarborough, Mississauga, Brampton, and North York, commuting to weekend madrasas can be difficult for Canadian families. NoorPath offers private online Quran tutoring that delivers focused recitation feedback without the winter driving.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Toronto, taking into account TDSB and Peel District school schedules, PA days, and Canadian winter weather. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Toronto, taking into account TDSB and Peel District school schedules, PA days, and Canadian winter weather. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -1439,7 +1439,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM AEST / AEDT",
-        "description": "Our top-requested window for school-age students in Sydney returning from daily classes."
+        "description": "An after-school window for school-age students in Sydney returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -1515,7 +1515,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Western Sydney communities around Lakemba, Auburn, Bankstown, and Parramatta maintain strong Muslim traditions. However, afternoon congestion on the M4 and busy sports commitments often make in-person lessons stressful. NoorPath's 1-on-1 virtual sessions provide individual recitation correction directly in your home.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Sydney, taking into account NSW school terms, afternoon traffic on the M4/M5, and Australian daylight saving. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Sydney, taking into account NSW school terms, afternoon traffic on the M4/M5, and Australian daylight saving. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -1550,7 +1550,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM AEST / AEDT",
-        "description": "Our top-requested window for school-age students in Melbourne returning from daily classes."
+        "description": "An after-school window for school-age students in Melbourne returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -1626,7 +1626,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "From Broadmeadows and Coburg in the north to Tarneit, Werribee, and Dandenong, Melbourne Muslim families frequently request female Quran tutors for their daughters. Our live one-to-one video lessons are private and modest, and our tutors are patient, helping sisters build Quranic fluency at home.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Melbourne, taking into account Victorian school term dates, VCE preparation periods, and AEST/AEDT schedules. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Melbourne, taking into account Victorian school term dates, VCE preparation periods, and AEST/AEDT schedules. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -1661,7 +1661,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM GST (UTC+4)",
-        "description": "Our top-requested window for school-age students in Dubai returning from daily classes."
+        "description": "An after-school window for school-age students in Dubai returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -1737,7 +1737,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Expat families residing in Jumeirah, Downtown Dubai, Dubai Marina, and Silicon Oasis face intense school schedules and heavy Sheikh Zayed Road traffic. NoorPath offers private online Quran tutoring that fits after-school routines, ensuring expat children master classical Arabic recitation with native fluency.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Dubai, taking into account KHDA school guidelines, British/IB international school dismissals, and Saturday-Sunday weekend. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Dubai, taking into account KHDA school guidelines, British/IB international school dismissals, and Saturday-Sunday weekend. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -1772,7 +1772,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM GST (UTC+4)",
-        "description": "Our top-requested window for school-age students in Abu Dhabi returning from daily classes."
+        "description": "An after-school window for school-age students in Abu Dhabi returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -1848,7 +1848,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Across Al Reem Island, Khalifa City, and the Corniche, Abu Dhabi households often seek private female tutors for their daughters and sisters. Our online lessons provide a dignified, respectful learning environment where students master Tajweed without leaving the comfort of their homes.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Abu Dhabi, taking into account ADEK academic calendar, government work shifts, and Saturday-Sunday weekend. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Abu Dhabi, taking into account ADEK academic calendar, government work shifts, and Saturday-Sunday weekend. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -1883,7 +1883,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Sun–Thu 3:30 PM – 6:30 PM AST (UTC+3)",
-        "description": "Our top-requested window for school-age students in Riyadh returning from daily classes."
+        "description": "An after-school window for school-age students in Riyadh returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -1959,7 +1959,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "In the Kingdom's bustling capital, navigating heavy evening traffic on King Fahd Road makes attending in-person circles difficult. Our private 1-on-1 Tajweed lessons for adults in Al Malqa, Al Olaya, and the Diplomatic Quarter offer flexible schedules that pause respectfully during Salah times.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Riyadh, taking into account Saudi Ministry of Education schedules, prayer time adjustments, and Friday-Saturday weekend. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Riyadh, taking into account Saudi Ministry of Education schedules, prayer time adjustments, and Friday-Saturday weekend. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -1994,7 +1994,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Sun–Thu 3:30 PM – 6:30 PM AST (UTC+3)",
-        "description": "Our top-requested window for school-age students in Jeddah returning from daily classes."
+        "description": "An after-school window for school-age students in Jeddah returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -2070,7 +2070,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "As the historic gateway to Makkah, Jeddah has deep Quranic traditions. From Al Hamra and Al Rawdah to Obhur, parents choose NoorPath to give their children individualized recitation attention from experienced Qaris, ensuring proper Arabic phonetics without fighting city traffic.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Jeddah, taking into account Jeddah international and private school timetables, Friday-Saturday weekend, and AST hours. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Jeddah, taking into account Jeddah international and private school timetables, Friday-Saturday weekend, and AST hours. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -2105,7 +2105,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM PKT (UTC+5)",
-        "description": "Our top-requested window for school-age students in Karachi returning from daily classes."
+        "description": "An after-school window for school-age students in Karachi returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -2181,7 +2181,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Karachi's enormous geographic footprint, heavy Shahrah-e-Faisal traffic, and summer heat make transporting children to evening madrasas grueling. Our online 1-on-1 lessons serve families from DHA and Clifton to Gulshan-e-Iqbal and North Nazimabad, providing structured recitation from experienced tutors.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Karachi, taking into account Karachi school schedules (Cambridge O/A Levels & Matric), summer monsoon breaks, and PKT hours. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Karachi, taking into account Karachi school schedules (Cambridge O/A Levels & Matric), summer monsoon breaks, and PKT hours. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -2216,7 +2216,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM PKT (UTC+5)",
-        "description": "Our top-requested window for school-age students in Lahore returning from daily classes."
+        "description": "An after-school window for school-age students in Lahore returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -2292,7 +2292,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "In the cultural and educational heart of Pakistan, Lahore families hold high standards for authentic Quranic Tajweed. Across DHA, Gulberg, Model Town, and Johar Town, mothers appreciate our experienced female tutors who provide patient, home-based individual recitation instruction.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Lahore, taking into account Lahore private school schedules, winter exam sessions, and PKT evening slots. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Lahore, taking into account Lahore private school schedules, winter exam sessions, and PKT evening slots. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -2327,7 +2327,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM PKT (UTC+5)",
-        "description": "Our top-requested window for school-age students in Hyderabad returning from daily classes."
+        "description": "An after-school window for school-age students in Hyderabad returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -2403,7 +2403,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Residents of Latifabad, Qasimabad, and Saddar in Hyderabad often seek individual recitation coaching to refine their Tajweed rules and correct Makharij. NoorPath provides flexible, private online sessions with experienced Qaris who provide tailored feedback at an adult learner's pace.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Hyderabad, taking into account Sindh educational board schedules, university exam cycles, and PKT evening timings. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Hyderabad, taking into account Sindh educational board schedules, university exam cycles, and PKT evening timings. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -2421,7 +2421,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "h1": "Quran Teacher for Kids in Mumbai — 1-on-1 Online Classes",
     "metaTitle": "Quran Teacher for Kids in Mumbai — Online 1-on-1 | NoorPath",
-    "metaDescription": "Dedicated Quran teacher for kids in Mumbai. Live 1-on-1 Noorani Qaida, Tajweed & Hifz in IST (UTC+5:30). Monsoon-proof home classes. Free trial.",
+    "metaDescription": "Dedicated Quran teacher for kids in Mumbai. Live 1-on-1 Noorani Qaida, Tajweed & Hifz in IST (UTC+5:30). Classes from home, no commute. Free trial.",
     "answerBox": "NoorPath pairs children aged 4 to 16 in Mumbai with patient, experienced online Quran teachers. Students learn Noorani Qaida, Tajweed rules, and Surah memorization with live one-on-one lessons scheduled in IST (UTC+5:30) around school hours. Start your child's lessons with 3 free 30-minute trial sessions today.",
     "whoWeTeach": {
       "kids": "Children aged 4 to 16 in Mumbai start with interactive Noorani Qaida exercises, learning Arabic alphabet sounds, letter combinations, and foundational Makharaj. As reading confidence develops, lessons progress into fluent Quran reading, essential daily Duas, and short Surah memorisation. Tutors use positive encouragement to keep young minds motivated.",
@@ -2438,7 +2438,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM IST (UTC+5:30)",
-        "description": "Our top-requested window for school-age students in Mumbai returning from daily classes."
+        "description": "An after-school window for school-age students in Mumbai returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -2514,7 +2514,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Between long local train commutes, heavy monsoon downpours, and demanding school routines from Mumbra and Kurla to Bandra and South Mumbai, traveling to an evening madrasa is exhausting. NoorPath provides disciplined, one-on-one Quran tuition at home without commuting stress.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Mumbai, taking into account Mumbai local train commutes, CBSE/ICSE school workloads, and IST evening hours. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Mumbai, taking into account Mumbai local train commutes, CBSE/ICSE school workloads, and IST evening hours. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -2549,7 +2549,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM WAT (UTC+1)",
-        "description": "Our top-requested window for school-age students in Lagos returning from daily classes."
+        "description": "An after-school window for school-age students in Lagos returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -2625,7 +2625,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Lagos traffic along the Third Mainland Bridge, Lekki-Epe Expressway, and Ikorodu Road can turn simple school runs into multi-hour gridlocks. NoorPath offers private online Quran instruction directly into homes across Ikeja, Victoria Island, and Surulere, ensuring regular daily recitation.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Lagos, taking into account Lagos third mainland bridge traffic, school dismissal hours, and West Africa Time. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Lagos, taking into account Lagos third mainland bridge traffic, school dismissal hours, and West Africa Time. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -2660,7 +2660,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM WAT (UTC+1)",
-        "description": "Our top-requested window for school-age students in Abuja returning from daily classes."
+        "description": "An after-school window for school-age students in Abuja returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -2736,7 +2736,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Families residing in Maitama, Asokoro, Wuse 2, and Gwarinpa frequently request dedicated female tutors for their daughters. Our live video lessons provide a secure, focused home classroom environment where students learn Tajweed rules with complete modesty and personalized care.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Abuja, taking into account Federal Capital Territory civil service hours, private school terms, and WAT slots. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Abuja, taking into account Federal Capital Territory civil service hours, private school terms, and WAT slots. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -2771,7 +2771,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM WAT (UTC+1)",
-        "description": "Our top-requested window for school-age students in Kano returning from daily classes."
+        "description": "An after-school window for school-age students in Kano returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -2847,7 +2847,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Kano has a centuries-old heritage of Islamic scholarship. Across Nassarawa, Fagge, and Tarauni, busy professionals and university students enroll in our private Tajweed classes to refine their Quran recitation under the guidance of experienced Qaris, fitting lessons around commercial routines.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Kano, taking into account Northern Nigerian Islamic educational calendars, business hours, and WAT slots. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Kano, taking into account Northern Nigerian Islamic educational calendars, business hours, and WAT slots. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -2882,7 +2882,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM WAT (UTC+1)",
-        "description": "Our top-requested window for school-age students in Port Harcourt returning from daily classes."
+        "description": "An after-school window for school-age students in Port Harcourt returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -2958,7 +2958,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "With fewer traditional madrasas located near residential estates in Old GRA, New GRA, and Peter Odili Road, Muslim families in Rivers State depend on our interactive online tutors to teach their children Noorani Qaida, Daily Duas, and Quran reading at home.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Port Harcourt, taking into account Rivers State school terms, oil industry shift hours, and WAT slots. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Port Harcourt, taking into account Rivers State school terms, oil industry shift hours, and WAT slots. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -2993,7 +2993,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM GMT / IST",
-        "description": "Our top-requested window for school-age students in Dublin returning from daily classes."
+        "description": "An after-school window for school-age students in Dublin returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -3069,7 +3069,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Dublin Muslim parents balancing school pick-ups and M50 congestion across Clonskeagh, Blanchardstown, Lucan, and Tallaght choose our private online lessons so their children learn Noorani Qaida and Tajweed without another cross-city journey.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Dublin, taking into account Irish national school hours, Junior/Leaving Cert schedules, and Dublin M50 traffic. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Dublin, taking into account Irish national school hours, Junior/Leaving Cert schedules, and Dublin M50 traffic. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -3104,7 +3104,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM GMT / IST",
-        "description": "Our top-requested window for school-age students in Cork returning from daily classes."
+        "description": "An after-school window for school-age students in Cork returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -3180,7 +3180,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Across Ballincollig, Douglas, and Bishopstown in Cork, families seeking female Quran tutors for their daughters appreciate our gentle, structured one-to-one lessons, designed to build recitation confidence and proper Makharaj step-by-step from home.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Cork, taking into account Munster school timetables, university terms at UCC, and Irish standard time. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Cork, taking into account Munster school timetables, university terms at UCC, and Irish standard time. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -3215,7 +3215,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM GMT / IST",
-        "description": "Our top-requested window for school-age students in Galway returning from daily classes."
+        "description": "An after-school window for school-age students in Galway returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -3291,7 +3291,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "With Galway's growing Muslim community around Salthill, Knocknacarra, and Newcastle, adult learners and university students appreciate the ability to schedule evening 1-on-1 Tajweed classes with expert instructors without traveling in wet Atlantic weather.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Galway, taking into account Connacht academic calendars, Atlantic weather, and flexible evening hours. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Galway, taking into account Connacht academic calendars, Atlantic weather, and flexible evening hours. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -3326,7 +3326,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM NZST / NZDT",
-        "description": "Our top-requested window for school-age students in Auckland returning from daily classes."
+        "description": "An after-school window for school-age students in Auckland returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -3402,7 +3402,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Navigating motorway traffic across the Harbour Bridge or Southern Motorway from Mount Albert and Manukau to the North Shore makes evening classes exhausting. NoorPath brings experienced Quran teachers directly to your Auckland home on New Zealand time.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Auckland, taking into account NZ primary and intermediate school hours, NCEA exam terms, and NZST/NZDT shifts. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Auckland, taking into account NZ primary and intermediate school hours, NCEA exam terms, and NZST/NZDT shifts. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -3437,7 +3437,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM NZST / NZDT",
-        "description": "Our top-requested window for school-age students in Christchurch returning from daily classes."
+        "description": "An after-school window for school-age students in Christchurch returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -3513,7 +3513,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Christchurch parents across Riccarton, Papanui, and Hornby seeking caring female Quran teachers for their daughters appreciate our gentle, structured one-to-one lessons, designed to build recitation confidence and love for the Quran in a safe home setting.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Christchurch, taking into account Canterbury school term schedules, winter weather, and NZST/NZDT timings. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Christchurch, taking into account Canterbury school term schedules, winter weather, and NZST/NZDT timings. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -3548,7 +3548,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM NZST / NZDT",
-        "description": "Our top-requested window for school-age students in Wellington returning from daily classes."
+        "description": "An after-school window for school-age students in Wellington returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -3624,7 +3624,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "In New Zealand's capital, professionals and university students across Kilbirnie, Johnsonville, and Lower Hutt find our online evening Tajweed classes ideal for perfecting Arabic articulation rules around busy public sector schedules.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Wellington, taking into account Wellington public sector hours, university schedules, and NZST evening slots. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Wellington, taking into account Wellington public sector hours, university schedules, and NZST evening slots. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -3659,7 +3659,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM EET / EEST",
-        "description": "Our top-requested window for school-age students in Helsinki returning from daily classes."
+        "description": "An after-school window for school-age students in Helsinki returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -3735,7 +3735,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "During freezing Nordic winter months when temperatures plunge below zero in Itäkeskus, Vuosaari, and Kontula, traveling with young children to weekend Islamic classes is difficult. Our online 1-on-1 classes provide a warm, comfortable learning environment at home.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Helsinki, taking into account Finnish comprehensive school hours, dark Nordic winter evenings, and EET/EEST. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Helsinki, taking into account Finnish comprehensive school hours, dark Nordic winter evenings, and EET/EEST. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -3770,7 +3770,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM CET / CEST",
-        "description": "Our top-requested window for school-age students in Oslo returning from daily classes."
+        "description": "An after-school window for school-age students in Oslo returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -3846,7 +3846,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Oslo's diverse Muslim community in Grønland, Tøyen, Furuset, and Holmlia appreciates the high standard of individual recitation correction NoorPath offers, allowing kids to learn Noorani Qaida and Tajweed without dark winter commutes.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Oslo, taking into account Norwegian skole timetables, winter weather conditions, and Central European Time. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Oslo, taking into account Norwegian skole timetables, winter weather conditions, and Central European Time. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -3881,7 +3881,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM CET / CEST",
-        "description": "Our top-requested window for school-age students in Bergen returning from daily classes."
+        "description": "An after-school window for school-age students in Bergen returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -3957,7 +3957,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "In Bergen, where persistent rain and coastal distances across Åsane, Fana, and Fyllingsdalen make travel cumbersome, families appreciate our female Quran teachers who deliver gentle, private 1-on-1 Tajweed lessons directly into the home.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Bergen, taking into account Vestland county school terms, frequent rainy weather, and CET/CEST slots. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Bergen, taking into account Vestland county school terms, frequent rainy weather, and CET/CEST slots. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -3992,7 +3992,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Mon–Fri 3:30 PM – 6:30 PM CET / CEST",
-        "description": "Our top-requested window for school-age students in Aarhus returning from daily classes."
+        "description": "An after-school window for school-age students in Aarhus returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -4068,7 +4068,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Aarhus residents and university students across Gellerup, Brabrand, and Hasle seeking to deepen their understanding of Quranic phonetics enjoy our flexible, private evening Tajweed sessions with experienced teachers without rigid mosque commutes.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Aarhus, taking into account Danish folkeskole hours, university semesters at Aarhus University, and CET timings. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Aarhus, taking into account Danish folkeskole hours, university semesters at Aarhus University, and CET timings. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   },
@@ -4103,7 +4103,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       {
         "slot": "After-School Afternoon Slot",
         "time": "Sun–Thu 3:30 PM – 6:30 PM AST (UTC+3)",
-        "description": "Our top-requested window for school-age students in Doha returning from daily classes."
+        "description": "An after-school window for school-age students in Doha returning from daily classes."
       },
       {
         "slot": "Evening Family Slot",
@@ -4179,7 +4179,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       "paragraphs": [
         "Doha families across The Pearl, West Bay, Al Waab, and Al Rayyan enjoy the ease of scheduling 1-on-1 online Quran classes around British and American international school hours, skipping afternoon traffic along the Corniche or D-Ring Road.",
         "Traditional weekend madrasas and evening mosque programs play a valuable role in local Muslim community life. However, large group classes with 15 to 25 children often leave students with barely 2 to 3 minutes of direct recitation time with the teacher. NoorPath's 1-on-1 format ensures that your child recites continuously for the full 30, 45, or 60 minutes, ensuring every letter, vowel sign, and Tajweed rule is heard and corrected instantly.",
-        "Our curriculum is calibrated for modern households in Doha, taking into account Qatar Ministry of Education and international school calendars, Friday-Saturday weekend, and AST. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and verified methodology to achieve your spiritual goals."
+        "Our curriculum is calibrated for modern households in Doha, taking into account Qatar Ministry of Education and international school calendars, Friday-Saturday weekend, and AST. Whether your objective is helping your 5-year-old complete their first Noorani Qaida, supporting a teenager in memorizing Surah Al-Kahf, or mastering Tajweed yourself as an adult, NoorPath provides the dedicated teacher, flexible scheduling, and a structured teaching method to achieve your spiritual goals."
       ]
     }
   }

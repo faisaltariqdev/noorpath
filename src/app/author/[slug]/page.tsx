@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import { blogPosts } from "@/data/blog";
-import { BASE_URL, ORGANIZATION_ID } from "@/lib/organizationSchema";
+import { BASE_URL, FOUNDER_PERSON_ID, ORGANIZATION_ID } from "@/lib/organizationSchema";
 import { absolutePageTitle } from "@/lib/pageTitle";
 import { Award, BookOpen, GraduationCap, CheckCircle, ArrowRight } from "lucide-react";
 
@@ -91,7 +91,9 @@ export default async function AuthorProfilePage({ params }: Props) {
         url: profileUrl,
         mainEntity: {
           "@type": "Person",
-          "@id": `${profileUrl}#person`,
+          "@id": FOUNDER_PERSON_ID,
+          mainEntityOfPage: profileUrl,
+          sameAs: [`${BASE_URL}/founder`],
           name: author.name,
           jobTitle: author.title,
           url: profileUrl,

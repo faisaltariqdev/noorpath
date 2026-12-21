@@ -84,7 +84,7 @@ export default function QuranCountryStudentCTA({
             <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginBottom: 24 }}>
               {[
                 `👨‍👩‍👧 ${ENROLLED_STUDENTS_DISPLAY} Enrolled Students`,
-                `★ ${TRUSTPILOT.score}/5 Trustpilot Rated`,
+                `★ ${TRUSTPILOT.score}/5 Trustpilot (${TRUSTPILOT.reviewCount} reviews)`,
                 `🎁 ${TRIAL.classes} Free ${TRIAL.durationMinutes}-Min Trial Sessions`,
                 "✓ Male & Female Tutors",
               ].map((pill) => (

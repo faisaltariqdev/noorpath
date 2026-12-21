@@ -117,16 +117,6 @@ export default async function NooraniQaidaGamePage({ params }: Props) {
         })),
       },
       {
-        "@type": "HowTo",
-        name: `How to use the ${game.title}`,
-        description: game.seoIntro,
-        step: game.howToUse.map((text, index) => ({
-          "@type": "HowToStep",
-          position: index + 1,
-          text,
-        })),
-      },
-      {
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: "https://www.noorpath.online" },
@@ -281,7 +271,7 @@ export default async function NooraniQaidaGamePage({ params }: Props) {
 
           <QaidaCourseCta
             title="Practice with a live Noorani Qaida teacher — Book a free trial"
-            description="Games build recognition. Pronunciation needs a trained ear. Book a free 30-minute one-to-one lesson — no credit card — and hear how a patient tutor works with your child at their level, in your timezone."
+            description="Games build recognition. Pronunciation needs a trained ear. Book 3 free 30-minute one-to-one trial classes — no credit card — and hear how a patient tutor works with your child at their level, in your timezone."
           />
         </div>
       </div>

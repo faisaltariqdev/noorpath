@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Quran Classes for Working Professionals | NoorPath",
-    description: "Evening & weekend schedule matching. Free 30-minute trial.",
+    description: "Evening & weekend schedule matching. 3 free 30-minute trial classes.",
     images: ["/og-image.png"],
   },
 };

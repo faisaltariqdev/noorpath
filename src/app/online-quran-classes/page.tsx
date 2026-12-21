@@ -209,11 +209,11 @@ export default function OnlineQuranClassesPage() {
           </div>
           <p style={{ marginTop: 14, fontSize: ".88rem", color: "var(--muted)" }}>
             More about learning online:{" "}
-            <Link href="/online-quran-academy" style={{ color: "var(--emerald)", fontWeight: 600 }}>online Quran academy</Link>
+            <Link href="/learn-quran-online" style={{ color: "var(--emerald)", fontWeight: 600 }}>learn Quran online</Link>
             {" · "}
-            <Link href="/quran-lesson-online" style={{ color: "var(--emerald)", fontWeight: 600 }}>Quran lesson online</Link>
+            <Link href="/quran-teacher-online" style={{ color: "var(--emerald)", fontWeight: 600 }}>choosing a Quran teacher online</Link>
             {" · "}
-            <Link href="/studying-quran-online" style={{ color: "var(--emerald)", fontWeight: 600 }}>studying Quran online</Link>
+            <Link href="/one-on-one-quran-classes" style={{ color: "var(--emerald)", fontWeight: 600 }}>one-on-one Quran classes</Link>
           </p>
         </div>
       </section>
