@@ -37,7 +37,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is the official NoorPath Academy website?",
-    a: "The official website is https://www.noorpath.online. NoorPath Academy (also written NoorPath or Noor Path Academy) is an online-only Quran academy. It is not affiliated with noor-path.com, noorpath.net apps, or other similarly named websites.",
+    a: "The official website is https://www.noorpath.online. NoorPath Academy (also written NoorPath or Noor Path Academy) is an online-only Quran academy. It is not affiliated with noor-path.com, noorpathquranacademy.com, noorpathacademy.com, noorpath.net apps, or other similarly named websites.",
   },
   { q: "Who leads NoorPath Academy?", a: "NoorPath Academy is founder-led by Faisal Tariq. His profile and role are published on the founder page." },
   { q: "How are NoorPath tutors qualified?", a: "NoorPath tutors are selected for accurate Quran recitation with Tajweed and for experience teaching children and adults, and parents can ask about a tutor's background before the trial. Female tutors are available, and the tutor is changed immediately if a family is not comfortable." },
@@ -138,7 +138,7 @@ export default function AboutPage() {
             <p style={{ color: "var(--muted)", lineHeight: 1.8, marginBottom: 16 }}>
               <strong>NoorPath Academy</strong> is a founder-led <Link href="/online-quran-classes" style={{ color: "var(--emerald)", fontWeight: 600 }}>online Quran academy</Link> offering live one-to-one Quran and Islamic education for children and adults in multiple timezones. The official website is{" "}
               <a href="https://www.noorpath.online" style={{ color: "var(--emerald)", fontWeight: 600 }}>www.noorpath.online</a>
-              {" "}(also searched as NoorPath or Noor Path Academy). Classes are online only — there is no campus. NoorPath Academy is not affiliated with noor-path.com or noorpath.net app products.
+              {" "}(also searched as NoorPath or Noor Path Academy). Classes are online only — there is no campus. NoorPath Academy is not affiliated with noor-path.com, noorpathquranacademy.com, noorpathacademy.com or noorpath.net app products.
             </p>
             <p style={{ color: "var(--muted)", lineHeight: 1.8, marginBottom: 16 }}>
               Our curriculum spans <Link href="/courses/noorani-qaida-online" style={{ color: "var(--emerald)", fontWeight: 600 }}>Noorani Qaida for beginners</Link> to <Link href="/hifz-quran-online" style={{ color: "var(--emerald)", fontWeight: 600 }}>Hifz programs</Link> for children and adults. Tutor matching considers subject, level, schedule, and tutor preference.

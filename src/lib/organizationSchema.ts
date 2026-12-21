@@ -82,7 +82,7 @@ export function getOrganizationJsonLd() {
         description:
           "NoorPath Online Quran Academy (also known as NoorPath Academy) provides live one-to-one online Quran learning for children and adults, including Noorani Qaida, Tajweed, Hifz, Arabic and Islamic studies. Enrolled families can use an interactive learning platform and secure Parent Portal for learning activities, homework, attendance and progress. Official website: https://www.noorpath.online.",
         disambiguatingDescription:
-          "Official site: www.noorpath.online. Online-only Quran academy with live one-to-one remote classes worldwide. No physical campus or walk-in branches.",
+          "Official site: www.noorpath.online. Online-only Quran academy with live one-to-one remote classes worldwide. No physical campus or walk-in branches. Not affiliated with noor-path.com, noorpathquranacademy.com or noorpathacademy.com.",
         founder: { "@type": "Person", "@id": FOUNDER_PERSON_ID, name: "Faisal Tariq", url: `${BASE_URL}/founder` },
         knowsAbout: [
           "Online Quran learning",
