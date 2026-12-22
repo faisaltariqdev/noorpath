@@ -132,7 +132,7 @@ export default async function CityPage({ params }: Props) {
     },
     {
       q: `How much do online Quran classes cost in ${c.city}?`,
-      a: `The ${PRICING_PLANS[0].name} plan is $${PRICING_PLANS[0].monthlyPriceUsd}/month for ${PRICING_PLANS[0].sessionsPerMonth} ${PRICING_PLANS[0].sessionMinutes}-minute sessions. The ${TRIAL.classes} ${TRIAL.durationMinutes}-minute trial sessions are free, with no credit card required. Published family discounts are ${FAMILY_DISCOUNTS.map(({ siblings, discountPercent }) => `${siblings}: ${discountPercent}%`).join(", ")}.`,
+      a: `Plans are monthly and depend on how many lessons you take each week. Current fees are on the pricing page. The ${TRIAL.classes} ${TRIAL.durationMinutes}-minute trial sessions are free, with no credit card required. Published family discounts are ${FAMILY_DISCOUNTS.map(({ siblings, discountPercent }) => `${siblings}: ${discountPercent}%`).join(", ")}.`,
     },
     {
       q: `Do you have a female Quran teacher for daughters in ${c.city}?`,
@@ -211,8 +211,6 @@ export default async function CityPage({ params }: Props) {
                 location: { "@type": "VirtualLocation", url: pageUrl },
                 offers: {
                   "@type": "Offer",
-                  price: String(plan.monthlyPriceUsd),
-                  priceCurrency: "USD",
                   category: "Subscription",
                   url: "https://www.noorpath.online/pricing",
                   availability: "https://schema.org/InStock",
@@ -231,8 +229,6 @@ export default async function CityPage({ params }: Props) {
                 ...PRICING_PLANS.map((plan) => ({
                   "@type": "Offer",
                   name: `${plan.name} plan`,
-                  price: String(plan.monthlyPriceUsd),
-                  priceCurrency: "USD",
                   category: "Subscription",
                   url: "https://www.noorpath.online/pricing",
                   availability: "https://schema.org/InStock",
@@ -335,7 +331,7 @@ export default async function CityPage({ params }: Props) {
               </p>
               <div style={{ display: "flex", flexDirection: "column", gap: 10, marginTop: 16 }}>
                 {[
-                  "✓ Live 1-on-1 classes from $29/mo",
+                  "✓ Live 1-on-1 classes in your local time",
                   "✓ Free 30-min trial — no credit card required",
                   "✓ Parent Portal to track homework & progress",
                 ].map((b) => (
@@ -518,7 +514,7 @@ export default async function CityPage({ params }: Props) {
                 </p>
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-4">
                   {[
-                    { v: `$${PRICING_PLANS[0].monthlyPriceUsd}`, l: "Starter / month" },
+                    { v: String(TRIAL.classes), l: "Free trial sessions" },
                     { v: String(PRICING_PLANS[0].sessionsPerMonth), l: "Starter sessions" },
                     { v: `${TRIAL.durationMinutes} min`, l: "Trial duration" },
                     { v: `$${TRIAL.price}`, l: "Trial price" },
@@ -536,12 +532,11 @@ export default async function CityPage({ params }: Props) {
                         <th style={{ padding: "10px 12px", textAlign: "left" }}>Plan</th>
                         <th style={{ padding: "10px 12px", textAlign: "left" }}>Sessions / month</th>
                         <th style={{ padding: "10px 12px", textAlign: "left" }}>Minutes / session</th>
-                        <th style={{ padding: "10px 12px", textAlign: "left" }}>USD / month</th>
                       </tr>
                     </thead>
                     <tbody>
                       {PRICING_PLANS.map((plan) => {
-                        const row = [plan.name, plan.sessionsPerMonth, plan.sessionMinutes, `$${plan.monthlyPriceUsd}`];
+                        const row = [plan.name, plan.sessionsPerMonth, plan.sessionMinutes];
                         return (
                         <tr key={plan.name} style={{ borderBottom: "1px solid var(--border)" }}>
                           {row.map((cell, i) => (

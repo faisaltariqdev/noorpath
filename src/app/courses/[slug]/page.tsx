@@ -3,15 +3,13 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
 import { courses, getCourse } from "@/data/courses";
-import { ORGANIZATION_REF } from "@/lib/organizationSchema";
-import { CheckCircle, Clock, Users, Star, BookOpen } from "lucide-react";
-import { FAMILY_DISCOUNTS, PRICING_PLANS, TRIAL, TRIAL_OFFER } from "@/lib/academyFacts";
+import { CheckCircle } from "lucide-react";
+import { TRIAL, TRIAL_OFFER, TRUSTPILOT } from "@/lib/academyFacts";
 import { serializeJsonLd } from "@/lib/jsonLd";
 import { buildStandardCourseJsonLd } from "@/lib/courseJsonLd";
 import { absolutePageTitle } from "@/lib/pageTitle";
 import FaqJsonLd from "@/components/FaqJsonLd";
 import InlineTrialCTA from "@/components/InlineTrialCTA";
-import TrustpilotSnippet from "@/components/TrustpilotSnippet";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -60,11 +58,6 @@ export default async function CourseDetailPage({ params }: Props) {
   const related = courses.filter((c) => c.slug !== slug).slice(0, 3);
 
   const courseUrl = `https://www.noorpath.online/courses/${slug}`;
-  const isPricedQuranCourse =
-    slug === "noorani-qaida-online" ||
-    slug === "tajweed-classes-online" ||
-    slug === "hifz-program-online" ||
-    slug === "quran-classes-for-kids";
 
   const courseJsonLd = buildStandardCourseJsonLd({
     name: course.title,
@@ -72,9 +65,6 @@ export default async function CourseDetailPage({ params }: Props) {
     url: courseUrl,
     workload: "PT30M",
     availableLanguage: ["English", "Urdu", "Arabic"],
-    price: isPricedQuranCourse ? PRICING_PLANS[0].monthlyPriceUsd : undefined,
-    priceCurrency: "USD",
-    priceUrl: "https://www.noorpath.online/pricing",
   });
 
   const jsonLd = {
@@ -193,7 +183,6 @@ export default async function CourseDetailPage({ params }: Props) {
                 subtitle={`Book ${TRIAL_OFFER} — name, WhatsApp or email, and preferred time.`}
               />
 
-              <TrustpilotSnippet count={3} title={`Parents on ${course.shortTitle} & NoorPath`} />
 
               {/* What you will learn */}
               <div className="content-card" style={{ marginBottom: 28 }}>
@@ -205,53 +194,6 @@ export default async function CourseDetailPage({ params }: Props) {
                     <div key={f} style={{ display: "flex", alignItems: "flex-start", gap: 10, padding: "12px 16px", background: "rgba(10,110,79,.05)", borderRadius: 10, border: "1px solid rgba(10,110,79,.12)" }}>
                       <CheckCircle size={18} style={{ color: "var(--emerald)", marginTop: 1, flexShrink: 0 }} />
                       <span style={{ fontSize: ".88rem", color: "var(--slate)", lineHeight: 1.5 }}>{f}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* Course details */}
-              <div className="content-card" style={{ marginBottom: 28 }}>
-                <h2 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.4rem", color: "var(--charcoal)", marginBottom: 20 }}>
-                  Course Details
-                </h2>
-                <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16 }}>
-                  {[
-                    { icon: <BookOpen size={20} />, label: "Level", value: course.level },
-                    { icon: <Users size={20} />, label: "Age Group", value: course.age },
-                    { icon: <Clock size={20} />, label: "Duration", value: course.duration },
-                    { icon: <Star size={20} />, label: "Schedule", value: course.sessionsPerWeek },
-                  ].map((item) => (
-                    <div key={item.label} style={{ display: "flex", gap: 14, alignItems: "flex-start", padding: "14px", background: "var(--ivory)", borderRadius: 12, border: "1px solid var(--border)" }}>
-                      <div style={{ color: "var(--emerald)", flexShrink: 0 }}>{item.icon}</div>
-                      <div>
-                        <div style={{ fontSize: ".75rem", color: "var(--muted)", fontWeight: 600, textTransform: "uppercase", letterSpacing: ".05em", marginBottom: 2 }}>{item.label}</div>
-                        <div style={{ fontSize: ".95rem", color: "var(--charcoal)", fontWeight: 600 }}>{item.value}</div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* Why NoorPath */}
-              <div className="content-card">
-                <h2 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.4rem", color: "var(--charcoal)", marginBottom: 20 }}>
-                  Why Choose NoorPath Academy?
-                </h2>
-                <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
-                  {[
-                    { emoji: "👩‍🏫", title: "Tutor Matching", desc: "Matched by learner level, course goal, timezone and male or female preference. Tutors are selected for accurate recitation and teaching experience." },
-                    { emoji: "💻", title: "Live One-to-One Lessons", desc: "Lessons take place online with the assigned tutor rather than through pre-recorded videos." },
-                    { emoji: "⏰", title: "Schedule Matching", desc: "NoorPath checks current tutor availability against the learner's timezone and preferred class time." },
-                    { emoji: "👨‍👩‍👧‍👦", title: "Family Plans Available", desc: `Published sibling discounts range from ${FAMILY_DISCOUNTS[0].discountPercent}% to ${FAMILY_DISCOUNTS[FAMILY_DISCOUNTS.length - 1].discountPercent}%, depending on the number enrolled.` },
-                    { emoji: "🆓", title: `${TRIAL.classes} Free Trial Sessions`, desc: `Request ${TRIAL_OFFER} with no credit card. Tutor availability is confirmed after the request.` },
-                  ].map((item) => (
-                    <div key={item.title} style={{ display: "flex", gap: 14, alignItems: "flex-start" }}>
-                      <div style={{ fontSize: "1.6rem", flexShrink: 0 }}>{item.emoji}</div>
-                      <div>
-                        <div style={{ fontWeight: 700, color: "var(--charcoal)", marginBottom: 2 }}>{item.title}</div>
-                        <div style={{ fontSize: ".87rem", color: "var(--muted)", lineHeight: 1.6 }}>{item.desc}</div>
-                      </div>
                     </div>
                   ))}
                 </div>
@@ -306,16 +248,13 @@ export default async function CourseDetailPage({ params }: Props) {
                 <p style={{ color: "rgba(255,255,255,.75)", fontSize: ".85rem", marginBottom: 6, lineHeight: 1.6 }}>
                   Request {TRIAL_OFFER}. No credit card required.
                 </p>
-                <div style={{ display: "flex", flexDirection: "column", gap: 8, margin: "20px 0" }}>
-                  {["✓ Available tutor details confirmed", "✓ Live one-to-one session", "✓ Timezone and schedule matching", "✓ Free trial before paid enrolment"].map((p) => (
-                    <div key={p} style={{ color: "rgba(255,255,255,.85)", fontSize: ".82rem", textAlign: "left" }}>{p}</div>
-                  ))}
-                </div>
-                <Link href="/free-quran-classes-online" style={{ display: "block", background: "var(--gold)", color: "var(--charcoal)", padding: "13px", borderRadius: 12, fontWeight: 700, textDecoration: "none", fontSize: ".95rem", marginTop: 4 }}>
+                <Link href="/free-quran-classes-online" style={{ display: "block", background: "var(--gold)", color: "var(--charcoal)", padding: "13px", borderRadius: 12, fontWeight: 700, textDecoration: "none", fontSize: ".95rem", marginTop: 18 }}>
                   Start {TRIAL.classes} Free Trial Sessions →
                 </Link>
-                <div style={{ marginTop: 16, color: "rgba(255,255,255,.5)", fontSize: ".75rem" }}>
-                  ⭐ Reviewed by parents on Trustpilot
+                <div style={{ marginTop: 16, display: "grid", gap: 6, fontSize: ".82rem" }}>
+                  <Link href="/pricing" style={{ color: "var(--gold-lt)" }}>Fees</Link>
+                  <Link href="/our-tutors" style={{ color: "var(--gold-lt)" }}>Our tutors</Link>
+                  <a href={TRUSTPILOT.url} target="_blank" rel="noopener noreferrer" style={{ color: "var(--gold-lt)" }}>Trustpilot reviews</a>
                 </div>
               </div>
             </div>
@@ -323,21 +262,6 @@ export default async function CourseDetailPage({ params }: Props) {
         </div>
       </section>
 
-      {/* Bottom CTA */}
-      <section style={{ padding: "48px 0 64px", background: "var(--ivory)" }}>
-        <div className="max-w-[640px] mx-auto px-4">
-          <InlineTrialCTA
-            placement="course-bottom"
-            title={`Ready to start ${course.shortTitle}?`}
-            subtitle={`Request ${TRIAL_OFFER} before choosing a paid plan.`}
-          />
-          <p style={{ textAlign: "center", marginTop: 8 }}>
-            <Link href="/free-quran-classes-online" style={{ color: "var(--emerald)", fontWeight: 600, fontSize: ".88rem" }}>
-              Or open the full booking page →
-            </Link>
-          </p>
-        </div>
-      </section>
     </>
   );
 }

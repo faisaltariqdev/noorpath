@@ -138,7 +138,7 @@ export default function TrackingConsent() {
             NoorPath uses essential storage for your preferences. With your
             permission, we also use Google, Meta and TikTok tools to understand visits
             and measure enquiries. Read our{" "}
-            <Link href="/privacy-policy" style={{ color: "var(--emerald)" }}>
+            <Link href="/privacy-policy" style={{ color: "var(--emerald)", textDecoration: "underline" }}>
               Privacy Policy
             </Link>
             .

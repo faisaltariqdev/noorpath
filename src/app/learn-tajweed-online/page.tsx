@@ -3,7 +3,6 @@ import Link from "next/link";
 import KeywordLandingPage from "@/components/KeywordLandingPage";
 import { learnTajweedOnline } from "@/lib/landingPageData";
 import { buildStandardCourseJsonLd } from "@/lib/courseJsonLd";
-import { PRICING_PLANS } from "@/lib/academyFacts";
 
 export const revalidate = false;
 
@@ -17,9 +16,6 @@ const tajweedCourseJsonLd = buildStandardCourseJsonLd({
   url: "https://www.noorpath.online/learn-tajweed-online",
   workload: "PT30M",
   availableLanguage: ["English", "Urdu", "Arabic"],
-  price: PRICING_PLANS[0].monthlyPriceUsd,
-  priceCurrency: "USD",
-  priceUrl: "https://www.noorpath.online/pricing",
 });
 
 export const metadata: Metadata = {

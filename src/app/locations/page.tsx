@@ -6,7 +6,7 @@ import LocationConversionBar from "@/components/LocationConversionBar";
 import LocationHeroCtaCard from "@/components/LocationHeroCtaCard";
 import { locations } from "@/data/locations";
 import { cities, isCityIndexable } from "@/data/cities";
-import { FAMILY_DISCOUNTS, PRICING_PLANS, TRIAL, TRIAL_OFFER } from "@/lib/academyFacts";
+import { FAMILY_DISCOUNTS, TRIAL, TRIAL_OFFER } from "@/lib/academyFacts";
 import { ORGANIZATION_REF } from "@/lib/organizationSchema";
 import {
   PRIORITY_MARKETS,
@@ -284,7 +284,7 @@ export default function LocationsPage() {
               "Female tutor requests for sisters and daughters",
               "1-on-1 private sessions via Zoom or Google Meet",
               "Morning, evening, or weekend scheduling requests",
-              `${PRICING_PLANS[0].name}: $${PRICING_PLANS[0].monthlyPriceUsd}/month`,
+              "Monthly plans by number of weekly lessons",
               `Sibling discounts: ${FAMILY_DISCOUNTS.map(({ siblings, discountPercent }) => `${siblings} ${discountPercent}%`).join(" · ")}`,
               `${TRIAL.durationMinutes}-minute trial — $${TRIAL.price}, no credit card`,
               "Qaida, Tajweed, Hifz, Arabic, and Islamic Studies options",

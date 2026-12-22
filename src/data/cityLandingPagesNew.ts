@@ -50,7 +50,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -86,7 +86,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Slough?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -126,7 +126,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Slough?",
-        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath every tutor holds an Ijazah or a Quran teaching certificate, and parents can ask to see it. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
+        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath tutors are certified, and parents can ask about a tutor’s certificate before the trial. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -146,7 +146,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -195,7 +195,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -231,7 +231,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Sheffield?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -291,7 +291,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -340,7 +340,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -376,7 +376,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Blackburn?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -436,7 +436,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -485,7 +485,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -521,7 +521,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Oldham?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -561,7 +561,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Oldham?",
-        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath every tutor holds an Ijazah or a Quran teaching certificate, and parents can ask to see it. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
+        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath tutors are certified, and parents can ask about a tutor’s certificate before the trial. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -581,7 +581,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -630,7 +630,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -666,7 +666,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Nottingham?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -726,7 +726,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -775,7 +775,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -811,7 +811,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Bristol?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -871,7 +871,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -920,7 +920,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -956,7 +956,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Cardiff?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -996,7 +996,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Cardiff?",
-        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath every tutor holds an Ijazah or a Quran teaching certificate, and parents can ask to see it. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
+        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath tutors are certified, and parents can ask about a tutor’s certificate before the trial. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -1016,7 +1016,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -1065,7 +1065,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -1101,7 +1101,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Edinburgh?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -1161,7 +1161,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -1210,7 +1210,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -1246,7 +1246,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Washington DC?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -1306,7 +1306,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -1355,7 +1355,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -1391,7 +1391,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Atlanta?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -1431,7 +1431,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Atlanta?",
-        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath every tutor holds an Ijazah or a Quran teaching certificate, and parents can ask to see it. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
+        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath tutors are certified, and parents can ask about a tutor’s certificate before the trial. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -1451,7 +1451,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -1500,7 +1500,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -1536,7 +1536,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Philadelphia?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -1596,7 +1596,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -1645,7 +1645,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -1681,7 +1681,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Detroit?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -1741,7 +1741,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -1790,7 +1790,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -1826,7 +1826,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Dearborn?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -1866,7 +1866,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Dearborn?",
-        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath every tutor holds an Ijazah or a Quran teaching certificate, and parents can ask to see it. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
+        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath tutors are certified, and parents can ask about a tutor’s certificate before the trial. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -1886,7 +1886,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -1935,7 +1935,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -1971,7 +1971,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Minneapolis?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -2031,7 +2031,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -2080,7 +2080,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -2116,7 +2116,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in San Jose?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -2176,7 +2176,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -2225,7 +2225,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -2261,7 +2261,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Paterson NJ?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -2301,7 +2301,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Paterson NJ?",
-        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath every tutor holds an Ijazah or a Quran teaching certificate, and parents can ask to see it. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
+        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath tutors are certified, and parents can ask about a tutor’s certificate before the trial. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -2321,7 +2321,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -2370,7 +2370,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -2406,7 +2406,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Columbus?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -2466,7 +2466,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -2515,7 +2515,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -2551,7 +2551,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Mississauga?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -2611,7 +2611,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -2660,7 +2660,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -2696,7 +2696,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Brampton?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -2736,7 +2736,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Brampton?",
-        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath every tutor holds an Ijazah or a Quran teaching certificate, and parents can ask to see it. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
+        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath tutors are certified, and parents can ask about a tutor’s certificate before the trial. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -2756,7 +2756,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -2805,7 +2805,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -2841,7 +2841,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Markham?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -2901,7 +2901,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -2950,7 +2950,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -2986,7 +2986,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Calgary?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -3046,7 +3046,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -3095,7 +3095,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -3131,7 +3131,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Edmonton?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -3171,7 +3171,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Edmonton?",
-        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath every tutor holds an Ijazah or a Quran teaching certificate, and parents can ask to see it. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
+        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath tutors are certified, and parents can ask about a tutor’s certificate before the trial. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -3191,7 +3191,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -3240,7 +3240,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -3276,7 +3276,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Ottawa?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -3336,7 +3336,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -3385,7 +3385,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -3421,7 +3421,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Montreal?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -3481,7 +3481,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -3530,7 +3530,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -3566,7 +3566,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Vancouver?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -3606,7 +3606,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Vancouver?",
-        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath every tutor holds an Ijazah or a Quran teaching certificate, and parents can ask to see it. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
+        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath tutors are certified, and parents can ask about a tutor’s certificate before the trial. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -3626,7 +3626,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -3675,7 +3675,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -3711,7 +3711,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Winnipeg?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -3771,7 +3771,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -3820,7 +3820,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -3856,7 +3856,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Hamilton?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -3916,7 +3916,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -3965,7 +3965,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -4001,7 +4001,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in London Ontario?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -4041,7 +4041,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in London Ontario?",
-        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath every tutor holds an Ijazah or a Quran teaching certificate, and parents can ask to see it. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
+        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath tutors are certified, and parents can ask about a tutor’s certificate before the trial. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -4061,7 +4061,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -4110,7 +4110,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -4146,7 +4146,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Brisbane?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -4206,7 +4206,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -4255,7 +4255,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -4291,7 +4291,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Perth?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -4351,7 +4351,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -4400,7 +4400,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -4436,7 +4436,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Adelaide?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -4476,7 +4476,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Adelaide?",
-        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath every tutor holds an Ijazah or a Quran teaching certificate, and parents can ask to see it. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
+        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath tutors are certified, and parents can ask about a tutor’s certificate before the trial. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -4496,7 +4496,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -4545,7 +4545,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -4581,7 +4581,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Canberra?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -4641,7 +4641,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -4690,7 +4690,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -4726,7 +4726,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Sharjah?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -4786,7 +4786,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -4835,7 +4835,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -4871,7 +4871,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Muscat?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -4911,7 +4911,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Muscat?",
-        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath every tutor holds an Ijazah or a Quran teaching certificate, and parents can ask to see it. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
+        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath tutors are certified, and parents can ask about a tutor’s certificate before the trial. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -4931,7 +4931,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -4980,7 +4980,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -5016,7 +5016,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Kuwait City?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -5076,7 +5076,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -5125,7 +5125,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -5161,7 +5161,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Berlin?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -5221,7 +5221,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -5270,7 +5270,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -5306,7 +5306,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Frankfurt?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -5346,7 +5346,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Frankfurt?",
-        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath every tutor holds an Ijazah or a Quran teaching certificate, and parents can ask to see it. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
+        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath tutors are certified, and parents can ask about a tutor’s certificate before the trial. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -5366,7 +5366,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -5415,7 +5415,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -5451,7 +5451,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Cologne?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -5511,7 +5511,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -5560,7 +5560,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -5596,7 +5596,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Amsterdam?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -5656,7 +5656,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -5705,7 +5705,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -5741,7 +5741,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Rotterdam?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -5781,7 +5781,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Rotterdam?",
-        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath every tutor holds an Ijazah or a Quran teaching certificate, and parents can ask to see it. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
+        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath tutors are certified, and parents can ask about a tutor’s certificate before the trial. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -5801,7 +5801,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -5850,7 +5850,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -5886,7 +5886,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Stockholm?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -5946,7 +5946,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -5995,7 +5995,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -6031,7 +6031,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Malmö?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -6091,7 +6091,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -6140,7 +6140,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -6176,7 +6176,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Paris?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -6216,7 +6216,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Paris?",
-        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath every tutor holds an Ijazah or a Quran teaching certificate, and parents can ask to see it. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
+        "a": "Ask three things: does the tutor hold an Ijazah or a Quran teaching certificate, can your child try a lesson first, and can you change the tutor if it is not a fit. At NoorPath tutors are certified, and parents can ask about a tutor’s certificate before the trial. You meet the matched tutor in the free trial before paying, and if you or your child are not comfortable the tutor is changed immediately."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -6236,7 +6236,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   },
@@ -6285,7 +6285,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "From $29/month, billed in US dollars",
+      "display": "Billed monthly in US dollars",
       "note": "Local-currency amounts are shown on the page as approximations. Sibling discounts and refund terms are listed on the pricing page."
     },
     "howItWorks": {
@@ -6321,7 +6321,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Brussels?",
-        "a": "Plans start at $29 a month."
+        "a": "Current fees are on the pricing page."
       }
     ],
     "siblingCities": [
@@ -6381,7 +6381,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How long does it take a child to learn to read the Quran online?",
-        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. Plans start at $29 a month for one lesson a week; two lessons a week suit learners who want a steadier pace."
+        "a": "It depends on age, starting level, how often the lessons happen and how much the child practises between them. After the trial assessment the tutor can suggest a realistic plan for your child. One lesson a week is enough to begin; two lessons a week suit learners who want a steadier pace."
       }
     ]
   }

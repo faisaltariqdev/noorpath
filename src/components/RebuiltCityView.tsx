@@ -7,8 +7,6 @@ import { getCityLocalFacts } from "@/data/cityLocalFacts";
 import CTAForm from "@/components/CTAForm";
 import WhatsAppLink from "@/components/WhatsAppLink";
 import FaqJsonLd from "@/components/FaqJsonLd";
-import { CurrencyProvider, LocalPrice, PriceDisclosure } from "@/components/pricing/LocalPrice";
-import CurrencySelector from "@/components/pricing/CurrencySelector";
 import type { DisplayRates } from "@/lib/currency/rates";
 import {
   CONTACT,
@@ -54,10 +52,9 @@ function buildCityFaqs(data: CityLandingPageData, currency: string): { q: string
       };
     }
     if (question.includes("cost")) {
-      const localNote = currency === "USD" ? "" : `; the pricing section shows approximate ${currency} amounts`;
       return {
         q,
-        a: `Plans start at $${starter.monthlyPriceUsd} a month for one ${starter.sessionMinutes}-minute lesson a week and are billed in US dollars${localNote}. Sibling discounts are ${siblingDiscounts}, and a full refund is available if you ask within ${REFUND_WINDOW_DAYS} days of the first paid class.`,
+        a: `Plans are monthly and depend on how many lessons you take each week. They are billed in US dollars, and current fees are on the pricing page. Sibling discounts are ${siblingDiscounts}, and a full refund is available if you ask within ${REFUND_WINDOW_DAYS} days of the first paid class.`,
       };
     }
     return {
@@ -357,29 +354,15 @@ export default function RebuiltCityView({ data, pageUrl, rates, currency }: Prop
               <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 12 }}>
                 <span style={{ fontSize: "1.3rem" }}>💳</span>
                 <h2 style={{ fontFamily: "var(--font-playfair), serif", fontSize: "1.6rem", margin: 0 }}>
-                  Plans and Prices for {data.city}
+                  Lesson Plans for {data.city}
                 </h2>
               </div>
-              <CurrencyProvider defaultCode={currency} rates={rates}>
               <div style={{ background: "#fff", borderRadius: 14, padding: "24px", border: "1px solid var(--border, #e2e8f0)", boxShadow: "0 4px 14px rgba(0,0,0,.04)" }}>
-                <div style={{ display: "flex", alignItems: "baseline", flexWrap: "wrap", gap: 12, marginBottom: 10 }}>
-                  <div style={{ fontSize: "1.6rem", fontWeight: 800, color: "var(--emerald, #0a6e4f)" }}>
-                    From ${PRICING_PLANS[0].monthlyPriceUsd}/month
-                  </div>
-                  <div style={{ fontSize: ".95rem", color: "var(--slate, #334155)", fontWeight: 700 }}>
-                    <LocalPrice usd={PRICING_PLANS[0].monthlyPriceUsd} />
-                  </div>
-                </div>
                 <p style={{ color: "var(--slate, #334155)", fontSize: ".92rem", lineHeight: 1.7, marginBottom: 12 }}>
-                  Plans are billed in US dollars: {PRICING_PLANS.map((plan) => `$${plan.monthlyPriceUsd}`).join(", ")} a month for{" "}
-                  {PRICING_PLANS.map((plan) => plan.sessionsPerWeek).join(", ")} lessons a week. Sibling discounts: {siblingDiscounts}.
+                  Choose {PRICING_PLANS.map((plan) => plan.sessionsPerWeek).join(", ")} lessons a week, billed monthly in US dollars. Sibling discounts: {siblingDiscounts}.
                   All plans include private one-to-one lessons with experienced tutors, regular progress updates through the Parent
                   Portal, and rescheduling with {RESCHEDULE_NOTICE_HOURS} hours&apos; notice, subject to tutor availability.
                 </p>
-                <div style={{ marginBottom: 12 }}>
-                  <CurrencySelector />
-                </div>
-                <PriceDisclosure style={{ color: "var(--muted, #64748b)", fontSize: ".8rem", lineHeight: 1.6, margin: "0 0 16px" }} />
                 <div style={{ display: "flex", flexWrap: "wrap", gap: 14 }}>
                   <Link href="/pricing" style={{ color: "var(--emerald, #0a6e4f)", fontWeight: 700, fontSize: ".9rem", textDecoration: "underline" }}>
                     View Complete Published Tuition Plans →
@@ -390,7 +373,6 @@ export default function RebuiltCityView({ data, pageUrl, rates, currency }: Prop
                   </a>
                 </div>
               </div>
-              </CurrencyProvider>
             </section>
 
             {/* ── 6) HOW TUTORS ARE MATCHED IN [CITY] ── */}
@@ -695,7 +677,7 @@ export default function RebuiltCityView({ data, pageUrl, rates, currency }: Prop
                 <div style={{ display: "flex", flexDirection: "column", gap: 8, fontSize: ".85rem" }}>
                   <a href="#who-we-teach" style={{ color: "var(--emerald, #0a6e4f)", textDecoration: "none" }}>→ 1. Who We Teach in {data.city}</a>
                   <a href="#class-times" style={{ color: "var(--emerald, #0a6e4f)", textDecoration: "none" }}>→ 2. Class Times ({data.timezone})</a>
-                  <a href="#local-pricing" style={{ color: "var(--emerald, #0a6e4f)", textDecoration: "none" }}>→ 3. Local Pricing</a>
+                  <a href="#local-pricing" style={{ color: "var(--emerald, #0a6e4f)", textDecoration: "none" }}>→ 3. Lesson Plans</a>
                   <a href="#meet-tutors" style={{ color: "var(--emerald, #0a6e4f)", textDecoration: "none" }}>→ 4. How Tutors Are Matched</a>
                   <a href="#how-it-works" style={{ color: "var(--emerald, #0a6e4f)", textDecoration: "none" }}>→ 5. How Online Classes Work</a>
                   <a href="#city-faqs" style={{ color: "var(--emerald, #0a6e4f)", textDecoration: "none" }}>→ 6. Frequently Asked Questions</a>

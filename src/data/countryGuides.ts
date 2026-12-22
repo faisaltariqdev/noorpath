@@ -12,6 +12,7 @@ import { countryGuidesHongKong } from "@/data/countryGuidesHongKong";
 import { countryGuidesRewrite2026 } from "@/data/countryGuidesRewrite2026";
 import { countryGuidesUsaUae } from "@/data/countryGuidesUsaUae";
 import { countryGuidesAustraliaJapanRussiaChina } from "@/data/countryGuidesAustraliaJapanRussiaChina";
+import { countryGuidesDenmarkFinland } from "@/data/countryGuidesDenmarkFinland";
 import type { CountryGuideContent } from "@/data/countryGuideTypes";
 
 const COUNTRY_GUIDES: Record<string, CountryGuideContent> = {
@@ -30,6 +31,7 @@ const COUNTRY_GUIDES: Record<string, CountryGuideContent> = {
   ...countryGuidesHongKong,
   ...countryGuidesRewrite2026,
   ...countryGuidesAustraliaJapanRussiaChina,
+  ...countryGuidesDenmarkFinland,
 };
 
 export function getCountryGuide(slug: string): CountryGuideContent | undefined {

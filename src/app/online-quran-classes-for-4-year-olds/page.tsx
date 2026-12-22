@@ -19,7 +19,7 @@ export const revalidate = false;
 const PATH = "/online-quran-classes-for-4-year-olds";
 const URL = `${BASE_URL}${PATH}`;
 const TITLE = "Online Quran Classes for 4 & 5 Year Olds: 1-on-1 | NoorPath";
-const DESCRIPTION = `Gentle live 1-on-1 Quran lessons for 4 and 5 year olds: Arabic letters, sounds and short duas, with a patient tutor. From $${PRICING_PLANS[0].monthlyPriceUsd}/month. ${TRIAL_OFFER}, no card.`;
+const DESCRIPTION = `Gentle live 1-on-1 Quran lessons for 4 and 5 year olds: Arabic letters, sounds and short duas, with a patient tutor. ${TRIAL_OFFER}, no card.`;
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -66,7 +66,7 @@ const faqs = [
   },
   {
     q: "How much do lessons cost?",
-    a: `Plans start at $${PRICING_PLANS[0].monthlyPriceUsd} a month for one live lesson a week, with ${TRIAL_OFFER} first and no credit card. Sibling discounts are available.`,
+    a: `Plans are monthly and depend on how many lessons you take each week. Current fees are on the pricing page. You start with ${TRIAL_OFFER} and no credit card. Sibling discounts are available.`,
   },
 ];
 
@@ -93,9 +93,9 @@ const jsonLd = {
       audience: { "@type": "PeopleAudience", suggestedMinAge: 4, suggestedMaxAge: 5 },
       offers: {
         "@type": "Offer",
-        price: String(PRICING_PLANS[0].monthlyPriceUsd),
-        priceCurrency: "USD",
-        url: URL,
+        category: "Subscription",
+        availability: "https://schema.org/InStock",
+        url: `${BASE_URL}/pricing`,
       },
     },
     {
@@ -158,7 +158,7 @@ export default function Page() {
             style={{ background: "rgba(10,110,79,0.05)", borderLeft: "4px solid var(--emerald)", fontSize: ".95rem", lineHeight: 1.7, color: "var(--charcoal)" }}
           >
             <strong style={{ color: "var(--emerald)" }}>Quick answer: </strong>
-            Yes, a 4 or 5 year old can start learning the Quran online. NoorPath&apos;s live one-to-one lessons start from age 4 and begin with Arabic letters, sounds and short duas, taught gently with visual aids. Start with {TRIAL_OFFER}, no credit card; plans then start at ${PRICING_PLANS[0].monthlyPriceUsd} a month.
+            Yes, a 4 or 5 year old can start learning the Quran online. NoorPath&apos;s live one-to-one lessons start from age 4 and begin with Arabic letters, sounds and short duas, taught gently with visual aids. Start with {TRIAL_OFFER}, no credit card.
           </div>
 
           <div className="max-w-[860px] mx-auto" style={{ marginBottom: 48 }}>
@@ -225,7 +225,7 @@ export default function Page() {
           <div className="max-w-[860px] mx-auto" style={{ marginBottom: 40 }}>
             <h2 style={h2}>Plans for young learners</h2>
             <p style={body}>
-              Many families begin on Starter at ${PRICING_PLANS[0].monthlyPriceUsd} a month: one live {PRICING_PLANS[0].sessionMinutes}-minute lesson a week. You can change plan later. See <Link href="/pricing" style={link}>full pricing</Link>, or the main page for <Link href="/online-quran-classes-for-kids" style={link}>online Quran classes for kids</Link>, <Link href="/noorani-qaida" style={link}>Noorani Qaida</Link> and <Link href="/female-quran-teacher-online" style={link}>female Quran teachers</Link>.
+              Many families begin on the Starter plan: one live {PRICING_PLANS[0].sessionMinutes}-minute lesson a week. You can change plan later. See <Link href="/pricing" style={link}>full pricing</Link>, or the main page for <Link href="/online-quran-classes-for-kids" style={link}>online Quran classes for kids</Link>, <Link href="/noorani-qaida" style={link}>Noorani Qaida</Link> and <Link href="/female-quran-teacher-online" style={link}>female Quran teachers</Link>.
             </p>
           </div>
 

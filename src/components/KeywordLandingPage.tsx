@@ -94,7 +94,6 @@ export interface KeywordLandingPageProps {
 }
 
 const DEFAULT_STATS = SERVICE_FACTS;
-const STARTING_MONTHLY_PRICE = Math.min(...PRICING_PLANS.map((plan) => plan.monthlyPriceUsd));
 
 const DEFAULT_STEPS: LandingStep[] = [
   { title: "Request Free Trial", desc: `Fill the form to request ${TRIAL_OFFER}. Tutor availability is confirmed after your request.` },
@@ -446,7 +445,7 @@ export default function KeywordLandingPage({
           >
             <div>
               <h3 style={{ fontFamily: "var(--font-playfair), serif", fontSize: "1.2rem", marginBottom: 8, color: "var(--charcoal)" }}>
-                Plans from ${STARTING_MONTHLY_PRICE}/month · Free Trial Available
+                {TRIAL_OFFER} · No credit card
               </h3>
               <p style={{ color: "var(--muted)", fontSize: ".9rem", margin: 0, lineHeight: 1.6 }}>
                 No credit card for the trial. Family discounts: {FAMILY_DISCOUNTS.map((item) => `${item.siblings} ${item.discountPercent}% off`).join(" · ")}. Cancel with {CANCELLATION_NOTICE_DAYS} days&apos; notice before the next billing date.

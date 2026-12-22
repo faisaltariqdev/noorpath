@@ -29,7 +29,6 @@ import {
 } from "lucide-react";
 import {
   FAMILY_DISCOUNTS,
-  PRICING_PLANS,
   REFUND_WINDOW_DAYS,
   SERVICE_FACTS,
   TRIAL,
@@ -723,7 +722,7 @@ export default function OnlineQuranClassesForKidsPage() {
               {
                 num: "05",
                 title: "Begin Ongoing Lessons (No Lock-In)",
-                desc: `If you decide to continue, choose a simple monthly plan from $${PRICING_PLANS[0].monthlyPriceUsd}/mo. Enjoy sibling discounts (${FAMILY_DISCOUNTS[0].discountPercent}%–${FAMILY_DISCOUNTS[2].discountPercent}%) and a ${REFUND_WINDOW_DAYS}-day full refund after your first paid class. Cancel anytime.`,
+                desc: `If you decide to continue, choose a simple monthly plan. Enjoy sibling discounts (${FAMILY_DISCOUNTS[0].discountPercent}%–${FAMILY_DISCOUNTS[2].discountPercent}%) and a ${REFUND_WINDOW_DAYS}-day full refund after your first paid class. Cancel anytime.`,
               },
               {
                 num: "06",

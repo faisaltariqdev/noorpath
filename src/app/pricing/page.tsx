@@ -77,6 +77,7 @@ const faqs = [
 const courseListJsonLd = buildCourseItemListJsonLd(
   "https://www.noorpath.online/pricing",
   PRICED_COURSE_CATEGORIES,
+  true,
 );
 
 const pricingJsonLd = {
@@ -193,6 +194,8 @@ export default function PricingPage() {
             <Link href="/online-quran-classes-australia-fees" style={{ color: "var(--emerald)", fontWeight: 600 }}>Australia fees</Link>
             {" · "}
             <Link href="/online-quran-classes-for-4-year-olds" style={{ color: "var(--emerald)", fontWeight: 600 }}>plans for 4 and 5 year olds</Link>
+            {" · "}
+            <Link href="/refund-policy" style={{ color: "var(--emerald)", fontWeight: 600 }}>refund policy</Link>
           </p>
 
           {/* Triple Peace of Mind Guarantee */}

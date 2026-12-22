@@ -58,7 +58,6 @@ export interface CountryMarket {
   content?: CountryContent;
 }
 
-const starterPlanUsd = PRICING_PLANS[0].monthlyPriceUsd;
 
 const PARENT_PORTAL_ANSWER =
   "Enrolled families get secure Parent Portal access for each child, showing attendance, homework, quizzes, daily progress and teacher reports.";
@@ -79,6 +78,14 @@ const BEGINNER_ANSWER =
 
 const ADULTS_ANSWER =
   "Yes. Adults can start from the alphabet, return to reading after a long gap, or work on Tajweed or memorization, at their own pace.";
+
+/** Answers repeated word for word on many country pages; the linked main pages cover them. */
+export function isSharedCountryFaq(faq: CountryFaq): boolean {
+  return (
+    [PARENT_PORTAL_ANSWER, ONE_TO_ONE_ANSWER, BEGINNER_ANSWER, ADULTS_ANSWER].includes(faq.a) ||
+    /^(Can I request a female Quran teacher|How do free trial sessions work|Are classes available after school)\?$/.test(faq.q)
+  );
+}
 
 const IMAGES = {
   family: {
@@ -136,7 +143,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Most of the US moves clocks forward on the second Sunday of March and back on the first Sunday of November; Hawaii and most of Arizona do not. Tutors' clocks may change on different dates, so NoorPath reconfirms your recurring lesson time in your local time around each change.",
       schoolWeek:
-        "Most US families ask for weekday slots after school and before dinner, or Saturday and Sunday mornings. Exact times depend on tutor availability and are confirmed after your request.",
+        "Most US families ask for weekday slots after school and before dinner, or Saturday and Sunday mornings.",
       faqs: [
         {
           q: "Are Quran classes available throughout the USA?",
@@ -204,7 +211,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "UK clocks change on the last Sunday of March and the last Sunday of October. Tutors' clocks may not change on the same dates, so NoorPath reconfirms your recurring lesson time in UK time around each change.",
       schoolWeek:
-        "Most UK families ask for weekday slots after school and before bedtime, or Saturday and Sunday mornings when weekdays are full. Exact times depend on tutor availability and are confirmed after your request.",
+        "Most UK families ask for weekday slots after school and before bedtime, or Saturday and Sunday mornings when weekdays are full.",
       faqs: [
         {
           q: "Are online Quran classes available across the UK?",
@@ -286,7 +293,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Where clocks change in Canada, they move on the second Sunday of March and the first Sunday of November. Southeastern B.C. communities such as Cranbrook, Fernie and Golden stay aligned with Alberta. NoorPath agrees lesson times in your local time and reconfirms them around any change.",
       schoolWeek:
-        "Most Canadian families ask for weekday slots after school, or weekend mornings. Exact times depend on tutor availability and are confirmed after your request.",
+        "Most Canadian families ask for weekday slots after school, or weekend mornings.",
       faqs: [
         {
           q: "Are online Quran classes available across Canada?",
@@ -349,7 +356,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Daylight saving in NSW, Victoria, the ACT, Tasmania and South Australia starts on the first Sunday of October and ends on the first Sunday of April. NoorPath agrees lesson times in your local time and reconfirms them around each change.",
       schoolWeek:
-        "Most Australian families ask for weekday slots after school, or weekend mornings around sport. Exact times depend on tutor availability and are confirmed after your request.",
+        "Most Australian families ask for weekday slots after school, or weekend mornings around sport.",
       faqs: [
         {
           q: "Are online Quran classes available across Australia?",
@@ -383,7 +390,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
         },
         {
           q: "How much do online Quran classes cost in Australia?",
-          a: `Plans are billed in US dollars, from $${starterPlanUsd} a month for one 30-minute lesson a week; the plans section on this page shows approximate AUD amounts. Siblings get a family discount.`,
+          a: `Plans are billed in US dollars. The pricing page lists current fees. Siblings get a family discount.`,
         },
         { q: "How do free trial sessions work?", a: trialAnswer("your state's time zone") },
         { q: "Can parents monitor progress?", a: PARENT_PORTAL_ANSWER },
@@ -437,7 +444,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in New Zealand time",
       quickAnswer: {
         q: "How do online Quran classes work for families in New Zealand?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video for children and adults anywhere in New Zealand, from Auckland to Invercargill. You share the learner's level and the times that suit you in NZ time; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video for children and adults anywhere in New Zealand, from Auckland to Invercargill.`,
       },
       whyIntro:
         "Outside the main cities, the nearest masjid class can be a long drive, and even in Auckland after-school timetables are packed. Online lessons give your child individual recitation time at home, wherever you live.",
@@ -449,7 +456,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "New Zealand is one of the first countries to start each day, so a convenient evening for you can be very early morning elsewhere. NoorPath agrees lesson times in NZ time and reconfirms them around each clock change.",
       schoolWeek:
-        "The weekend is Saturday and Sunday. Families often ask for weekday slots after school or Saturday mornings, around sport. Exact times are confirmed after your request.",
+        "The weekend is Saturday and Sunday. Families often ask for weekday slots after school or Saturday mornings, around sport.",
       faqs: [
         { q: "Are online Quran classes available across New Zealand?", a: "Yes — in both islands, in cities and rural areas alike. Lessons are fully online; NoorPath has no office in New Zealand." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -485,7 +492,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Irish time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Ireland?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video for children and adults anywhere in Ireland. You share the learner's level and the times that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video for children and adults anywhere in Ireland.`,
       },
       whyIntro:
         "Outside Dublin, a regular Quran class can be hard to reach, and inside it, after-school traffic eats into the evening. Online lessons give your child individual recitation time at home, in any county.",
@@ -497,7 +504,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Irish clocks change on the last Sunday of March and the last Sunday of October. NoorPath agrees lesson times in Irish time and reconfirms them around each change.",
       schoolWeek:
-        "The weekend is Saturday and Sunday. Families often ask for weekday slots after school and homework, or Saturday mornings. Exact times are confirmed after your request.",
+        "The weekend is Saturday and Sunday. Families often ask for weekday slots after school and homework, or Saturday mornings.",
       faqs: [
         { q: "Are online Quran classes available across Ireland?", a: "Yes — in every county. Lessons are fully online; NoorPath has no office in Ireland." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -548,7 +555,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in CET/CEST",
       quickAnswer: {
         q: "How do online Quran classes work for families in Germany?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Germany. You share the learner's level and the times that suit you in CET or CEST; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Germany.`,
       },
       whyIntro:
         "For international and English-speaking families in Germany, a local Quran class taught in English can be hard to find. Online lessons bring an English-speaking tutor to your home, wherever you live.",
@@ -560,7 +567,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Clocks change on the last Sunday of March and the last Sunday of October. NoorPath agrees lesson times in German time and reconfirms them around each change.",
       schoolWeek:
-        "Many German schools finish by early or mid-afternoon, which leaves room for a lesson before dinner. Weekend mornings are another option. Exact times are confirmed after your request.",
+        "Many German schools finish by early or mid-afternoon, which leaves room for a lesson before dinner. Weekend mornings are another option.",
       faqs: [
         { q: "Are online Quran classes available across Germany?", a: "Yes — in every federal state. Lessons are fully online; NoorPath has no office in Germany." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -592,7 +599,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in French time",
       quickAnswer: {
         q: "How do online Quran classes work for families in France?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in France. You share the learner's level and the times that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in France.`,
       },
       whyIntro:
         "Families who want lessons explained in English — expatriates, bilingual households and English-speaking learners — often struggle to find them locally. Online lessons bring an English-speaking tutor home.",
@@ -604,7 +611,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Clocks change on the last Sunday of March and the last Sunday of October. NoorPath agrees lesson times in French time and reconfirms them around each change.",
       schoolWeek:
-        "Many primary schools in France have no lessons on Wednesday afternoon, which makes it a popular time for a Quran lesson, alongside weekday evenings and weekends. Exact times are confirmed after your request.",
+        "Many primary schools in France have no lessons on Wednesday afternoon, which makes it a popular time for a Quran lesson, alongside weekday evenings and weekends.",
       faqs: [
         { q: "Are online Quran classes available across France?", a: "Yes — anywhere in metropolitan France. Lessons are fully online; NoorPath has no office in France." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -636,7 +643,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Dutch time",
       quickAnswer: {
         q: "How do online Quran classes work for families in the Netherlands?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in the Netherlands. You share the learner's level and the times that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in the Netherlands.`,
       },
       whyIntro:
         "Between school, sport and cycling across town, a weekly mosque class doesn't fit every family. Online lessons give your child individual recitation time at home, with explanations in English.",
@@ -648,7 +655,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Clocks change on the last Sunday of March and the last Sunday of October. NoorPath agrees lesson times in Dutch time and reconfirms them around each change.",
       schoolWeek:
-        "Many Dutch primary schools finish early on Wednesday, which can be a good lesson slot, alongside weekday evenings and Saturday mornings. Exact times are confirmed after your request.",
+        "Many Dutch primary schools finish early on Wednesday, which can be a good lesson slot, alongside weekday evenings and Saturday mornings.",
       faqs: [
         { q: "Are online Quran classes available across the Netherlands?", a: "Yes — in every province. Lessons are fully online; NoorPath has no office in the Netherlands." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -680,7 +687,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Belgian time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Belgium?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, explained in English, for children and adults anywhere in Belgium. You share the learner's level and the times that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, explained in English, for children and adults anywhere in Belgium.`,
       },
       whyIntro:
         "Belgian children often juggle two or three languages already, and a local class that fits both language and timetable can be hard to find. Online lessons bring a patient, English-speaking tutor home.",
@@ -692,7 +699,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Clocks change on the last Sunday of March and the last Sunday of October. NoorPath agrees lesson times in Belgian time and reconfirms them around each change.",
       schoolWeek:
-        "Many primary schools have Wednesday afternoon free, which suits a calm lesson; weekday evenings and weekend mornings work too. Exact times are confirmed after your request.",
+        "Many primary schools have Wednesday afternoon free, which suits a calm lesson; weekday evenings and weekend mornings work too.",
       faqs: [
         { q: "Are online Quran classes available across Belgium?", a: "Yes \u2014 anywhere in Belgium. Lessons are fully online; NoorPath has no office in Belgium." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -739,7 +746,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Italian time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Italy?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, explained in English, for children and adults anywhere in Italy. You share the learner's level and the times that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, explained in English, for children and adults anywhere in Italy.`,
       },
       whyIntro:
         "From Milan to Sicily, many families live far from a Quran class that fits their language and schedule. Online lessons give your child individual recitation time at home.",
@@ -751,7 +758,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Clocks change on the last Sunday of March and the last Sunday of October. NoorPath agrees lesson times in Italian time and reconfirms them around each change.",
       schoolWeek:
-        "Some schools still teach on Saturday mornings, so families often choose weekday afternoons or Sundays. Exact times are confirmed after your request.",
+        "Some schools still teach on Saturday mornings, so families often choose weekday afternoons or Sundays.",
       faqs: [
         { q: "Are online Quran classes available across Italy?", a: "Yes \u2014 anywhere in Italy. Lessons are fully online; NoorPath has no office in Italy." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -798,7 +805,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Spanish time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Spain?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Spain, including the Canary Islands. You share the learner's level and the times that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Spain, including the Canary Islands.`,
       },
       whyIntro:
         "In Madrid, Barcelona and smaller towns alike, English-speaking families often find few local Quran classes that fit their language and schedule. Online lessons bring that teacher to your home.",
@@ -810,7 +817,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Both zones change clocks on the last Sunday of March and the last Sunday of October. NoorPath agrees lesson times in your local time and reconfirms them around each change.",
       schoolWeek:
-        "Many families in Spain eat dinner later in the evening, so a lesson after homework is often easy to fit, as are weekend mornings. Exact times are confirmed after your request.",
+        "Many families in Spain eat dinner later in the evening, so a lesson after homework is often easy to fit, as are weekend mornings.",
       faqs: [
         { q: "Are online Quran classes available across Spain?", a: "Yes — on the mainland, the Balearics and the Canary Islands. Lessons are fully online; NoorPath has no office in Spain." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -856,7 +863,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Finnish time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Finland?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Finland. You share the learner's level and the times that suit you in EET or EEST; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Finland.`,
       },
       whyIntro:
         "Muslim communities in Finland are small and spread out, so many children have no local Quran class at all. Online lessons give them a dedicated teacher at home, from Helsinki to Oulu.",
@@ -868,7 +875,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Clocks change on the last Sunday of March and the last Sunday of October. NoorPath agrees lesson times in Finnish time and reconfirms them around each change.",
       schoolWeek:
-        "Finnish school days are relatively short, so early-afternoon or late-afternoon lessons often work well, as do weekend mornings. Exact times are confirmed after your request.",
+        "Lessons can be requested for afternoons, early evenings or weekend mornings. First and second graders in afternoon activities usually need a slightly later slot.",
       faqs: [
         { q: "Are online Quran classes available across Finland?", a: "Yes — in every region, including small towns far from a mosque. Lessons are fully online; NoorPath has no office in Finland." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -915,7 +922,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Danish time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Denmark?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Denmark. You share the learner's level and the times that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Denmark.`,
       },
       whyIntro:
         "Between school, after-school club and activities, Danish family weeks are full, and a local Quran class isn't always close by. Online lessons give your child individual recitation time at home.",
@@ -927,7 +934,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Clocks change on the last Sunday of March and the last Sunday of October. NoorPath agrees lesson times in Danish time and reconfirms them around each change.",
       schoolWeek:
-        "The weekend is Saturday and Sunday. Families often ask for slots after after-school club, early evening, or weekend mornings. Exact times are confirmed after your request.",
+        "The weekend is Saturday and Sunday. Families often ask for slots after after-school club, early evening, or weekend mornings.",
       faqs: [
         { q: "Are online Quran classes available across Denmark?", a: "Yes — on Jutland, Funen, Zealand and the islands. Lessons are fully online; NoorPath has no office in Denmark." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -977,7 +984,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Norwegian time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Norway?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Norway. You share the learner's level and the times that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Norway.`,
       },
       whyIntro:
         "Long distances, winter weather and small local communities make a weekly mosque class hard for many Norwegian families. Online lessons give your child a dedicated teacher at home.",
@@ -989,7 +996,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Clocks change on the last Sunday of March and the last Sunday of October. NoorPath agrees lesson times in Norwegian time and reconfirms them around each change.",
       schoolWeek:
-        "The weekend is Saturday and Sunday. Families often ask for afternoon or early-evening slots after school and activities, or weekend mornings. Exact times are confirmed after your request.",
+        "The weekend is Saturday and Sunday. Families often ask for afternoon or early-evening slots after school and activities, or weekend mornings.",
       faqs: [
         { q: "Are online Quran classes available across Norway?", a: "Yes — from the south coast to Northern Norway. Lessons are fully online; NoorPath has no office in Norway." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -1018,7 +1025,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
         },
         {
           title: "Explanations in English",
-          body: "Children who speak Norwegian at school often follow Arabic pronunciation best with explanations in English from NoorPath's English-speaking tutors.",
+          body: "Lessons are in English. If your child is still learning it, sit in on the first few and repeat the instruction in Norwegian.",
         },
       ],
       whatsappText:
@@ -1039,7 +1046,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Swedish time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Sweden?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Sweden, including Stockholm. You share the learner's level and the times that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Sweden, including Stockholm.`,
       },
       whyIntro:
         "Even in Stockholm, fitting a mosque class around school, fritids and activities is hard, and outside the big cities there may be no class at all. Online lessons give your child individual recitation time at home.",
@@ -1051,7 +1058,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Clocks change on the last Sunday of March and the last Sunday of October. NoorPath agrees lesson times in Swedish time and reconfirms them around each change.",
       schoolWeek:
-        "The weekend is Saturday and Sunday. Families often ask for slots after fritids, early evening, or weekend mornings. Exact times are confirmed after your request.",
+        "The weekend is Saturday and Sunday. Families often ask for slots after fritids, early evening, or weekend mornings.",
       faqs: [
         { q: "Are online Quran classes available across Sweden?", a: "Yes — in Stockholm, Gothenburg, Malmö and every other part of Sweden. Lessons are fully online; NoorPath has no office in Sweden." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -1097,7 +1104,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Swiss time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Switzerland?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, explained in English, for children and adults anywhere in Switzerland. You share the learner's level and the times that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, explained in English, for children and adults anywhere in Switzerland.`,
       },
       whyIntro:
         "With school timetables that differ by canton and few Quran classes taught in English, many Swiss families find it simpler to bring the teacher home.",
@@ -1109,7 +1116,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Clocks change on the last Sunday of March and the last Sunday of October. NoorPath agrees lesson times in Swiss time and reconfirms them around each change.",
       schoolWeek:
-        "In many cantons younger children have Wednesday afternoon free, and some have a long midday break. Exact times are confirmed after your request.",
+        "In many cantons younger children have Wednesday afternoon free, and some have a long midday break.",
       faqs: [
         { q: "Are online Quran classes available across Switzerland?", a: "Yes \u2014 anywhere in Switzerland. Lessons are fully online; NoorPath has no office in Switzerland." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -1156,7 +1163,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Turkey time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Turkey?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, explained in English, for children and adults anywhere in Turkey. You share the learner's level and the times that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, explained in English, for children and adults anywhere in Turkey.`,
       },
       whyIntro:
         "Turkey has excellent local Quran courses, but international and recently arrived families often want explanations in English and individual attention. Online lessons offer that at home.",
@@ -1167,7 +1174,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Turkey's clocks do not change, but some tutors' clocks may. NoorPath agrees lesson times in Turkey time and reconfirms them if a tutor's local time shifts.",
       schoolWeek:
-        "The weekend is Saturday and Sunday. Families often choose weekday afternoons after school or weekend mornings. Exact times are confirmed after your request.",
+        "The weekend is Saturday and Sunday. Families often choose weekday afternoons after school or weekend mornings.",
       faqs: [
         { q: "Are online Quran classes available across Turkey?", a: "Yes \u2014 anywhere in Turkey. Lessons are fully online; NoorPath has no office in Turkey." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -1214,7 +1221,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in India Standard Time",
       quickAnswer: {
         q: "How do online Quran classes work for families in India?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in India. You share the learner's level and the times that suit you in IST; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in India.`,
       },
       whyIntro:
         "School, tuition classes and exam preparation leave Indian children with little free time. A short one-to-one lesson at home gives your child focused recitation practice without another commute.",
@@ -1223,7 +1230,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "India's clocks never change, but some tutors' clocks may. NoorPath agrees lesson times in IST and reconfirms them if a tutor's local time shifts.",
       schoolWeek:
-        "Sunday is the main weekly holiday, and many schools also close or finish early on Saturday. Families often ask for early-evening slots after school and tuition, or weekend mornings. Exact times are confirmed after your request.",
+        "Sunday is the main weekly holiday, and many schools also close or finish early on Saturday. Families often ask for early-evening slots after school and tuition, or weekend mornings.",
       faqs: [
         { q: "Are online Quran classes available across India?", a: "Yes — in every state. Lessons are fully online; NoorPath has no office in India." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -1255,7 +1262,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times in WIB, WITA or WIT",
       quickAnswer: {
         q: "How do online Quran classes work for families in Indonesia?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, explained in English, for children and adults anywhere in Indonesia. You share your time zone, the learner's level and the times that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, explained in English, for children and adults anywhere in Indonesia.`,
       },
       whyIntro:
         "Families at international schools, or who want individual correction beyond a TPQ class, often look for a tutor who explains in English. Online lessons bring one home, from Jakarta to Makassar.",
@@ -1268,7 +1275,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Indonesian clocks never change, but some tutors' clocks may. NoorPath agrees lesson times in your local time and reconfirms them if a tutor's local time shifts.",
       schoolWeek:
-        "Families often choose after-school slots before Maghrib, evenings after dinner, or weekend mornings. Exact times are confirmed after your request.",
+        "Families often choose after-school slots before Maghrib, evenings after dinner, or weekend mornings.",
       faqs: [
         { q: "Are online Quran classes available across Indonesia?", a: "Yes \u2014 anywhere in Indonesia. Lessons are fully online; NoorPath has no office in Indonesia." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -1316,7 +1323,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Malaysia Time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Malaysia?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, explained in English, for children and adults anywhere in Malaysia. You share the learner's level and the times that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, explained in English, for children and adults anywhere in Malaysia.`,
       },
       whyIntro:
         "Many Malaysian children learn through Iqra and KAFA, but families at international schools \u2014 and adults polishing Tajweed \u2014 often want a private tutor who explains in English.",
@@ -1340,7 +1347,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
         { q: "Are classes available after school?", a: "Yes. Request after-school, evening or weekend windows in MYT for your state's weekend; the recurring time is confirmed after tutor matching." },
         { q: "Can adults join?", a: ADULTS_ANSWER },
         { q: "How do free trial sessions work?", a: trialAnswer("Malaysian time") },
-        { q: "How much do lessons cost in ringgit?", a: `Plans are priced in US dollars, starting at $${starterPlanUsd} per month; the pricing page shows an approximate ringgit figure. The trial sessions are free and need no credit card.` },
+        { q: "How much do lessons cost in ringgit?", a: `Plans are priced in US dollars, and the pricing page lists current fees. The trial sessions are free and need no credit card.` },
         { q: "Can parents monitor progress?", a: PARENT_PORTAL_ANSWER },
       ],
       cityLinks: [],
@@ -1388,7 +1395,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Singapore Time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Singapore?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video for children and adults in Singapore. You share the learner's level and the times that suit you in SGT; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video for children and adults in Singapore.`,
       },
       whyIntro:
         "With school, co-curricular activities and long working days, many Singapore families struggle to fit in a weekly Quran class. Online lessons give children and adults individual recitation time at home — beginners start with Qaida, the foundation also taught through Iqra-style books.",
@@ -1397,7 +1404,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Singapore's clocks never change, but some tutors' clocks may. NoorPath agrees lesson times in SGT and reconfirms them if a tutor's local time shifts.",
       schoolWeek:
-        "The weekend is Saturday and Sunday. Families often ask for evening slots after CCAs, or weekend mornings. Exact times are confirmed after your request.",
+        "The weekend is Saturday and Sunday. Families often ask for evening slots after CCAs, or weekend mornings.",
       faqs: [
         { q: "Are online Quran classes available in Singapore?", a: "Yes — anywhere in Singapore. Lessons are fully online; NoorPath has no office in Singapore." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -1445,7 +1452,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Hong Kong Time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Hong Kong?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Hong Kong. You share the learner's level and the times that suit you in HKT; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Hong Kong.`,
       },
       whyIntro:
         "With few Quran classes taught in English and full after-school timetables, many Hong Kong families find it easier to bring the teacher home. Online lessons give your child individual recitation time in your own flat.",
@@ -1454,7 +1461,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Hong Kong's clocks never change, but some tutors' clocks may. NoorPath agrees lesson times in HKT and reconfirms them if a tutor's local time shifts.",
       schoolWeek:
-        "The weekend is Saturday and Sunday. Families often ask for evening slots after tutoring and activities, or weekend mornings. Exact times are confirmed after your request.",
+        "The weekend is Saturday and Sunday. Families often ask for evening slots after tutoring and activities, or weekend mornings.",
       faqs: [
         { q: "Are online Quran classes available in Hong Kong?", a: "Yes — on Hong Kong Island, Kowloon and the New Territories. Lessons are fully online; NoorPath has no office in Hong Kong." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -1500,7 +1507,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in SAST",
       quickAnswer: {
         q: "How do online Quran classes work for families in South Africa?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video for children and adults anywhere in South Africa. You share the learner's level and the times that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video for children and adults anywhere in South Africa.`,
       },
       whyIntro:
         "Afternoon madrassah gives children routine and community; a one-to-one lesson adds the individual correction a busy class can't always give. Where there's no madrassah nearby, online lessons can be the main option.",
@@ -1511,7 +1518,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "South African clocks never change, but some tutors' clocks may. NoorPath agrees lesson times in SAST and reconfirms them if a tutor's local time shifts.",
       schoolWeek:
-        "The weekend is Saturday and Sunday. Families often choose a slot after madrassah, an evening, or a weekend morning. Exact times are confirmed after your request.",
+        "The weekend is Saturday and Sunday. Families often choose a slot after madrassah, an evening, or a weekend morning.",
       faqs: [
         { q: "Are online Quran classes available across South Africa?", a: "Yes \u2014 anywhere in South Africa. Lessons are fully online; NoorPath has no office in South Africa." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -1558,7 +1565,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Japan Standard Time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Japan?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Japan. You share the learner's level and the times that suit you in JST; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Japan.`,
       },
       whyIntro:
         "Outside a few areas around Tokyo, Nagoya, Osaka and Fukuoka, the nearest mosque class can be hours away, and few are taught in English. Online lessons give your child individual recitation time at home, fitted around the Japanese school week.",
@@ -1567,7 +1574,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Japan's clocks never change, but some tutors' clocks may. NoorPath agrees lesson times in JST and reconfirms them if a tutor's local time shifts.",
       schoolWeek:
-        "The school year starts in April and the weekend is Saturday and Sunday. Families often ask for evening slots after juku or club activities, or weekend mornings. Exact times are confirmed after your request.",
+        "The school year starts in April and the weekend is Saturday and Sunday. Families often ask for evening slots after juku or club activities, or weekend mornings.",
       faqs: [
         { q: "Are online Quran classes available across Japan?", a: "Yes — from Hokkaido to Okinawa. Lessons are fully online; NoorPath has no office in Japan." },
         { q: "Are lessons taught in Japanese?", a: "No. NoorPath's tutors teach in English, so lessons suit children and adults who are comfortable following explanations in English." },
@@ -1629,7 +1636,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Russia has not changed its clocks since 2014, but some tutors' clocks may. NoorPath agrees lesson times in your local time and reconfirms them if a tutor's local time shifts.",
       schoolWeek:
-        "The school year starts on 1 September. Families often ask for slots after school or on Saturday and Sunday mornings; students and adults usually prefer evenings. Exact times are confirmed after your request.",
+        "The school year starts on 1 September. Families often ask for slots after school or on Saturday and Sunday mornings; students and adults usually prefer evenings.",
       faqs: [
         { q: "Are online Quran classes available across Russia?", a: "Yes — in any city, as long as you have a stable internet connection. Lessons are fully online; NoorPath has no office in Russia." },
         { q: "Are lessons taught in Russian?", a: "No. NoorPath's tutors teach in English, so lessons suit families and adults who are comfortable following explanations in English." },
@@ -1676,7 +1683,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in China Standard Time",
       quickAnswer: {
         q: "How do online Quran classes work for families in China?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults living in China. You share the learner's level and the times that suit you in Beijing time; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults living in China.`,
       },
       whyIntro:
         "For expat families in Beijing, Shanghai, Guangzhou, Shenzhen or Yiwu, an English-language Quran class nearby is rare. Online lessons give your child individual recitation time at home, around international-school timetables.",
@@ -1685,7 +1692,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "China's clocks never change, but some tutors' clocks may. NoorPath agrees lesson times in Beijing time and reconfirms them if a tutor's local time shifts.",
       schoolWeek:
-        "Families at international schools often ask for slots after school or weekend mornings; students and working adults usually prefer evenings. Exact times are confirmed after your request.",
+        "Families at international schools often ask for slots after school or weekend mornings; students and working adults usually prefer evenings.",
       faqs: [
         { q: "Are lessons taught in Chinese?", a: "No. NoorPath's tutors teach in English, so lessons suit expat families, international students and adults who are comfortable following English." },
         { q: "Will lessons work on my connection in China?", a: "Lessons run on Zoom. Use the free trial sessions to check video and sound on your connection before you pay. Some apps, including WhatsApp, may not be reachable from mainland China, so tell us how best to contact you, for example by email." },
@@ -1733,7 +1740,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Gulf Standard Time",
       quickAnswer: {
         q: "How do online Quran classes work for families in the UAE?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video for children and adults in all seven emirates. You share the learner's level and the times that suit you in GST; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video for children and adults in all seven emirates.`,
       },
       whyIntro:
         "Long school days, traffic and busy weekends leave little room for an extra class across town. Online lessons give your child individual recitation time at home, whether you live in Dubai, Abu Dhabi, Sharjah or the northern emirates.",
@@ -1742,7 +1749,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "UAE clocks never change, but some tutors' clocks may. NoorPath agrees lesson times in UAE time and reconfirms them if a tutor's local time shifts.",
       schoolWeek:
-        "Since 2022 the UAE weekend has been Saturday and Sunday, and many schools finish early on Friday. Families often ask for weekday afternoons or evenings, Friday afternoons, or weekend mornings. Exact times are confirmed after your request.",
+        "Since 2022 the UAE weekend has been Saturday and Sunday, and many schools finish early on Friday. Families often ask for weekday afternoons or evenings, Friday afternoons, or weekend mornings.",
       faqs: [
         { q: "Are online Quran classes available across the UAE?", a: "Yes — in all seven emirates. Lessons are fully online; NoorPath has no office in the UAE." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -1778,7 +1785,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Arabia Standard Time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Saudi Arabia?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Saudi Arabia. You share the learner's level and the times that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Saudi Arabia.`,
       },
       whyIntro:
         "Many expatriate and English-speaking families want a teacher who explains in English while correcting every letter. Online lessons give your child individual recitation time at home, in Riyadh, Jeddah, the Eastern Province or anywhere else.",
@@ -1787,7 +1794,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Saudi clocks never change, but some tutors' clocks may. NoorPath agrees lesson times in Saudi time and reconfirms them if a tutor's local time shifts.",
       schoolWeek:
-        "The weekend in Saudi Arabia is Friday and Saturday. Families often ask for weekday afternoons and evenings, or weekend slots. Exact times are confirmed after your request.",
+        "The weekend in Saudi Arabia is Friday and Saturday. Families often ask for weekday afternoons and evenings, or weekend slots.",
       faqs: [
         { q: "Are online Quran classes available across Saudi Arabia?", a: "Yes — in every region. Lessons are fully online; NoorPath has no office in Saudi Arabia." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -1822,7 +1829,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Qatar time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Qatar?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video for children and adults anywhere in Qatar. You share the learner's level and the times that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video for children and adults anywhere in Qatar.`,
       },
       whyIntro:
         "Between international-school hours, traffic and family commitments, a separate Quran class can be hard to fit in. Online lessons give your child individual recitation time at home, with a teacher who explains in English.",
@@ -1831,7 +1838,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Qatar's clocks never change, but some tutors' clocks may. NoorPath agrees lesson times in Qatar time and reconfirms them if a tutor's local time shifts.",
       schoolWeek:
-        "The weekend in Qatar is Friday and Saturday. Families often ask for weekday afternoons and evenings, or weekend slots. Exact times are confirmed after your request.",
+        "The weekend in Qatar is Friday and Saturday. Families often ask for weekday afternoons and evenings, or weekend slots.",
       faqs: [
         { q: "Are online Quran classes available across Qatar?", a: "Yes — in Doha and anywhere else in Qatar. Lessons are fully online; NoorPath has no office in Qatar." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -1863,7 +1870,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Gulf Standard Time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Oman?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video for children and adults anywhere in Oman. You share the learner's level and the times that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video for children and adults anywhere in Oman.`,
       },
       whyIntro:
         "Whether you live in Muscat or a smaller town, an English-speaking teacher who gives your child individual attention can be hard to find locally. Online lessons bring that teacher to your home.",
@@ -1872,7 +1879,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Oman's clocks never change, but some tutors' clocks may. NoorPath agrees lesson times in Oman time and reconfirms them if a tutor's local time shifts.",
       schoolWeek:
-        "The weekend in Oman is Friday and Saturday. Families often ask for weekday afternoons and evenings, or weekend slots. Exact times are confirmed after your request.",
+        "The weekend in Oman is Friday and Saturday. Families often ask for weekday afternoons and evenings, or weekend slots.",
       faqs: [
         { q: "Are online Quran classes available across Oman?", a: "Yes — in Muscat and anywhere else in Oman. Lessons are fully online; NoorPath has no office in Oman." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -1919,7 +1926,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Arabia Standard Time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Kuwait?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Kuwait. You share the learner's level and the times that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Kuwait.`,
       },
       whyIntro:
         "For expatriate and English-speaking families, a Quran teacher who explains in English while correcting pronunciation can be hard to find locally. Online lessons bring that teacher home, without extra driving in the heat.",
@@ -1928,7 +1935,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Kuwait's clocks never change, but some tutors' clocks may. NoorPath agrees lesson times in Kuwait time and reconfirms them if a tutor's local time shifts.",
       schoolWeek:
-        "The weekend in Kuwait is Friday and Saturday. Families often ask for weekday afternoons or evenings, or weekend slots. Exact times are confirmed after your request.",
+        "The weekend in Kuwait is Friday and Saturday. Families often ask for weekday afternoons or evenings, or weekend slots.",
       faqs: [
         { q: "Are online Quran classes available across Kuwait?", a: "Yes — in every governorate. Lessons are fully online; NoorPath has no office in Kuwait." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -1960,7 +1967,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Pakistan Standard Time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Pakistan?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video for children and adults anywhere in Pakistan. You share the learner's level and the times that suit you in PKT; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video for children and adults anywhere in Pakistan.`,
       },
       whyIntro:
         "Many parents want their children to finish Nazra with correct Tajweed, but school, tuition and traffic make a daily Quran centre visit hard. Online lessons give your child individual recitation time at home.",
@@ -1968,7 +1975,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       timeZones: [{ zone: "Pakistan Standard Time (PKT)", detail: "UTC+5 all year — no daylight saving" }],
       clockNote: "Pakistan's clocks do not change. Lesson times are agreed in PKT and confirmed after tutor matching.",
       schoolWeek:
-        "Sunday is the main weekly holiday, and many schools and offices also close on Saturday. Families often ask for afternoon slots after school, evenings, or weekend mornings. Exact times are confirmed after your request.",
+        "Sunday is the main weekly holiday, and many schools and offices also close on Saturday. Families often ask for afternoon slots after school, evenings, or weekend mornings.",
       faqs: [
         { q: "Are online Quran classes available across Pakistan?", a: "Yes — in every province and city with a stable internet connection. Lessons are live over video." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },
@@ -2022,7 +2029,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in Bangladesh Standard Time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Bangladesh?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video for children and adults anywhere in Bangladesh. You share the learner's level and the times that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video for children and adults anywhere in Bangladesh.`,
       },
       whyIntro:
         "School, coaching and traffic leave many children little time for a separate class. A short one-to-one lesson at home gives focused Tajweed correction, with explanations in English for children at English-medium schools.",
@@ -2082,7 +2089,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       scheduleBullet: "Lesson times arranged in West Africa Time",
       quickAnswer: {
         q: "How do online Quran classes work for families in Nigeria?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Nigeria. You share the learner's level and the times that suit you in WAT; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: `NoorPath teaches live one-to-one Quran lessons over video, in English, for children and adults anywhere in Nigeria.`,
       },
       whyIntro:
         "Traffic in Lagos and Abuja, long school days and patchy local options make a regular Quran class hard for many families. Online lessons give your child individual recitation time at home; a stable connection and headphones are all you need.",
@@ -2091,7 +2098,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       clockNote:
         "Nigeria's clocks never change, but some tutors' clocks may. NoorPath agrees lesson times in WAT and reconfirms them if a tutor's local time shifts.",
       schoolWeek:
-        "The weekend is Saturday and Sunday. Families often ask for weekday evenings after school or weekend mornings. Exact times are confirmed after your request.",
+        "The weekend is Saturday and Sunday. Families often ask for weekday evenings after school or weekend mornings.",
       faqs: [
         { q: "Are online Quran classes available across Nigeria?", a: "Yes — in every state, wherever there is a stable internet connection. Lessons are fully online; NoorPath has no office in Nigeria." },
         { q: "Can children start as beginners?", a: BEGINNER_ANSWER },

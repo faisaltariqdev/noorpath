@@ -2,7 +2,6 @@ import type { CountryGuideContent } from "@/data/countryGuideTypes";
 import {
   CANCELLATION_NOTICE_DAYS,
   FAMILY_DISCOUNTS,
-  PRICING_PLANS,
   REFUND_WINDOW_DAYS,
   RESCHEDULE_NOTICE_HOURS,
   TRIAL_OFFER,
@@ -19,7 +18,6 @@ import {
  */
 
 const siblingDiscounts = FAMILY_DISCOUNTS.map((d) => `${d.discountPercent}% for ${d.siblings}`).join(", ");
-const fromPrice = `$${PRICING_PLANS[0].monthlyPriceUsd}`;
 
 const START_TABLE = {
   headers: ["If the learner…", "They usually start with"] as [string, string],
@@ -53,7 +51,7 @@ function feesSection(id: string, where: string, currencyLine: string): CountryGu
   return {
     id,
     heading: `How do fees work from ${where}?`,
-    directAnswer: `Plans are priced and billed in US dollars, from ${fromPrice} a month, after ${TRIAL_OFFER} with no card needed.`,
+    directAnswer: `Plans are priced and billed in US dollars, listed on the pricing page. You choose one after ${TRIAL_OFFER} with no card needed.`,
     paragraphs: [
       `${currencyLine} Sibling discounts are ${siblingDiscounts}. A full refund is available if you ask within ${REFUND_WINDOW_DAYS} days of the first paid class, and plans can be cancelled with ${CANCELLATION_NOTICE_DAYS} days' notice before the next billing date.`,
     ],
@@ -151,19 +149,35 @@ export const countryGuidesAustraliaJapanRussiaChina: Record<string, CountryGuide
         table: START_TABLE,
         relatedLinks: [...START_LINKS, { href: "/hifz-quran-online", label: "Online Hifz classes" }],
       },
-      tutorSection("au-guide-tutor"),
-      feesSection(
-        "au-guide-fees",
-        "Australia",
-        "Your bank or card provider converts the USD charge to Australian dollars at its own rate and may add fees; the plans section on this page shows approximate AUD amounts.",
-      ),
+      {
+        id: "au-guide-tutor",
+        heading: "How do you check a tutor from Australia?",
+        directAnswer: "Ask to see the certificate, then watch a full trial lesson in the room with your child.",
+        paragraphs: [
+          "Online tutors usually live overseas, so ask what happens when daylight saving changes in your state and not in theirs. A clear answer is a good sign.",
+        ],
+        relatedLinks: [
+          { href: "/safeguarding", label: "Safeguarding guidance for parents" },
+        ],
+      },
+      {
+        id: "au-guide-fees",
+        heading: "What does it cost in Australian dollars?",
+        directAnswer: "Fees are billed monthly in US dollars, so check the Australian amount on your first statement.",
+        paragraphs: [
+          "Some Australian cards charge an international transaction fee and some do not. If you have both kinds, use the one without it.",
+        ],
+        relatedLinks: [
+          { href: "/pricing", label: "Current fees" },
+        ],
+      },
       {
         id: "au-guide-progress",
         heading: "How should you judge progress?",
         directAnswer:
           "By steadier reading and fewer repeated corrections over the weeks — not by a promised finishing date.",
         paragraphs: [
-          `Enrolled families get Parent Portal access showing attendance, homework, quizzes, daily progress and teacher reports. If term events clash, a class can be moved with ${RESCHEDULE_NOTICE_HOURS} hours' notice, subject to tutor availability.`,
+          "Use the school terms as checkpoints. In the last week of each term, have your child read the same page they read in week one, and compare the two.",
         ],
       },
     ],
@@ -237,7 +251,7 @@ export const countryGuidesAustraliaJapanRussiaChina: Record<string, CountryGuide
       feesSection(
         "jp-guide-fees",
         "Japan",
-        "Your bank or card provider converts the USD charge to Japanese yen at its own rate and may add fees; the plans section on this page shows approximate JPY amounts.",
+        "Your bank or card provider converts the USD charge to Japanese yen at its own rate and may add fees.",
       ),
       {
         id: "jp-guide-home",
@@ -392,7 +406,7 @@ export const countryGuidesAustraliaJapanRussiaChina: Record<string, CountryGuide
       feesSection(
         "cn-guide-fees",
         "China",
-        "Your bank or card provider converts the USD charge to yuan at its own rate and may add fees; the plans section on this page shows approximate CNY amounts. Ask NoorPath which payment method will work for you before enrolling.",
+        "Your bank or card provider converts the USD charge to yuan at its own rate and may add fees. Ask NoorPath which payment method will work for you before enrolling.",
       ),
     ],
   },

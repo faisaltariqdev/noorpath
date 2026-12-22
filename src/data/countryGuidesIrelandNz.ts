@@ -17,37 +17,28 @@ export const countryGuidesIrelandNz: Record<string, CountryGuideContent> = {
         id: "ireland-fit",
         heading: "Are online Quran classes suitable for Muslim families in Ireland?",
         directAnswer:
-          "Yes for households that want live remote Quran tuition from home and a recurring slot on the Irish clock. NoorPath is an online academy — not an Irish mosque branch, a Dublin campus, or anywhere a child can be dropped off.",
+          "They suit families who are far from a class, or who cannot make a fixed drop-off work. NoorPath teaches only online, so there is no centre in Dublin to visit.",
         paragraphs: [
           "Ireland’s Muslim community is centred on Dublin, with families also in Cork, Limerick and Galway — and, increasingly, across the commuter belt in Meath, Kildare, Louth and Wicklow, where a household can be forty minutes from the city and much further from any regular children’s class. Parents in the midlands and the west often have no local option at all, which is what sends them searching for a Quran teacher near them in the first place.",
           "There is a second, quieter reason online tuition gets used here. Most primary schools in Ireland operate under religious patronage, and for the great majority of Muslim children Islamic instruction is simply not part of the school day. Dublin has some Muslim-ethos schooling; almost everywhere else, whatever the child learns of Quran happens outside school hours and is organised by the family.",
-          "Treat this country page as an invitation to enquire. Verify the proposed tutor, schedule and course during the 3 free 30-minute trial sessions before any ongoing payment — no credit card is required to book it.",
-        ],
-        bullets: [
-          "Remote-only service — no claim of a NoorPath campus or meeting place in Ireland.",
-          "Female tutor preferences can be requested and are confirmed after matching.",
-          "Children should be placed by level, not only by age.",
-          "A free trial is the correct place to test audio, rapport and placement.",
         ],
       },
       {
         id: "ireland-schedule",
         heading: "When can families in Ireland take online Quran classes?",
         directAnswer:
-          "Ireland runs on GMT (UTC+0) through the winter and Irish Standard Time (UTC+1) from the last Sunday in March to the last Sunday in October. Ask for the slot to be recorded in Irish local time so the hour on your clock stays fixed across both changes.",
+          "Ireland runs on GMT (UTC+0) through the winter and Irish Standard Time (UTC+1) from the last Sunday in March to the last Sunday in October. Your lesson is agreed in Irish time.",
         paragraphs: [
           "One small thing prevents a surprisingly large number of scheduling mix-ups: when you write to a tutor abroad, give the offset rather than the abbreviation. IST in Ireland means Irish Standard Time, UTC+1. IST to a tutor in South Asia means India Standard Time, UTC+5:30. Four and a half hours is the difference between an after-school lesson and a lesson nobody attends. Writing “4 pm Irish time (UTC+1)” removes the ambiguity entirely.",
           "Ireland is also an hour behind most of continental Europe, which quietly widens the useful part of the day. An Irish 5 pm is 6 pm in Amsterdam, 7 pm in Istanbul, 8 pm in the Gulf — comfortably inside the working evening for tutors in a lot of time zones. Late afternoon and early evening on the Irish clock is genuinely one of the easier windows to fill, which is not true everywhere.",
-          "Share school finish times and extracurricular conflicts when you book. Younger children often focus better in the late afternoon; older pupils may need a later slot after homework. Whichever you pick, confirm in writing what happens on the last Sunday in March and the last Sunday in October so the appointment does not quietly move.",
+          "Share school finish times and extracurricular conflicts when you book. Younger children often focus better in the late afternoon; older pupils may need a later slot after homework.",
         ],
         table: {
           headers: ["Planning factor", "What to confirm"],
           rows: [
             ["Time zone wording", "Have you written the offset (UTC+0 or UTC+1), not just “IST”?"],
             ["Clock changes", "Will the Irish local hour stay fixed across the March and October changes?"],
-            ["After-school window", "Is a weekday late-afternoon or early-evening slot realistic all year?"],
             ["Travel buffer", "Does the school run or Dublin traffic rule out an earlier start?"],
-            ["Device and space", "Is a quiet, well-lit family room free at the agreed hour?"],
           ],
         },
       },
@@ -73,69 +64,61 @@ export const countryGuidesIrelandNz: Record<string, CountryGuideContent> = {
       },
       {
         id: "ireland-courses",
-        heading: "Which courses fit learners in Ireland?",
-        directAnswer:
-          "Beginners usually start with Noorani Qaida. Children who already read may continue Quran reading, Tajweed, or Hifz. Course choice should follow assessment, not a label alone.",
+        heading: "Where should an Irish child start?",
+        directAnswer: "With whatever they can read without help today. Ask your child to read one line alone before the trial, and tell the tutor honestly what happened.",
         paragraphs: [
-          "Between live lessons, families may use the Interactive Noorani Qaida hub for free recognition practice — soft support only; live teachers remain the correction path for uncertain sounds.",
-          "Adults and teens often prefer discreet one-to-one lessons that do not require joining a large weekend group.",
-        ],
-        bullets: [
-          "Start with foundations if letter recognition is still weak.",
-          "Request Tajweed when continuous reading exists.",
-          "Treat Hifz as new memorisation plus revision.",
-          "Review published USD pricing before budgeting in euros.",
+          "A six-year-old in Senior Infants who cannot name the letters begins with Noorani Qaida. A child in Fourth Class who reads slowly needs regular reading aloud, with one Tajweed point at a time. A Transition Year student who reads well can test a small Hifz load for a month before promising more.",
+          "Children learning Irish and English at school are already used to one letter having different sounds in two languages. Tutors can use that: a new Arabic sound is taught as its own sound, not as a version of an English one.",
         ],
       },
       {
         id: "ireland-near-me",
-        heading: "What does “Quran classes near me” mean if the academy is online?",
-        directAnswer:
-          "It means the class comes to your sitting room over a video call. NoorPath has no premises in Ireland and nobody who travels to homes. If you want a teacher in the room, a local mosque or community class is the honest answer.",
+        heading: "Is there a Quran class near you, or is online the answer?",
+        directAnswer: "NoorPath has no premises in Ireland, so check your nearest mosque first if you want a teacher in the room. Choose online when the drive, the waiting list or the group size is the problem.",
         paragraphs: [
-          "A search for a Quran teacher or Noorani Qaida class near you in Ireland mixes two very different things in one list: places you could drive to, and academies that will teach your child remotely. It is worth knowing which one you are reading. This is the remote kind.",
-          "For a family in a town with no weekend class, the comparison worth making is not online lessons against a good local madrasah — it is online lessons against nothing, or against a parent doing their best with a Qaida book and an uncertain memory of their own childhood lessons. A weekly one-to-one call with someone who can hear that a letter is coming from the wrong place, and correct it before it sets, is a different thing from an app that marks an answer right.",
-          "Where there is a good local class within reach, use it. Many Irish families sensibly do both: the mosque or community class for the social side of growing up Muslim in Ireland, an online slot midweek for the individual correction a group of thirty cannot provide.",
+          "Before deciding, ask the local class two things: how many children share one teacher, and how long your child would actually read aloud. If the answer is a few minutes a week, an extra online lesson can fill that gap while your child keeps their friends at the mosque.",
+        ],
+        relatedLinks: [
+          { href: "/quran-classes-near-me", label: "Quran classes near me" },
         ],
       },
       {
         id: "ireland-female-tutors",
-        heading: "Can I request a female Quran teacher in Ireland?",
-        directAnswer:
-          "Yes. State the preference when you book. Female tutor availability is confirmed at matching rather than promised in advance, so it is better raised in your first message than after a time has been agreed.",
+        heading: "Asking for a female teacher in Ireland",
+        directAnswer: "Put it in your first message, with two possible times. The answer comes with the tutor match, before the trial.",
         paragraphs: [
-          "This comes up constantly in Ireland, and for straightforward reasons: it is often the deciding factor for a daughter, and for adult women who never learned to read Arabic as children and would rather not begin in front of a mixed group. It is a normal request to make and nobody should feel awkward making it.",
-          "Because it narrows the pool, pair it with a little flexibility on the hour if you can. A family that offers a late-afternoon weekday option and a weekend morning alternative is usually placed faster than one that will accept only a single slot with a single preference attached.",
+          "Many mothers ask for themselves as well as for a daughter. If you would like lessons during the school morning, say so, because those hours are quieter than the after-school rush.",
+        ],
+        relatedLinks: [
+          { href: "/female-quran-teacher-online", label: "Female Quran teacher online" },
         ],
       },
       {
         id: "ireland-cities",
         heading: "Dublin, the commuter belt, and the rest of the country",
-        directAnswer:
-          "Yes — the same trial and matching process applies everywhere, but the reason for choosing online differs. In Dublin it is usually traffic and scheduling; in the smaller towns it is often that there is nothing within reach.",
+        directAnswer: "In Dublin the usual problem is traffic. In smaller towns it is often that there is no class to drive to.",
         paragraphs: [
-          "Dublin families tend to have local options and are weighing an evening cross-city drive against staying home. Cork, Limerick and Galway sit somewhere behind that. Out in the commuter towns and the smaller counties, the honest position is that a household may be one of very few Muslim families locally and the nearest regular children’s class may be in another county.",
-          "Share your town and your preferred Irish-clock windows when you book. City pages such as Dublin go into local scheduling in more detail; this country guide stays the Ireland-wide view.",
+          "Dublin families tend to have local options and are weighing an evening cross-city drive against staying home. Cork, Limerick and Galway sit somewhere behind that. In the smaller counties a household may be one of very few Muslim families, so the online lesson may also be the only time in the week your child hears someone else recite.",
+          "Tell us your town as well as your county. A family in north Kildare and one in west Cork keep very different evening hours.",
         ],
       },
       {
         id: "ireland-safety",
-        heading: "How do online Quran classes stay safe for families in Ireland?",
-        directAnswer:
-          "Use known meeting platforms, allow parental observation, confirm the tutor before ongoing payment, and keep young learners in a shared space.",
+        heading: "What should you ask before the paid lessons begin?",
+        directAnswer: "Ask who will teach after the trial, and whether that person stays. A trial with one tutor followed by a term with another is easy to prevent by asking early.",
         paragraphs: [
-          "Online delivery does not remove parental responsibility. Prefer academies that explain safeguarding and confirm credentials for the proposed match. Review NoorPath’s safeguarding guidance before enrolment.",
-          "Ask specifically who will be teaching after the trial, and whether that person stays. A trial with one tutor followed by a term with someone else is a common frustration and an easy question to ask up front.",
+          "Keep the laptop at the kitchen table rather than in a bedroom, and sit nearby for the first few weeks.",
+        ],
+        relatedLinks: [
+          { href: "/safeguarding", label: "Safeguarding guidance" },
         ],
       },
       {
         id: "ireland-start",
-        heading: "How should a family in Ireland start this week?",
-        directAnswer:
-          "Note your town, two workable windows written with the UTC offset, the learner’s honest reading level, and any female-tutor preference. Then request the 3 free 30-minute trial sessions with no credit card.",
+        heading: "A first week plan for Irish families",
+        directAnswer: "Pick two times, write them with the UTC offset, and have your child read one line aloud so you know the starting point.",
         paragraphs: [
-          "Naming Dublin, Cork, Galway or your own town is more useful than it sounds, because school finish times and travel differ. Add the female-tutor preference in the same message if it matters to you rather than raising it later.",
-          "After matching, protect a short daily echo at home — five minutes of repeating what the tutor corrected. Weekly lessons compound only when something happens on the other six days.",
+          "Book the trial for a normal school day, not a mid-term break, so you see how your child copes when tired. If it goes badly at 6 pm, try 4 pm before you decide that online lessons do not suit them.",
         ],
       },
     ],

@@ -3022,7 +3022,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <h2>Key Takeaways</h2>
             <ul>
               <li>Asmaul Husna refers to the 99 Most Beautiful Names describing Allah's divine perfections.</li>
-              <li>Authentic hadith in Bukhari guarantees Paradise for whoever memorizes, understands, and acts upon them.</li>
+              <li>The Prophet ﷺ said that Allah has ninety-nine names, and whoever “enumerates” them will enter Paradise (Bukhari 2736; Muslim 2677).</li>
               <li>Starting with Ar-Rahman and Ar-Raheem instills love and awe in daily prayers and personal supplications.</li>
               <li>Grouping names into thematic categories like Mercy, Majesty, and Knowledge accelerates effective memorization.</li>
               <li>NoorPath Academy integrates Asmaul Husna study into online Quran and Islamic Studies curricula for families.</li>
@@ -4054,7 +4054,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div class="tldr-box">
             <h2>TL;DR</h2>
-            <p>Alhamdulillah (الحمد لله) is the foundational Islamic phrase expressing profound gratitude and declaring that all perfection belongs to Allah alone. It serves as a spiritual compass across moments of joy, trials, and daily routines like sneezing or finishing a meal. Discover how to pronounce and live Quranic supplications with NoorPath Academy's accredited Quran instructors.</p>
+            <p>Alhamdulillah (الحمد لله) is the foundational Islamic phrase expressing profound gratitude and declaring that all perfection belongs to Allah alone. It serves as a spiritual compass across moments of joy, trials, and daily routines like sneezing or finishing a meal. Discover how to pronounce and live Quranic supplications with NoorPath Academy's certified Quran tutors.</p>
           </div>
 
           <p><strong>Alhamdulillah</strong> (الحمد لله) is one of the most important and most spoken phrases in Islam. A Muslim says it dozens of times a day — after sneezing, after eating, after prayer, when asked how they are, and at every moment of gratitude. But what does it actually mean, and why is it so powerful? If you want your child to learn these phrases as part of daily Islamic life, explore our <a href="/online-quran-classes-for-kids">online Quran classes for kids</a>.</p>
@@ -4223,12 +4223,12 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <div class="dhikr-card">
               <div class="dhikr-arabic">سُبْحَانَ اللَّهِ</div>
               <div class="dhikr-roman">Subhanallah</div>
-              <div class="dhikr-meaning">Glory be to Allah — fills HALF the scale</div>
+              <div class="dhikr-meaning">Glory be to Allah</div>
             </div>
             <div class="dhikr-card" style="border: 2px solid var(--emerald);">
               <div class="dhikr-arabic">الْحَمْدُ لِلَّهِ</div>
               <div class="dhikr-roman">Alhamdulillah</div>
-              <div class="dhikr-meaning">All praise to Allah — fills the FULL scale</div>
+              <div class="dhikr-meaning">All praise is for Allah — “fills the scale” (Sahih Muslim 223)</div>
             </div>
             <div class="dhikr-card">
               <div class="dhikr-arabic">لَا إِلَٰهَ إِلَّا اللَّهُ</div>
@@ -4553,7 +4553,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             </details>
             <details class="faq-acc">
               <summary>What is Sayyid al-Istighfar and what is its virtue?</summary>
-              <p>Sayyid al-Istighfar is the supreme prayer for seeking forgiveness; the Prophet ﷺ taught that whoever recites it with faith day or night is guaranteed entry into Paradise (Bukhari 6306).</p>
+              <p>Sayyid al-Istighfar is the supreme prayer for seeking forgiveness; the Prophet ﷺ taught that whoever says it with firm faith by day or night and dies before the next evening or morning will be among the people of Paradise (Bukhari 6306).</p>
             </details>
             <details class="faq-acc">
               <summary>How does reciting Astaghfirullah increase wealth and ease?</summary>
@@ -4670,7 +4670,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <h2>Key Takeaways</h2>
             <ul>
               <li>Ayatul Kursi is verse 255 of Surah Al-Baqarah and the greatest verse in the Holy Quran.</li>
-              <li>Reciting it after each obligatory Salah guarantees admission to Paradise upon passing away.</li>
+              <li>A narration recorded by an-Nasa'i in as-Sunan al-Kubra says that nothing but death stands between Paradise and the person who recites it after each obligatory prayer.</li>
               <li>Reciting it before sleeping appoints a protective angel guarding the believer from Shaytan until morning.</li>
               <li>Demonstrates pure Islamic monotheism by describing Allah's eternal life, knowledge, and cosmic Throne.</li>
               <li>NoorPath Academy offers 1-on-1 Tajweed and Hifz coaching to memorize Ayatul Kursi with perfection.</li>
@@ -5100,7 +5100,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <h2>What to Look for in an Online Quran Academy</h2>
           <ul>
-            <li>Tutors must hold <strong>Ijazah</strong> (certification with chain to the Prophet ﷺ)</li>
+            <li>Ask what <strong>certification</strong> the tutor holds, and whether they have an Ijazah (permission to teach with a chain to the Prophet ﷺ)</li>
             <li>Both <strong>male and female tutors</strong> available</li>
             <li><strong>Free trial class</strong> before commitment</li>
             <li>Regular <strong>progress reports</strong> to parents</li>
@@ -7436,7 +7436,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
       <div class="sign-number">3</div>
       <div class="sign-title">Descent of Prophet Isa (Jesus) ﷺ <span class="status-badge status-pending">Not Yet</span></div>
       <p>Prophet Isa ibn Maryam (Jesus, son of Mary) was neither killed nor crucified — Allah raised him up to the heavens (Quran 4:157-158). He will descend near the White Minaret of Damascus, wearing two garments dyed with saffron, placing his hands on the wings of two angels. He will descend during the time of Dajjal and will kill Dajjal near the gate of Ludd (Lod) in Palestine. He will then break the cross, kill swine, abolish the jizyah tax, and rule with justice. He will live on earth for 40 years then die, and Muslims will pray his funeral prayer.</p>
-      <div class="sign-hadith">Sahih Muslim, 2937 — "By the One in Whose Hands my soul is, the son of Maryam will soon descend among you as a just ruler."</div>
+      <div class="sign-hadith">Sahih al-Bukhari 3448; Sahih Muslim 155 — "By the One in Whose Hands my soul is, the son of Maryam will soon descend among you as a just ruler."</div>
     </div>
 
     <div class="sign-card">
@@ -7638,7 +7638,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
       .stat-item { flex: 1 1 50%; border-bottom: 1px solid var(--border); }
       .verse-arabic { font-size: 1.45rem; }
     }`,
-    content: `<p><strong>Surah Yaseen</strong> (also written Surah Yasin, سورة يس) is the <strong>36th chapter of the Holy Quran</strong>, containing 83 verses. The Prophet Muhammad ﷺ called it the <em>"Heart of the Quran"</em> — and for 1,400 years, Muslims around the world have recited it daily for blessings, forgiveness, and closeness to Allah.</p>
+    content: `<p><strong>Surah Yaseen</strong> (also written Surah Yasin, سورة يس) is the <strong>36th chapter of the Holy Quran</strong>, containing 83 verses. It is widely known as the <em>"Heart of the Quran"</em>, from a narration in Tirmidhi 2887 that many hadith scholars grade as weak. Muslims around the world recite it regularly.</p>
 
           <p>This page contains the <strong>complete Surah Yaseen in Arabic</strong> with full English translation and transliteration — so you can read, understand, learn, and teach it to your family.</p>
           <p><a href="/holy-quran/surah/ya-sin" style="color:var(--emerald);font-weight:700;">Read Surah Yaseen in the free NoorPath Uthmani reader</a> — no login required. This article keeps translation and notes; the reader is the Arabic reading page.</p>
@@ -7659,7 +7659,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div class="benefit-card">
             <div class="benefit-icon"><i class="fas fa-heart"></i></div>
-            <div><strong>Heart of the Quran</strong><br><span style="font-size:.92rem;color:var(--muted);">Its recitation earns the reward of reading the entire Quran 10 times, according to hadith in Tirmidhi.</span></div>
+            <div><strong>Heart of the Quran</strong><br><span style="font-size:.92rem;color:var(--muted);">Known by this name from a narration in Tirmidhi 2887, which many hadith scholars grade as weak.</span></div>
           </div>
           <div class="benefit-card">
             <div class="benefit-icon"><i class="fas fa-shield-halved"></i></div>
@@ -8228,7 +8228,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div class="faq-item">
             <div class="faq-q"><span>What is Surah Yaseen?</span> <i class="fas fa-chevron-down"></i></div>
-            <div class="faq-a">Surah Yaseen (Ya-Sin) is the 36th chapter of the Holy Quran, with 83 verses. It was revealed in Mecca (Makki) and is called the "Heart of the Quran" by the Prophet Muhammad ﷺ. It covers themes of prophethood, resurrection, the signs of Allah in creation, and the story of the People of the Town.</div>
+            <div class="faq-a">Surah Yaseen (Ya-Sin) is the 36th chapter of the Holy Quran, with 83 verses. It was revealed in Mecca (Makki) and is widely known as the "Heart of the Quran", from a narration many scholars grade as weak. It covers themes of prophethood, resurrection, the signs of Allah in creation, and the story of the People of the Town.</div>
           </div>
 
           <div class="faq-item">
@@ -8243,7 +8243,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div class="faq-item">
             <div class="faq-q"><span>Why is Surah Yaseen called the Heart of the Quran?</span> <i class="fas fa-chevron-down"></i></div>
-            <div class="faq-a">It is called the Heart of the Quran because it encapsulates the core themes of the entire Quran — Tawheed (the Oneness of Allah), prophethood, resurrection, and the consequences of belief and disbelief. Just as the heart is central to the body, Surah Yaseen is central to the Quran's message.</div>
+            <div class="faq-a">The name comes from a narration in Tirmidhi 2887 that many scholars grade as weak. People also use it because the surah brings together the core themes of the entire Quran — Tawheed (the Oneness of Allah), prophethood, resurrection, and the consequences of belief and disbelief. Just as the heart is central to the body, Surah Yaseen is central to the Quran's message.</div>
           </div>
 
           <div class="faq-item">
@@ -9536,7 +9536,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <div class="check-grid">
             <div class="check-item"><strong>✓ Free trial</strong> — No payment before experiencing a real lesson</div>
             <div class="check-item"><strong>✓ 1-on-1 live</strong> — Not group webinars or recorded videos</div>
-            <div class="check-item"><strong>✓ Ijazah tutors</strong> — Verified certification, not self-declared</div>
+            <div class="check-item"><strong>✓ Tutor certification</strong> — Ask to see the tutor's certificate or Ijazah before you enrol</div>
             <div class="check-item"><strong>✓ Child specialists</strong> — Teachers experienced with ages 4–12</div>
             <div class="check-item"><strong>✓ Parent reports</strong> — Weekly progress updates in writing</div>
             <div class="check-item"><strong>✓ Safe platform</strong> — Zoom/Meet only, no private messaging</div>
@@ -9711,7 +9711,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div class="tldr-box">
             <h2>TL;DR</h2>
-            <p>Bismillah (بِسْمِ اللَّهِ) is the universal Islamic opening invocation that dedicates all permissible human efforts to the Creator. Reciting it before meals, studies, or daily routines brings divine blessing (barakah) and safeguards believers from distraction. Learn authentic Arabic pronunciation and foundational Quranic skills with accredited instructors at NoorPath Academy.</p>
+            <p>Bismillah (بِسْمِ اللَّهِ) is the universal Islamic opening invocation that dedicates all permissible human efforts to the Creator. Reciting it before meals, studies, or daily routines brings divine blessing (barakah) and safeguards believers from distraction. Learn authentic Arabic pronunciation and foundational Quranic skills with certified tutors at NoorPath Academy.</p>
           </div>
 
           <div class="word-hero">

@@ -52,10 +52,9 @@ export default function CountryQuranClassesGuide({
           {guide.description}
         </p>
         <p style={{ color: "var(--muted)", fontSize: ".8rem", margin: 0 }}>
-          Reviewed {guide.reviewedDate} · Service details are checked against
-          NoorPath&apos;s published policies and current booking process.{" "}
+          Reviewed {guide.reviewedDate}.{" "}
           <Link href="/editorial-policy" style={{ color: "var(--emerald)", textDecoration: "underline" }}>
-            Read the editorial policy
+            Editorial policy
           </Link>
           .
         </p>
@@ -126,7 +125,7 @@ export default function CountryQuranClassesGuide({
         </nav>
       )}
 
-      {guide.sections.map((section, index) => (
+      {guide.sections.map((section) => (
         <section
           id={section.id}
           key={section.id}
@@ -287,32 +286,6 @@ export default function CountryQuranClassesGuide({
             </nav>
           )}
 
-          {index === 3 && (
-            <p
-              style={{
-                borderTop: "1px solid var(--border)",
-                color: "var(--muted)",
-                fontSize: ".88rem",
-                lineHeight: 1.7,
-                margin: "20px 0 0",
-                paddingTop: 16,
-              }}
-            >
-              Before choosing a plan, review NoorPath&apos;s{" "}
-              <Link href="/pricing" style={{ color: "var(--emerald)", fontWeight: 700 }}>
-                published pricing
-              </Link>
-              ,{" "}
-              <Link href="/our-tutors" style={{ color: "var(--emerald)", fontWeight: 700 }}>
-                tutor-matching information
-              </Link>{" "}
-              and{" "}
-              <Link href="/safeguarding" style={{ color: "var(--emerald)", fontWeight: 700 }}>
-                safeguarding guidance
-              </Link>
-              .
-            </p>
-          )}
         </section>
       ))}
     </article>

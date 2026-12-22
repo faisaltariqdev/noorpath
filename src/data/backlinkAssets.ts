@@ -65,7 +65,7 @@ const IIUM_TAJWID_GUIDE_URL =
 export const backlinkAssets: BacklinkAsset[] = [
   {
     slug: "hifz-revision-schedule",
-    title: "Hifz Revision Schedule",
+    title: "Hifz Revision Schedule: Sabaq, Sabqi and Manzil Plan",
     description:
       "Use a clear Hifz revision schedule to organise new memorisation, recent review and long-term review without promising a fixed result.",
     category: CATEGORY,

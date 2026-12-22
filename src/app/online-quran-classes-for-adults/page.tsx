@@ -5,7 +5,7 @@ import TrustPolicyStrip from "@/components/TrustPolicyStrip";
 import FaqJsonLd from "@/components/FaqJsonLd";
 import { ORGANIZATION_REF } from "@/lib/organizationSchema";
 import { CheckCircle, Clock, BookOpen, Award } from "lucide-react";
-import { PRICING_PLANS, REFUND_WINDOW_DAYS, TRIAL, TRIAL_OFFER, TUTOR_FACTS } from "@/lib/academyFacts";
+import { REFUND_WINDOW_DAYS, TRIAL, TRIAL_OFFER, TUTOR_FACTS } from "@/lib/academyFacts";
 import { buildCourseWithPricingJsonLd } from "@/lib/courseJsonLd";
 
 export const revalidate = false;
@@ -41,7 +41,7 @@ const faqs = [
   { q: "How long does it take to learn to read Quran as an adult?", a: "There is no fixed completion timeline. Progress varies with starting level, lesson frequency, practice, and individual goals. The tutor can recommend a learning sequence after assessing your current level." },
   { q: "Can I request a female tutor for an adult sister?", a: "Yes. Female tutors are available — choose a female tutor when you book your free trial." },
   { q: "Can adults pursue Hifz (Quran memorization)?", a: "Yes. Adults can request Hifz tutor matching. The learning and revision plan should reflect existing memorisation, available practice time, and personal goals." },
-  { q: "How much do online Quran classes for adults cost?", a: `Plans start from $${PRICING_PLANS[0].monthlyPriceUsd}/month for ${PRICING_PLANS[0].sessionsPerWeek} session per week. The first ${TRIAL.classes} trial classes (${TRIAL.durationMinutes} minutes each) are free and need no credit card, with a full refund if you ask within ${REFUND_WINDOW_DAYS} days of your first paid class.` },
+  { q: "How much do online Quran classes for adults cost?", a: `Plans are monthly and depend on how many lessons you take each week. Current fees are on the pricing page. The first ${TRIAL.classes} trial classes (${TRIAL.durationMinutes} minutes each) are free and need no credit card, with a full refund if you ask within ${REFUND_WINDOW_DAYS} days of your first paid class.` },
   { q: "Are adult Quran classes private or in a group?", a: "Private. Adult Quran lessons at NoorPath are live and one-to-one, so you learn to read the Quran at your own pace without reading aloud in front of other students." },
   { q: "What timezone do you teach in?", a: "Share your timezone and preferred lesson windows when booking. Tutor availability is confirmed after your request." },
   { q: "What is the first step for an adult beginner?", a: "Book your 3 free trial sessions. The tutor can assess your current level and recommend either starting with Noorani Qaida or another suitable point if you have prior knowledge." },
@@ -76,9 +76,9 @@ const jsonLd = {
       url: "https://www.noorpath.online/online-quran-classes-for-adults",
       offers: {
         "@type": "Offer",
-        price: String(PRICING_PLANS[0].monthlyPriceUsd),
-        priceCurrency: "USD",
-        description: `From $${PRICING_PLANS[0].monthlyPriceUsd}/month. ${TRIAL_OFFER}.`,
+        category: "Subscription",
+        availability: "https://schema.org/InStock",
+        description: `Monthly plans. ${TRIAL_OFFER}.`,
       },
     },
     {
@@ -209,7 +209,7 @@ export default function OnlineQuranClassesForAdultsPage() {
             {[
               { value: "1-to-1", label: "Live online lessons" },
               { value: `${TRIAL.classes} free`, label: "Trial sessions" },
-              { value: `$${PRICING_PLANS[0].monthlyPriceUsd}`, label: "Starting monthly plan" },
+              { value: `${REFUND_WINDOW_DAYS} days`, label: "Refund window" },
               { value: "Flexible", label: "Tutor matching" },
             ].map((s) => (
               <div key={s.label} style={{ textAlign: "center", background: "var(--ivory)", border: "1px solid var(--border)", borderRadius: 14, padding: "22px 12px" }}>

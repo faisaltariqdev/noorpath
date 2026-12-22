@@ -27,7 +27,7 @@ export default function LocationHeroCtaCard({ whatsappText, isNorthAmerica: nort
         {!hidePrice && (
           <>
             <span className="location-hero-cta-divider" aria-hidden="true">·</span>
-            <span>From ${PRICING_PLANS[0].monthlyPriceUsd}/month</span>
+            <span>Monthly plans</span>
           </>
         )}
         {isNorthAmerica && (

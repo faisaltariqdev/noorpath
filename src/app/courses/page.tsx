@@ -3,7 +3,7 @@ import Link from "next/link";
 import { CheckCircle, Users, Award } from "lucide-react";
 import { courses } from "@/data/courses";
 import { ORGANIZATION_REF } from "@/lib/organizationSchema";
-import { PRICING_PLANS, TRIAL } from "@/lib/academyFacts";
+import { TRIAL } from "@/lib/academyFacts";
 import { serializeJsonLd } from "@/lib/jsonLd";
 import { buildCourseWithPricingJsonLd } from "@/lib/courseJsonLd";
 import InlineTrialCTA from "@/components/InlineTrialCTA";
@@ -79,7 +79,7 @@ const faqs = [
   { q: "Can my child take multiple courses at once?", a: "You can request a learning plan that combines related subjects, such as Noorani Qaida with daily duas or Quran recitation with Islamic studies. The suitable lesson structure is confirmed after the learner's needs are reviewed." },
   { q: "Are the courses available for adults?", a: "Adult learners can request matching for Noorani Qaida, Quran reading, Tajweed, Hifz, Arabic, or Islamic studies. The suitable course and tutor are confirmed after reviewing the learner's level and goals." },
   { q: "Do courses include female Quran teachers?", a: "You can request a female Quran teacher when booking. Availability depends on the subject and schedule and is confirmed after your request." },
-  { q: "How much do the courses cost?", a: `Plans start from $${PRICING_PLANS[0].monthlyPriceUsd}/month for ${PRICING_PLANS[0].sessionsPerWeek} session per week. The first ${TRIAL.classes} ${TRIAL.durationMinutes}-minute trial sessions are free and require no credit card.` },
+  { q: "How much do the courses cost?", a: `Plans are monthly and depend on how many lessons you take each week. Current fees are on the pricing page. The first ${TRIAL.classes} ${TRIAL.durationMinutes}-minute trial sessions are free and require no credit card.` },
 ];
 
 const coursesJsonLd = {
@@ -170,8 +170,8 @@ export default function CoursesPage() {
             {[
               { value: String(courses.length), label: "Online courses" },
               { value: "1-to-1", label: "Live lessons" },
-              { value: `$${PRICING_PLANS[0].monthlyPriceUsd}/mo`, label: "Starting price" },
-              { value: `${TRIAL.durationMinutes} min`, label: "Free trial" },
+              { value: `${TRIAL.classes} free`, label: "Trial sessions" },
+              { value: `${TRIAL.durationMinutes} min`, label: "Trial length" },
             ].map((s) => (
               <div key={s.label} style={{ textAlign: "center", background: "var(--ivory)", border: "1px solid var(--border)", borderRadius: 14, padding: "22px 12px" }}>
                 <div style={{ fontSize: "1.5rem", fontWeight: 800, color: "var(--emerald)", lineHeight: 1.2 }}>{s.value}</div>

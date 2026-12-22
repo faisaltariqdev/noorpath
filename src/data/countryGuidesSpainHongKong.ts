@@ -11,23 +11,16 @@ export const countryGuidesSpainHongKong: Record<string, CountryGuideContent> = {
     title: "Online Quran Classes in Spain: Family & Parent Guide",
     description:
       "Practical guidance for Muslim families in Spain choosing live online Quran and Noorani Qaida lessons — CET/CEST schedules, Madrid and Barcelona context, female tutor requests, school-year planning, and a free trial path.",
-    reviewedDate: "28 September 2026",
+    reviewedDate: "22 December 2026",
     sections: [
       {
         id: "spain-fit",
         heading: "Are online Quran classes suitable for Muslim families in Spain?",
         directAnswer:
-          "Yes for households that want live remote Quran tuition with a recurring slot on the Spanish clock. NoorPath is an online academy — not a Spanish mosque branch, a Madrid campus, or anywhere a child can be dropped off.",
+          "They suit families whose nearest class is far, full or at the wrong hour. NoorPath teaches online only and has no centre in Spain.",
         paragraphs: [
           "Muslim families in Spain are concentrated around Madrid, Barcelona, Valencia, Seville and Málaga, with households also across Catalonia, Andalusia and the Mediterranean coast. Local weekend classes exist in some neighbourhoods; elsewhere the realistic choice is a long drive, an overcrowded group, or nothing structured at all. That gap is what usually sends a parent searching for Quran classes near them and landing on an online academy page.",
-          "There is a second, quieter reason online tuition gets used here. Many children attend Spanish-language state or concertado schools where Islamic instruction is not part of the school day. Whatever Quran they learn happens after school and is organised by the family — often around football, extracurriculars and homework. A fixed weekly one-to-one call from home can fit that reality better than another cross-city trip.",
-          "Treat this country page as an invitation to enquire. Verify the proposed tutor, schedule and course during the 3 free 30-minute trial sessions before any ongoing payment — no credit card is required to book it.",
-        ],
-        bullets: [
-          "Remote-only service — no claim of a NoorPath campus or meeting place in Spain.",
-          "Female tutor preferences can be requested and are confirmed after matching.",
-          "Children should be placed by reading level, not only by age or school year.",
-          "A free trial is the correct place to test audio, rapport and placement.",
+          "For most children, Quran reading happens after school and is organised by the family, around football, extraescolares and homework. A fixed weekly one-to-one call from home can fit that reality better than another cross-city trip.",
         ],
       },
       {
@@ -54,10 +47,10 @@ export const countryGuidesSpainHongKong: Record<string, CountryGuideContent> = {
         id: "spain-schedule",
         heading: "When can families in Spain take online Quran classes?",
         directAnswer:
-          "Mainland Spain runs on CET (UTC+1) in winter and CEST (UTC+2) from late March to late October. Ask for the slot to be recorded in Spanish local time so the hour on your clock stays fixed across both changes.",
+          "Mainland Spain runs on CET (UTC+1) in winter and CEST (UTC+2) from late March to late October. Your lesson is agreed in Spanish time.",
         paragraphs: [
           "Spanish primary and secondary finish times vary by comunidad and school type, but many families find a late-afternoon or early-evening weekday window realistic once homework and activities are named. Younger children often focus better earlier; older pupils may need a later slot. Share two workable options rather than a single rigid hour.",
-          "Write the offset, not only “Spanish time.” Tutors abroad may confuse CET with other European labels, and Canary Islands families should state their own clock explicitly if they are not on mainland time. Confirm in writing what happens on the last Sunday in March and the last Sunday in October so the appointment does not quietly move.",
+          "Write the offset, not only “Spanish time.” Tutors abroad may confuse CET with other European labels, and Canary Islands families should state their own clock explicitly if they are not on mainland time.",
           "Summer holidays (often July–August) are a planning point, not an automatic pause. Some families keep a lighter weekly session so recitation does not go cold; others pause and restart in September. Decide before the first paid month so expectations are clear on both sides.",
         ],
         table: {
@@ -65,7 +58,6 @@ export const countryGuidesSpainHongKong: Record<string, CountryGuideContent> = {
           rows: [
             ["Time zone wording", "Is the slot written as CET/CEST (or your local offset), not a vague “Spain time”?"],
             ["Clock changes", "Will the Spanish local hour stay fixed across March and October?"],
-            ["After-school window", "Is a weekday late-afternoon or early-evening slot realistic all year?"],
             ["Weekend alternative", "Can Saturday morning work when weeknights are full?"],
             ["Summer plan", "Pause, lighter frequency, or continue — agreed before July?"],
           ],
@@ -92,50 +84,35 @@ export const countryGuidesSpainHongKong: Record<string, CountryGuideContent> = {
       },
       {
         id: "spain-courses",
-        heading: "Which courses fit learners in Spain?",
-        directAnswer:
-          "Beginners usually start with Noorani Qaida. Children who already read may continue Quran reading, Tajweed, or Hifz. Course choice should follow assessment, not a label alone.",
+        heading: "How does a Spanish-speaking child learn the Arabic letters?",
+        directAnswer: "Spanish gives a small head start with some sounds. Others are completely new and need slow practice.",
         paragraphs: [
-          "Between live lessons, families may use the Interactive Noorani Qaida hub for free recognition practice — soft support only; live teachers remain the correction path for uncertain sounds.",
-          "Adults and teens often prefer discreet one-to-one lessons that do not require joining a large weekend group. Be realistic about Hifz: memorisation is new lines plus daily revision, and NoorPath does not publish a guaranteed completion timeline.",
-        ],
-        bullets: [
-          "Start with foundations if letter recognition is still weak.",
-          "Request Tajweed when continuous reading exists.",
-          "Treat Hifz as new memorisation plus revision.",
-          "Review published USD pricing before budgeting in euros.",
+          "The Spanish j, as in \"jamás\", is close to خ for many speakers, and the rolled rr helps with ر. The sounds of ع and ح, and the difference between س and ص, usually need the most repetition.",
+          "Spanish readers also move from left to right. In the first weeks, ask your child to put a finger on the right side of the line before reading. It is a small habit that prevents a lot of guessing.",
         ],
         relatedLinks: [
           { href: "/noorani-qaida", label: "Noorani Qaida hub" },
           { href: "/learn-tajweed-online", label: "Learn Tajweed online" },
           { href: "/hifz-quran-online", label: "Hifz Quran online" },
-          { href: "/online-quran-classes-for-adults", label: "Adults Quran classes" },
-          { href: "/courses/quran-classes-for-kids", label: "Quran classes for kids" },
         ],
       },
       {
         id: "spain-near-me",
-        heading: "What does “Quran classes near me” mean if the academy is online?",
-        directAnswer:
-          "It means the class comes to your sitting room over a video call. NoorPath has no premises in Spain and nobody who travels to homes. If you want a teacher in the room, a local mosque or community class is the honest answer.",
+        heading: "Should you keep the mosque class as well?",
+        directAnswer: "Yes, if your child enjoys it. Friends and community are something an online lesson cannot give.",
         paragraphs: [
-          "A search for a Quran teacher or Noorani Qaida class near you in Spain mixes two different things: places you could drive to, and academies that teach remotely. This page is the remote kind.",
-          "For a family in a town with no weekend class, the comparison worth making is not online lessons against a good local madrasah — it is online lessons against nothing, or against a parent doing their best with a Qaida book. A weekly one-to-one call with someone who can hear that a letter is coming from the wrong place is a different product from an app.",
-          "Where there is a good local class within reach, use it. Many Spanish families sensibly do both: the mosque or community class for belonging, and an online midweek slot for individual correction a large group cannot give.",
+          "Use the online lesson for the part a full classroom cannot do: hearing your child read alone. Share the page number from the mosque class with the tutor, so both teachers work on the same place.",
         ],
         relatedLinks: [
-          { href: "/quran-classes-near-me", label: "“Near me” — honest online answer" },
           { href: "/online-quran-classes-no-masjid-nearby", label: "No masjid nearby guide" },
         ],
       },
       {
         id: "spain-female-tutors",
-        heading: "Can I request a female Quran teacher in Spain?",
-        directAnswer:
-          "Yes. State the preference when you book. Female tutor availability is confirmed at matching rather than promised in advance, so raise it in your first message rather than after a time has been agreed.",
+        heading: "Can a mother or daughter have a female teacher?",
+        directAnswer: "You can ask for one in your first message. We confirm it with the tutor match, before the trial.",
         paragraphs: [
-          "This comes up constantly for daughters and for adult women who never learned to read Arabic as children and would rather not begin in front of a mixed group. It is a normal request.",
-          "Because it narrows the pool, pair it with a little flexibility on the hour if you can. A family that offers a late-afternoon weekday option and a weekend morning alternative is usually placed faster than one that will accept only a single slot with a single preference attached.",
+          "Adult women often choose a time after the school run or after 21:00, when the house is quiet. Offer one of each if you can, because a female tutor may only have one of them free.",
         ],
         relatedLinks: [
           { href: "/female-quran-teacher-online", label: "Female Quran teacher online" },
@@ -144,34 +121,29 @@ export const countryGuidesSpainHongKong: Record<string, CountryGuideContent> = {
       },
       {
         id: "spain-cities",
-        heading: "Madrid, Barcelona, and the rest of Spain",
-        directAnswer:
-          "Yes — the same trial and matching process applies everywhere, but the reason for choosing online differs. In Madrid and Barcelona it is often traffic and scheduling; in smaller cities and towns it is often that there is nothing within easy reach.",
+        heading: "Peninsula, Canary Islands, Ceuta and Melilla",
+        directAnswer: "Tell us where you live, because the Canary Islands are one hour behind the mainland. A lesson at 18:00 in Madrid is 17:00 in Las Palmas.",
         paragraphs: [
-          "Madrid and Barcelona families tend to weigh an evening cross-city drive against staying home. Valencia, Seville, Málaga and other cities sit somewhere behind that density of options. Out in smaller towns, a household may be one of few Muslim families locally.",
-          "Share your city and preferred Spanish-clock windows when you book. This country guide stays Spain-wide; city-specific pages are not required to request the same online service.",
+          "In Madrid and Barcelona, travel across the city is usually the reason families choose online lessons. In smaller towns on the coast or inland there may be no class at all. Ceuta and Melilla families often have local teachers and use an online lesson for extra reading practice.",
         ],
       },
       {
         id: "spain-pricing",
-        heading: "How should families in Spain read USD prices in euros?",
-        directAnswer:
-          "Plans are published and charged in USD. Convert to euros (€) for budgeting; NoorPath does not publish a fixed EUR price list. Card FX fees may change the final euro amount on your statement.",
+        heading: "Paying from Spain",
+        directAnswer: "Plans are billed monthly in US dollars, so the amount in euros changes a little with your bank’s rate.",
         paragraphs: [
-          "Compare session length and frequency on the pricing page. Family sibling discounts, where published, apply to ongoing plans — read the current offer terms rather than assuming a discount before enrolment.",
+          "Look at the first card statement and note the real euro cost, including any foreign-currency fee. Use that number for your household budget.",
         ],
         relatedLinks: [
-          { href: "/pricing", label: "Pricing (USD)" },
+          { href: "/pricing", label: "Current fees" },
         ],
       },
       {
         id: "spain-safety",
-        heading: "How do online Quran classes stay safe for families in Spain?",
-        directAnswer:
-          "Use known meeting platforms, allow parental observation, confirm the tutor before ongoing payment, and keep young learners in a shared space.",
+        heading: "How can you follow a lesson when you do not read Arabic?",
+        directAnswer: "Sit close by and watch your child, not the page. You can tell a lot from how often they read and how the tutor corrects them.",
         paragraphs: [
-          "Online delivery does not remove parental responsibility. Prefer academies that explain safeguarding and confirm credentials for the proposed match. Review NoorPath’s safeguarding guidance before enrolment.",
-          "Ask specifically who will be teaching after the trial, and whether that person stays. A trial with one tutor followed by a term with someone else is a common frustration and an easy question to ask up front.",
+          "Count roughly how many minutes your child is speaking. In a good one-to-one lesson it is a large part of the time. After class, ask the tutor for one line to repeat at home, and ask your child to teach it to you.",
         ],
         relatedLinks: [
           { href: "/safeguarding", label: "Safeguarding guidance" },
@@ -179,19 +151,10 @@ export const countryGuidesSpainHongKong: Record<string, CountryGuideContent> = {
       },
       {
         id: "spain-start",
-        heading: "How should a family in Spain start this week?",
-        directAnswer:
-          "Note your city, two workable CET/CEST windows, the learner’s honest reading level, and any female-tutor preference. Then request the 3 free 30-minute trial sessions with no credit card.",
+        heading: "What to send in your first message from Spain",
+        directAnswer: "Your city, your child’s age, what they can read now, and two times that work on a school day.",
         paragraphs: [
-          "Naming Madrid, Barcelona, Valencia or your own town helps matching understand school finish patterns. Add the female-tutor preference in the same message if it matters.",
-          "After matching, protect a short daily echo at home — five minutes of repeating what the tutor corrected. Weekly lessons compound only when something happens on the other six days.",
-        ],
-        relatedLinks: [
-          { href: "/free-quran-classes-online", label: "Free trial details" },
-          { href: "/pricing", label: "Pricing (USD)" },
-          { href: "/female-quran-teacher-online", label: "Female Quran teacher" },
-          { href: "/locations/online-quran-classes-france", label: "France hub (CET/CEST peer)" },
-          { href: "#trial", label: "Book your Spain trial" },
+          "If your child has training on some weekdays, list those days too. Choose trial times that match the hours you would really keep in October, when the school year is in full flow.",
         ],
       },
     ],

@@ -4,7 +4,7 @@ import CTAForm from "@/components/CTAForm";
 import InlineTrialCTA from "@/components/InlineTrialCTA";
 import { ORGANIZATION_REF } from "@/lib/organizationSchema";
 import { CheckCircle, Heart, Shield, Clock, BookOpen, Users } from "lucide-react";
-import { PRICING_PLANS, TRIAL, TRIAL_OFFER, VERIFIED_TRUST_CLAIMS } from "@/lib/academyFacts";
+import { TRIAL, TRIAL_OFFER, VERIFIED_TRUST_CLAIMS } from "@/lib/academyFacts";
 import { serializeJsonLd } from "@/lib/jsonLd";
 import { buildStandardCourseJsonLd } from "@/lib/courseJsonLd";
 
@@ -58,7 +58,7 @@ const faqs = [
   },
   {
     q: "How much do Quran classes for sisters cost?",
-    a: `Plans start from $${PRICING_PLANS[0].monthlyPriceUsd}/month for ${PRICING_PLANS[0].sessionsPerWeek} session per week. The first ${TRIAL.classes} ${TRIAL.durationMinutes}-minute trial sessions are free and require no credit card.`,
+    a: `Plans are monthly and depend on how many lessons you take each week. Current fees are on the pricing page. The first ${TRIAL.classes} ${TRIAL.durationMinutes}-minute trial sessions are free and require no credit card.`,
   },
   {
     q: "Do you offer evening or weekend slots for sisters who work or care for family?",
@@ -85,9 +85,6 @@ const jsonLd = {
       url: pageUrl,
       workload: "PT30M",
       availableLanguage: ["English", "Urdu", "Arabic"],
-      price: PRICING_PLANS[0].monthlyPriceUsd,
-      priceCurrency: "USD",
-      priceUrl: "https://www.noorpath.online/pricing",
     }),
     {
       "@type": "Service",
@@ -101,9 +98,9 @@ const jsonLd = {
       url: pageUrl,
       offers: {
         "@type": "Offer",
-        price: String(PRICING_PLANS[0].monthlyPriceUsd),
-        priceCurrency: "USD",
-        description: `From $${PRICING_PLANS[0].monthlyPriceUsd}/month. Free ${TRIAL.durationMinutes}-minute trial request.`,
+        category: "Subscription",
+        availability: "https://schema.org/InStock",
+        description: `Monthly plans. Free ${TRIAL.durationMinutes}-minute trial request.`,
       },
     },
     {

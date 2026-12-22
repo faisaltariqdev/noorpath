@@ -2,7 +2,6 @@ import type { CountryGuideContent } from "@/data/countryGuideTypes";
 import {
   CANCELLATION_NOTICE_DAYS,
   FAMILY_DISCOUNTS,
-  PRICING_PLANS,
   REFUND_WINDOW_DAYS,
   RESCHEDULE_NOTICE_HOURS,
   TRIAL_OFFER,
@@ -107,9 +106,9 @@ export const countryGuidesHongKong: Record<string, CountryGuideContent> = {
       {
         id: "hk-guide-fees",
         heading: "How do fees work from Hong Kong?",
-        directAnswer: `Plans are priced and billed in US dollars, from $${PRICING_PLANS[0].monthlyPriceUsd} a month, after ${TRIAL_OFFER} with no card needed.`,
+        directAnswer: `Plans are priced and billed in US dollars, listed on the pricing page. You choose one after ${TRIAL_OFFER} with no card needed.`,
         paragraphs: [
-          `Your bank or card provider converts the USD charge to Hong Kong dollars at its own rate and may add fees; the plans section on this page shows approximate HKD amounts. Sibling discounts are ${siblingDiscounts}. A full refund is available if you ask within ${REFUND_WINDOW_DAYS} days of the first paid class, and plans can be cancelled with ${CANCELLATION_NOTICE_DAYS} days' notice before the next billing date.`,
+          `Your bank or card provider converts the USD charge to Hong Kong dollars at its own rate and may add fees. Sibling discounts are ${siblingDiscounts}. A full refund is available if you ask within ${REFUND_WINDOW_DAYS} days of the first paid class, and plans can be cancelled with ${CANCELLATION_NOTICE_DAYS} days' notice before the next billing date.`,
         ],
         relatedLinks: [{ href: "/pricing", label: "Compare all plans" }],
       },

@@ -61,7 +61,7 @@ const faqs = [
   },
   {
     q: "How much do flexible adult Quran classes cost?",
-    a: `Plans start from $${PRICING_PLANS[0].monthlyPriceUsd}/month. The first ${TRIAL.classes} ${TRIAL.durationMinutes}-minute trial sessions are free with no credit card.`,
+    a: `Plans are monthly and depend on how many lessons you take each week. Current fees are on the pricing page. The first ${TRIAL.classes} ${TRIAL.durationMinutes}-minute trial sessions are free with no credit card.`,
   },
 ];
 
@@ -84,9 +84,6 @@ const jsonLd = {
       url: pageUrl,
       workload: "PT30M",
       availableLanguage: ["English", "Urdu", "Arabic"],
-      price: PRICING_PLANS[0].monthlyPriceUsd,
-      priceCurrency: "USD",
-      priceUrl: "https://www.noorpath.online/pricing",
     }),
     {
       "@type": "Service",
@@ -100,9 +97,9 @@ const jsonLd = {
       url: pageUrl,
       offers: {
         "@type": "Offer",
-        price: String(PRICING_PLANS[0].monthlyPriceUsd),
-        priceCurrency: "USD",
-        description: `From $${PRICING_PLANS[0].monthlyPriceUsd}/month. Free ${TRIAL.durationMinutes}-minute trial request.`,
+        category: "Subscription",
+        availability: "https://schema.org/InStock",
+        description: `Monthly plans. Free ${TRIAL.durationMinutes}-minute trial request.`,
       },
     },
     {

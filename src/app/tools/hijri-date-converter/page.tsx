@@ -215,7 +215,7 @@ export default function HijriConverterPage() {
                 </h3>
                 <p className="text-sm text-white/85 leading-relaxed">
                   Understand the Islamic lunar cycle, Quranic Arabic grammar, and authentic prophetic traditions with
-                  NoorPath&apos;s accredited 1-on-1 online tutors.
+                  NoorPath&apos;s certified one-to-one online tutors.
                 </p>
                 <div className="pt-2 flex flex-wrap items-center gap-3">
                   <Link

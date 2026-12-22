@@ -21,7 +21,7 @@ const BASE_CRUMB = [
 ];
 
 const STARTER = PRICING_PLANS[0];
-const PRICE_LINE = `Plans are monthly in US dollars: ${PRICING_PLANS.map((p) => `${p.name} $${p.monthlyPriceUsd} (${p.sessionsPerMonth} × ${p.sessionMinutes}-minute lessons)`).join(", ")}.`;
+const PRICE_LINE = `Plans are monthly in US dollars: ${PRICING_PLANS.map((p) => `${p.name} (${p.sessionsPerMonth} × ${p.sessionMinutes}-minute lessons)`).join(", ")}.`;
 
 /* ───────────────────────── Urdu-speaking Quran teacher ───────────────────────── */
 
@@ -197,7 +197,7 @@ export const nazraQuranOnline: LandingData = {
     `✓ ${TRIAL.classes} free ${TRIAL.durationMinutes}-minute trial sessions — no credit card`,
     "✓ Live one-to-one reading with correction",
     "✓ Kids and adults, male and female tutors",
-    `✓ Plans from $${STARTER.monthlyPriceUsd} a month`,
+    `✓ Monthly plans, sibling discounts`,
   ],
   relatedLinks: [
     { href: "/courses/noorani-qaida-online", label: "Noorani Qaida (before Nazra)" },

@@ -54,7 +54,8 @@ export function feesMetadata(config: FeesPageConfig): Metadata {
   return {
     title: { absolute: config.metaTitle },
     description: config.metaDescription,
-    alternates: { canonical: url },
+    // Same plans as /pricing with a local-currency note, so /pricing is the page to index.
+    alternates: { canonical: `${BASE_URL}/pricing` },
     openGraph: {
       title: config.metaTitle,
       description: config.metaDescription,

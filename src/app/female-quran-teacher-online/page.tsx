@@ -358,8 +358,6 @@ const jsonLd = {
         location: { "@type": "VirtualLocation", url: PAGE_URL },
         offers: {
           "@type": "Offer",
-          price: String(plan.monthlyPriceUsd),
-          priceCurrency: "USD",
           category: "Subscription",
           url: `${BASE_URL}/pricing`,
           availability: "https://schema.org/InStock",
@@ -378,8 +376,6 @@ const jsonLd = {
         ...PRICING_PLANS.map((plan) => ({
           "@type": "Offer",
           name: `${plan.name} plan`,
-          price: String(plan.monthlyPriceUsd),
-          priceCurrency: "USD",
           category: "Subscription",
           url: `${BASE_URL}/pricing`,
           availability: "https://schema.org/InStock",

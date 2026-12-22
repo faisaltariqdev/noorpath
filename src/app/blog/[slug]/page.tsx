@@ -6,6 +6,7 @@ import Image from "next/image";
 import { blogPosts, getBlogPost } from "@/data/blog";
 import { blogContent } from "@/data/blogContent";
 import { backlinkAssetContent } from "@/data/backlinkAssetContent";
+import { HAND_PICKED_RELATED } from "@/data/blogRelatedLinks";
 import { getBacklinkAsset } from "@/data/backlinkAssets";
 import { FOUNDER_PERSON_ID, ORGANIZATION_ID, ORGANIZATION_REF } from "@/lib/organizationSchema";
 import { faqPageJsonLdFromHtml } from "@/lib/faqFromHtml";
@@ -143,9 +144,12 @@ export default async function BlogPostPage({ params }: Props) {
         .filter((relatedPost): relatedPost is NonNullable<typeof relatedPost> =>
           Boolean(relatedPost)
         )
-    : blogPosts
-        .filter((p) => p.slug !== slug && p.category === post.category)
-        .slice(0, 3);
+    : [
+        ...(HAND_PICKED_RELATED[slug] ?? []).map((relatedSlug) => getBlogPost(relatedSlug)),
+        ...blogPosts.filter((p) => p.category === post.category && !HAND_PICKED_RELATED[slug]?.includes(p.slug)),
+      ]
+        .filter((p): p is NonNullable<typeof p> => Boolean(p) && p?.slug !== slug)
+        .slice(0, 4);
 
   const richContent = backlinkAssetContent[slug] ?? blogContent[slug];
   const articleImage = post.coverImage
@@ -715,7 +719,7 @@ export default async function BlogPostPage({ params }: Props) {
                     style={{ width: 64, height: 64, borderRadius: "50%", objectFit: "cover", flexShrink: 0, border: "2px solid var(--emerald)" }}
                   />
                   <p style={{ margin: 0, color: "var(--muted)", fontSize: ".88rem", lineHeight: 1.7 }}>
-                    <strong>{post.author}</strong> is a {post.authorTitle} at NoorPath Academy with 10+ years of experience teaching Quran recitation, Tajweed, and Islamic Studies. <Link href={`/author/${post.authorSlug || "faisal-tariq"}`} style={{ color: "var(--emerald)", fontWeight: 600 }}>Read more</Link>
+                    <strong>{post.author}</strong> is a {post.authorTitle} at NoorPath Academy with 10+ years of experience teaching Quran recitation, Tajweed, and Islamic Studies. <Link href={`/author/${post.authorSlug || "faisal-tariq"}`} style={{ color: "var(--emerald)", fontWeight: 600 }}>About {post.author}</Link>
                   </p>
                 </div>
                 )}

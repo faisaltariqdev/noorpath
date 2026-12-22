@@ -975,7 +975,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           <ol>
             <li>Classes on <strong>Zoom/Google Meet only</strong> — no private messaging apps with the child.</li>
             <li>Parents can <strong>join or observe any session</strong>, anytime, unannounced.</li>
-            <li>Tutor credentials verified — Ijazah or institution certificates on request (<a href="/our-tutors">meet our tutors</a>).</li>
+            <li>Ask about tutor credentials: an Ijazah or teaching certificate (<a href="/our-tutors">meet our tutors</a>).</li>
             <li>Option to request a <strong>female tutor</strong> for daughters.</li>
             <li>Weekly written <strong>progress reports</strong> to the parent, not just verbal claims.</li>
             <li>Monthly rolling payment — never long contracts upfront.</li>
@@ -1563,7 +1563,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
             <p class="translit">Alhamdulillahilladhi at'amana wa saqana wa ja'alana muslimin.</p>
             <p class="trans-en">"All praise is for Allah who fed us, gave us drink, and made us Muslims."</p>
           </div>
-          <p>A shorter authentic option: <em>Alhamdulillah</em> — the Prophet ﷺ said Allah is pleased with a servant who praises Him after every bite and sip (Muslim). More on gratitude: <a href="/blog/alhamdulillah-meaning-in-english">Alhamdulillah meaning</a>.</p>
+          <p>A shorter authentic option: <em>Alhamdulillah</em> — the Prophet ﷺ said Allah is pleased with a servant who praises Him after eating or drinking something (Sahih Muslim 2734). More on gratitude: <a href="/blog/alhamdulillah-meaning-in-english">Alhamdulillah meaning</a>.</p>
 
           <h2 id="sunnah">Sunnah eating etiquettes (quick list)</h2>
           <ul>

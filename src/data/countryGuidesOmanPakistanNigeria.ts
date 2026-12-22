@@ -21,7 +21,7 @@ const plansTable = {
   headers: ["Plan", "What it includes"] as [string, string],
   rows: PRICING_PLANS.map(
     (plan): [string, string] => [
-      `${plan.name} — $${plan.monthlyPriceUsd}/month`,
+      plan.name,
       `${plan.sessionsPerWeek} one-to-one lesson${plan.sessionsPerWeek > 1 ? "s" : ""} a week, ${plan.sessionMinutes} minutes each (${plan.sessionsPerMonth} a month)`,
     ],
   ),
@@ -37,7 +37,7 @@ export const countryGuidesOmanPakistanNigeria: Record<string, CountryGuideConten
     title: "Online Quran Classes in Pakistan: A Parent's Guide to Nazra, Tajweed and Hifz at Home",
     description:
       "How Pakistani families can use live one-to-one online lessons for Nazra with Tajweed, Hifz and adult learning — choosing a starting point, planning around school and power cuts, checking tutors, fees and progress.",
-    reviewedDate: "4 November 2026",
+    reviewedDate: "22 December 2026",
     sections: [
       {
         id: "pakistan-guide-fit",
@@ -80,8 +80,8 @@ export const countryGuidesOmanPakistanNigeria: Record<string, CountryGuideConten
         directAnswer:
           "Choose a short, regular slot your child can keep every week — usually after school and lunch, early evening, or weekend mornings — in Pakistan Standard Time.",
         paragraphs: [
-          "Pakistan Standard Time is UTC+5 all year, with no daylight saving. Lesson times are agreed in PKT and confirmed after a tutor is matched; there is no fixed public timetable.",
-          `A few shorter lessons a week usually work better for children than one long session. If school exams or a family event clash, a class can be moved with ${RESCHEDULE_NOTICE_HOURS} hours' notice, subject to tutor availability. Our article on balancing school and online Quran in Pakistan has more ideas.`,
+          "Pakistan Standard Time is UTC+5 all year, with no daylight saving.",
+          `A few shorter lessons a week usually work better for children than one long session. Our article on balancing school and online Quran in Pakistan has more ideas.`,
         ],
         relatedLinks: [{ href: "/blog/balancing-school-and-online-quran-in-pakistan", label: "Balancing school and online Quran in Pakistan" }],
       },
@@ -103,34 +103,38 @@ export const countryGuidesOmanPakistanNigeria: Record<string, CountryGuideConten
       },
       {
         id: "pakistan-guide-tutor",
-        heading: "How do you know you can trust the tutor?",
-        directAnswer: `${TUTOR_FACTS.credentials} You meet the tutor in the trial before paying.`,
+        heading: "How is this different from a Qari sahib who comes home?",
+        directAnswer: "A home Qari can be excellent. The online lesson suits families who want to choose the teacher, watch every class and change the teacher without awkwardness.",
         paragraphs: [
-          `${TUTOR_FACTS.femaleTutors} Mention a female tutor preference when you enquire; it is assigned subject to availability and confirmed before the trial. ${TUTOR_FACTS.rematch}`,
-          `Parents should arrange lessons for children, stay nearby during class and use official contact channels. See our safeguarding guidance for parents.`,
+          "Whoever teaches, ask the same questions: what certificate do you hold, who taught you, and how will you correct my child? Then watch one full lesson yourself.",
+          "If you want a female teacher for a daughter, say so when you book. We confirm the tutor before the trial.",
         ],
-        relatedLinks: [{ href: "/safeguarding", label: "Safeguarding guidance for parents" }],
+        relatedLinks: [
+          { href: "/safeguarding", label: "Safeguarding guidance for parents" },
+          { href: "/our-tutors", label: "How our tutors are chosen" },
+        ],
       },
       {
         id: "pakistan-guide-fees",
-        heading: "What do online Quran classes cost?",
-        directAnswer: `Plans start at $${PRICING_PLANS[0].monthlyPriceUsd} a month and are billed in US dollars. New students start with ${TRIAL_OFFER}, with no credit card.`,
+        heading: "What will it cost in rupees?",
+        directAnswer: "Plans are billed monthly in US dollars, so the rupee amount moves with your bank’s rate.",
         paragraphs: [
-          `NoorPath bills in USD, and your bank or card provider converts the charge at its own rate. Sibling discounts are ${siblingDiscounts}. A full refund is available if you ask within ${REFUND_WINDOW_DAYS} days of the first paid class, and plans can be cancelled with ${CANCELLATION_NOTICE_DAYS} days' notice before the next billing date.`,
+          "Ask your bank two things before you enrol: is the card open for international payments, and what tax or fee is added to a dollar charge? Add that to the plan price to see the real monthly cost.",
         ],
-        table: plansTable,
-        relatedLinks: [{ href: "/pricing", label: "Compare all plans and pricing" }],
+        relatedLinks: [
+          { href: "/pricing", label: "Current fees" },
+        ],
       },
       {
         id: "pakistan-guide-progress",
-        heading: "How will you know your child is progressing?",
-        directAnswer:
-          "Look for fewer repeated corrections, smoother joining and confident reading of new pages — not a promised finishing date.",
+        heading: "How do you know Nazra is improving?",
+        directAnswer: "Pick one page your child finds hard. Record it today, and record the same page again after a month.",
         paragraphs: [
-          "Enrolled families get Parent Portal access showing attendance, homework, quizzes, daily progress and teacher reports. Ask the tutor which letters or rules your child is working on this month, and listen to five minutes of practice at home between lessons.",
-          "Every child moves at a different pace depending on age, starting level, lesson frequency and home practice, so NoorPath does not promise a fixed date to finish Nazra or Hifz.",
+          "Listen for three things: fewer stops, clear ح and ع, and long vowels held for the right length. This tells you more than the number of pages finished. Speed alone is not progress.",
         ],
-        relatedLinks: [{ href: "/hifz-quran-online", label: "When your child is ready for Hifz" }],
+        relatedLinks: [
+          { href: "/hifz-quran-online", label: "When your child is ready for Hifz" },
+        ],
       },
     ],
   },
@@ -140,7 +144,7 @@ export const countryGuidesOmanPakistanNigeria: Record<string, CountryGuideConten
     title: "Online Quran Classes in Oman: A Guide for Families in Muscat and Beyond",
     description:
       "Practical guidance for families in Oman choosing live one-to-one online Quran lessons — fitting a Sunday–Thursday school week, Ramadan and summer routines, starting points by age, tutor checks and fees.",
-    reviewedDate: "4 November 2026",
+    reviewedDate: "22 December 2026",
     sections: [
       {
         id: "oman-guide-fit",
@@ -158,8 +162,8 @@ export const countryGuidesOmanPakistanNigeria: Record<string, CountryGuideConten
         directAnswer:
           "Choose a regular after-school or early-evening slot on school days, or a Friday or Saturday morning, in Gulf Standard Time.",
         paragraphs: [
-          "Oman uses Gulf Standard Time, UTC+4, all year, with a Friday–Saturday weekend. Lesson times are agreed in Oman time and confirmed after a tutor is matched; there is no fixed public timetable.",
-          `Younger children usually manage best with a short lesson before dinner rather than late in the evening. If a school event clashes, a class can be moved with ${RESCHEDULE_NOTICE_HOURS} hours' notice, subject to tutor availability.`,
+          "Oman uses Gulf Standard Time, UTC+4, all year, with a Friday–Saturday weekend.",
+          `Younger children usually manage best with a short lesson before dinner rather than late in the evening.`,
         ],
         relatedLinks: [{ href: "/blog/after-school-quran-classes-for-gulf-families", label: "After-school Quran classes for Gulf families" }],
       },
@@ -175,17 +179,19 @@ export const countryGuidesOmanPakistanNigeria: Record<string, CountryGuideConten
       },
       {
         id: "oman-guide-start",
-        heading: "Where should your child start?",
-        directAnswer: "The tutor checks your child's level in the trial and recommends a starting point.",
-        paragraphs: [],
+        heading: "My child studies Arabic at school in Oman. Where do they start?",
+        directAnswer: "Usually past the alphabet, but not always at Tajweed. School Arabic and Quran recitation are different skills.",
+        paragraphs: [
+          "A child may read an Arabic story well and still shorten long vowels or skip a shaddah in the Mushaf. The tutor listens to a few verses in the trial and starts from what they hear.",
+          "Children at international schools who have little Arabic begin with letters and vowel marks. Hearing Arabic around them in Oman often helps their ear, even when they cannot read it yet.",
+        ],
         table: {
-          headers: ["Learner", "Typical starting point"],
+          headers: ["Your child", "A sensible first month"],
           rows: [
-            ["Young child new to Arabic letters", "Noorani Qaida — letter sounds, vowel marks and joining"],
-            ["Child who reads slowly or guesses", "Qaida revision, then guided Quran reading"],
-            ["Fluent reader", "Tajweed — Makharij and the rules of recitation"],
-            ["Older child ready to memorize", "Hifz with structured revision"],
-            ["Adult beginner or returner", "Private lessons from their current level"],
+            ["Has school Arabic, reads the Mushaf with slips", "Short passages, corrected line by line"],
+            ["Speaks some Arabic but cannot read", "Qaida, moving quickly through known sounds"],
+            ["New to Oman, no Arabic", "Qaida from the first letter, with short lessons"],
+            ["Teenager who stopped a few years ago", "Re-read familiar surahs before anything new"],
           ],
         },
         relatedLinks: [
@@ -195,23 +201,22 @@ export const countryGuidesOmanPakistanNigeria: Record<string, CountryGuideConten
       },
       {
         id: "oman-guide-tutor",
-        heading: "What can parents check about the tutor?",
-        directAnswer: `${TUTOR_FACTS.credentials} You meet the tutor in the trial before paying anything.`,
+        heading: "What can you check in one trial lesson?",
+        directAnswer: "Give the tutor a page your child finds difficult, then watch how the first mistake is handled.",
         paragraphs: [
-          `${TUTOR_FACTS.femaleTutors} Ask for a female tutor when you enquire; one is assigned subject to availability and confirmed before the trial. ${TUTOR_FACTS.rematch}`,
-          `For children, a parent should arrange the lessons and stay nearby. Read our safeguarding guidance for parents.`,
+          "A good correction is short. The tutor says the word, your child repeats it, and the reading goes on. If your child goes quiet or looks to you for help, tell us, and we will arrange a different tutor.",
         ],
-        relatedLinks: [{ href: "/safeguarding", label: "Safeguarding guidance for parents" }],
+        relatedLinks: [
+          { href: "/safeguarding", label: "Safeguarding guidance for parents" },
+        ],
       },
       {
         id: "oman-guide-fees",
         heading: "How much do classes cost in Oman?",
-        directAnswer: `Plans are billed in US dollars, from $${PRICING_PLANS[0].monthlyPriceUsd} a month. The Omani rial is pegged to the dollar, so the approximate rial cost stays steady.`,
+        directAnswer: "Fees are billed monthly in US dollars. Because the Omani rial is pegged to the dollar, the cost in rials hardly changes from month to month.",
         paragraphs: [
-          `The ${OFFICIAL_PEGS.OMR.issuer} pegs the rial at ${omrPerUsd} per US dollar, so $${PRICING_PLANS[0].monthlyPriceUsd} is about OMR ${(PRICING_PLANS[0].monthlyPriceUsd * omrPerUsd).toFixed(2)}. Your bank may still add its own conversion fees. Sibling discounts are ${siblingDiscounts}, and a full refund is available if you ask within ${REFUND_WINDOW_DAYS} days of the first paid class.`,
-          `Start with ${TRIAL_OFFER} — no credit card is needed.`,
+          `The ${OFFICIAL_PEGS.OMR.issuer} pegs the rial at ${omrPerUsd} per US dollar. To get the rial amount, multiply the plan price by ${omrPerUsd}, then add any fee your bank charges.`,
         ],
-        table: plansTable,
         relatedLinks: [{ href: "/pricing", label: "Compare all plans" }],
       },
       {
@@ -235,7 +240,7 @@ export const countryGuidesOmanPakistanNigeria: Record<string, CountryGuideConten
     title: "Online Quran Classes in Nigeria: A Practical Guide for Parents",
     description:
       "How families in Nigeria can make live one-to-one online Quran lessons work — connection and data, scheduling in WAT around school and traffic, the path from Qaida to Tajweed and Hifz, tutor checks and USD fees.",
-    reviewedDate: "4 November 2026",
+    reviewedDate: "22 December 2026",
     sections: [
       {
         id: "nigeria-guide-why",
@@ -269,7 +274,7 @@ export const countryGuidesOmanPakistanNigeria: Record<string, CountryGuideConten
         directAnswer:
           "Request weekday evenings after school or weekend mornings in West Africa Time; the recurring slot is confirmed after tutor matching.",
         paragraphs: [
-          "Nigeria uses West Africa Time, UTC+1, all year with no daylight saving. There is no fixed public timetable: you share the windows that suit your family, and NoorPath confirms a tutor and time.",
+          "Pick the time by traffic, not by the school bell. A child who reaches home at 5 pm and eats first is ready for a lesson at 6 pm, not at 5:15.",
           "If traffic means your child gets home late, a later slot or a Saturday morning is often better than squeezing a lesson in straight after school.",
         ],
       },
@@ -294,31 +299,36 @@ export const countryGuidesOmanPakistanNigeria: Record<string, CountryGuideConten
       },
       {
         id: "nigeria-guide-tutor",
-        heading: "Can you choose a female tutor, and how are children kept safe?",
-        directAnswer: `${TUTOR_FACTS.femaleTutors} A female tutor is assigned subject to availability and confirmed before the trial.`,
+        heading: "Islamiyya or online: do you have to choose?",
+        directAnswer: "No. Many children do both. Islamiyya gives friends, duas and Islamic manners. The online lesson gives time to read alone and be corrected.",
         paragraphs: [
-          `${TUTOR_FACTS.credentials} ${TUTOR_FACTS.rematch}`,
-          `Parents should arrange children's lessons, stay nearby during class and use NoorPath's official contact channels. Read our safeguarding guidance for parents.`,
+          "Tell the tutor which surah or Qaida page the Islamiyya class is on. If the two teachers use different styles, ask the tutor to explain the difference to your child instead of correcting the other teacher.",
+          "For a female teacher, ask in your first message. A parent should sit nearby in every lesson.",
         ],
-        relatedLinks: [{ href: "/safeguarding", label: "Safeguarding guidance for parents" }],
+        relatedLinks: [
+          { href: "/safeguarding", label: "Safeguarding guidance for parents" },
+        ],
       },
       {
         id: "nigeria-guide-fees",
-        heading: "How are fees paid from Nigeria?",
-        directAnswer: `Plans are priced and billed in US dollars, from $${PRICING_PLANS[0].monthlyPriceUsd} a month. Start with ${TRIAL_OFFER} — no card needed.`,
+        heading: "Can you pay from a naira card?",
+        directAnswer: "Fees are billed in US dollars each month. Check first whether your card can pay in dollars and what its monthly limit is.",
         paragraphs: [
-          `Because billing is in USD, your bank or card provider converts the charge at its own rate and may add fees, so check your card's foreign-currency terms before enrolling. Sibling discounts are ${siblingDiscounts}. A full refund is available if you ask within ${REFUND_WINDOW_DAYS} days of the first paid class, and plans can be cancelled with ${CANCELLATION_NOTICE_DAYS} days' notice before the next billing date.`,
+          "Banks set their own rules for online dollar payments, and they change. A domiciliary account or a relative’s card abroad may be simpler for some families. Message us before you enrol if you are unsure how you will pay.",
         ],
-        table: plansTable,
-        relatedLinks: [{ href: "/pricing", label: "Compare all plans" }],
+        relatedLinks: [
+          { href: "/pricing", label: "Current fees" },
+        ],
       },
       {
         id: "nigeria-guide-progress",
-        heading: "How can parents follow progress?",
-        directAnswer:
-          "Use the Parent Portal and listen to a few minutes of practice at home each week.",
+        heading: "Which sounds should Nigerian parents listen for?",
+        directAnswer: "Listen for ث, ذ, ح, ع and ق. These are the letters most likely to be replaced with a nearer sound from English, Hausa or Yoruba.",
         paragraphs: [
-          "Enrolled families get Parent Portal access showing attendance, homework, quizzes, daily progress and teacher reports. Progress depends on age, starting level, lesson frequency and home practice, so NoorPath does not promise fixed finishing dates.",
+          "Ask your child to read the same short surah to you every Sunday. When one of these letters improves, say so. Praise for one clear sound works better than a list of mistakes.",
+        ],
+        relatedLinks: [
+          { href: "/blog/hard-arabic-letters-for-kids-makharij", label: "Hard Arabic letters for kids" },
         ],
       },
     ],

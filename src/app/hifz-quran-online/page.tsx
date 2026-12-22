@@ -3,7 +3,6 @@ import Link from "next/link";
 import KeywordLandingPage from "@/components/KeywordLandingPage";
 import { hifzQuranOnline } from "@/lib/landingPageData";
 import { buildStandardCourseJsonLd } from "@/lib/courseJsonLd";
-import { PRICING_PLANS } from "@/lib/academyFacts";
 
 export const revalidate = false;
 
@@ -17,9 +16,6 @@ const hifzCourseJsonLd = buildStandardCourseJsonLd({
   url: "https://www.noorpath.online/hifz-quran-online",
   workload: "PT30M",
   availableLanguage: ["English", "Urdu", "Arabic"],
-  price: PRICING_PLANS[0].monthlyPriceUsd,
-  priceCurrency: "USD",
-  priceUrl: "https://www.noorpath.online/pricing",
 });
 
 export const metadata: Metadata = {

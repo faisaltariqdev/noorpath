@@ -38,9 +38,10 @@ export const PRICED_COURSE_CATEGORIES: CourseDefinition[] = [
 /**
  * Build a schema.org Course node for a single course category, with a
  * CourseInstance and Offer derived from each published pricing plan.
- * This keeps SERP pricing/workload in sync with /pricing.
+ * This keeps SERP workload in sync with /pricing. Exact prices belong on /pricing only, so other pages leave showPrices off.
  */
-export function buildCourseWithPricingJsonLd(course: CourseDefinition) {
+export function buildCourseWithPricingJsonLd(course: CourseDefinition, showPrices = false) {
+  const price = (usd: number) => (showPrices ? { price: String(usd), priceCurrency: "USD" } : {});
   return {
     "@type": "Course",
     "@id": `${course.url}#course`,
@@ -60,8 +61,7 @@ export function buildCourseWithPricingJsonLd(course: CourseDefinition) {
       offers: {
         "@type": "Offer",
         name: `${plan.name} Plan`,
-        price: String(plan.monthlyPriceUsd),
-        priceCurrency: "USD",
+        ...price(plan.monthlyPriceUsd),
         availability: "https://schema.org/InStock",
         url: "https://www.noorpath.online/pricing",
         category: "Quran Education",
@@ -70,8 +70,7 @@ export function buildCourseWithPricingJsonLd(course: CourseDefinition) {
     offers: PRICING_PLANS.map((plan) => ({
       "@type": "Offer",
       name: `${plan.name} Plan`,
-      price: String(plan.monthlyPriceUsd),
-      priceCurrency: "USD",
+      ...price(plan.monthlyPriceUsd),
       availability: "https://schema.org/InStock",
       url: "https://www.noorpath.online/pricing",
       category: "Quran Education",
@@ -139,20 +138,20 @@ export function buildStandardCourseJsonLd(options: CourseSchemaOptions) {
  * Build an ItemList of priced courses for a given page URL.
  * Use on /pricing and other hub pages that list multiple courses.
  */
-export function buildCourseItemListJsonLd(listUrl: string, courses: CourseDefinition[]) {
+export function buildCourseItemListJsonLd(listUrl: string, courses: CourseDefinition[], showPrices = false) {
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
     "@id": `${listUrl}#courselist`,
     name: "NoorPath Academy Online Quran Courses",
     description:
-      "Live one-to-one online Quran courses with published monthly pricing plans.",
+      "Live one-to-one online Quran courses.",
     url: listUrl,
     numberOfItems: courses.length,
     itemListElement: courses.map((course, i) => ({
       "@type": "ListItem",
       position: i + 1,
-      item: buildCourseWithPricingJsonLd(course),
+      item: buildCourseWithPricingJsonLd(course, showPrices),
     })),
   };
 }

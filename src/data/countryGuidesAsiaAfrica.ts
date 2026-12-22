@@ -10,7 +10,7 @@ export const countryGuidesAsiaAfrica: Record<string, CountryGuideContent> = {
     title: "Online Quran Classes in India: A Guide for Muslim Families",
     description:
       "Practical guidance for families in India choosing live online Quran and Noorani Qaida lessons — IST after-school planning, Hyderabad and Mumbai context, female tutor requests, safeguarding, and a free trial path.",
-    reviewedDate: "12 August 2026",
+    reviewedDate: "22 December 2026",
     sections: [
       {
         id: "india-who",
@@ -30,19 +30,20 @@ export const countryGuidesAsiaAfrica: Record<string, CountryGuideContent> = {
       },
       {
         id: "india-fit",
-        heading: "Are online Quran classes suitable for Muslim families in India?",
-        directAnswer:
-          "Yes for households that want live remote Quran tuition from home, can join with matched language support where available, and prefer a recurring IST slot confirmed after matching.",
+        heading: "Maktab, home tutor or online: how do they compare?",
+        directAnswer: "Each one solves a different problem. Many families keep the local maktab and use an online lesson for individual reading.",
         paragraphs: [
-          "Treat this country page as an invitation to enquire — not as evidence of a local branch. Verify the proposed tutor, schedule and course during a free trial before ongoing payment.",
-          "Online delivery removes travel, but it does not remove the need for a quiet study space, a stable connection, and an adult nearby when supervision is appropriate for younger children.",
+          "Compare them on the point that matters most for your child: time spent reading aloud with someone listening.",
         ],
-        bullets: [
-          "Remote-only service — no NoorPath campus claim in India",
-          "Language preferences (English or Urdu) recorded where available",
-          "Children placed by reading level, not age alone",
-          "Free trial is the correct place to test audio, rapport and placement",
-        ],
+        table: {
+          headers: ["Option", "Works well when"],
+          rows: [
+            ["Local maktab", "Your child enjoys a group and the timing suits school"],
+            ["Teacher who visits home", "You have found someone reliable nearby"],
+            ["Live online lesson", "You want one-to-one time without travel, or a teacher who explains in English"],
+            ["App or video only", "Your child already reads well and just needs extra listening"],
+          ],
+        },
       },
       {
         id: "india-schedule",
@@ -73,18 +74,11 @@ export const countryGuidesAsiaAfrica: Record<string, CountryGuideContent> = {
       },
       {
         id: "india-courses",
-        heading: "Which course path fits: Qaida → reading → Tajweed → Hifz?",
-        directAnswer:
-          "Beginners usually start with Noorani Qaida. Children who already read may continue Quran reading, Tajweed, or Hifz. Course choice should follow assessment, not a label alone.",
+        heading: "My child already did Qaida. Why do they still make mistakes?",
+        directAnswer: "Often the letters were learned by shape and rhythm, not by sound. Children in India may also carry Urdu pronunciation into Arabic.",
         paragraphs: [
-          "Parents searching for online Tajweed classes in India should confirm the child can already recognise letters and short vowels. If not, Qaida first prevents building rules on unstable reading.",
-          "Between live lessons, families may use the Interactive Noorani Qaida hub for free recognition practice — soft support only; live teachers remain the correction path for uncertain sounds.",
-        ],
-        bullets: [
-          "Noorani Qaida when letter recognition is still weak",
-          "Quran reading fluency once basics are stable",
-          "Tajweed when continuous reading exists and correction is the goal",
-          "Hifz as new memorisation plus planned revision — not speed alone",
+          "In Urdu, ث, س and ص are usually said the same way, and so are ذ, ز, ض and ظ. In Quran recitation they are different letters with different sounds. A child who reads Urdu well can therefore read quickly and still need correction.",
+          "A tutor will normally go back to these groups of letters, practise them in pairs, and then return to the page your child was on. It is a repair, not a restart.",
         ],
         relatedLinks: [
           { href: "/noorani-qaida", label: "Noorani Qaida hub" },
@@ -94,12 +88,10 @@ export const countryGuidesAsiaAfrica: Record<string, CountryGuideContent> = {
       },
       {
         id: "india-language",
-        heading: "Can families request Urdu or English instruction?",
-        directAnswer:
-          "Yes — state a preferred language of instruction when booking. Matching depends on available tutors and is confirmed after your request. Placement should still follow the learner’s reading level.",
+        heading: "Will the lesson be in English or Urdu?",
+        directAnswer: "Lessons are taught in English. If your child would be more comfortable with Urdu, ask when you book and we will tell you whether a suitable tutor is free.",
         paragraphs: [
-          "Some households want Urdu explanations alongside Arabic reading; others prefer English for school-age children who think in English at school. Neither preference replaces a clear description of what the learner can already recite without prompting.",
-          "If language comfort is poor in the first lessons, say so early so matching can be reviewed before you commit to a long plan.",
+          "Try the trial in the language your child uses at school. A child who studies in English often answers more freely in it, even when the family speaks Urdu, Malayalam, Tamil or Bengali at home.",
         ],
       },
       {
@@ -117,30 +109,25 @@ export const countryGuidesAsiaAfrica: Record<string, CountryGuideContent> = {
       },
       {
         id: "india-safety",
-        heading: "How do online Quran classes stay safe for families in India?",
-        directAnswer:
-          "Use known meeting platforms, allow parental observation, confirm the tutor before ongoing payment, and keep young learners in a shared space.",
+        heading: "What should parents watch in the first month?",
+        directAnswer: "Whether the same teacher comes each week, whether your child reads more than they listen, and whether corrections are kind.",
         paragraphs: [
-          "Online delivery does not remove parental responsibility. Agree household rules for cameras and chat. Prefer academies that explain safeguarding and confirm credentials for the proposed match.",
+          "In a joint family there is usually someone at home. Ask one adult to be the lesson person: they open the laptop, sit within earshot, and note the page for next time.",
         ],
-        bullets: [
-          "Observe early lessons for young children",
-          "Confirm continuing tutor details when that matters to you",
-          "Use published channels for billing and schedule changes",
-          "Keep shared-home device rules clear before the first session",
+        relatedLinks: [
+          { href: "/safeguarding", label: "Safeguarding guidance" },
         ],
-        relatedLinks: [{ href: "/safeguarding", label: "Safeguarding guidance" }],
       },
       {
         id: "india-pricing",
-        heading: "How should Indian families read USD prices in INR?",
-        directAnswer:
-          "NoorPath publishes and charges plans in USD. Convert to INR for household planning using your bank or card rate — not a fixed INR price list.",
+        heading: "Paying from India in US dollars",
+        directAnswer: "The fee is charged monthly in US dollars, so your card must allow international payments.",
         paragraphs: [
-          "Compare session length, sessions per month and family discounts on the pricing page. Card foreign-transaction fees may change the final rupee amount on your statement.",
-          "Budget for a realistic weekly frequency you can sustain through exam season, not only the cheapest monthly headline.",
+          "Many Indian bank cards have international use switched off at first. Check this in your bank app before the first payment, and look at the exchange charge it adds.",
         ],
-        relatedLinks: [{ href: "/pricing", label: "Published USD pricing" }],
+        relatedLinks: [
+          { href: "/pricing", label: "Current fees" },
+        ],
       },
       {
         id: "india-cities",
@@ -158,37 +145,21 @@ export const countryGuidesAsiaAfrica: Record<string, CountryGuideContent> = {
       },
       {
         id: "india-start",
-        heading: "How should a family in India start this week?",
-        directAnswer:
-          "Note your city and preferred IST window, request a free trial with no credit card, confirm the tutor match and recurring slot, then protect a short daily home echo between lessons.",
+        heading: "Before you book from India",
+        directAnswer: "Test the connection at the hour you want, not at noon. Evening internet can behave very differently.",
         paragraphs: [
-          "State Hyderabad, Mumbai, Delhi or another city clearly. Add female-tutor and language preferences if needed. After matching, keep the first month focused on habit and placement quality rather than rushing into an overloaded plan.",
-        ],
-        bullets: [
-          "Share city, IST window, learner level and tutor preference",
-          "Book 3 free 30-minute trial sessions with no credit card",
-          "Confirm tutor fit, audio quality and the recurring slot in writing",
-          "Protect a short daily home practice so live lessons compound",
+          "Then send your city, your child’s class, and two times in IST. If school ends late, a time after Isha or on Sunday morning may suit better than the hour straight after tuition.",
         ],
         relatedLinks: [
           { href: "/free-quran-classes-online", label: "Free trial details" },
-          { href: "#trial", label: "Book your India IST trial" },
         ],
       },
       {
         id: "india-30-days",
-        heading: "What does “done well” look like after 30 days?",
-        directAnswer:
-          "A protected weekly slot, clearer placement, smoother lesson joins, and a short home practice habit — not a guaranteed memorisation milestone or exam result.",
+        heading: "A simple plan for board exam years",
+        directAnswer: "Keep the habit alive with less, not nothing. One short lesson a week is easier to rebuild from than a three-month gap.",
         paragraphs: [
-          "Judge the first month by attendance consistency, the learner’s willingness to open the mushaf or Qaida, and whether correction feels kind and specific. Outcomes vary by age, prior exposure and home practice.",
-          "If the match or pace is wrong, say so early. A course path change after honest feedback is better than forcing an unsuitable label for months.",
-        ],
-        bullets: [
-          "Recurring IST slot kept more often than skipped",
-          "Parent or adult can describe the current course goal in one sentence",
-          "Home echo exists even if it is only a few minutes",
-          "No invented promises of board marks or Hifz completion dates",
+          "Tell the tutor the exam dates at the start of term. In the exam weeks, revise pages your child already knows and add nothing new. Go back to the normal plan when results pressure is over.",
         ],
       },
     ],
@@ -519,17 +490,10 @@ export const countryGuidesAsiaAfrica: Record<string, CountryGuideContent> = {
       },
       {
         id: "singapore-courses",
-        heading: "Which courses fit learners in Singapore?",
-        directAnswer:
-          "Beginners usually start with Noorani Qaida. Readers may continue Quran reading, Tajweed or Hifz after assessment. A narrower plan completed consistently often beats an overloaded package in exam periods.",
+        heading: "Mosque madrasah, private ustaz or online: what is each good for?",
+        directAnswer: "A part-time madrasah gives a full Islamic curriculum with classmates. An online lesson gives one child reading time with one teacher.",
         paragraphs: [
-          "Between live lessons, soft recognition practice on the Interactive Noorani Qaida hub can help — live teachers remain the correction path for uncertain sounds. Hifz needs new lines plus daily revision; NoorPath does not publish a guaranteed completion timeline.",
-        ],
-        bullets: [
-          "Foundations first when letter recognition is weak.",
-          "Request Tajweed when continuous reading exists.",
-          "Treat Hifz as memorisation plus revision, not page count alone.",
-          "Revisit placement after several lessons if the material is poorly matched.",
+          "If your child already has a place in a weekend madrasah, bring the current page to the online lesson and work on that. If you are on a waiting list, use the months to finish the letters, so your child joins the class ready.",
         ],
         relatedLinks: [
           { href: "/noorani-qaida", label: "Noorani Qaida hub" },
@@ -540,11 +504,13 @@ export const countryGuidesAsiaAfrica: Record<string, CountryGuideContent> = {
       },
       {
         id: "singapore-pricing",
-        heading: "How should Singapore families read USD prices in SGD?",
-        directAnswer:
-          "Plans are published and charged in USD. Convert to SGD for budgeting; NoorPath does not publish a fixed SGD list. Card FX fees may change the final SGD amount on your statement.",
+        heading: "What will I pay in Singapore dollars?",
+        directAnswer: "Fees are charged monthly in US dollars, so the SGD amount depends on your card’s rate that day.",
         paragraphs: [
-          "Compare session length and frequency on the pricing page. Family sibling discounts, where published, apply to ongoing plans — not as a substitute for reading the current offer terms.",
+          "A multi-currency card may cost less than a normal credit card here. Compare the two on your first payment.",
+        ],
+        relatedLinks: [
+          { href: "/pricing", label: "Current fees" },
         ],
       },
       {

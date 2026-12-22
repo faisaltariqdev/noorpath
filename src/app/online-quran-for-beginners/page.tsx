@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PRICING_PLANS, TRIAL } from "@/lib/academyFacts";
+import { TRIAL } from "@/lib/academyFacts";
 import { buildStandardCourseJsonLd } from "@/lib/courseJsonLd";
 import { absolutePageTitle } from "@/lib/pageTitle";
 import { CheckCircle, BookOpen, Clock, Star } from "lucide-react";
@@ -46,9 +46,6 @@ const jsonLd = {
       url: "https://www.noorpath.online/online-quran-for-beginners",
       workload: "PT30M",
       availableLanguage: ["English", "Urdu", "Arabic"],
-      price: PRICING_PLANS[0].monthlyPriceUsd,
-      priceCurrency: "USD",
-      priceUrl: "https://www.noorpath.online/pricing",
     }),
     {
       "@type": "FAQPage",

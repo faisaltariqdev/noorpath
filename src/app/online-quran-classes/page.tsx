@@ -115,8 +115,6 @@ const pageJsonLd = {
         offers: {
           "@type": "Offer",
           name: `${plan.name} Plan`,
-          price: String(plan.monthlyPriceUsd),
-          priceCurrency: "USD",
           availability: "https://schema.org/InStock",
           url: "https://www.noorpath.online/pricing",
           category: "Quran Education",
@@ -125,8 +123,6 @@ const pageJsonLd = {
       offers: PRICING_PLANS.map((plan) => ({
         "@type": "Offer",
         name: `${plan.name} Plan`,
-        price: String(plan.monthlyPriceUsd),
-        priceCurrency: "USD",
         availability: "https://schema.org/InStock",
         url: "https://www.noorpath.online/pricing",
         category: "Quran Education",

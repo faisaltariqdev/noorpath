@@ -59,12 +59,15 @@ export const countryGuidesRewrite2026: Record<string, CountryGuideContent> = {
       },
       {
         id: "belgium-guide-tutor",
-        heading: "What can you check before committing?",
-        directAnswer: `${TUTOR_FACTS.credentials} You meet the tutor in the trial before any payment.`,
+        heading: "My child speaks Dutch or French. Can they follow in English?",
+        directAnswer: "Many can by secondary school. For younger children, test it in the trial before you decide.",
         paragraphs: [
-          `${TUTOR_FACTS.femaleTutors} A female tutor is assigned subject to availability and confirmed before the trial. ${TUTOR_FACTS.rematch} Parents should arrange children's lessons and stay nearby during class.`,
+          "The lesson uses a small set of phrases: \"read again\", \"longer\", \"from the throat\". Write them down with a Dutch or French translation the first time. After a few lessons most children no longer need the list.",
+          "If your child still looks to you after every instruction, sit beside them for the first month or choose a class in your own language instead.",
         ],
-        relatedLinks: [{ href: "/safeguarding", label: "Safeguarding guidance for parents" }],
+        relatedLinks: [
+          { href: "/safeguarding", label: "Safeguarding guidance for parents" },
+        ],
       },
       {
         id: "belgium-guide-home",
@@ -169,6 +172,15 @@ export const countryGuidesRewrite2026: Record<string, CountryGuideContent> = {
         ],
       },
       {
+        id: "italy-guide-letters",
+        heading: "What does an Italian speaker find easy and hard in Arabic?",
+        directAnswer: "Double consonants are easy. The throat letters are new.",
+        paragraphs: [
+          "Italian children already hear the difference between \"pala\" and \"palla\". That is exactly what a shaddah asks for: hold the consonant, then release it. Use Italian words like these to explain it.",
+          "The letter h is silent in Italian, so ه and ح may both disappear when your child reads. Practise a soft breath for ه first, then a stronger one from the middle of the throat for ح.",
+        ],
+      },
+      {
         id: "italy-guide-hifz",
         heading: "When is a child ready to start Hifz?",
         directAnswer:
@@ -216,6 +228,14 @@ export const countryGuidesRewrite2026: Record<string, CountryGuideContent> = {
           "Not much. NoorPath's tutors are English-speaking and teach Arabic letters by sound, so children from German-, French- or Italian-speaking schools all follow.",
         paragraphs: [
           "Many Swiss children are already multilingual, which often helps them hear differences between sounds. Tell the tutor in the trial which languages your child is most comfortable in, so explanations stay simple and well paced.",
+        ],
+      },
+      {
+        id: "switzerland-guide-letters",
+        heading: "Does speaking Swiss German, French or Italian help with Arabic letters?",
+        directAnswer: "A little, and in different places. Tell the tutor which language your child speaks at home and at school.",
+        paragraphs: [
+          "Swiss German speakers already use a strong \"ch\" that is close to خ. French speakers know a throaty r that is close to غ, but often need work on a rolled ر. Italian speakers usually roll ر well and need more time on ه and ح.",
         ],
       },
       {
@@ -310,7 +330,7 @@ export const countryGuidesRewrite2026: Record<string, CountryGuideContent> = {
         heading: "What time zone are lessons in?",
         directAnswer: "Turkey time (TRT), UTC+3 all year — Turkey does not change its clocks.",
         paragraphs: [
-          `Lesson times are agreed in Turkey time and confirmed after a tutor is matched. Weekday afternoons after school and weekend mornings are common choices. A class can be moved with ${RESCHEDULE_NOTICE_HOURS} hours' notice, subject to tutor availability.`,
+          `Lesson times are agreed in Turkey time and confirmed after a tutor is matched. Weekday afternoons after school and weekend mornings are common choices.`,
         ],
       },
       {
@@ -684,7 +704,7 @@ export const countryGuidesRewrite2026: Record<string, CountryGuideContent> = {
         directAnswer:
           "Bangladesh uses BST (UTC+6) all year. Friday is the main weekly holiday, and many schools and offices also close on Saturday.",
         paragraphs: [
-          `Families often choose an afternoon slot after school and coaching, an evening after dinner, or a Friday or Saturday morning. A class can be moved with ${RESCHEDULE_NOTICE_HOURS} hours' notice, subject to tutor availability.`,
+          `Families often choose an afternoon slot after school and coaching, an evening after dinner, or a Friday or Saturday morning.`,
         ],
       },
       {
@@ -703,6 +723,15 @@ export const countryGuidesRewrite2026: Record<string, CountryGuideContent> = {
         paragraphs: [
           "Children at English-medium schools sometimes read Arabic by copying what they hear without knowing why a letter sounds the way it does. A tutor who explains Makharij in English helps them correct mistakes and remember the rules.",
           "Lessons can be timed around school and coaching, which often fill the afternoon.",
+        ],
+      },
+      {
+        id: "bangladesh-guide-letters",
+        heading: "Which letters do Bangla speakers most often mix up?",
+        directAnswer: "ز, ذ, ظ and ج are the usual group, because in Bangla they can all drift towards one sound. ف and ث also need care.",
+        paragraphs: [
+          "Practise them in pairs, not in a long list. Say ز with a clear buzz behind the teeth, then ذ with the tongue tip showing, and look in a mirror to see the difference.",
+          "Bangla does not separate long and short vowels strongly in speech, so check the length of every madd. Ask your child to tap two beats on the table for each long vowel.",
         ],
       },
       {

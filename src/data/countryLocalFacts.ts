@@ -6,14 +6,33 @@
 import type { CityLocalFact } from "./cityLocalFacts";
 
 export const COUNTRY_LOCAL_FACTS: Record<string, CityLocalFact[]> = {
+  "online-quran-classes-uk": [
+    { text: "In the 2021 Census, 3.9 million people in England and Wales (6.5%) described themselves as Muslim.", source: "Office for National Statistics", url: "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/bulletins/religionenglandandwales/census2021", year: "2021" },
+  ],
+  "online-quran-classes-usa": [
+    { text: "US daylight saving time runs from the second Sunday of March to the first Sunday of November. Hawaii and most of Arizona do not observe it, so lesson times there shift against other states.", source: "National Institute of Standards and Technology", url: "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst", year: "2026" },
+  ],
+  "online-quran-classes-canada": [
+    { text: "In the 2021 Census, nearly 1.8 million people in Canada, about 1 in 20, reported being Muslim.", source: "Statistics Canada", url: "https://www150.statcan.gc.ca/n1/daily-quotidien/221026/dq221026b-eng.htm", year: "2021" },
+  ],
+  "online-quran-classes-germany": [
+    { text: "An estimated 6.6 to 7.0 million Muslims with a migration background from Muslim-majority countries live in Germany, 8.0 to 8.5% of the population.", source: "Federal Office for Migration and Refugees (BAMF)", url: "https://www.deutsche-islam-konferenz.de/SharedDocs/Anlagen/DE/Publikationen/fb55-zahl-muslime-2025.html", year: "2026" },
+    { text: "Summer holidays are staggered between the federal states in five groups, between 20 June and 15 September, so lesson breaks depend on where you live.", source: "Kultusministerkonferenz", url: "https://www.kmk.org/service/ferienregelung.html", year: "2026" },
+    { text: "In North Rhine-Westphalia the 2027 summer holidays run from 19 July to 31 August.", source: "NRW Ministry of Education", url: "https://www.schulministerium.nrw/service/ferienordnung-nrw-bis-2029-30", year: "2027" },
+  ],
   "online-quran-classes-france": [
     { text: "France's clocks go forward on 28 March 2027 and back on 31 October 2027 (mainland France).", source: "timeanddate.com", url: "https://www.timeanddate.com/time/change/france/paris", year: "2027" },
   ],
   "online-quran-classes-finland": [
+    { text: "Pupils can study their own religion or ethics, and teaching in a religion must be arranged when a municipality has at least three children of that religion.", source: "InfoFinland", url: "https://infofinland.fi/en/education/comprehensive-education", year: "2025" },
+    { text: "Many municipalities offer morning and afternoon activities for first and second graders, with registration in spring.", source: "InfoFinland", url: "https://infofinland.fi/en/education/comprehensive-education", year: "2025" },
     { text: "Finland's clocks go forward on 28 March 2027 and back on 31 October 2027.", source: "timeanddate.com", url: "https://www.timeanddate.com/time/change/finland/helsinki", year: "2027" },
     { text: "Basic education in Finland lasts nine years and starts in the year a child turns seven; school-year dates are set locally.", source: "Finnish National Agency for Education", url: "https://www.oph.fi/en/education-system/basic-education", year: "2026" },
   ],
   "online-quran-classes-denmark": [
+    { text: "The Folkeskole has a pre-school class, nine years of compulsory education and an optional 10th grade.", source: "Danish Ministry of Education", url: "https://eng.uvm.dk/primary-and-lower-secondary-education/the-folkeskole/about-the-folkeskole/", year: "2026" },
+    { text: "Christian Studies is compulsory in grades 1 to 9 except in the confirmation year, and parents can request an exemption.", source: "Danish Ministry of Education", url: "https://eng.uvm.dk/primary-and-lower-secondary-education/the-folkeskole/subjects-and-curriculum/", year: "2026" },
+    { text: "After-school care (SFO) is for children aged about 6 to 10 and is also offered on school closing days and in holidays.", source: "Life in Denmark", url: "https://lifeindenmark.borger.dk/school-and-education/primary-and-lower-secondary-education/after-school-care-and-childcare-centres", year: "2026" },
     { text: "Denmark's clocks go forward on 28 March 2027 and back on 31 October 2027.", source: "timeanddate.com", url: "https://www.timeanddate.com/time/change/denmark/copenhagen", year: "2027" },
   ],
   "online-quran-classes-china": [
@@ -82,6 +101,8 @@ export const COUNTRY_LOCAL_FACTS: Record<string, CityLocalFact[]> = {
     { text: "South Africa Standard Time is UTC+2 all year, with no daylight saving.", source: "timeanddate.com", url: "https://www.timeanddate.com/time/zone/south-africa", year: "2026" },
   ],
   "online-quran-classes-spain": [
+    { text: "Under Spain's 1992 agreement with the Islamic Commission, Muslim pupils in public schools have the right to Islamic religious teaching when families request it. In state-funded private schools it depends on the school's ethos.", source: "Boletín Oficial del Estado, Ley 26/1992", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24855", year: "1992" },
+    { text: "The Canary Islands are one hour behind mainland Spain.", source: "timeanddate.com", url: "https://www.timeanddate.com/time/zone/spain", year: "2026" },
     { text: "In Spain the clocks go forward on 28 March 2027 and back on 31 October 2027 (29 March and 25 October in 2026).", source: "timeanddate.com", url: "https://www.timeanddate.com/time/change/spain/madrid", year: "2027" },
   ],
   "online-quran-classes-sweden": [

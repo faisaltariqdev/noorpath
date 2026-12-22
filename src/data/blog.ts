@@ -1079,7 +1079,7 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "2026-12-21",
     readTime: "20 min",
     keywords: ["surah yaseen","surah yasin arabic","surah yaseen english translation","surah yaseen benefits"],
-    excerpt: "Surah Yaseen is the heart of the Quran. Get the full Arabic text, clear English translation, and learn the profound spiritual benefits of making it your daily recitation.",
+    excerpt: "Read Surah Yaseen in full: Arabic text, clear English translation, its main themes, and what is authentically reported about its virtues.",
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {

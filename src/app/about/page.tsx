@@ -283,7 +283,7 @@ export default function AboutPage() {
 
           <div style={{ textAlign: "center", marginBottom: 48 }}>
             <p style={{ color: "var(--muted)", fontSize: ".85rem" }}>
-              Read our <Link href="/editorial-policy" style={{ color: "var(--emerald)", fontWeight: 600 }}>Editorial Policy</Link> to learn about our content standards and accuracy.
+              See <Link href="/author" style={{ color: "var(--emerald)", fontWeight: 600 }}>who writes our articles</Link>, or read our <Link href="/editorial-policy" style={{ color: "var(--emerald)", fontWeight: 600 }}>Editorial Policy</Link> to learn about our content standards and accuracy.
             </p>
           </div>
         </div>

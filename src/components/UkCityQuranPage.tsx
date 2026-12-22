@@ -171,7 +171,7 @@ function buildFaqs(config: UkCityPageConfig) {
     },
     {
       question: `How much do online Quran lessons cost in ${config.city}?`,
-      answer: `Published plans currently start at $${PRICING_PLANS[0].monthlyPriceUsd} per month. Prices are published in USD, so UK families should confirm payment details before enrolling. The ${TRIAL.classes} ${TRIAL.durationMinutes}-minute trial sessions are free and require no credit card.`,
+      answer: `Plans are monthly and depend on how many lessons you take each week. Fees are on the pricing page in US dollars, so UK families should confirm payment details before enrolling. The ${TRIAL.classes} ${TRIAL.durationMinutes}-minute trial sessions are free and require no credit card.`,
     },
     {
       question: `Can I request after-school or weekend Quran lessons in ${config.city}?`,
@@ -293,8 +293,6 @@ export default function UkCityQuranPage({
           location: { "@type": "VirtualLocation", url: pageUrl },
           offers: {
             "@type": "Offer",
-            price: String(plan.monthlyPriceUsd),
-            priceCurrency: "USD",
             category: "Subscription",
             url: `${BASE_URL}/pricing`,
             availability: "https://schema.org/InStock",
@@ -314,8 +312,6 @@ export default function UkCityQuranPage({
           ...PRICING_PLANS.map((plan) => ({
             "@type": "Offer",
             name: `${plan.name} plan`,
-            price: String(plan.monthlyPriceUsd),
-            priceCurrency: "USD",
             category: "Subscription",
             url: `${BASE_URL}/pricing`,
             availability: "https://schema.org/InStock",
@@ -703,7 +699,7 @@ export default function UkCityQuranPage({
               Compare lesson time and <em className="accent">frequency</em>
             </h2>
             <p className="section-desc center">
-              Prices are currently published in USD. UK families should confirm
+              Fees are on the pricing page in USD. UK families should confirm
               payment details before enrolment rather than relying on an
               estimated currency conversion.
             </p>
@@ -713,10 +709,6 @@ export default function UkCityQuranPage({
               <div key={plan.name} style={cardStyle}>
                 <div style={{ color: "var(--emerald)", fontWeight: 800, fontSize: ".74rem", textTransform: "uppercase" }}>
                   {plan.name}
-                </div>
-                <div style={{ color: "var(--charcoal)", fontFamily: "'Playfair Display',serif", fontSize: "1.9rem", fontWeight: 700, margin: "7px 0 11px" }}>
-                  ${plan.monthlyPriceUsd}
-                  <span style={{ color: "var(--muted)", fontSize: ".76rem", fontWeight: 500 }}> / month</span>
                 </div>
                 <p style={{ color: "var(--slate)", fontSize: ".84rem", lineHeight: 1.7, marginBottom: 9 }}>
                   {plan.sessionsPerMonth} sessions monthly · {plan.sessionMinutes} minutes each

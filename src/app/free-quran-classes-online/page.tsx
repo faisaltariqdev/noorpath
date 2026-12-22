@@ -5,7 +5,7 @@ import TrustPolicyStrip from "@/components/TrustPolicyStrip";
 import AcademyFactsBlock from "@/components/AcademyFactsBlock";
 import { ORGANIZATION_REF } from "@/lib/organizationSchema";
 import { Gift } from "lucide-react";
-import { PRICING_PLANS, REFUND_WINDOW_DAYS, TRIAL, TRIAL_OFFER, TRUSTPILOT } from "@/lib/academyFacts";
+import { REFUND_WINDOW_DAYS, TRIAL, TRIAL_OFFER, TRUSTPILOT } from "@/lib/academyFacts";
 
 export const revalidate = false;
 
@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     q: "What happens after the free trial?",
-    a: `If you continue, published plans start from $${PRICING_PLANS[0].monthlyPriceUsd}/month for ${PRICING_PLANS[0].sessionsPerWeek} class per week. You only pay if you choose a plan, and you get a full refund if you ask within ${REFUND_WINDOW_DAYS} days of your first paid class — see the pricing page for current USD amounts.`,
+    a: `If you continue, you choose a monthly plan by the number of lessons you want each week. You only pay if you choose a plan, and you get a full refund if you ask within ${REFUND_WINDOW_DAYS} days of your first paid class — see the pricing page for current USD amounts.`,
   },
 ];
 
@@ -358,7 +358,7 @@ export default function FreeQuranClassesPage() {
               {
                 step: "4",
                 title: "Choose only if it fits",
-                desc: `Review published USD plans (from $${PRICING_PLANS[0].monthlyPriceUsd}/month). There is no automatic charge after the trial.`,
+                desc: `Review the published plans on the pricing page. There is no automatic charge after the trial.`,
               },
             ].map((item) => (
               <div key={item.step} className="content-card" style={{ display: "flex", gap: 14 }}>

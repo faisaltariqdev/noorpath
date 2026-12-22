@@ -9,7 +9,7 @@ export const backlinkContentInfographics: Record<
   <p><strong>Answer first:</strong> a workable Hifz revision schedule protects three separate jobs: carefully learning new material, strengthening recently memorised material, and revisiting older material before it becomes fragile. Many teachers call these areas <em>Sabaq</em>, <em>Sabqi</em> and <em>Manzil</em>. The labels, boundaries and amounts vary between teachers and traditions, so treat them as adaptable working terms rather than one universal system. Agree the actual schedule with the learner’s teacher, then reduce new memorisation when accurate revision no longer fits the available time.</p>
 
   <figure>
-    <img src="/resources/hifz-revision-schedule.svg" alt="Hifz revision schedule infographic showing adaptable Sabaq, Sabqi and Manzil review lanes" />
+    <img width="1200" height="1500" style="max-width:100%;height:auto" src="/resources/hifz-revision-schedule.svg" alt="Hifz revision schedule infographic showing adaptable Sabaq, Sabqi and Manzil review lanes" />
     <figcaption>A visual planning framework for new memorisation, recent review and older revision.</figcaption>
   </figure>
   <p><a href="/resources/hifz-revision-schedule.svg" download>Download the Hifz revision schedule infographic (SVG)</a></p>
@@ -121,7 +121,7 @@ export const backlinkContentInfographics: Record<
   <p><strong>Answer first:</strong> when a Quran pronunciation difficulty repeats, do not guess at a diagnosis from a written description. Locate the smallest repeatable example, check that the text and audio conditions are reliable, compare what the learner intends with what a suitable teacher actually hears, practise one corrected feature, and return for live feedback. This resource is a diagnostic <em>flow</em> only: it helps organise questions and next steps. It cannot remotely diagnose a speech, hearing, language or health condition, and it cannot certify that a recitation is correct.</p>
 
   <figure>
-    <img src="/resources/quran-pronunciation-troubleshooting.svg" alt="Quran pronunciation troubleshooting infographic showing a flow from noticing an error to live teacher feedback" />
+    <img width="1200" height="1500" style="max-width:100%;height:auto" src="/resources/quran-pronunciation-troubleshooting.svg" alt="Quran pronunciation troubleshooting infographic showing a flow from noticing an error to live teacher feedback" />
     <figcaption>A cautious decision path for isolating recitation difficulties and taking them to a suitable teacher.</figcaption>
   </figure>
   <p><a href="/resources/quran-pronunciation-troubleshooting.svg" download>Download the Quran pronunciation troubleshooting infographic (SVG)</a></p>
