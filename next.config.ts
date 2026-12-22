@@ -53,7 +53,7 @@ const nextConfig: NextConfig = {
   // Image optimization: prefer avif then webp, serve from /public
   images: {
     // The default image optimiser needs a server; static export serves the files as they are.
-    ...(isCloudflareExport ? { unoptimized: true } : {}),
+    ...(isCloudflareExport ? { loader: "custom" as const, loaderFile: "./src/lib/imageLoader.ts" } : {}),
     formats: ["image/avif", "image/webp"],
     deviceSizes: [640, 750, 828, 1080, 1200, 1920],
     imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],

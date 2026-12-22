@@ -1,0 +1,149 @@
+{
+  "/marketing/ayat-al-shifa-cover.jpg": {
+    "webp": "/marketing/ayat-al-shifa-cover.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/benefits-of-reading-quran-every-day-ramadan-cover.jpg": {
+    "webp": "/marketing/benefits-of-reading-quran-every-day-ramadan-cover.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/family-evening-quran.jpg": {
+    "webp": "/marketing/family-evening-quran.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/female-hafiza-tutor.jpg": {
+    "webp": "/marketing/female-hafiza-tutor.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/historical-islamic-sites-makkah-cover.jpg": {
+    "webp": "/marketing/historical-islamic-sites-makkah-cover.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/kids-hifz-memorisation.jpg": {
+    "webp": "/marketing/kids-hifz-memorisation.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/kids-online-quran-class.jpg": {
+    "webp": "/marketing/kids-online-quran-class.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/manzil-dua-cover.jpg": {
+    "webp": "/marketing/manzil-dua-cover.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/parent-portal-promo.jpg": {
+    "webp": "/marketing/parent-portal-promo.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/quran-during-ramadan-umrah-cover.jpg": {
+    "webp": "/marketing/quran-during-ramadan-umrah-cover.webp",
+    "width": 627,
+    "widths": []
+  },
+  "/marketing/ramadan-in-makkah-cover.jpg": {
+    "webp": "/marketing/ramadan-in-makkah-cover.webp",
+    "width": 628,
+    "widths": []
+  },
+  "/marketing/ramadan-umrah-checklist-cover.jpg": {
+    "webp": "/marketing/ramadan-umrah-checklist-cover.webp",
+    "width": 624,
+    "widths": []
+  },
+  "/marketing/sayyidul-istighfar-cover.jpg": {
+    "webp": "/marketing/sayyidul-istighfar-cover.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/special-needs-before-after.jpg": {
+    "webp": "/marketing/special-needs-before-after.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/special-needs-calm-lesson.jpg": {
+    "webp": "/marketing/special-needs-calm-lesson.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/noorani-qaida/alif-pronunciation-tracing-lesson.png": {
+    "webp": "/marketing/noorani-qaida/alif-pronunciation-tracing-lesson.webp",
+    "width": 1024,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/noorani-qaida/arabic-letter-bubble-pop-game.png": {
+    "webp": "/marketing/noorani-qaida/arabic-letter-bubble-pop-game.webp",
+    "width": 1024,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/noorani-qaida/interactive-noorani-qaida-11-module-curriculum.png": {
+    "webp": "/marketing/noorani-qaida/interactive-noorani-qaida-11-module-curriculum.webp",
+    "width": 1024,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/noorani-qaida/noorani-qaida-practice-games.png": {
+    "webp": "/marketing/noorani-qaida/noorani-qaida-practice-games.webp",
+    "width": 1024,
+    "widths": [
+      640,
+      960
+    ]
+  }
+}

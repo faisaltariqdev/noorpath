@@ -26,7 +26,8 @@
     "seo:llms": "node scripts/seo/generate-llms-txt.mjs",
     "seo:llms:validate": "node scripts/seo/validate-llms-txt.mjs",
     "seo:indexnow": "node scripts/seo/indexnow-submit.mjs",
-    "sync:holy-quran": "node scripts/sync-holy-quran-from-admin.mjs"
+    "sync:holy-quran": "node scripts/sync-holy-quran-from-admin.mjs",
+    "images:webp": "node scripts/images/build-webp.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.21.0",

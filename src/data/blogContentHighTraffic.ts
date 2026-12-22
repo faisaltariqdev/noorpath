@@ -45,7 +45,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
     content: `<p>Parents searching for a <strong>female Quran teacher for kids</strong> want three things: a safe learning space for daughters, a patient Hafiza who understands children, and correct Tajweed from day one. Online 1-on-1 classes make that combination available in every timezone — including UK after-school hours.</p>
 
           <figure class="article-figure">
-            <img src="/marketing/female-hafiza-tutor.jpg" alt="Experienced female Hafiza tutor teaching a girl Quran online via Zoom" width="1200" height="800" loading="eager" />
+            <img src="/marketing/female-hafiza-tutor.webp" srcset="/marketing/female-hafiza-tutor-640.webp 640w, /marketing/female-hafiza-tutor-960.webp 960w, /marketing/female-hafiza-tutor.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Experienced female Hafiza tutor teaching a girl Quran online via Zoom" width="1200" height="800" loading="eager" />
             <figcaption>A private Zoom class with a Hafiza tutor — parents can observe from the same room.</figcaption>
           </figure>
 
@@ -80,7 +80,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           <p>UK families usually book <strong>4–7pm GMT/BST</strong> after school. Popular cities include London, Birmingham, Manchester, Bradford, Leeds and Leicester — but because classes are online, any UK postcode works. See also <a href="/locations/online-quran-classes-uk">online Quran classes UK</a> and city pages like <a href="/online-quran-classes/london">London</a> and <a href="/online-quran-classes/bradford">Bradford</a>.</p>
 
           <figure class="article-figure">
-            <img src="/marketing/family-evening-quran.jpg" alt="British Muslim family learning Quran together in the evening at home" width="1200" height="800" loading="lazy" />
+            <img src="/marketing/family-evening-quran.webp" srcset="/marketing/family-evening-quran-640.webp 640w, /marketing/family-evening-quran-960.webp 960w, /marketing/family-evening-quran.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="British Muslim family learning Quran together in the evening at home" width="1200" height="800" loading="lazy" />
             <figcaption>After-school Quran at home — no madrasa travel, same weekly time.</figcaption>
           </figure>
 
@@ -216,7 +216,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
     content: `<p><strong>Online Hifz classes for kids</strong> let children memorise the Quran at home with a live Hafiz or Hafiza — using the same Sabaq–Sabqi–Manzil system used in traditional Hifz schools, without daily travel.</p>
 
           <figure class="article-figure">
-            <img src="/marketing/kids-hifz-memorisation.jpg" alt="Child memorising Quran at home during online Hifz classes" width="1200" height="800" loading="eager" />
+            <img src="/marketing/kids-hifz-memorisation.webp" srcset="/marketing/kids-hifz-memorisation-640.webp 640w, /marketing/kids-hifz-memorisation-960.webp 960w, /marketing/kids-hifz-memorisation.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Child memorising Quran at home during online Hifz classes" width="1200" height="800" loading="eager" />
             <figcaption>Hifz works best with a quiet routine at home plus a live tutor who checks every day.</figcaption>
           </figure>
 
@@ -248,7 +248,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           </table>
 
           <figure class="article-figure">
-            <img src="/marketing/kids-online-quran-class.jpg" alt="Child in an online Quran class preparing for Hifz with a live tutor" width="1200" height="800" loading="lazy" />
+            <img src="/marketing/kids-online-quran-class.webp" srcset="/marketing/kids-online-quran-class-640.webp 640w, /marketing/kids-online-quran-class-960.webp 960w, /marketing/kids-online-quran-class.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Child in an online Quran class preparing for Hifz with a live tutor" width="1200" height="800" loading="lazy" />
             <figcaption>Reading fluency first — then Hifz. A trial lesson assesses readiness in 30 minutes.</figcaption>
           </figure>
 
