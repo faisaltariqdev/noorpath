@@ -8,7 +8,7 @@ export const revalidate = false;
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Islamic Blog: Quran Learning, Duas & Parent Guides",
+    absolute: "Islamic Blog: Duas, Quran & Parent Guides | NoorPath",
   },
   description:
     "The NoorPath Academy blog for Muslim families: Quran learning tips, authentic duas for kids, Tajweed guides and Islamic parenting, written by Faisal Tariq.",

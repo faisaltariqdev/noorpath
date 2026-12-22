@@ -2133,7 +2133,23 @@ pre { max-width: 100%; }
   font-size: 0.7rem;
   cursor: pointer;
 }
+.np-cookie-settings-link {
+  /* Match the footer legal links: text at the top of the same tap area. */
+  display: flex;
+  align-items: flex-start;
+  text-align: left;
+  background: none;
+  border: 0;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.np-cookie-settings-link:hover {
+  text-decoration: underline;
+}
 .np-consent-btn:focus-visible,
+.np-cookie-settings-link:focus-visible,
 .np-consent-settings:focus-visible {
   outline: 3px solid var(--gold);
   outline-offset: 2px;

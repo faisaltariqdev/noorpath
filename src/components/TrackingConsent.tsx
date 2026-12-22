@@ -13,6 +13,7 @@ type ConsentChoice = "analytics" | "essential";
 
 const STORAGE_KEY = "noorpath-consent-v1";
 const CONSENT_EVENT = "noorpath-consent-change";
+export const OPEN_SETTINGS_EVENT = "noorpath-open-cookie-settings";
 
 const CONSENT_GRANTED = {
   analytics_storage: "granted",
@@ -70,6 +71,13 @@ export default function TrackingConsent() {
     () => null,
   );
   const [settingsOpen, setSettingsOpen] = useState(false);
+
+  // The footer "Cookie settings" link (CookieSettingsLink) reopens this panel.
+  useEffect(() => {
+    const open = () => setSettingsOpen(true);
+    window.addEventListener(OPEN_SETTINGS_EVENT, open);
+    return () => window.removeEventListener(OPEN_SETTINGS_EVENT, open);
+  }, []);
 
   // Remember ad tags (utm_*, ttclid) for this session so the trial form can report the lead's source.
   useEffect(() => {
@@ -153,13 +161,7 @@ export default function TrackingConsent() {
           </div>
         </div>
       ) : (
-        <button
-          type="button"
-          onClick={() => setSettingsOpen(true)}
-          className="np-consent-settings"
-        >
-          Cookie settings
-        </button>
+        null
       )}
     </>
   );

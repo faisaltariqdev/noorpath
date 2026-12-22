@@ -83,7 +83,7 @@ export default function PrivacyPolicyPage() {
               on your request before entering a service agreement, performance
               of an agreement, legitimate interests in operating and securing
               the service, legal obligations, or consent. You can withdraw
-              analytics consent through the Cookie settings control.
+              analytics consent through the Cookie settings link in the site footer.
             </p>
 
             <h2 style={sectionStyle}>Services that receive information</h2>
@@ -110,8 +110,8 @@ export default function PrivacyPolicyPage() {
               Essential storage remembers your privacy choice. Google, Meta and TikTok
               tracking is loaded only after you select &quot;Accept
               analytics&quot;. Selecting &quot;Essential only&quot; keeps those
-              optional tools disabled. You can reopen Cookie settings at any
-              time to change your choice.
+              optional tools disabled. You can reopen Cookie settings from the
+              site footer at any time to change your choice.
             </p>
             <p style={paragraphStyle}>
               When you accept analytics, NoorPath sends your choice to Google

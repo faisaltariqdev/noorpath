@@ -1,4 +1,5 @@
 import Link from "next/link";
+import CookieSettingsLink from "@/components/CookieSettingsLink";
 import { MessageCircle, Mail, Globe, Star, Phone } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { FaInstagram, FaTiktok, FaFacebookF, FaYoutube } from "react-icons/fa6";
@@ -409,6 +410,7 @@ export default function Footer() {
               <Link href="/editorial-policy">Editorial Policy</Link>
               <Link href="/accessibility-statement">Accessibility</Link>
               <Link href="/privacy-policy">Privacy Policy</Link>
+              <CookieSettingsLink />
               <Link href="/terms-of-service">Terms of Service</Link>
               <Link href="/refund-policy">Refund Policy</Link>
             </nav>
