@@ -11,6 +11,8 @@ export const HAND_PICKED_RELATED: Record<string, string[]> = {
   "how-to-memorize-juz-amma": ["how-to-start-hifz-for-kids", "sajdah-tilawat-dua-arabic-english"],
   "online-hifz-classes-for-kids": ["how-to-start-hifz-for-kids", "online-quran-classes-for-teenagers"],
   "muslim-homeschool-quran-curriculum": ["online-quran-classes-for-homeschool-families", "single-parent-flexible-quran-classes-for-kids"],
+  "benefits-of-reading-quran-daily": ["benefits-of-reading-quran-every-day-in-ramadan"],
+  "finish-quran-in-ramadan-30-day-plan": ["benefits-of-reading-quran-every-day-in-ramadan"],
   "quran-practice-routine-at-home-kids": ["benefits-of-reading-quran-daily", "online-quran-classes-for-homeschool-families"],
   "raising-muslim-child-in-non-muslim-country": ["raising-quran-literate-child-living-in-west", "dua-for-muslims-living-abroad"],
   "muslim-families-europe-balance-school-quran": ["weekend-quran-classes-for-nordic-families", "raising-quran-literate-child-living-in-west"],

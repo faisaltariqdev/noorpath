@@ -28,7 +28,7 @@ const PRICE_LINE = `Plans are monthly in US dollars: ${PRICING_PLANS.map((p) => 
 export const quranClassesInUrdu: LandingData = {
   metaTitle: "Online Quran Classes in Urdu — Urdu-Speaking Teacher | NoorPath",
   metaDescription:
-    `Online Quran classes explained in Urdu, English or both. One-to-one Qaida, Nazra, Tajweed and Hifz with an Urdu-speaking Quran teacher, male or female. ${TRIAL.classes} free trial sessions.`,
+    `Online Quran classes explained in Urdu, English or both. One-to-one Qaida, Nazra, Tajweed and Hifz with an Urdu-speaking teacher, male or female. Free trial.`,
   keywords: [
     "online quran classes in urdu", "urdu speaking quran teacher", "online quran teacher urdu",
     "quran classes in urdu and english", "pakistani quran teacher online", "urdu quran tutor online",
@@ -126,7 +126,7 @@ export const quranClassesInUrdu: LandingData = {
 export const nazraQuranOnline: LandingData = {
   metaTitle: "Nazra Quran Online — Quran Reading Classes 1-on-1 | NoorPath",
   metaDescription:
-    `Nazra Quran online: learn to read the Quran by sight after Noorani Qaida, with a live one-to-one teacher who corrects every mistake. Kids and adults. ${TRIAL.classes} free trial sessions.`,
+    `Nazra Quran online: learn to read the Quran by sight after Noorani Qaida, with a live one-to-one teacher who corrects every mistake. Kids and adults.`,
   keywords: [
     "nazra quran online", "online nazra quran classes", "nazra quran course", "quran reading classes online",
     "learn to read quran online", "nazra quran for kids", "nazra quran with tajweed", "quran reading course for adults",
@@ -214,7 +214,7 @@ export const nazraQuranOnline: LandingData = {
 export const onlineMadrasah: LandingData = {
   metaTitle: "Online Madrasah for Kids — One-to-One Quran & Islamic Studies",
   metaDescription:
-    `An online madrasah at home: one-to-one Quran reading, duas and Islamic studies for children, at times you choose. Male and female teachers. ${TRIAL.classes} free trial sessions.`,
+    `An online madrasah at home: one-to-one Quran reading, duas and Islamic studies for children, at times you choose. Male and female teachers. Free trial.`,
   keywords: [
     "online madrasah", "online madrasa", "online madrasah for kids", "online madrassa uk",
     "online madrasa south africa", "online maktab", "online islamic school for kids", "madrasah classes online",

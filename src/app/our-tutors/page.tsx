@@ -11,7 +11,7 @@ export const revalidate = false;
 
 export const metadata: Metadata = {
   title: absolutePageTitle("Our Online Quran Tutors — Tutor Matching | NoorPath Academy"),
-  description: "Find an online Quran tutor for reading, Tajweed or Hifz — for kids, adults or with a female tutor. Tutors are selected for accurate recitation and teaching experience.",
+  description: "Find an online Quran tutor for reading, Tajweed or Hifz, for kids or adults, male or female. Tutors are chosen for accurate recitation and teaching experience.",
   alternates: { canonical: "https://www.noorpath.online/our-tutors" },
   openGraph: {
     title: "Online Quran Tutors — Tutor Matching | NoorPath Academy",

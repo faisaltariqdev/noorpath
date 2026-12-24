@@ -12,7 +12,7 @@ const config: FeesPageConfig = {
   locationPath: "/locations/online-quran-classes-uk",
   locationLabel: "online Quran classes in the UK",
   metaTitle: `Online Quran Classes UK Fees: From $${PRICING_PLANS[0].monthlyPriceUsd}/Month (in £) | NoorPath`,
-  metaDescription: `What online Quran classes cost for UK families: 1-to-1 plans from $${PRICING_PLANS[0].monthlyPriceUsd}/month with approximate £ amounts, sibling discounts and a 7-day refund. ${TRIAL_OFFER}, no card.`,
+  metaDescription: `What online Quran classes cost for UK families: 1-to-1 plans from $${PRICING_PLANS[0].monthlyPriceUsd}/month with approximate £ amounts, sibling discounts and a 7-day refund.`,
   h1: "Online Quran Classes UK: Fees and Plans",
   intro: `Live one-to-one Quran lessons for UK children and adults, from $${PRICING_PLANS[0].monthlyPriceUsd} a month. See what each plan costs in pounds, what you get, and how to start with free trial sessions first.`,
   quickAnswer: `NoorPath plans for UK families start at $${PRICING_PLANS[0].monthlyPriceUsd} a month (US dollars; see the plan cards below for the approximate pound amount) for one live 1-to-1 lesson a week. Standard is $${PRICING_PLANS[1].monthlyPriceUsd} for two lessons a week and Intensive is $${PRICING_PLANS[2].monthlyPriceUsd} for four. Plans are billed in US dollars, siblings are discounted, and you start with ${TRIAL_OFFER} before paying.`,

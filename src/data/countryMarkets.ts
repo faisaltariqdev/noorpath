@@ -1317,7 +1317,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       h1: "Online Quran Classes in Malaysia — Taught in English for Kids and Adults",
       metaTitle: "Online Quran Classes Malaysia in English | NoorPath",
       metaDescription:
-        "One-to-one online Quran classes taught in English for kids, adults and mualaf in Malaysia: Iqra/Qaida, reading, Tajweed and Hifz in MYT. KL, Penang, JB. Free trial.",
+        "One-to-one online Quran classes taught in English for kids, adults and mualaf in Malaysia: Iqra/Qaida, reading, Tajweed and Hifz in MYT. Free trial.",
       eyebrow: "For families in KL, Penang, Johor Bahru and across Malaysia",
       hook: "Want private Quran lessons explained in English — for an international-school child, an expat family in KL, or an adult or mualaf starting from Iqra? Live one-to-one classes at home, in Malaysian time.",
       scheduleBullet: "Lesson times arranged in Malaysia Time",

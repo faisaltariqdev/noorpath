@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title: {
     absolute: `Refund & Cancellation Policy: ${REFUND_WINDOW_DAYS}-Day Refund | NoorPath`,
   },
-  description: `NoorPath Academy refund policy: full refund if you ask within ${REFUND_WINDOW_DAYS} days of your first paid class, cancel with ${CANCELLATION_NOTICE_DAYS} days' notice and no cancellation fee. ${TRIAL_OFFER}.`,
+  description: `NoorPath Academy refund policy: full refund if you ask within ${REFUND_WINDOW_DAYS} days of your first paid class. Cancel with ${CANCELLATION_NOTICE_DAYS} days' notice, no cancellation fee.`,
   alternates: { canonical: "https://www.noorpath.online/refund-policy" },
 };
 

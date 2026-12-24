@@ -30,7 +30,7 @@ export const blogPosts: BlogPost[] = [
     slug: "assalamu-alaikum-meaning-and-reply",
     title: "Assalamu Alaikum Meaning in English + Correct Reply",
     description:
-      "Assalamu alaikum = 'peace be upon you'. Reply: Wa alaikum assalam. The 3 forms of the greeting, Quran 4:86, spelling, pronunciation and answers to common questions.",
+      "Assalamu alaikum = 'peace be upon you'. Reply: Wa alaikum assalam. The 3 forms of the greeting, Quran 4:86, spelling, pronunciation and common questions.",
     category: "Dhikr & Duas",
     date: "2026-12-08",
     updatedAt: "2026-12-08",
@@ -43,7 +43,7 @@ export const blogPosts: BlogPost[] = [
     slug: "ameen-meaning-in-islam",
     title: "Ameen Meaning in Islam: When and How to Say It",
     description:
-      "Ameen means 'O Allah, accept our dua'. Why we say it after Al-Fatiha and every dua, the hadith, correct spelling and pronunciation, and how it differs from 'amen'.",
+      "Ameen means 'O Allah, accept our dua'. Why we say it after Al-Fatiha and every dua, the hadith, spelling, pronunciation, and how it differs from 'amen'.",
     category: "Dhikr & Duas",
     date: "2026-12-08",
     updatedAt: "2026-12-08",
@@ -303,7 +303,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "online-hifz-classes-for-kids",
-    title: "Online Hifz Classes for Kids — 2026 Guide & Free Trial",
+    title: "Online Hifz Classes for Kids — Parent Guide & Free Trial",
     description: "Online Hifz classes for kids, explained for parents: the Sabaq–Sabqi–Manzil revision system, best age to start, daily targets and choosing a Hafiz tutor.",
     category: "Quran Learning",
     date: "2026-07-13",
@@ -778,7 +778,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "online-quran-classes-uk-kids-guide",
-    title: "Online Quran Classes for Kids in the UK — 2026 Parent Guide",
+    title: "Online Quran Classes for Kids in the UK — Parent Guide",
     description: "Online Quran classes for kids in the UK: compare costs, safety, UK-time slots and female tutors, and how to choose an academy. 3 free trial sessions.",
     category: "Online Learning",
     date: "2026-07-06",
@@ -937,7 +937,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "benefits-of-online-quran-classes",
-    title: "15 Benefits of Online Quran Classes for Kids & Adults (2026)",
+    title: "15 Benefits of Online Quran Classes for Kids & Adults",
     description: "Compare online Quran classes with local classes by lesson format, tutor evidence, scheduling, safeguarding, travel and one-to-one attention.",
     category: "Online Learning",
     date: "2025-08-15",
@@ -1049,7 +1049,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "noorani-qaida-complete-guide",
-    title: "Noorani Qaida Complete Guide 2026 — Learn Arabic Reading Online",
+    title: "Noorani Qaida Complete Guide — Learn Arabic Reading Online",
     description: "Noorani Qaida guide for beginners: how the lessons are ordered, how Arabic pronunciation is taught step by step, and what to expect at each stage.",
     category: "Quran Learning",
     date: "2026-01-10",
@@ -1186,7 +1186,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "learn-quran-online-adult-beginner-guide",
-    title: "Learn Quran Online as an Adult Beginner — Complete Guide 2026",
+    title: "Learn Quran Online as an Adult Beginner — Complete Guide",
     description: "Learn Quran online as an adult beginner: a Noorani Qaida roadmap, 12-week plan, Tajweed tips, a tutor checklist and costs from $29/month. Never too late.",
     category: "Online Learning",
     date: "2026-06-24",
@@ -1221,7 +1221,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-long-to-memorize-quran",
-    title: "How Long Does It Take to Memorize the Quran? (2026 Guide)",
+    title: "How Long Does It Take to Memorize the Quran? A Realistic Guide",
     description:
       "How long does it take to memorize the Quran? Typical Hifz timelines by age, lessons per week and method, with the Sabaq–Sabqi–Manzil revision system.",
     category: "Hifz & Memorization",
