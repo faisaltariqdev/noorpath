@@ -7,6 +7,7 @@ import { blogPosts, getBlogPost } from "@/data/blog";
 import { blogContent } from "@/data/blogContent";
 import { backlinkAssetContent } from "@/data/backlinkAssetContent";
 import { HAND_PICKED_RELATED } from "@/data/blogRelatedLinks";
+import { BLOG_TOOL_LINKS } from "@/data/tools";
 import { getBacklinkAsset } from "@/data/backlinkAssets";
 import { FOUNDER_PERSON_ID, ORGANIZATION_ID, ORGANIZATION_REF } from "@/lib/organizationSchema";
 import { faqPageJsonLdFromHtml } from "@/lib/faqFromHtml";
@@ -761,6 +762,18 @@ export default async function BlogPostPage({ params }: Props) {
               </div>
 
               <CountryClassesCard />
+
+              {BLOG_TOOL_LINKS[slug] && (
+                <div className="content-card" style={{ marginBottom: 20 }}>
+                  <h3 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.1rem", color: "var(--charcoal)", marginBottom: 8 }}>
+                    {BLOG_TOOL_LINKS[slug].title}
+                  </h3>
+                  <p style={{ color: "var(--slate)", fontSize: ".88rem", lineHeight: 1.6, marginBottom: 12 }}>{BLOG_TOOL_LINKS[slug].text}</p>
+                  <Link href={BLOG_TOOL_LINKS[slug].href} style={{ color: "var(--emerald)", fontWeight: 700, fontSize: ".9rem" }}>
+                    Open the tool →
+                  </Link>
+                </div>
+              )}
 
               {/* Related posts */}
               {related.length > 0 && (

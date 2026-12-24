@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import MoreTools from "@/components/tools/MoreTools";
 import Link from "next/link";
 import HifzCalculator from "@/components/tools/HifzCalculator";
 import { serializeJsonLd } from "@/lib/jsonLd";
@@ -69,7 +70,7 @@ const HIFZ_FAQS = [
   },
   {
     q: "Can an adult memorize the Quran with a busy work schedule?",
-    a: "Yes. Thousands of adults memorize the Quran by targeting just 3 to 5 lines per day (taking 15–30 minutes in the morning after Fajr). Consistency (Istiqamah) is beloved by Allah SWT, even if in smaller daily amounts.",
+    a: "Yes. Many adults memorize the Quran by targeting just 3 to 5 lines per day (taking 15–30 minutes in the morning after Fajr). Consistency (Istiqamah) is beloved by Allah SWT, even if in smaller daily amounts.",
   },
   {
     q: "Why is a live Quran teacher essential during Hifz?",
@@ -166,8 +167,8 @@ export default function HifzCalculatorPage() {
             </h1>
 
             <p className="max-w-2xl mx-auto text-sm sm:text-base text-white/80 leading-relaxed" style={{ lineHeight: 1.75 }}>
-              Calculate your exact graduation date, daily Sabaq pace, and structured revision timetables based on the
-              authentic 3-tier madrasa methodology.
+              Estimate your completion date, daily Sabaq pace, and revision timetable using the traditional
+              Sabaq, Sabqi and Manzil method.
             </p>
 
             {/* Quick Stats Grid */}
@@ -209,8 +210,8 @@ export default function HifzCalculatorPage() {
                 <span>The Golden Rules of Successful Quran Memorization</span>
               </h2>
               <p className="text-sm text-[var(--slate)] leading-relaxed mb-6">
-                Memorizing the Holy Quran is a profound spiritual achievement. Decades of traditional Islamic scholarship
-                and cognitive science confirm four fundamental rules for lasting retention:
+                Memorizing the Holy Quran is a profound spiritual achievement. Teachers of Hifz commonly give
+                four rules for lasting retention:
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm">
@@ -329,6 +330,7 @@ export default function HifzCalculatorPage() {
               </div>
             </div>
           </div>
+          <MoreTools current="/tools/hifz-calculator" />
         </section>
       </main>
     </>

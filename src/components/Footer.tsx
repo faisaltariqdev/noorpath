@@ -46,6 +46,7 @@ const quickLinks = [
   { href: "/tools/zakat-calculator", label: "🕌 Zakat Calculator" },
   { href: "/tools/hijri-date-converter", label: "📅 Hijri Converter" },
   { href: "/tools/tasbeeh-counter", label: "📿 Digital Tasbeeh" },
+  { href: "/tools/tajweed-quiz", label: "Tajweed Quiz" },
 ];
 
 const priorityCountries = [

@@ -118,6 +118,8 @@ These URLs are the preferred owners for global service and audience questions. C
   Free dhikr counter.
 - [Islamic Inheritance Calculator](https://www.noorpath.online/tools/inheritance-calculator)
   Miras planning aid based on Surah An-Nisa 4:11–12. Not a legal ruling.
+- [Tajweed Quiz](https://www.noorpath.online/tools/tajweed-quiz)
+  Free Tajweed rules quiz in three levels, following Hafs from Asim. Not a substitute for a teacher.
 - [Interactive Noorani Qaida Hub](https://www.noorpath.online/noorani-qaida)
   Free interactive Noorani Qaida reference modules, letters, lessons and games.
 - [Noorani Qaida Online Course](https://www.noorpath.online/courses/noorani-qaida-online)

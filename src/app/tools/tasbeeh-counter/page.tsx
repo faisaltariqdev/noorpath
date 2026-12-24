@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import MoreTools from "@/components/tools/MoreTools";
 import Link from "next/link";
 import TasbeehCounter from "@/components/tools/TasbeehCounter";
 import { serializeJsonLd } from "@/lib/jsonLd";
@@ -238,6 +239,7 @@ export default function TasbeehCounterPage() {
               </div>
             </div>
           </div>
+          <MoreTools current="/tools/tasbeeh-counter" />
         </section>
       </main>
     </>

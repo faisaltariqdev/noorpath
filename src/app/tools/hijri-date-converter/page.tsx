@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import MoreTools from "@/components/tools/MoreTools";
 import Link from "next/link";
 import HijriConverter from "@/components/tools/HijriConverter";
 import { serializeJsonLd } from "@/lib/jsonLd";
@@ -240,27 +241,7 @@ export default function HijriConverterPage() {
             {/* Audio & Pronunciation Guide Card */}
             <div className="audio-card">
               <strong>Islamic Calendar &amp; Pronunciation Audio Guide:</strong>
-              <p>Learn the Arabic names and correct pronunciation of the 12 Hijri months with our native Quran instructors. Read our comprehensive guide to the <Link href="/blog/islamic-months-names-in-order" className="underline font-semibold text-[var(--emerald)]">12 Islamic Months in Order</Link> with spiritual virtues and Sunnah fasts, or start reading the Quran from the basics with <Link href="/noorani-qaida" className="underline font-semibold text-[var(--emerald)]">Noorani Qaida</Link>.</p>
-            </div>
-
-            {/* Free PDF Download Card */}
-            <div className="pdf-download-card">
-              <div>
-                <strong>Free Printable Hijri Calendar 1447–1448 AH (PDF)</strong>
-                <p>Download our printable yearly Islamic calendar with key dates for Ramadan, Eid al-Fitr, Day of Arafah, and Eid al-Adha. Trusted by students across the <Link href="/locations/online-quran-classes-uk" className="underline font-semibold">UK</Link>, North America, and worldwide.</p>
-              </div>
-              <Link href="/noorani-qaida" className="pdf-download-btn">Free PDF Calendar</Link>
-            </div>
-
-            {/* Common Search Terms */}
-            <div className="bg-white border border-[var(--border)] rounded-3xl p-6 sm:p-8 shadow-sm">
-              <h2 className="font-serif text-xl sm:text-2xl font-bold text-[var(--charcoal)] mb-4">Common Search Terms &amp; Spelling Variants</h2>
-              <ul className="list-disc pl-5 space-y-2 text-sm text-[var(--slate)]">
-                <li><strong>Hijri Date Converter</strong> — Standard English search term for Islamic date calculation.</li>
-                <li><strong>Gregorian to Hijri</strong> — Converting Western solar dates to Islamic lunar dates.</li>
-                <li><strong>Today&apos;s Islamic Date</strong> — Current day in the Hijri calendar (AH — Anno Hegirae).</li>
-                <li><strong>Hijri Calendar 1447–1448</strong> — Active Islamic lunar years covering 2025–2027.</li>
-              </ul>
+              <p>Learn the Arabic names and correct pronunciation of the 12 Hijri months with our Quran teachers. Read our comprehensive guide to the <Link href="/blog/islamic-months-names-in-order" className="underline font-semibold text-[var(--emerald)]">12 Islamic Months in Order</Link> with spiritual virtues and Sunnah fasts, or start reading the Quran from the basics with <Link href="/noorani-qaida" className="underline font-semibold text-[var(--emerald)]">Noorani Qaida</Link>.</p>
             </div>
 
             {/* Hijri vs Gregorian Comparison Table */}
@@ -327,6 +308,7 @@ export default function HijriConverterPage() {
               </div>
             </div>
           </div>
+          <MoreTools current="/tools/hijri-date-converter" />
         </section>
       </main>
     </>

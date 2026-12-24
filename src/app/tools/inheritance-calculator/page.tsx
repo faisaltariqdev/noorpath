@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import MoreTools from "@/components/tools/MoreTools";
 import Link from "next/link";
 import InheritanceCalculator from "@/components/tools/InheritanceCalculator";
 import { serializeJsonLd } from "@/lib/jsonLd";
@@ -238,6 +239,7 @@ export default function InheritanceCalculatorPage() {
               </div>
             </div>
           </div>
+          <MoreTools current="/tools/inheritance-calculator" />
         </section>
       </main>
     </>

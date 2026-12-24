@@ -18,7 +18,7 @@ const URL = `${BASE_URL}/tools`;
 export const metadata: Metadata = {
   title: absolutePageTitle("Free Islamic Tools & Calculators | NoorPath Academy"),
   description:
-    "Explore free, privacy-focused Islamic tools: live Zakat calculator, Quran Hifz planner, Hijri calendar, digital Tasbeeh counter, and inheritance calculator.",
+    "Explore free, privacy-focused Islamic tools: Zakat calculator, Quran Hifz planner, Tajweed quiz, Hijri converter, Tasbeeh counter and inheritance calculator.",
   keywords: [
     "Islamic tools online",
     "Islamic calculators",
@@ -100,6 +100,16 @@ const TOOLS = [
       "Calculate Quranic estate distributions for spouses, children, and parents with deductions for debts, funeral costs, and the 1/3 Wasiyyah bequest cap.",
     icon: <Scale className="text-[var(--gold-lt)]" size={28} />,
     badge: "Estate Law",
+  },
+  {
+    slug: "/tools/tajweed-quiz",
+    title: "Tajweed Quiz",
+    arabicTitle: "اِخْتِبَار التَّجْوِيد",
+    tagline: "Three Levels, Answers Explained",
+    description:
+      "Test Noon Sakinah, Meem Sakinah, Qalqalah, Madd and stopping signs. Ten questions a round, with the reason after each answer.",
+    icon: <Sparkles className="text-[var(--gold-lt)]" size={28} />,
+    badge: "Quiz",
   },
 ];
 

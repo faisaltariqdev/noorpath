@@ -180,7 +180,7 @@ export const learnTajweedOnline: Omit<KeywordLandingPageProps, "canonicalPath"> 
   ctaHeadline: <>Start Tajweed <em style={{ color: "var(--gold-lt)" }}>Online Today</em></>,
   ctaSubtext: "Request a free Tajweed trial to experience live one-to-one recitation feedback.",
   relatedLinks: [
-    { href: "/learn-tajweed-online", label: "Tajweed Course Details" },
+    { href: "/tools/tajweed-quiz", label: "Free Tajweed Quiz" },
     { href: "/blog/tajweed-rules-complete-guide", label: "Tajweed Rules Guide" },
     { href: "/quran-teacher-online", label: "Online Quran Teacher" },
     { href: "/learn-quran-online", label: "Learn Quran Online" },

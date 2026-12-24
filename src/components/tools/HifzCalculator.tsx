@@ -237,7 +237,7 @@ Generated privately via https://www.noorpath.online/tools/hifz-calculator`;
                   className="w-full sm:w-64 py-2.5 px-3.5 rounded-xl border border-[var(--border)] font-bold text-sm text-[var(--charcoal)]"
                 />
                 <p className="text-xs text-[var(--muted)]">
-                  The calculator will reverse-calculate the exact daily lines and revision pace required.
+                  The calculator will work back to the daily lines and revision pace you would need.
                 </p>
               </div>
             )}

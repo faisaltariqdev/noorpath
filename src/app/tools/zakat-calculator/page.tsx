@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import MoreTools from "@/components/tools/MoreTools";
 import Link from "next/link";
 import ZakatCalculator from "@/components/tools/ZakatCalculator";
 import { serializeJsonLd } from "@/lib/jsonLd";
@@ -147,7 +148,7 @@ export default function ZakatCalculatorPage() {
           </div>
 
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4 tracking-tight">
-            Comprehensive <span className="text-[var(--gold-lt)] italic">Zakat</span> Calculator
+            <span className="text-[var(--gold-lt)] italic">Zakat</span> Calculator
           </h1>
 
           <p className="text-white/80 max-w-3xl mx-auto leading-relaxed text-sm sm:text-base mb-8">
@@ -342,6 +343,7 @@ export default function ZakatCalculatorPage() {
             </Link>
           </div>
         </div>
+        <div className="px-4 sm:px-6"><MoreTools current="/tools/zakat-calculator" /></div>
       </section>
     </>
   );
