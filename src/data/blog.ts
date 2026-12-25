@@ -486,7 +486,7 @@ export const blogPosts: BlogPost[] = [
       "La ilaha illallah means 'There is no god but Allah'. Arabic text, transliteration, word-by-word meaning, its virtues and when to say it.",
     category: "Dhikr & Duas",
     date: "2026-07-10",
-    updatedAt: "2026-11-03",
+    updatedAt: "2026-12-26",
     readTime: "11 min",
     keywords: [
       "la ilaha illallah meaning", "la ilaha illallah meaning in english", "la ilaha illallah arabic",
@@ -837,7 +837,7 @@ export const blogPosts: BlogPost[] = [
       "Jazakallah Khair = 'May Allah reward you with good'. Reply: Wa iyyak (to a man), Wa iyyaki (to a woman), Wa iyyakum (group). Arabic and when to say it.",
     category: "Dhikr & Duas",
     date: "2026-07-03",
-    updatedAt: "2026-12-15",
+    updatedAt: "2026-12-26",
     readTime: "7 min",
     keywords: [
       "jazakallah khair meaning", "jazakallah meaning", "jazakallah khair", "jazakallahu khairan meaning",
@@ -1173,7 +1173,7 @@ export const blogPosts: BlogPost[] = [
       "Bismillah in English: 'In the name of Allah, the Most Gracious, the Most Merciful'. Word-by-word meaning, Arabic text and when to say it (and when not to).",
     category: "Dhikr & Duas",
     date: "2026-06-24",
-    updatedAt: "2026-11-03",
+    updatedAt: "2026-12-26",
     readTime: "14 min",
     keywords: [
       "bismillah meaning", "bismillah meaning in english", "what does bismillah mean",
@@ -1372,7 +1372,7 @@ export const blogPosts: BlogPost[] = [
       "Read the full Attahiyat dua (Tashahhud) in Arabic, with English transliteration and meaning line by line. When to recite it in Salah, plus mistakes to avoid.",
     category: "Prayer & Worship",
     date: "2026-07-14",
-    updatedAt: "2026-11-03",
+    updatedAt: "2026-12-26",
     readTime: "9 min",
     keywords: [
       "attahiyat", "attahiyat full", "attahiyat in english", "attahiyat lillahi wa salawatu",
@@ -1391,7 +1391,7 @@ export const blogPosts: BlogPost[] = [
       "Safar ki dua (travel dua) in Arabic with English transliteration and meaning — Subhanalladhi sakhkhara lana hadha — for car and plane trips, plus Sunnah tips.",
     category: "Dhikr & Duas",
     date: "2026-07-14",
-    updatedAt: "2026-11-03",
+    updatedAt: "2026-12-26",
     readTime: "8 min",
     keywords: [
       "safar ki dua", "travel dua", "dua for travelling", "dua for journey",
@@ -1997,7 +1997,7 @@ export const blogPosts: BlogPost[] = [
       "Dua e Masura full text in Arabic with English transliteration and meaning, line by line. When to recite it in Salah — after Attahiyat and Durood, before Salam.",
     category: "Dhikr & Duas",
     date: "2026-07-27",
-    updatedAt: "2026-11-03",
+    updatedAt: "2026-12-26",
     readTime: "10 min",
     keywords: [
       "dua e masura",
@@ -2018,7 +2018,7 @@ export const blogPosts: BlogPost[] = [
       "Salat al-Janazah (funeral prayer) step-by-step: four takbirs, Al-Fatiha, salawat, dua for the deceased, etiquette, and FAQs for confident participation.",
     category: "Islamic Knowledge",
     date: "2026-07-27",
-    updatedAt: "2026-07-27",
+    updatedAt: "2026-12-26",
     readTime: "11 min",
     keywords: [
       "salatul janazah",
@@ -2039,7 +2039,7 @@ export const blogPosts: BlogPost[] = [
       "Sajdah Tilawat (Tilawah) dua in Arabic with transliteration and English meaning — when it is required and how to perform the prostration of recitation.",
     category: "Dhikr & Duas",
     date: "2026-07-27",
-    updatedAt: "2026-11-03",
+    updatedAt: "2026-12-26",
     readTime: "10 min",
     keywords: [
       "sajdah tilawat dua",
@@ -2060,7 +2060,7 @@ export const blogPosts: BlogPost[] = [
       "Practical duas and routines for Muslims living abroad: travel remembrance, homesickness anchors, child identity tips, and calm habits that survive relocation.",
     category: "Dhikr & Duas",
     date: "2026-07-27",
-    updatedAt: "2026-07-27",
+    updatedAt: "2026-12-26",
     readTime: "10 min",
     keywords: [
       "dua for muslims living abroad",
@@ -2081,7 +2081,7 @@ export const blogPosts: BlogPost[] = [
       "Quran classes for expat families: timezone-aware online 1-to-1 lessons, travel-week protocols, Gulf starting points (UAE & Qatar), and a free trial path.",
     category: "Kids & Parenting",
     date: "2026-07-27",
-    updatedAt: "2026-07-27",
+    updatedAt: "2026-12-26",
     readTime: "11 min",
     keywords: [
       "quran classes for expat families",
@@ -2725,7 +2725,7 @@ export const blogPosts: BlogPost[] = [
       "Barakallah (بارك الله) means 'May Allah bless'. How to reply to a man or woman (Wa feek, Wa feeki), Barakallahu feek explained, with Arabic and examples.",
     category: "Dhikr & Duas",
     date: "2026-08-03",
-    updatedAt: "2026-11-03",
+    updatedAt: "2026-12-26",
     readTime: "10 min",
     keywords: [
       "barakallah meaning",
@@ -2788,7 +2788,7 @@ export const blogPosts: BlogPost[] = [
       "Wazifa meaning: a regular daily dhikr or dua. What counts as an authentic wazifa, Sunnah adhkar to use, fake 'wazifa' red flags and a simple 7-day start.",
     category: "Dhikr & Duas",
     date: "2026-08-04",
-    updatedAt: "2026-10-12",
+    updatedAt: "2026-12-26",
     readTime: "16 min",
     keywords: [
       "what is wazifa in islam",

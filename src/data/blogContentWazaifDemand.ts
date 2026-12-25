@@ -41,19 +41,6 @@ export const wazaifDemandBlogContent: Record<string, { style: string; content: s
             <p><strong>What is Wazifa in Islam?</strong> A wazifa (Arabic: <em>وَظِيفَة</em>) is a structured daily spiritual assignment of authentic Quranic surahs, ayahs, or Prophetic supplications recited consistently for spiritual elevation, seeking forgiveness, or protection. <strong>Rules:</strong> It must strictly align with authentic Sunnah sources rather than superstitious, fabricated guaranteed rituals.</p>
           </div>
 
-          <div class="audio-card">
-            <strong>Pronunciation &amp; Audio Guide:</strong>
-            <p>Listen and learn correct pronunciation of daily Sunnah wazaif, Quranic ayahs, and Tajweed with our qualified Quran teachers. Practice with our <a href="/courses/daily-duas-for-kids">Daily Duas Course</a> or master foundational Arabic letters through <a href="/noorani-qaida">Noorani Qaida</a> and our <a href="/noorani-qaida/guides/practice">Qaida practice guide</a>.</p>
-          </div>
-
-          <div class="pdf-download-card">
-            <div>
-              <strong>Free Daily Authentic Wazaif Checklist (PDF)</strong>
-              <p>Download our verified Sunnah morning, evening, and after-salah adhkar chart with Arabic, transliteration, and English translation. Accessible for international families, including our students in <a href="/locations/online-quran-classes-australia">Australia</a>.</p>
-            </div>
-            <a href="/noorani-qaida" class="pdf-download-btn">Free PDF Guide</a>
-          </div>
-
           <h2>Common Spelling Variants</h2>
           <p>You may encounter this term written in various English spellings across books and websites:</p>
           <ul>

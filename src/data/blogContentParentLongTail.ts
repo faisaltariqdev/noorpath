@@ -2615,14 +2615,6 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
 
 
           <p>Week-to-week steadiness abroad matters more than a perfect intensive month you cannot repeat after the next relocation or school term change.</p>
-          <p>Week-to-week steadiness abroad matters more than a perfect intensive month you cannot repeat after the next relocation or school term change.</p>
-          <p>Week-to-week steadiness abroad matters more than a perfect intensive month you cannot repeat after the next relocation or school term change.</p>
-          <p>Week-to-week steadiness abroad matters more than a perfect intensive month you cannot repeat after the next relocation or school term change.</p>
-          <p>Week-to-week steadiness abroad matters more than a perfect intensive month you cannot repeat after the next relocation or school term change.</p>
-          <p>Week-to-week steadiness abroad matters more than a perfect intensive month you cannot repeat after the next relocation or school term change.</p>
-          <p>Week-to-week steadiness abroad matters more than a perfect intensive month you cannot repeat after the next relocation or school term change.</p>
-          <p>Week-to-week steadiness abroad matters more than a perfect intensive month you cannot repeat after the next relocation or school term change.</p>
-          <p>Keep expectations kind: abroad life already asks a lot. A short sincere practice most days will outlast a dramatic plan that only works in weeks without travel.</p>
           <p>Keep expectations kind: abroad life already asks a lot. A short sincere practice most days will outlast a dramatic plan that only works in weeks without travel.</p>
           <h2 id="faq">FAQ</h2>
           <details class="faq-acc"><summary>Is there one special dua only for expats?<span>+</span></summary>
@@ -2700,16 +2692,6 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
 
 
           <p>Week-to-week steadiness abroad matters more than a perfect intensive month you cannot repeat after the next relocation or school term change.</p>
-          <p>Week-to-week steadiness abroad matters more than a perfect intensive month you cannot repeat after the next relocation or school term change.</p>
-          <p>Week-to-week steadiness abroad matters more than a perfect intensive month you cannot repeat after the next relocation or school term change.</p>
-          <p>Week-to-week steadiness abroad matters more than a perfect intensive month you cannot repeat after the next relocation or school term change.</p>
-          <p>Week-to-week steadiness abroad matters more than a perfect intensive month you cannot repeat after the next relocation or school term change.</p>
-          <p>Week-to-week steadiness abroad matters more than a perfect intensive month you cannot repeat after the next relocation or school term change.</p>
-          <p>Week-to-week steadiness abroad matters more than a perfect intensive month you cannot repeat after the next relocation or school term change.</p>
-          <p>Week-to-week steadiness abroad matters more than a perfect intensive month you cannot repeat after the next relocation or school term change.</p>
-          <p>Keep expectations kind: abroad life already asks a lot. A short sincere practice most days will outlast a dramatic plan that only works in weeks without travel.</p>
-          <p>Keep expectations kind: abroad life already asks a lot. A short sincere practice most days will outlast a dramatic plan that only works in weeks without travel.</p>
-          <p>Keep expectations kind: abroad life already asks a lot. A short sincere practice most days will outlast a dramatic plan that only works in weeks without travel.</p>
           <p>Keep expectations kind: abroad life already asks a lot. A short sincere practice most days will outlast a dramatic plan that only works in weeks without travel.</p>
           <h2 id="faq">FAQ</h2>
           <details class="faq-acc"><summary>Can we keep the same tutor when we change countries?<span>+</span></summary>

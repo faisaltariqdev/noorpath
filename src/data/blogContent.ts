@@ -225,19 +225,6 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             </ul>
           </div>
 
-          <div class="audio-card">
-            <strong>Pronunciation &amp; Audio Guide:</strong>
-            <p>Listen to correct Arabic pronunciation of the Kalima Tayyaba with heavy and light letter distinctions. Learn foundational Islamic beliefs in our <a href="/courses/islamic-studies-online">Islamic Studies Online Course</a>, start reading Arabic with our <a href="/courses/noorani-qaida-online">Noorani Qaida online</a> course, or master Tajweed rules through <a href="/courses/tajweed-classes-online">Tajweed classes online</a>.</p>
-          </div>
-
-          <div class="pdf-download-card">
-            <div>
-              <strong>Free 6 Kalimas &amp; Tawheed Guide (PDF)</strong>
-              <p>Download our printable study sheet featuring the Six Kalimas with full Arabic text, transliteration, and English explanations. Recommended for students across North America, including <a href="/online-quran-classes/new-york">New York</a>.</p>
-            </div>
-            <a href="/noorani-qaida" class="pdf-download-btn">Free PDF Guide</a>
-          </div>
-
           <h2>What are the common spelling variants of La ilaha illallah?</h2>
           <p>This fundamental declaration is written with varying transliteration styles in English:</p>
           <ul>
@@ -2283,21 +2270,6 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <div class="word-arabic-hero">جَزَاكَ اللَّهُ خَيْرًا</div>
             <div class="word-roman-hero">Jazāka-llāhu khayran</div>
             <div class="word-meaning-hero">"May Allah reward you with good"</div>
-          </div>
-
-          <div class="audio-card">
-            <div style="font-size:2rem;line-height:1;">🎧</div>
-            <div>
-              <strong>Audio &amp; Pronunciation:</strong> Practice saying <em>JazakAllahu Khayran</em> and <em>Wa Iyyakum</em> clearly. To build accurate letter pronunciation from the basics, start with our <a href="/courses/noorani-qaida-online">Noorani Qaida Online Course</a> or practice on our <a href="/noorani-qaida">interactive Noorani Qaida for kids</a> learning hub. You can also explore specialized <a href="/courses/tajweed-classes-online">Tajweed classes online</a> at NoorPath Academy. For broader manners, enroll in our <a href="/courses/islamic-studies-online">Islamic Studies Online course</a> for families in the <a href="/locations/online-quran-classes-usa">USA</a> and globally.
-            </div>
-          </div>
-
-          <div class="pdf-download-card">
-            <div>
-              <h3 style="margin:0 0 6px;color:var(--charcoal);">Free JazakAllah &amp; Islamic Greetings PDF Chart</h3>
-              <p style="margin:0;color:var(--muted);font-size:.9rem;">Download our free printable Islamic polite expressions reference sheet with Arabic, transliteration, and exact gender replies.</p>
-            </div>
-            <a href="/islamic-resources" class="pdf-download-btn">📥 Free PDF Download</a>
           </div>
 
           <h2 id="reply-table">How do you reply to Jazakallah Khair in Arabic and English?</h2>
@@ -9720,21 +9692,6 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <div style="font-weight:600;color:var(--charcoal);">"In the name of Allah"</div>
           </div>
 
-          <div class="audio-card">
-            <div style="font-size:2rem;line-height:1;">🎧</div>
-            <div>
-              <strong>Audio &amp; Pronunciation Help:</strong> Practice the correct pronunciation of the Basmalah letter by letter. Master Arabic letters from the ground up on our <a href="/noorani-qaida">Interactive Noorani Qaida</a> and learn letter shapes with the <a href="/noorani-qaida/arabic-letters/alif-baa-family">Noorani Qaida Alif Lesson</a>. For structured memorization, explore our <a href="/hifz-quran-online">Hifz Quran Online Program</a> for learners in <a href="/locations/online-quran-classes-canada">Canada</a> and worldwide.
-            </div>
-          </div>
-
-          <div class="pdf-download-card">
-            <div>
-              <h3 style="margin:0 0 6px;color:var(--charcoal);">Free Printable Bismillah &amp; Daily Duas PDF</h3>
-              <p style="margin:0;color:var(--muted);font-size:.9rem;">Download our free printable daily Islamic adhkar card featuring Bismillah, morning &amp; evening duas, and eating etiquettes for children.</p>
-            </div>
-            <a href="/islamic-resources" class="pdf-download-btn">📥 Free PDF Download</a>
-          </div>
-
           <h2 id="variants">What are the common spelling variants of Bismillah?</h2>
           <p>You may see this phrase transliterated in multiple ways across books and internet searches: <strong>Bismillah</strong>, <strong>Bismillāh</strong>, <strong>Bismi Allah</strong>, <strong>Bismillah ir-Rahman ir-Raheem</strong>, <strong>Bismillahi Rahmani Raheem</strong>, <strong>Basmalah</strong>, and <strong>Bismilla</strong>. All refer to the noble opening of Quranic surahs and daily Sunnah adhkar.</p>
 
@@ -9845,7 +9802,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div class="highlight-box" style="margin-top:32px;">
             <strong>Want your child to learn Bismillah, Quran, and Islamic manners with a patient tutor at NoorPath Academy?</strong><br>
-            NoorPath Academy matches students with native Arabic and Quran tutors for 1-on-1 personalized lessons. Learn correct pronunciation in our <a href="/courses/noorani-qaida-online" style="color:var(--emerald);font-weight:700;">Noorani Qaida course</a>, master recitation in <a href="/courses/tajweed-classes-online" style="color:var(--emerald);font-weight:700;">online Tajweed classes</a>, or enroll in our <a href="/hifz-quran-online" style="color:var(--emerald);font-weight:700;">online Hifz program</a>.<br><br>
+            NoorPath Academy matches students with Quran tutors for 1-on-1 personalized lessons. Learn correct pronunciation in our <a href="/courses/noorani-qaida-online" style="color:var(--emerald);font-weight:700;">Noorani Qaida course</a>, master recitation in <a href="/courses/tajweed-classes-online" style="color:var(--emerald);font-weight:700;">online Tajweed classes</a>, or enroll in our <a href="/hifz-quran-online" style="color:var(--emerald);font-weight:700;">online Hifz program</a>.<br><br>
             <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Book a free trial Quran class →</a> · <a href="/pricing" style="color:var(--emerald);font-weight:700;">See simple pricing plans →</a>
           </div>
 

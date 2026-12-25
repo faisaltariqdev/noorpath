@@ -45,19 +45,6 @@ export const prayerRecitationBlogContent: Record<string, { style: string; conten
   </ul>
 </div>
 
-<div class="audio-card">
-  <strong>Pronunciation &amp; Audio Guide:</strong>
-  <p>Master the exact Arabic pronunciation and Tajweed of Dua-e-Masura with native Arabic and experienced Quran tutors at NoorPath Academy. Learn proper articulation of letters through <a href="/courses/tajweed-classes-online">online Tajweed classes</a>, practice reading foundations with our free <a href="/noorani-qaida/games">Noorani Qaida Games &amp; Quizzes</a>, master <a href="/noorani-qaida">Noorani Qaida</a>, and practice throat letters with our <a href="/noorani-qaida/tajweed#makharij">Makharij guide</a>.</p>
-</div>
-
-<div class="pdf-download-card">
-  <div>
-    <strong>Free Dua-e-Masura Printable Card (PDF)</strong>
-    <p>Download our pocket prayer card with full Tashahhud, Durood Ibrahim, and Dua-e-Masura with Arabic, transliteration, and English translation. Popular among Muslim families in the <a href="/locations/online-quran-classes-uk">UK</a>.</p>
-  </div>
-  <a href="/noorani-qaida" class="pdf-download-btn">Free PDF Download</a>
-</div>
-
 <h2>What are the common spelling variants of Dua-e-Masura?</h2>
 <p>You may find this prayer written in various English spellings across books and Islamic resources:</p>
 <ul>
@@ -168,10 +155,6 @@ export const prayerRecitationBlogContent: Record<string, { style: string; conten
           <p>Islamic teaching travelled through many regions. South Asian madrasah booklets popularised the label “Dua-e-Masura” for a specific text; other regions emphasise different authentic duas for the same slot in prayer. Both can be valid teaching choices. The practical rule is consistency: one complete dua, reviewed with a teacher, not a collage of internet screenshots.</p>
 
 
-          <p>Take one line today, recite it ten calm times, and revisit tomorrow. Steady worship literacy is built in ordinary weeks — not only in moments of urgency or high emotion.</p>
-          <p>If you share this with family, practise together once, then let each person rehearse privately so nobody feels tested in public.</p>
-          <p>If you share this with family, practise together once, then let each person rehearse privately so nobody feels tested in public.</p>
-          <p>Keep a simple notebook line: date, text practised, and one pronunciation target for the next session with a teacher.</p>
           
           <h2 id="chunking">Chunking script for the first three days</h2>
           <table class="np-table">
@@ -185,13 +168,8 @@ export const prayerRecitationBlogContent: Record<string, { style: string; conten
           <p>Think of prayer texts as a stack: opening takbir habits, Al-Fatiha, short surah, Attahiyat, salawat, then this dua. Skipping the middle layers makes the top layer unstable. If your Fatiha is shaky, repair that before obsessing over speed in Dua-e-Masura. A tutor can sequence this kindly in live lessons.</p>
 
 
-          <p>Return to this page whenever you need the Arabic in one calm place — accuracy and humility matter more than finishing the memorisation in a single evening.</p>
           <p>When you can, ask a qualified tutor to listen once — a two-minute correction early prevents years of mumbled habit.</p>
-          <p>Additional calm repetition on day 4 should focus on clarity of each word, not on increasing speed or volume.</p>
-          <p>Additional calm repetition on day 5 should focus on clarity of each word, not on increasing speed or volume.</p>
-          <p>Additional calm repetition on day 6 should focus on clarity of each word, not on increasing speed or volume.</p>
           <p><strong>Reciting the duas of salah correctly starts with reading Arabic properly.</strong> Children can learn with <a href="/online-quran-classes-for-kids">online Quran classes for kids</a>, and adults who never learned can begin with <a href="/online-quran-for-beginners">Quran lessons for beginners</a>.</p>
-          <h2 id="faq">Frequently asked questions</h2>
           <div class="tldr-box">
             <h2>TL;DR</h2>
             <p>Dua-e-Masura is the Sunnah supplication recited in the final sitting of Salah immediately after Tashahhud and Durood Ibrahim before making salam. Taught by the Prophet ﷺ to Abu Bakr (ra), it asks Allah for comprehensive forgiveness and mercy.</p>
@@ -286,10 +264,6 @@ export const prayerRecitationBlogContent: Record<string, { style: string; conten
           <p>Related prayer literacy: <a href="/blog/inna-lillahi-wa-inna-ilayhi-rajiun-meaning">Inna lillahi wa inna ilayhi rajiun</a> for the words Muslims say upon hearing of a death.</p>
 
 
-          <p>Take one line today, recite it ten calm times, and revisit tomorrow. Steady worship literacy is built in ordinary weeks — not only in moments of urgency or high emotion.</p>
-          <p>If you share this with family, practise together once, then let each person rehearse privately so nobody feels tested in public.</p>
-          <p>If you share this with family, practise together once, then let each person rehearse privately so nobody feels tested in public.</p>
-          <p>Keep a simple notebook line: date, text practised, and one pronunciation target for the next session with a teacher.</p>
           
           <h2 id="imam-follow">Golden rule: follow the imam</h2>
           <p>Janazah gatherings include people from many backgrounds. Some raise hands for every takbir; some do not. Some make a longer dua after the third takbir; some keep it short. Arguing in the row helps nobody. Make your intention, follow the imam’s takbirs, and keep your heart in dua. Learn preferred details later with a teacher, not during the prayer.</p>
@@ -299,7 +273,6 @@ export const prayerRecitationBlogContent: Record<string, { style: string; conten
           <p>Grief shrinks memory. If Arabic leaves you in the moment, still stand with the community and ask Allah for mercy in the language of your heart between takbirs as your teachers permit. Afterwards, slowly rebuild a short memorised Arabic dua so next time you have both presence and words.</p>
 
 
-          <p>Return to this page whenever you need the Arabic in one calm place — accuracy and humility matter more than finishing the memorisation in a single evening.</p>
           <h2 id="faq">Frequently asked questions</h2>
           <details class="faq-acc"><summary>Is there ruku or sujood in Janazah prayer?<span>+</span></summary>
             <p>No. The funeral prayer is performed standing with takbirs; it does not include bowing or prostration like the daily prayers.</p>
@@ -402,10 +375,6 @@ export const prayerRecitationBlogContent: Record<string, { style: string; conten
           <p>Posture memory matters. Flashcards alone often fail when the forehead reaches the ground.</p>
 
 
-          <p>Take one line today, recite it ten calm times, and revisit tomorrow. Steady worship literacy is built in ordinary weeks — not only in moments of urgency or high emotion.</p>
-          <p>If you share this with family, practise together once, then let each person rehearse privately so nobody feels tested in public.</p>
-          <p>If you share this with family, practise together once, then let each person rehearse privately so nobody feels tested in public.</p>
-          <p>Keep a simple notebook line: date, text practised, and one pronunciation target for the next session with a teacher.</p>
           
           <h2 id="listening">If you hear a sajdah verse while listening</h2>
           <p>Sometimes you are listening to a reciter (in person or recording) when a sajdah verse occurs. Schools differ on whether a listener should perform sajdah tilawah in that situation. Do not invent a rule from a blog. Ask your local teacher what they recommend for common cases: mosque recitation, Quran class, and recordings at home.</p>
@@ -415,12 +384,7 @@ export const prayerRecitationBlogContent: Record<string, { style: string; conten
           <p>Hifz students meet sajdah verses more often. Agree a class protocol with the tutor: who says the takbir, whether students all go to sajdah, and how quickly to resume. Clear protocol prevents awkward mid-lesson confusion.</p>
 
 
-          <p>Return to this page whenever you need the Arabic in one calm place — accuracy and humility matter more than finishing the memorisation in a single evening.</p>
           <p>When you can, ask a qualified tutor to listen once — a two-minute correction early prevents years of mumbled habit.</p>
-          <p>Additional calm repetition on day 4 should focus on clarity of each word, not on increasing speed or volume.</p>
-          <p>Additional calm repetition on day 5 should focus on clarity of each word, not on increasing speed or volume.</p>
-          <p>Additional calm repetition on day 6 should focus on clarity of each word, not on increasing speed or volume.</p>
-          <p>Additional calm repetition on day 7 should focus on clarity of each word, not on increasing speed or volume.</p>
           <div class="tldr-box">
             <h2>TL;DR</h2>
             <p>Sajdah Tilawat is the prostration of recitation performed upon reading or hearing marked sajdah verses in the Quran. Recite 'Sajada wajhiya lilladhi khalaqahu...' or the familiar sajdah tasbeeh, expressing physical humility before Allah.</p>

@@ -484,21 +484,6 @@ export const searchDemandBlogContent: Record<string, { style: string; content: s
   <p class="trans-en"><strong>English:</strong> May Allah bless. / May Allah grant barakah.</p>
 </div>
 
-<div class="audio-card">
-  <div style="font-size:2rem;line-height:1;">🎧</div>
-  <div>
-    <strong>Audio &amp; Pronunciation Help:</strong> Hear the difference between <em>Bārakallāhu Fīk</em> and related expressions. Learn Arabic vowels with our <a href="/noorani-qaida/lessons/fatha">Noorani Qaida Fatha Lesson</a> and master letters on the <a href="/noorani-qaida">Interactive Noorani Qaida</a>. To learn Quranic recitation rules, enroll in our <a href="/courses/tajweed-classes-online">online Tajweed classes</a> at NoorPath Academy.
-  </div>
-</div>
-
-<div class="pdf-download-card">
-  <div>
-    <h3 style="margin:0 0 6px;color:var(--charcoal);">Free Printable Barakallah &amp; Dua Replies PDF</h3>
-    <p style="margin:0;color:var(--muted);font-size:.9rem;">Download our free, printable Islamic phrases chart with full Arabic text, transliteration, and exact gender replies.</p>
-  </div>
-  <a href="/islamic-resources" class="pdf-download-btn">📥 Free PDF Download</a>
-</div>
-
 <h2 id="variants">What are the common spelling variants of Barakallah?</h2>
           <p>You may encounter this Islamic blessing written across texts and online discussions as: <strong>Barakallah</strong>, <strong>BarakAllah</strong>, <strong>Barak Allah</strong>, <strong>Barakallahu Feek</strong>, <strong>Barakallahu Feekum</strong>, and <strong>Allahumma Barik</strong>. They all ask Allah to bestow His divine barakah (blessings, increase, and protection).</p>
 

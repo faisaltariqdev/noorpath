@@ -1153,21 +1153,6 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
             <p class="trans-en">"All greetings, prayers and pure words are for Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that none has the right to be worshipped except Allah, and I bear witness that Muhammad is His servant and Messenger."</p>
           </div>
 
-          <div class="audio-card">
-            <div style="font-size:2rem;line-height:1;">🎧</div>
-            <div>
-              <strong>Audio &amp; Pronunciation Guide:</strong> Listen and repeat each phrase slowly to master the soft and heavy throat letters. Strengthen letter recognition with our <a href="/courses/noorani-qaida-online">Noorani Qaida online</a> foundation course, play our free <a href="/noorani-qaida/games">Noorani Qaida Games &amp; Quizzes</a> to practice letter sounds and vowels, and learn letter articulation points in the <a href="/noorani-qaida/tajweed#makharij">Makharij Pronunciation Guide</a>. For personalized feedback, explore our experienced <a href="/courses/tajweed-classes-online">Tajweed classes online</a> at NoorPath Academy for families worldwide.
-            </div>
-          </div>
-
-          <div class="pdf-download-card">
-            <div>
-              <h3 style="margin:0 0 6px;color:var(--charcoal);">Free Printable Attahiyat PDF Guide</h3>
-              <p style="margin:0;color:var(--muted);font-size:.9rem;">Download our free printable Tashahhud sheet with clear Arabic script, transliteration, and English translation for kids and beginners.</p>
-            </div>
-            <a href="/islamic-resources" class="pdf-download-btn">📥 Free PDF Download</a>
-          </div>
-
           <h2 id="variants">What are the common spelling variants of Attahiyat?</h2>
           <p>You may encounter this essential prayer invocation written under several spelling variants in books and searches: <strong>Attahiyat</strong>, <strong>At-Tahiyyat</strong>, <strong>At-Tahiyyaatu</strong>, <strong>Tashahhud</strong>, <strong>Tashahud</strong>, and <strong>Attahiyatu Lillahi</strong>. They all refer to the same identical Sunnah recitation recorded in Sahih al-Bukhari (831) and Sahih Muslim (402).</p>
 
@@ -1267,19 +1252,6 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
               <li>The Quranic verse reminds travelers that human mobility relies entirely on Allah's divine facilitation.</li>
               <li>One authentic supplication applies equally to cars, airplanes, trains, and maritime travel.</li>
             </ul>
-          </div>
-
-          <div class="audio-card">
-            <strong>Pronunciation &amp; Audio Guide:</strong>
-            <p>Listen and perfect your pronunciation of the Sunnah travel dua with experienced Quran tutors at NoorPath Academy. Learn essential supplications with our <a href="/courses/noorani-qaida-online">Noorani Qaida online</a> course, master Tajweed rules with our <a href="/courses/tajweed-classes-online">Tajweed classes online</a>, or explore vowel rules in the <a href="/noorani-qaida/lessons/fatha">Fatha lesson guide</a>.</p>
-          </div>
-
-          <div class="pdf-download-card">
-            <div>
-              <strong>Free Printable Travel Dua Card (PDF)</strong>
-              <p>Download our printable car visor &amp; luggage tag travel dua cards with Arabic, transliteration, English translation, and return journey supplications. Trusted by thousands of families in the <a href="/locations/online-quran-classes-usa">USA</a>.</p>
-            </div>
-            <a href="/noorani-qaida" class="pdf-download-btn">Free PDF Download</a>
           </div>
 
           <h2>What are the common spelling variants of Safar ki dua?</h2>
