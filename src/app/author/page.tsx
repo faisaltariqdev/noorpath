@@ -37,6 +37,7 @@ export default function AuthorsIndexPage() {
               src="/assets/faisal-tariq-founder.png"
               alt="Faisal Tariq"
               fill
+              sizes="128px"
               className="object-cover"
             />
           </div>

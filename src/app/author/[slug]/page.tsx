@@ -143,6 +143,7 @@ export default async function AuthorProfilePage({ params }: Props) {
                 src={author.image}
                 alt={author.name}
                 fill
+                sizes="176px"
                 className="object-cover"
                 priority
               />
