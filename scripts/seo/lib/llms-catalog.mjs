@@ -640,7 +640,6 @@ export const BLOG_CLUSTERS = [
     heading: "Online Quran Learning Guides",
     items: [
       { slug: "benefits-of-online-quran-classes", label: "Benefits of online Quran classes" },
-      { slug: "why-online-quran-classes-are-ideal-for-busy-muslim-families", label: "Why online Quran classes suit busy Muslim families (guest post)" },
       { slug: "is-online-quran-learning-as-effective-as-in-person", label: "Online vs in-person Quran learning" },
       { slug: "how-to-choose-online-quran-teacher", label: "How to choose an online Quran teacher" },
       { slug: "questions-to-ask-before-booking-a-quran-tutor", label: "Questions before booking a Quran tutor" },

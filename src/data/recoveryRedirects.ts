@@ -42,6 +42,8 @@ export const RECOVERY_REDIRECTS: Record<string, string> = {
       "/noorani-qaida/tajweed",
     ]),
   ),
+  // Guest post for another Quran academy, removed on the owner's request (29 Dec 2026).
+  "/blog/why-online-quran-classes-are-ideal-for-busy-muslim-families": "/blog/quran-lessons-for-busy-parents",
 };
 
 /** Phase 1b: thin native-language pages (English lessons only), no traffic and no backlinks. */

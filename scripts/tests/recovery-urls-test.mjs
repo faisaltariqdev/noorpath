@@ -102,6 +102,7 @@ test("built _redirects has the recovery 301s and no 410 path", { skip: !OUT && "
     ["/author/founder", "/author/faisal-tariq"],
     ["/noorani-qaida/tajweed/makharij", "/noorani-qaida/tajweed"],
     ["/noorani-qaida/tajweed/waqf", "/noorani-qaida/tajweed"],
+    ["/blog/why-online-quran-classes-are-ideal-for-busy-muslim-families", "/blog/quran-lessons-for-busy-parents"],
   ]) {
     assert.ok(redirects.split("\n").includes(`${from} ${to} 301`), `missing 301 ${from} -> ${to}`);
     assert.ok(!existsSync(join(OUT, `${from.slice(1)}.html`)), `${from} still built`);
