@@ -46,9 +46,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: rebuilt.metaDescription,
       keywords: [rebuilt.primaryKeyword, ...rebuilt.secondaryKeywords, ...getCityKeywords(c)],
       alternates: {
-        canonical: isCityIndexable(c.slug)
-          ? `https://www.noorpath.online/online-quran-classes/${c.slug}`
-          : `https://www.noorpath.online/locations/${c.countrySlug}`,
+        canonical: `https://www.noorpath.online/online-quran-classes/${c.slug}`,
       },
       ...(isCityIndexable(c.slug) ? {} : { robots: { index: false, follow: true } }),
       openGraph: {
@@ -73,11 +71,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     guide?.description ??
     `Online Quran classes in ${c.city} for kids and adults — live ${oneToOne} Noorani Qaida, Tajweed and Hifz lessons. Request a preferred ${c.timezone} time, subject to tutor matching.`;
   const indexable = isCityIndexable(c.slug);
-  // Thin template cities: noindex + canonical to country hub so Google consolidates signals
-  // away from near-duplicate city URLs (GSC still shows pre-noindex crawls until recrawl).
-  const canonical = indexable
-    ? `https://www.noorpath.online/online-quran-classes/${c.slug}`
-    : `https://www.noorpath.online/locations/${c.countrySlug}`;
+  // Every city page names itself as canonical. Thin template cities are kept out of Google by
+  // noindex alone: a canonical to the country hub would send a second, conflicting instruction.
+  const canonical = `https://www.noorpath.online/online-quran-classes/${c.slug}`;
   return {
     title: {
       absolute: strengthenGeoTitle(`Online Quran Classes in ${c.city} — Live 1-on-1`),
@@ -175,7 +171,7 @@ export default async function CityPage({ params }: Props) {
         },
       },
       // Page-level Course is emitted only for indexable cities. Thin template cities are
-      // noindex + canonicalised to the country hub, so giving them their own Course entity
+      // noindex, so giving them their own Course entity
       // would scale near-duplicate markup across URLs that should not rank on their own.
       ...(indexable
         ? [
