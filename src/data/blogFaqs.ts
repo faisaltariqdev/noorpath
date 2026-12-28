@@ -194,7 +194,6 @@ const rawBlogFaqs: Record<string, BlogFaqSchema> = {
   },
 
   "online-quran-classes-cost-pricing-guide": {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much do online Quran classes cost per month?", "acceptedAnswer": {"@type": "Answer", "text": "Most families pay $30–$80 per month for two 30-minute 1-on-1 classes per week with an experienced tutor. Hifz programs cost $60–$150/month because they need 4–5 sessions weekly, while group classes can be as low as $25/month but progress is slower."}}, {"@type": "Question", "name": "How much does a Quran teacher charge per hour?", "acceptedAnswer": {"@type": "Answer", "text": "Online certified Quran teachers typically cost $8–$25 per hour depending on certification (Ijazah/Al-Azhar), course type and 1-on-1 vs group format. In-person home tutors in the UK/US charge $20–$40 per hour, roughly double the online rate."}}, {"@type": "Question", "name": "Do online Quran academies offer family discounts?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — reputable academies discount siblings: typically 15% off for 2 children, 20% for 3, and 25% for 4 or more, with each child still getting their own 1-on-1 class at their own level."}}, {"@type": "Question", "name": "Are cheap Quran classes worth it?", "acceptedAnswer": {"@type": "Answer", "text": "Be cautious with very cheap offers: unverified 'certified' claims, no free trial, and $20/month Hifz programs are red flags. A fair price with a verifiable Ijazah-holding tutor and a free trial class is the better long-term value."}}]},
-  "learn-quran-as-an-adult-never-too-late": {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Am I too old to learn the Quran?", "acceptedAnswer": {"@type": "Answer", "text": "No. Adults at 25, 40, 60 and beyond successfully learn to read the Quran every year. Most adult beginners go from zero Arabic to reading the mushaf in 6–12 months with two 30-minute 1-on-1 classes per week plus 10 minutes of daily practice."}}, {"@type": "Question", "name": "How long does it take an adult to learn to read Quran?", "acceptedAnswer": {"@type": "Answer", "text": "Typically 6–12 months: 4–8 weeks for the Arabic letters, 2–4 months of Noorani Qaida, then 4–7 months building fluency and basic Tajweed with a live tutor correcting pronunciation."}}, {"@type": "Question", "name": "I'm embarrassed that I never learned Quran — what should I do?", "acceptedAnswer": {"@type": "Answer", "text": "Private 1-on-1 online classes solve this: no group, no audience, just one patient tutor who teaches adult beginners every day. Nobody else sees your class, and the Hadith promises double reward for the one who recites with difficulty."}}, {"@type": "Question", "name": "Can women learn Quran with a female teacher online?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Experienced female tutors (Hafiza) teach adult sisters in fully private one-on-one sessions, with morning, evening and weekend slots available in every timezone."}}]},
   "new-muslim-guide-to-reading-quran": {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where should a new Muslim start reading the Quran?", "acceptedAnswer": {"@type": "Answer", "text": "Start with a clear English translation (such as The Clear Quran) beginning at Surah Al-Fatiha and Juz 30 — the short surahs. In parallel, begin learning the Arabic letters so you can eventually recite the original text. Understanding and recitation are two separate tracks."}}, {"@type": "Question", "name": "Which surahs should a new Muslim learn first?", "acceptedAnswer": {"@type": "Answer", "text": "Learn Surah Al-Fatiha first (required in every prayer), then Surah Al-Ikhlas and Surah An-Nas. These three short surahs are enough to pray correctly while you continue learning."}}, {"@type": "Question", "name": "How long does it take a convert to learn to read Arabic?", "acceptedAnswer": {"@type": "Answer", "text": "Most new Muslims learn the 28 Arabic letters in 4–8 weeks, complete Noorani Qaida in 2–4 months, and read directly from the mushaf within 6–12 months with two lessons per week."}}, {"@type": "Question", "name": "Are there Quran teachers who specialise in new Muslims?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Revert-friendly tutors explain everything from zero with no assumed knowledge, in private 1-on-1 classes where any question is welcome. Mention you are a new Muslim when booking a free trial and you will be matched accordingly."}}]},
   "online-quran-classes-usa-kids-guide": {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are online Quran classes available in all US timezones?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — live 1-on-1 classes run in EST, CST, MST and PST, with popular after-school slots between 4–8 PM local time and weekend morning options. Early-morning before-school slots are also possible."}}, {"@type": "Question", "name": "How much do online Quran classes cost in the USA?", "acceptedAnswer": {"@type": "Answer", "text": "US families typically pay $35–$80 per month for two 1-on-1 classes per week. In-person home tutors cost $25–$50 per hour — roughly 3–5× more. Sibling discounts of 15–25% are standard at reputable academies."}}, {"@type": "Question", "name": "Should my child do online Quran classes or Sunday school?", "acceptedAnswer": {"@type": "Answer", "text": "They complement each other: Sunday school provides community and Islamic environment, while 1-on-1 online classes produce actual reading fluency because your child recites the entire lesson every session. Many US families keep both."}}, {"@type": "Question", "name": "How do I keep my child safe in online Quran classes?", "acceptedAnswer": {"@type": "Answer", "text": "Use academies that teach only on Zoom/Google Meet, allow parents to observe any session unannounced, verify tutor credentials on request, offer female tutors for daughters, and send written weekly progress reports."}}]},
   "how-to-choose-online-quran-teacher": {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I know if an online Quran teacher is qualified?", "acceptedAnswer": {"@type": "Answer", "text": "Ask exactly which scholar or institution issued their Ijazah or degree (e.g. Al-Azhar) and request proof. In the trial class, recite a verse with one deliberate mistake — a qualified teacher catches and corrects it instantly."}}, {"@type": "Question", "name": "What are red flags when choosing a Quran academy?", "acceptedAnswer": {"@type": "Answer", "text": "Major red flags: no free trial, unverifiable 'certified' claims, demands for 6–12 months payment upfront, a different teacher after payment than in the trial, no written progress reports, and any tutor contacting your child outside class hours."}}, {"@type": "Question", "name": "Should the trial class teacher be the permanent teacher?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — always confirm this before paying. The 'demo teacher' bait-and-switch, where a skilled tutor takes the trial but a weaker one teaches after payment, is the most common complaint against low-quality academies."}}, {"@type": "Question", "name": "What questions should I ask before booking Quran classes?", "acceptedAnswer": {"@type": "Answer", "text": "Ask: who certified the tutor, will the trial teacher stay permanent, what is the 3-month learning plan, how is progress reported, what is the make-up class policy, can parents observe sessions, and is pricing monthly rolling with sibling discounts."}}]},
@@ -1737,36 +1736,6 @@ const rawBlogFaqs: Record<string, BlogFaqSchema> = {
       },
     ],
   },
-  "online-quran-classes-for-homeschool-families": {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Can homeschool families use the same online Quran service as school families?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes. Matching uses level, timezone and preferences — not school type. Share flexible daytime windows if evenings are crowded.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Should the parent teach Tajweed at home?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Support recognition and routine. Leave uncertain articulation to a tutor rather than inventing sounds.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "How do we budget as a homeschool household?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Compare published USD plans and choose the lightest sustainable frequency. Sibling discounts may apply when published — ask after the trial.",
-        },
-      },
-    ],
-  },
   "weekend-quran-classes-for-nordic-families": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -1801,82 +1770,6 @@ const rawBlogFaqs: Record<string, BlogFaqSchema> = {
         acceptedAnswer: {
           "@type": "Answer",
           text: "Classes are taught in clear, friendly English, which fits Nordic-born children attending local schools. Arabic or Urdu instruction can also be requested upon registration.",
-        },
-      },
-    ],
-  },
-  "after-school-quran-classes-for-kids-in-india": {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Are after-school online Quran classes suitable for kids in India?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes when a recurring IST window fits homework and the child can focus. Suitability is confirmed through a free trial and tutor matching. NoorPath teaches online only — not an Indian campus.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Should my child start Hifz after school immediately?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Only if reading foundations are already stable. Many children need Noorani Qaida or fluent reading first. Ask for an honest placement in the trial.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Can we request a female tutor for a daughter in India?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes. State the preference when booking. Female tutor and IST availability are confirmed after matching.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Is one class a week enough for after-school Quran in India?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "It can maintain progress with short daily home practice. Faster goals usually need more live time — choose what your calendar can repeat for months.",
-        },
-      },
-    ],
-  },
-  "balancing-school-and-online-quran-in-pakistan": {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Can online Quran classes fit around Pakistani school hours?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes — request morning, after-school, evening or weekend PKT windows. Exact recurring times are confirmed after tutor matching.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Should we stop the local madrasah if we go online?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Not automatically. Many families keep community learning and add online one-to-one for correction. Align goals so the child is not pulled in two directions.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "What if internet drops mid-lesson in Pakistan?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Have a backup connection plan where possible and contact support through published channels. Ask about make-up rules during the trial conversation.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Is NoorPath a Pakistan campus?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "No. NoorPath is an online academy. Location pages describe timezone and scheduling context for families in Pakistan — not physical branches.",
         },
       },
     ],

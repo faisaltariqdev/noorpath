@@ -492,25 +492,6 @@ export default function RebuiltCountryView({ data, pageUrl }: Props) {
                     📖 UK Timezone-Friendly Classes Guide →
                   </Link>
                 )}
-                {data.slug === "online-quran-classes-pakistan" && (
-                  <Link
-                    href="/blog/balancing-school-and-online-quran-in-pakistan"
-                    style={{
-                      display: "inline-flex",
-                      alignItems: "center",
-                      gap: 6,
-                      background: "rgba(201,146,42,.08)",
-                      color: "var(--charcoal, #0f172a)",
-                      padding: "8px 16px",
-                      borderRadius: 8,
-                      fontSize: ".85rem",
-                      fontWeight: 600,
-                      textDecoration: "none",
-                    }}
-                  >
-                    📖 Balancing School &amp; Quran in Pakistan →
-                  </Link>
-                )}
                 <Link
                   href="/locations"
                   style={{

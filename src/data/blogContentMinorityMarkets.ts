@@ -61,48 +61,6 @@ export const minorityMarketsBlogContent: Record<string, { style: string; content
           <p>Busy-parent Quran learning is a rhythm, not a sprint. Protect one live hour and a tiny daily echo, then let months of steadiness do the work.</p>
           <p>If motivation drops, shorten sessions before cancelling the plan. Children remember the emotional climate of the home more than any single intensive weekend.</p>`,
   },
-  "online-quran-classes-for-homeschool-families": {
-    style: S,
-    content: `<p><strong>Online Quran classes for homeschool families</strong> work best when Quran has a clear place in the weekly timetable — not when it is squeezed into leftover energy after every other subject.</p>
-
-          <div class="highlight-box">
-            <strong>Core idea:</strong> Treat live one-to-one Quran as a specialist lesson. Homeschool parents own the schedule and environment; the tutor owns modelling and correction. Start with a <a href="/free-quran-classes-online">free trial</a> to confirm level and rapport.
-          </div>
-
-          <h2 id="why-online">Why homeschoolers choose live online Quran</h2>
-          <p>Homeschool days are flexible but still finite. A recurring online tutor adds accountability and accurate Arabic listening without requiring a local specialist. Prefer live correction over recorded-only products when pronunciation matters.</p>
-
-          <h2 id="timetable">Place Quran on the timetable</h2>
-          <ul>
-            <li>Same clock time most weeks</li>
-            <li>Before the child’s hardest secular subject when possible</li>
-            <li>Device ready five minutes early</li>
-            <li>Parent nearby for younger learners</li>
-          </ul>
-          <p>Between lessons, short recognition practice on the <a href="/noorani-qaida">Interactive Noorani Qaida</a> hub can warm letters without turning the parent into an examiner.</p>
-
-          <h2 id="courses">Course fit for homeschoolers</h2>
-          <p>Beginners: Noorani Qaida. Readers: Quran reading and Tajweed. Memorisation: Hifz only when reading is stable. Faith basics: Islamic studies as a separate or combined request. See <a href="/online-quran-classes-for-kids">kids classes</a> and <a href="/courses">courses</a> for scope — enrolment still depends on matching.</p>
-
-          <h2 id="minority">Homeschooling in minority countries</h2>
-          <p>Families in Dublin, Auckland, Oslo, Helsinki or Copenhagen may combine home education with thin mosque programmes. See the <a href="/locations/online-quran-classes-ireland">Ireland</a> and <a href="/locations/online-quran-classes-new-zealand">New Zealand</a> pages for lesson times, then request a trial and tell us your city.</p>
-
-          <h2 id="safeguarding">Safeguarding at home</h2>
-          <p>Homeschool does not mean unsupervised video. Keep lessons in a family space, arrange communication through the academy, and confirm tutor credentials before ongoing payment.</p>
-
-          <h2 id="faq">FAQ</h2>
-          <details class="faq-acc"><summary>Can homeschool families use the same online Quran service as school families?<span>+</span></summary>
-            <p>Yes. Matching uses level, timezone and preferences — not school type. Share your flexible daytime windows if evenings are crowded.</p>
-          </details>
-          <details class="faq-acc"><summary>Should the parent teach Tajweed at home?<span>+</span></summary>
-            <p>Support recognition and routine. Leave uncertain articulation to a tutor rather than inventing sounds.</p>
-          </details>
-          <details class="faq-acc"><summary>How do we budget as a homeschool household?<span>+</span></summary>
-            <p>Compare <a href="/pricing">published USD plans</a> and choose the lightest sustainable frequency. Sibling discounts may apply when published — ask after the trial.</p>
-          </details>
-          <p>Homeschool Quran plans succeed when the specialist lesson is protected like any other core subject. Book the trial, fix the clock time, and keep home practice short enough to survive busy terms.</p>
-          <p>Return to this guide when the timetable drifts. Adjust one block — not the entire curriculum — so faith learning stays calm and continuous.</p>`,
-  },
   "weekend-quran-classes-for-nordic-families": {
     style: S,
     content: `<p><strong>Weekend Quran classes for Nordic families</strong> help when weekday evenings are full of school, sports clubs, homework, and early darkness in winter. The honest approach is to request a Saturday or Sunday CET/CEST (or EET/EEST) window and confirm availability after matching — not to expect a fixed Nordic weekend timetable published in advance.</p>

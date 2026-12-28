@@ -28,11 +28,17 @@ export const NEW_QAIDA_GUIDES: ExtendedQaidaGuide[] = [
       },
       {
         heading: "Establishing a Calm Ten-Minute Daily Routine",
-        body: "Young children learn language through frequency, not endurance marathons. A focused 10-minute session held five days a week is vastly superior to a stressful 45-minute weekend struggle. Structure the ten minutes intentionally: 2 minutes reviewing yesterday's known letter, 5 minutes introducing one single new concept, and 3 minutes playing a free interactive quiz or tracing game.",
+        body: "Young children learn language through frequency, not endurance marathons. A focused 10-minute session held five days a week is vastly superior to a stressful 45-minute weekend struggle. Structure the ten minutes intentionally: 2 minutes reviewing yesterday's known letter, 5 minutes introducing one single new concept, and 3 minutes playing a free interactive quiz or tracing game. If your child enjoys tracing, follow it with a quick check. Neat tracing does not show that a child knows the letter or can say it.",
+        points: [
+          "Ask your child to point to the letter before saying it",
+          "Mix the new letter with two your child already knows",
+          "Come back to it later in the session, and again on another day",
+          "Finish with something your child can do well",
+        ],
       },
       {
         heading: "How to Correct Mistakes Without Crushing Motivation",
-        body: "When your child makes a pronunciation error, avoid saying 'No, that is wrong!' Instead, reflect the correct sound naturally: 'Ah, you noticed the dots! That one sounds like Seen—listen closely: Sss.' Praise effort, focus, and careful looking rather than demanding flawless native accent immediately. Subtle makharij precision develops gradually through physical maturity and teacher guidance.",
+        body: "When your child makes a pronunciation error, avoid saying 'No, that is wrong!' Instead, reflect the correct sound naturally: 'Ah, you noticed the dots! That one sounds like Seen—listen closely: Sss.' Praise listening, careful looking, trying again and asking for help. Stop if your child becomes tense, starts guessing or loses interest. Write down the difficult letter and ask the teacher about it at the next lesson. Subtle makharij precision develops gradually through physical maturity and teacher guidance.",
       },
       {
         heading: "When to Involve a Certified Quran Teacher",

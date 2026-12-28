@@ -1285,6 +1285,13 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
             <p style="margin-bottom:0;"><a href="/free-quran-classes-online">Book free trial</a> · <a href="/online-quran-classes-for-kids">Kids classes</a> · <a href="/noorani-qaida">Interactive Noorani Qaida</a> · <a href="/pricing">Pricing</a></p>
           </div>
 
+          <h3>Make the lesson easy to keep</h3>
+          <ul>
+            <li>Use the same clock time most weeks</li>
+            <li>Hold the lesson before your child's hardest school subject when you can</li>
+            <li>Have the device ready five minutes early</li>
+          </ul>
+
           <h2 id="burnout">Burnout guards</h2>
           <ul>
             <li>Never stack a new Hifz page on a day with meltdowns or exams</li>

@@ -180,7 +180,7 @@ export const searchDemandBlogContent: Record<string, { style: string; content: s
           </ul>
 
           <h2 id="adults">Adults memorising Juz Amma</h2>
-          <p>Adults succeed with shorter daily sessions and humble placement. If reading is weak, fix letters first. See <a href="/online-quran-classes-for-adults">online Quran classes for adults</a> and <a href="/blog/learn-quran-as-an-adult-never-too-late">learn Quran as an adult</a>.</p>
+          <p>Adults succeed with shorter daily sessions and humble placement. If reading is weak, fix letters first. See <a href="/online-quran-classes-for-adults">online Quran classes for adults</a> and <a href="/blog/learn-quran-online-adult-beginner-guide">the adult beginner guide</a>.</p>
 
           <h2 id="start">Start this week</h2>
           <ol>

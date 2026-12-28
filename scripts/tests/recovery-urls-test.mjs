@@ -103,6 +103,13 @@ test("built _redirects has the recovery 301s and no 410 path", { skip: !OUT && "
     ["/noorani-qaida/tajweed/makharij", "/noorani-qaida/tajweed"],
     ["/noorani-qaida/tajweed/waqf", "/noorani-qaida/tajweed"],
     ["/blog/why-online-quran-classes-are-ideal-for-busy-muslim-families", "/blog/quran-lessons-for-busy-parents"],
+    ["/blog/learn-quran-as-an-adult-never-too-late", "/blog/learn-quran-online-adult-beginner-guide"],
+    ["/blog/online-quran-classes-for-homeschool-families", "/blog/muslim-homeschool-quran-curriculum"],
+    ["/noorani-qaida/guides/for-parents", "/noorani-qaida/guides/how-to-teach-noorani-qaida"],
+    ["/noorani-qaida/guides/practice", "/noorani-qaida/guides/how-to-teach-noorani-qaida"],
+    ["/blog/benefits-of-online-quran-classes", "/blog/is-online-quran-learning-as-effective-as-in-person"],
+    ["/blog/after-school-quran-classes-for-kids-in-india", "/locations/online-quran-classes-india"],
+    ["/blog/balancing-school-and-online-quran-in-pakistan", "/locations/online-quran-classes-pakistan"],
   ]) {
     assert.ok(redirects.split("\n").includes(`${from} ${to} 301`), `missing 301 ${from} -> ${to}`);
     assert.ok(!existsSync(join(OUT, `${from.slice(1)}.html`)), `${from} still built`);

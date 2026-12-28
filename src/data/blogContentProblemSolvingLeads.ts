@@ -332,7 +332,7 @@ export const problemSolvingLeadsBlogContent: Record<string, { style: string; con
 
           <h2 id="shame">Why adults feel embarrassed to learn Quran</h2>
           <p>Unlike children, adults carry decades of identity. Missing a basic skill can feel like failing faith itself — even though the Prophet’s companions included late learners and converts. Group classes amplify fear: rows of fluent reciters, public correction, or aunties asking why you “still” cannot read.</p>
-          <p>For general advice on pace and routes, read <a href="/blog/learn-quran-as-an-adult-never-too-late">learning Quran as an adult</a>.</p>
+          <p>For general advice on pace and routes, read <a href="/blog/learn-quran-online-adult-beginner-guide">the adult beginner guide</a>.</p>
 
           <h2 id="diagnosis">Diagnosis — shame vs other blockers</h2>
           <table class="np-table">

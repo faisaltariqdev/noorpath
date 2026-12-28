@@ -912,17 +912,6 @@ export const blogPosts: BlogPost[] = [
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {
-    slug: "benefits-of-online-quran-classes",
-    title: "Benefits of Online Quran Classes for Kids & Adults",
-    description: "Compare online Quran classes with local classes by lesson format, tutor evidence, scheduling, safeguarding, travel and one-to-one attention.",
-    category: "Online Learning",
-    date: "2025-08-15",
-    readTime: "9 min",
-    keywords: ["benefits of online quran classes","online quran learning benefits","why learn quran online"],
-    excerpt: "Compare online Quran classes with local options across scheduling, travel, one-to-one attention, tutor evidence, safeguarding and learning pace.",
-    author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
-  },
-  {
     slug: "best-age-to-start-quran-learning",
     title: "Best Age to Start Quran Learning — Expert Guide for Parents",
     description: "What is the best age to start Quran classes? Expert guide covering ages 3-14, developmental readiness, and how to begin Quran education for your child.",
@@ -1167,6 +1156,7 @@ export const blogPosts: BlogPost[] = [
     description: "Learn Quran online as an adult beginner: a Noorani Qaida roadmap, 12-week plan, Tajweed tips, a tutor checklist and what affects cost. Never too late.",
     category: "Online Learning",
     date: "2026-06-24",
+    updatedAt: "2026-12-29",
     readTime: "22 min",
     keywords: [
       "learn quran online", "learn quran online as adult", "quran for adults beginners",
@@ -1245,25 +1235,6 @@ export const blogPosts: BlogPost[] = [
     ],
     excerpt:
       "Before booking any academy, parents ask the same question: how much do online Quran classes actually cost? Here is the honest 2026 price breakdown — per class, per month, by course type and country — plus the red flags that mean you are overpaying.",
-    author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
-  },
-  {
-    slug: "learn-quran-as-an-adult-never-too-late",
-    title: "Learn Quran for Adults: Beginner Guide (Start at Any Age)",
-    description:
-      "Starting Quran from zero at 25, 40 or 60? A step-by-step adult beginner route from Arabic letters (Qaida) to guided reading, in private 1-to-1 lessons.",
-    category: "Quran Learning",
-    date: "2026-07-14",
-    updatedAt: "2026-07-14",
-    readTime: "12 min",
-    keywords: [
-      "learn quran as an adult", "am i too old to learn quran", "learning quran at 30",
-      "learning quran at 40", "learn to read quran adult beginner", "quran classes for adults online",
-      "how long for an adult to learn quran", "adult quran learning embarrassed",
-      "never learned to read quran", "learn quran from zero adult", "quran for late starters",
-    ],
-    excerpt:
-      "Adults can begin Quran learning at any age. This guide explains a private, learner-paced route from Arabic letters to guided Quran reading without promising a fixed timeline.",
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {
@@ -1758,7 +1729,7 @@ export const blogPosts: BlogPost[] = [
       "A Muslim homeschool Quran curriculum: weekly schedules by age, a Qaida-to-Tajweed map, Islamic studies balance and where live online tutors fit.",
     category: "Kids & Parenting",
     date: "2026-07-23",
-    updatedAt: "2026-07-23",
+    updatedAt: "2026-12-29",
     readTime: "13 min",
     keywords: [
       "muslim homeschool quran curriculum",
@@ -2095,7 +2066,7 @@ export const blogPosts: BlogPost[] = [
       "Is online Quran learning as effective as in-person? Live 1-to-1 online vs local classes compared on correction, schedule, cost and safety.",
     category: "Online Learning",
     date: "2026-07-24",
-    updatedAt: "2026-07-24",
+    updatedAt: "2026-12-29",
     readTime: "10 min",
     keywords: [
       "is online quran learning as effective as in-person",
@@ -2208,26 +2179,6 @@ export const blogPosts: BlogPost[] = [
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {
-    slug: "online-quran-classes-for-homeschool-families",
-    title: "Online Quran Classes for Homeschool Families",
-    description:
-      "Online Quran classes for homeschool families: timetable placement, Noorani Qaida vs Tajweed fit, safeguarding at home, and minority-country starting points.",
-    category: "Kids & Parenting",
-    date: "2026-07-28",
-    updatedAt: "2026-07-28",
-    readTime: "10 min",
-    keywords: [
-      "online quran classes for homeschool families",
-      "homeschool quran classes online",
-      "quran for homeschoolers",
-      "learn quran at home online",
-      "homeschool islamic education online",
-    ],
-    excerpt:
-      "How homeschool families place live online Quran as a specialist lesson — timetable, course fit, and calm home practice.",
-    author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
-  },
-  {
     slug: "weekend-quran-classes-for-nordic-families",
     title: "Weekend Quran Classes for Nordic Families",
     description:
@@ -2245,47 +2196,6 @@ export const blogPosts: BlogPost[] = [
     ],
     excerpt:
       "How Nordic families request weekend online Quran windows when weekday evenings are full — plus city hubs and short weekday practice.",
-    author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
-  },
-  {
-    slug: "after-school-quran-classes-for-kids-in-india",
-    title: "After-School Online Quran Classes for Kids in India",
-    description:
-      "After-school Quran classes for kids in India: IST routines, Noorani Qaida vs Hifz placement, female tutor requests, USD/INR budgeting, and a free trial path.",
-    category: "Kids & Parenting",
-    date: "2026-07-29",
-    updatedAt: "2026-07-29",
-    readTime: "12 min",
-    keywords: [
-      "after school quran classes for kids in india",
-      "online quran classes after school india",
-      "quran classes for kids india online",
-      "noorani qaida online india",
-      "female quran teacher for kids india",
-      "ist quran classes online",
-    ],
-    excerpt:
-      "A realistic IST after-school Quran plan for Indian parents: honest placement, one fixed live slot, short home practice, and a free trial before you over-commit.",
-    author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
-  },
-  {
-    slug: "balancing-school-and-online-quran-in-pakistan",
-    title: "Balancing School and Online Quran in Pakistan",
-    description:
-      "Balance Pakistani school hours with online Quran: PKT calendars, madrasah + online goals, female tutor preferences, safeguarding, and a free trial path.",
-    category: "Kids & Parenting",
-    date: "2026-07-29",
-    updatedAt: "2026-07-29",
-    readTime: "12 min",
-    keywords: [
-      "balancing school and online quran pakistan",
-      "online quran classes with school pakistan",
-      "after school quran pakistan",
-      "quran classes karachi lahore online",
-      "pkt online quran tutor",
-    ],
-    excerpt:
-      "How Pakistani families protect a few reliable PKT hours for live online Quran without fighting school, exams, or an existing madrasah programme.",
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {

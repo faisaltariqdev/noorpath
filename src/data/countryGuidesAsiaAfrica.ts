@@ -53,7 +53,7 @@ export const countryGuidesAsiaAfrica: Record<string, CountryGuideContent> = {
         paragraphs: [
           "Share school finish times, tuition conflicts and sibling schedules when you book. Younger children often focus better before late-night fatigue; older pupils may need later slots around homework.",
           "IST (UTC+5:30) does not observe daylight-saving changes, which simplifies recurring calendars compared with many diaspora markets — still confirm the local clock time in writing.",
-          "During board or school exam weeks, ask how temporary pauses or lighter loads are handled so the habit survives pressure periods rather than collapsing.",
+          "During board or school exam weeks, ask how temporary pauses or lighter loads are handled so the habit survives pressure periods rather than collapsing. In exam weeks, make home practice shorter and keep the live lesson if you can.",
         ],
         table: {
           headers: ["Planning factor", "What to confirm"],
@@ -65,12 +65,6 @@ export const countryGuidesAsiaAfrica: Record<string, CountryGuideContent> = {
             ["Weekend option", "Is a Saturday or Sunday morning more reliable?"],
           ],
         },
-        relatedLinks: [
-          {
-            href: "/blog/after-school-quran-classes-for-kids-in-india",
-            label: "After-school Quran classes for kids in India",
-          },
-        ],
       },
       {
         id: "india-courses",
@@ -194,7 +188,7 @@ export const countryGuidesAsiaAfrica: Record<string, CountryGuideContent> = {
         directAnswer:
           "Request morning, after-school, evening or weekend windows in PKT. Exact recurring times are confirmed after tutor matching.",
         paragraphs: [
-          'Share school and work conflicts clearly. A sustainable weekly slot usually works better than irregular catch-up lessons. Read our guide on <a href="/blog/balancing-school-and-online-quran-in-pakistan" style="color:var(--emerald);font-weight:600;">balancing school and online Quran in Pakistan</a>. PKT (UTC+5) does not observe daylight saving — still confirm the written local clock time.',
+          'Share school and work conflicts clearly. A sustainable weekly slot usually works better than irregular catch-up lessons. PKT (UTC+5) does not observe daylight saving — still confirm the written local clock time.',
         ],
         table: {
           headers: ["Planning factor", "What to confirm"],

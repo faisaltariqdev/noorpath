@@ -60,7 +60,6 @@ Supporting resources:
 - [Quran for Beginners](https://www.noorpath.online/online-quran-for-beginners)
 - [Online Quran Teacher](https://www.noorpath.online/quran-teacher-online)
 - [Free Trial Sessions](https://www.noorpath.online/free-quran-classes-online)
-- [Benefits of online Quran classes](https://www.noorpath.online/blog/benefits-of-online-quran-classes)
 - [Online vs in-person Quran learning](https://www.noorpath.online/blog/is-online-quran-learning-as-effective-as-in-person)
 
 ### Online Quran classes
@@ -121,7 +120,6 @@ Primary resources:
 Supporting resources:
 - [Quran Classes for Reverts & New Muslims](https://www.noorpath.online/learn-quran-as-a-revert)
 - [Adult beginner guide to learning Quran online](https://www.noorpath.online/blog/learn-quran-online-adult-beginner-guide)
-- [Learning Quran as an adult](https://www.noorpath.online/blog/learn-quran-as-an-adult-never-too-late)
 - [Adult beginners who feel embarrassed to start](https://www.noorpath.online/blog/adult-embarrassed-to-learn-quran-beginner)
 - [New Muslim guide to reading Quran](https://www.noorpath.online/blog/new-muslim-guide-to-reading-quran)
 
@@ -397,7 +395,6 @@ Supporting resources:
 - [Learning Quran when local access is limited](https://www.noorpath.online/blog/how-to-teach-quran-when-theres-no-mosque-nearby)
 - [Raising a Muslim child in a non-Muslim country](https://www.noorpath.online/blog/raising-muslim-child-in-non-muslim-country)
 - [Online Quran classes for Muslim families abroad](https://www.noorpath.online/blog/online-quran-classes-for-muslim-families-abroad)
-- [Online Quran classes for homeschool families](https://www.noorpath.online/blog/online-quran-classes-for-homeschool-families)
 - [Quran classes for expat families](https://www.noorpath.online/blog/quran-classes-for-expat-families)
 - [Weekend Quran classes for Nordic families](https://www.noorpath.online/blog/weekend-quran-classes-for-nordic-families)
 - [Finding a trustworthy online Quran teacher abroad](https://www.noorpath.online/blog/trustworthy-online-quran-teacher-live-abroad)
@@ -524,8 +521,6 @@ Primary resources:
 
 Supporting resources:
 - [Mumbai](https://www.noorpath.online/online-quran-classes/mumbai)
-- [India after-school online Quran classes for kids](https://www.noorpath.online/blog/after-school-quran-classes-for-kids-in-india)
-- [Balancing school and online Quran in Pakistan](https://www.noorpath.online/blog/balancing-school-and-online-quran-in-pakistan)
 - [Interactive Noorani Qaida Hub](https://www.noorpath.online/noorani-qaida)
 - [Female Quran Teacher Online](https://www.noorpath.online/female-quran-teacher-online)
 - [Free Trial Sessions](https://www.noorpath.online/free-quran-classes-online)
@@ -853,8 +848,6 @@ Expanded guide set for deeper AI retrieval. Individual articles carry their own 
 - [Australia after-school Quran classes for kids](https://www.noorpath.online/blog/after-school-quran-classes-australia-for-kids)
 - [New Zealand kids online Quran classes guide](https://www.noorpath.online/blog/online-quran-classes-new-zealand-for-kids)
 - [Online Quran for Malaysian and Singaporean families](https://www.noorpath.online/blog/online-quran-for-malaysian-and-singaporean-families)
-- [India after-school online Quran classes for kids](https://www.noorpath.online/blog/after-school-quran-classes-for-kids-in-india)
-- [Balancing school and online Quran in Pakistan](https://www.noorpath.online/blog/balancing-school-and-online-quran-in-pakistan)
 - [After-school online Quran classes for Gulf families](https://www.noorpath.online/blog/after-school-quran-classes-for-gulf-families)
 - [Timezone-friendly Quran classes UK & Europe](https://www.noorpath.online/blog/timezone-friendly-quran-classes-uk-europe)
 - [Muslim families in Europe balancing school and Quran](https://www.noorpath.online/blog/muslim-families-europe-balance-school-quran)
@@ -862,11 +855,9 @@ Expanded guide set for deeper AI retrieval. Individual articles carry their own 
 - [Quran classes for expat families](https://www.noorpath.online/blog/quran-classes-for-expat-families)
 - [Online Quran classes for Muslim families abroad](https://www.noorpath.online/blog/online-quran-classes-for-muslim-families-abroad)
 - [Raising a Muslim child in a non-Muslim country](https://www.noorpath.online/blog/raising-muslim-child-in-non-muslim-country)
-- [Online Quran classes for homeschool families](https://www.noorpath.online/blog/online-quran-classes-for-homeschool-families)
 
 ### Online Quran Learning Guides
 
-- [Benefits of online Quran classes](https://www.noorpath.online/blog/benefits-of-online-quran-classes)
 - [Online vs in-person Quran learning](https://www.noorpath.online/blog/is-online-quran-learning-as-effective-as-in-person)
 - [How to choose an online Quran teacher](https://www.noorpath.online/blog/how-to-choose-online-quran-teacher)
 - [Questions before booking a Quran tutor](https://www.noorpath.online/blog/questions-to-ask-before-booking-a-quran-tutor)
@@ -908,7 +899,6 @@ Expanded guide set for deeper AI retrieval. Individual articles carry their own 
 ### Beginner & Adult Learning Guides
 
 - [Adult beginner guide to learning Quran online](https://www.noorpath.online/blog/learn-quran-online-adult-beginner-guide)
-- [Learning Quran as an adult](https://www.noorpath.online/blog/learn-quran-as-an-adult-never-too-late)
 - [Adult beginners who feel embarrassed to start](https://www.noorpath.online/blog/adult-embarrassed-to-learn-quran-beginner)
 - [New Muslim guide to reading Quran](https://www.noorpath.online/blog/new-muslim-guide-to-reading-quran)
 - [How long Noorani Qaida can take](https://www.noorpath.online/blog/how-long-does-noorani-qaida-take)

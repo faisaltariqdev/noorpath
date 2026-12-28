@@ -291,7 +291,7 @@ export default function NooraniQaidaGamesHubPage() {
                 { href: `${QAIDA_BASE_PATH}/tajweed#ghunnah`, title: "Ghunnah", text: "The nasal sound, explained for beginners." },
                 { href: letterHref("sheen"), title: "Letter Sheen", text: "Shape, sound and joining forms." },
                 { href: letterHref("lam"), title: "Letter Lam", text: "Shape, sound and joining forms." },
-                { href: `${QAIDA_BASE_PATH}/guides/practice`, title: "Daily practice guide", text: "A simple home routine between live lessons." },
+                { href: `${QAIDA_BASE_PATH}/guides/how-to-teach-noorani-qaida`, title: "Home practice guide", text: "A simple home routine between live lessons." },
               ].map((item) => (
                 <Link key={item.href} href={item.href} className="qaida-card">
                   <h3>{item.title}</h3>

@@ -81,9 +81,9 @@ export const countryGuidesOmanPakistanNigeria: Record<string, CountryGuideConten
           "Choose a short, regular slot your child can keep every week — usually after school and lunch, early evening, or weekend mornings — in Pakistan Standard Time.",
         paragraphs: [
           "Pakistan Standard Time is UTC+5 all year, with no daylight saving.",
-          `A few shorter lessons a week usually work better for children than one long session. Our article on balancing school and online Quran in Pakistan has more ideas.`,
+          "A few shorter lessons a week usually work better for children than one long session.",
+          "If your child also attends a local madrasah, tell the online tutor what that class already covers. Then the two lessons can support each other.",
         ],
-        relatedLinks: [{ href: "/blog/balancing-school-and-online-quran-in-pakistan", label: "Balancing school and online Quran in Pakistan" }],
       },
       {
         id: "pakistan-guide-setup",

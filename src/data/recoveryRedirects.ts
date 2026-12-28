@@ -44,6 +44,14 @@ export const RECOVERY_REDIRECTS: Record<string, string> = {
   ),
   // Guest post for another Quran academy, removed on the owner's request (29 Dec 2026).
   "/blog/why-online-quran-classes-are-ideal-for-busy-muslim-families": "/blog/quran-lessons-for-busy-parents",
+  // Page merges, group 1 (29 Dec 2026): no Google clicks or views Sep-Nov; useful text moved to the target.
+  "/blog/learn-quran-as-an-adult-never-too-late": "/blog/learn-quran-online-adult-beginner-guide",
+  "/blog/online-quran-classes-for-homeschool-families": "/blog/muslim-homeschool-quran-curriculum",
+  "/noorani-qaida/guides/for-parents": "/noorani-qaida/guides/how-to-teach-noorani-qaida",
+  "/noorani-qaida/guides/practice": "/noorani-qaida/guides/how-to-teach-noorani-qaida",
+  "/blog/benefits-of-online-quran-classes": "/blog/is-online-quran-learning-as-effective-as-in-person",
+  "/blog/after-school-quran-classes-for-kids-in-india": "/locations/online-quran-classes-india",
+  "/blog/balancing-school-and-online-quran-in-pakistan": "/locations/online-quran-classes-pakistan",
 };
 
 /** Phase 1b: thin native-language pages (English lessons only), no traffic and no backlinks. */

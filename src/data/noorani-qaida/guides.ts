@@ -4,25 +4,6 @@ import { NEW_QAIDA_GUIDES } from "./newGuides";
 
 const QAIDA_BASE_GUIDES: QaidaGuide[] = [
   {
-    slug: "for-parents",
-    title: "Noorani Qaida Parent Guide",
-    description: "A practical guide to short, positive Noorani Qaida practice at home for children ages 3–12.",
-    audience: "Parents and carers",
-    introduction: "A parent does not need to become the child’s pronunciation examiner. The most useful role is to protect a calm routine, help the child notice the page, replay approved models, and share questions with the teacher.",
-    sections: [
-      { heading: "Use a five-minute routine", body: "Begin with one familiar success, practise one new item, and finish with a game or review. Short, repeatable sessions usually fit a young child’s attention better than occasional long drills.", points: ["One minute of review", "Two minutes on one new skill", "One minute of recognition", "One minute of child choice"] },
-      { heading: "Praise the learning behaviour", body: "Praise listening, careful looking, patient retrying, and asking for help. Avoid promising rewards only for perfect pronunciation, because accurate sounds often need gradual teacher correction." },
-      { heading: "Know when to pause", body: "Stop when the child becomes tense, guesses repeatedly, or loses interest. Record the difficult letter or rule and send it to the teacher rather than turning the session into a test." },
-    ],
-    checklist: ["Use the same letter names as the teacher", "Keep approved audio available", "Practise one contrast at a time", "Let the child point before speaking", "Share uncertain sounds with the teacher"],
-    keywords: ["Noorani Qaida parent guide", "teach Noorani Qaida at home", "Quran practice routine for kids"],
-    faqs: [
-      { question: "How long should a young child practise Noorani Qaida?", answer: "Start with about five focused minutes and adapt to the child’s readiness. Consistency and calm attention matter more than forcing a fixed duration." },
-      { question: "Should parents correct every mistake?", answer: "Correct only what the teacher has clearly modelled. Note uncertain articulation for the next lesson instead of reinforcing a guessed sound." },
-    ],
-    image: "lesson",
-  },
-  {
     slug: "for-teachers",
     title: "Noorani Qaida Teacher Guide",
     description: "A lesson-planning framework for recognition, modelling, guided practice, games, and review.",
@@ -40,25 +21,6 @@ const QAIDA_BASE_GUIDES: QaidaGuide[] = [
       { question: "Does a platform score prove mastery?", answer: "No. Scores show interaction performance. A teacher still verifies articulation, blending, consistency, and transfer to new examples." },
     ],
     image: "lesson",
-  },
-  {
-    slug: "practice",
-    title: "Noorani Qaida Practice Guide",
-    description: "A structured listen, recognise, trace, repeat, play, and review routine for beginner Quranic Arabic.",
-    audience: "Learners, parents, and teachers",
-    introduction: "Effective practice changes the task instead of repeating one response indefinitely. NoorPath’s cycle moves from seeing and hearing to recalling and applying, with brief review spaced across later sessions.",
-    sections: [
-      { heading: "Recognise before producing", body: "Ask the learner to point to the target letter or mark before saying it. Recognition isolates visual understanding and reduces the pressure of doing everything at once." },
-      { heading: "Trace for attention, not proof", body: "Tracing can focus the eyes on shape direction and dots, but a neat trace does not prove recognition or pronunciation. Follow it with a choice or reading prompt." },
-      { heading: "Retrieve through mixed practice", body: "After a correct model, mix the target with a small number of familiar distractors. Return to it later in the session and again on another day.", points: ["Target plus two familiar items", "One immediate retry", "One delayed review", "One new context"] },
-    ],
-    checklist: ["Choose one target", "Limit distractors", "Keep vowels short where required", "Record difficult contrasts", "Finish with a known success"],
-    keywords: ["Noorani Qaida practice", "learn Arabic letters practice", "Qaida exercises for kids"],
-    faqs: [
-      { question: "Is daily practice necessary?", answer: "A short, regular routine can support retention, but families should choose a sustainable schedule and follow the teacher’s priorities." },
-      { question: "How many new letters should a child practise?", answer: "Use a small number based on readiness. Mixing one new target with familiar letters is often more informative than presenting many new shapes." },
-    ],
-    image: "games",
   },
   {
     slug: "games",

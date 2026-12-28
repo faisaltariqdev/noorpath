@@ -111,6 +111,7 @@ export const competitorGapBlogContent: Record<string, { style: string; content: 
             <li>Sisters requesting a female tutor — <a href="/quran-classes-for-sisters">classes for sisters</a></li>
             <li>Families abroad without a nearby Tajweed teacher</li>
             <li>Children who focus better in a short private lesson than a long group hall</li>
+            <li>Parents who want to watch or listen to the lesson from the next room</li>
           </ul>
 
           <h2>When in-person may be better</h2>

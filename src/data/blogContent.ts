@@ -4565,125 +4565,6 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
                 </div>
               </a>`,
   },
-  "benefits-of-online-quran-classes": {
-    style: `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151; }
-    .article-body h2 { font-size: 1.4rem; font-weight: 700; color: var(--charcoal); margin: 32px 0 14px; }
-    .article-body p { margin-bottom: 18px; }
-    .article-body ul { margin-bottom: 18px; padding-left: 24px; }
-    .article-body li { margin-bottom: 8px; }
-    .benefit-card { display: flex; gap: 20px; padding: 24px; background: var(--ivory); border-radius: var(--radius); border: 1px solid var(--border); margin-bottom: 20px; }
-    .benefit-num { min-width: 48px; height: 48px; border-radius: 12px; background: var(--emerald); color: #fff; font-size: 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-    .highlight-box { background: rgba(10,110,79,.06); border-left: 4px solid var(--emerald); border-radius: 8px; padding: 20px 24px; margin: 24px 0; }`,
-    content: `<p>The way Muslim families worldwide access Quran education has changed dramatically. Online Quran classes — once considered a compromise — are now recognized as <strong>superior to traditional madrassa for most families</strong> in Western countries.</p>
-          <p>Here are the main reasons families choose online Quran lessons.</p>
-
-          <div class="benefit-card">
-            <div class="benefit-num">1</div>
-            <div>
-              <h2 style="margin:0 0 8px;font-size:1.1rem;">1-on-1 Personalised Attention</h2>
-              <p style="margin:0;color:var(--muted);font-size:.92rem;">A 1-on-1 online class gives the learner dedicated recitation and correction time. Learning pace still depends on starting level, attendance, tutor fit, and practice.</p>
-            </div>
-          </div>
-
-          <div class="benefit-card">
-            <div class="benefit-num">2</div>
-            <div>
-              <h2 style="margin:0 0 8px;font-size:1.1rem;">Access to the World's Best Tutors</h2>
-              <p style="margin:0;color:var(--muted);font-size:.92rem;">Online learning removes geographic limitations. Your child can learn from an experienced Hafiz in Pakistan, an Egyptian Tajweed specialist, or a renowned Arabic scholar — regardless of where you live in Canada, UK, or USA.</p>
-            </div>
-          </div>
-
-          <div class="benefit-card">
-            <div class="benefit-num">3</div>
-            <div>
-              <h2 style="margin:0 0 8px;font-size:1.1rem;">Complete Flexibility of Schedule</h2>
-              <p style="margin:0;color:var(--muted);font-size:.92rem;">Online classes fit around school, work, sports, and family life. Book any time of day — early morning after Fajr, after school at 4 PM, or evening at 8 PM. No fixed timetable imposed on your family.</p>
-            </div>
-          </div>
-
-          <div class="benefit-card">
-            <div class="benefit-num">4</div>
-            <div>
-              <h2 style="margin:0 0 8px;font-size:1.1rem;">Safety and Comfort</h2>
-              <p style="margin:0;color:var(--muted);font-size:.92rem;">Your child learns from the comfort and safety of your home. No commute through rain or snow, no concerns about transport, and parents can easily observe the lesson from the next room.</p>
-            </div>
-          </div>
-
-          <div class="benefit-card">
-            <div class="benefit-num">5</div>
-            <div>
-              <h2 style="margin:0 0 8px;font-size:1.1rem;">Parent Communication</h2>
-              <p style="margin:0;color:var(--muted);font-size:.92rem;">Ask the academy to explain how lesson updates, practice notes, and parent questions are handled before enrolment.</p>
-            </div>
-          </div>
-
-          <div class="benefit-card">
-            <div class="benefit-num">6</div>
-            <div>
-              <h2 style="margin:0 0 8px;font-size:1.1rem;">Female Tutors Available for Girls</h2>
-              <p style="margin:0;color:var(--muted);font-size:.92rem;">Many families prefer female tutors for their daughters. Online academies offer experienced female Quran tutors — something traditional local madrassas often cannot provide, especially in smaller cities.</p>
-            </div>
-          </div>
-
-          <div class="benefit-card">
-            <div class="benefit-num">7</div>
-            <div>
-              <h2 style="margin:0 0 8px;font-size:1.1rem;">More Affordable Than Local Tutors</h2>
-              <p style="margin:0;color:var(--muted);font-size:.92rem;">Compare online and local options using the full monthly price, session count, lesson duration, tutor fit, and safeguarding arrangements rather than assuming equal or better quality.</p>
-            </div>
-          </div>
-
-          <div class="benefit-card">
-            <div class="benefit-num">8</div>
-            <div>
-              <h2 style="margin:0 0 8px;font-size:1.1rem;">Consistent Tutor Relationship</h2>
-              <p style="margin:0;color:var(--muted);font-size:.92rem;">Local madrassas often have high teacher turnover. Online academies assign dedicated tutors who build a long-term relationship with each student — learning their strengths, weaknesses, and learning style.</p>
-            </div>
-          </div>
-
-          <div class="benefit-card">
-            <div class="benefit-num">9</div>
-            <div>
-              <h2 style="margin:0 0 8px;font-size:1.1rem;">Technology Enhances Learning</h2>
-              <p style="margin:0;color:var(--muted);font-size:.92rem;">Digital whiteboards, screen sharing, recorded sessions, and interactive tools make online learning more engaging and effective for digital-native children who are comfortable with screens.</p>
-            </div>
-          </div>
-
-          <div class="benefit-card">
-            <div class="benefit-num">10</div>
-            <div>
-              <h2 style="margin:0 0 8px;font-size:1.1rem;">Sibling & Family Plans</h2>
-              <p style="margin:0;color:var(--muted);font-size:.92rem;">NoorPath's published sibling discounts are ${FAMILY_DISCOUNTS.map(({ siblings, discountPercent }) => `${siblings}: ${discountPercent}%`).join(" · ")}.</p>
-            </div>
-          </div>
-
-          <h2>What to Look for in an Online Quran Academy</h2>
-          <ul>
-            <li>Ask what <strong>certification</strong> the tutor holds, and whether they have an Ijazah (permission to teach with a chain to the Prophet ﷺ)</li>
-            <li>Both <strong>male and female tutors</strong> available</li>
-            <li><strong>Free trial class</strong> before commitment</li>
-            <li><strong>Progress updates</strong> parents can check</li>
-            <li>Flexible scheduling with <strong>your time zone</strong></li>
-            <li><strong>Family plans</strong> for multiple children</li>
-          </ul>
-
-          <div class="highlight-box">
-            Ask us the same questions. <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Book 3 free trial sessions today</a> — no payment required. JazakAllah Khair.
-          </div>
-        </div>
-
-        <div style="margin-top:56px;border-top:1px solid var(--border);padding-top:40px;">
-          <h3 style="font-size:1.2rem;font-weight:700;margin-bottom:20px;">Related Articles</h3>
-          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;">
-            <li><a href="/blog/best-online-quran-academy-guide" style="color:var(--emerald);font-weight:600;">How to Evaluate an Online Quran Academy</a></li>
-            <li><a href="/blog/online-quran-classes-for-kids-parent-guide" style="color:var(--emerald);font-weight:600;">Online Quran Classes for Kids — Parent Guide</a></li>
-            <li><a href="/blog/learn-quran-online-adult-beginner-guide" style="color:var(--emerald);font-weight:600;">Learn Quran Online as an Adult Beginner</a></li>
-            <li><a href="/blog/online-quran-classes-cost-pricing-guide" style="color:var(--emerald);font-weight:600;">Online Quran Classes Cost &amp; Pricing Guide</a></li>
-            <li><a href="/blog/how-to-choose-online-quran-teacher" style="color:var(--emerald);font-weight:600;">How to Choose an Online Quran Teacher</a></li>
-            <li><a href="/blog/tajweed-rules-complete-guide" style="color:var(--emerald);font-weight:600;">Tajweed Rules for Beginners</a></li>
-          </ul>
-        </div>`,
-  },
   "best-age-to-start-quran-learning": {
     style: `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151; }
     .article-body h2 { font-size: 1.5rem; font-weight: 700; color: var(--charcoal); margin: 40px 0 16px; }
@@ -5828,11 +5709,11 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
               </a>
             </div>
             <div class="col-sm-6">
-              <a href="/blog/benefits-of-online-quran-classes" style="text-decoration:none;">
+              <a href="/blog/is-online-quran-learning-as-effective-as-in-person" style="text-decoration:none;">
                 <div class="blog-card">
                   <div class="blog-card-header" style="padding:20px 24px;">
                     <span class="blog-tag">Online Learning</span>
-                    <div style="color:var(--white);font-weight:700;font-size:.95rem;margin-top:8px;">10 Benefits of Online Quran Classes vs. Traditional Madrassa</div>
+                    <div style="color:var(--white);font-weight:700;font-size:.95rem;margin-top:8px;">Is Online Quran Learning as Effective as In-Person?</div>
                   </div>
                   <div class="blog-card-body"><span class="read-more">Read <i class="fas fa-arrow-right ms-1"></i></span></div>
                 </div>
@@ -7872,9 +7753,9 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
               </a>
             </div>
             <div class="col-sm-6">
-              <a href="/blog/benefits-of-online-quran-classes" style="text-decoration:none;">
+              <a href="/blog/is-online-quran-learning-as-effective-as-in-person" style="text-decoration:none;">
                 <div class="blog-card">
-                  <div class="blog-card-header" style="padding:20px 24px;"><span class="blog-tag">Online Learning</span><div style="color:var(--white);font-weight:700;font-size:.95rem;margin-top:8px;">10 Benefits of Online Quran Classes</div></div>
+                  <div class="blog-card-header" style="padding:20px 24px;"><span class="blog-tag">Online Learning</span><div style="color:var(--white);font-weight:700;font-size:.95rem;margin-top:8px;">Is Online Quran Learning as Effective as In-Person?</div></div>
                   <div class="blog-card-body"><span class="read-more">Read <i class="fas fa-arrow-right ms-1"></i></span></div>
                 </div>
               </a>`,
@@ -8413,7 +8294,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <div style="margin-top:48px;border-top:1px solid var(--border);padding-top:32px;">
             <h3 style="font-size:1.15rem;font-weight:700;margin-bottom:16px;">Related Articles</h3>
             <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;">
-              <li><a href="/blog/benefits-of-online-quran-classes" style="color:var(--emerald);font-weight:600;">15 Benefits of Online Quran Classes</a></li>
+              <li><a href="/blog/is-online-quran-learning-as-effective-as-in-person" style="color:var(--emerald);font-weight:600;">Is Online Quran Learning as Effective as In-Person?</a></li>
               <li><a href="/blog/how-to-choose-online-quran-teacher" style="color:var(--emerald);font-weight:600;">How to Choose an Online Quran Teacher</a></li>
               <li><a href="/blog/online-quran-classes-cost-pricing-guide" style="color:var(--emerald);font-weight:600;">Online Quran Classes Cost &amp; Pricing</a></li>
               <li><a href="/blog/online-quran-classes-for-kids-parent-guide" style="color:var(--emerald);font-weight:600;">Online Quran Classes for Kids — Parent Guide</a></li>
@@ -8647,7 +8528,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div class="stat-row">
             <div class="stat-card"><div class="stat-num">4–6</div><div class="stat-label">Months to basic reading (consistent schedule)</div></div>
-            <div class="stat-card"><div class="stat-num">2–3×</div><div class="stat-label">Live lessons per week (recommended)</div></div>
+            <div class="stat-card"><div class="stat-num">1–2×</div><div class="stat-label">Live lessons per week (recommended)</div></div>
             <div class="stat-card"><div class="stat-num">30 min</div><div class="stat-label">Ideal lesson length for adults</div></div>
             <div class="stat-card"><div class="stat-num">0</div><div class="stat-label">Prior Arabic knowledge required</div></div>
           </div>
@@ -8666,7 +8547,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <ol>
             <li>Book your free trials — take 3 live 30-minute lessons before paying anything. No credit card required.</li>
             <li><strong>Start Noorani Qaida</strong> — Your tutor assesses your level and begins with Arabic letters and harakat. Never skip this step.</li>
-            <li><strong>Fix your schedule</strong> — Lock in 2–3 permanent 30-minute slots (after Fajr, lunch break, or after Isha work best for working adults).</li>
+            <li><strong>Fix your schedule</strong> — Choose one or two fixed lesson times a week (after Fajr, lunch break, or after Isha work best for working adults).</li>
             <li><strong>Practice 15 minutes daily</strong> — Revise what your teacher assigned between lessons. This single habit separates fast progress from stalled progress.</li>
             <li><strong>Move to the Mushaf</strong> — After Qaida completion, begin Juz Amma with live Tajweed correction every session.</li>
           </ol>
@@ -8775,11 +8656,12 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <h2>Ideal Schedule for Working Adults</h2>
           <p>A sustainable routine depends on work, family responsibilities, current level and available practice time. Discuss:</p>
           <ul>
-            <li><strong>Lessons:</strong> 2–3 sessions per week, 30 minutes each (45 min max if you have strong focus)</li>
+            <li><strong>Lessons:</strong> start with one or two fixed lessons a week, on days you can keep</li>
             <li><strong>Daily practice:</strong> 15–20 minutes on non-lesson days — revise what your teacher assigned</li>
             <li><strong>Best times:</strong> After Fajr (mind is fresh), lunch break, or after Isha (quiet home)</li>
             <li><strong>Available frequency:</strong> choose a published plan you can attend consistently</li>
           </ul>
+          <p>Some adults feel shy about joining a children's group or telling others how much they can read. A one-to-one lesson is just you and your teacher. You can start with the first letter and ask the same question again.</p>
 
           <h3>Timezone Tips by Country</h3>
           <ul>
@@ -8804,7 +8686,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <h2>7 Mistakes That Stall Adult Quran Learners</h2>
           <div class="mistake-box"><strong>❌ Skipping a level assessment:</strong> Ask the tutor whether Qaida or direct recitation is the suitable starting point.</div>
-          <div class="mistake-box"><strong>❌ Inconsistent schedule:</strong> Missing 2 weeks resets progress. Fix 2–3 permanent weekly slots and protect them like work meetings.</div>
+          <div class="mistake-box"><strong>❌ Inconsistent schedule:</strong> Long gaps make it harder to build on the last lesson. Choose one or two weekly times and protect them like work meetings.</div>
           <div class="mistake-box"><strong>❌ Relying only on passive material:</strong> Apps and videos cannot give individual live correction; consider guided feedback when needed.</div>
           <div class="mistake-box"><strong>❌ Comparing your pace:</strong> Starting level, attendance and practice differ, so use individual goals.</div>
           <div class="mistake-box"><strong>❌ Choosing an unsuitable routine:</strong> Select a lesson length and frequency you can attend consistently.</div>
@@ -8831,7 +8713,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </ul>
 
           <h2>Benefits of Learning Quran Online as an Adult</h2>
-          <p>Key advantages covered in depth in our <a href="/blog/benefits-of-online-quran-classes" style="color:var(--emerald);font-weight:600;">Benefits of Online Quran Classes</a> article:</p>
+          <p>These are the main advantages. For a fair comparison with a local class, read <a href="/blog/is-online-quran-learning-as-effective-as-in-person" style="color:var(--emerald);font-weight:600;">Is Online Quran Learning as Effective as In-Person?</a></p>
           <ul>
             <li>Learn from anywhere — no commute to madrassa</li>
             <li>Flexible timing around work, parenting, and prayer</li>
@@ -8860,7 +8742,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <div style="margin-top:48px;border-top:1px solid var(--border);padding-top:32px;">
             <h3 style="font-size:1.15rem;font-weight:700;margin-bottom:16px;">Related Guides</h3>
             <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;">
-              <li><a href="/blog/benefits-of-online-quran-classes" style="color:var(--emerald);font-weight:600;">15 Benefits of Online Quran Classes</a></li>
+              <li><a href="/blog/is-online-quran-learning-as-effective-as-in-person" style="color:var(--emerald);font-weight:600;">Is Online Quran Learning as Effective as In-Person?</a></li>
               <li><a href="/blog/best-online-quran-academy-guide" style="color:var(--emerald);font-weight:600;">How to Evaluate an Online Quran Academy (2026)</a></li>
               <li><a href="/blog/how-to-choose-online-quran-teacher" style="color:var(--emerald);font-weight:600;">How to Choose an Online Quran Teacher</a></li>
               <li><a href="/blog/online-quran-classes-cost-pricing-guide" style="color:var(--emerald);font-weight:600;">Online Quran Classes Cost &amp; Pricing</a></li>
@@ -9086,7 +8968,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <div style="margin-top:48px;border-top:1px solid var(--border);padding-top:32px;">
             <h3 style="font-size:1.15rem;font-weight:700;margin-bottom:16px;">Related Articles</h3>
             <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;">
-              <li><a href="/blog/benefits-of-online-quran-classes" style="color:var(--emerald);font-weight:600;">15 Benefits of Online Quran Classes</a></li>
+              <li><a href="/blog/is-online-quran-learning-as-effective-as-in-person" style="color:var(--emerald);font-weight:600;">Is Online Quran Learning as Effective as In-Person?</a></li>
               <li><a href="/blog/best-online-quran-academy-guide" style="color:var(--emerald);font-weight:600;">How to Evaluate an Online Quran Academy</a></li>
               <li><a href="/blog/how-to-choose-online-quran-teacher" style="color:var(--emerald);font-weight:600;">How to Choose an Online Quran Teacher</a></li>
               <li><a href="/blog/online-quran-classes-cost-pricing-guide" style="color:var(--emerald);font-weight:600;">Online Quran Classes Cost &amp; Pricing</a></li>

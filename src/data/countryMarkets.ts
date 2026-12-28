@@ -1949,7 +1949,6 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
         {
           title: "Nazra with Tajweed, alongside school",
           body: "Many families want their child to finish Nazra — reading the whole Quran — with correct Tajweed rather than speed. Shorter lessons a few times a week usually fit better around school and tuition than one long weekly session.",
-          link: { href: "/blog/balancing-school-and-online-quran-in-pakistan", label: "Balancing school and online Quran in Pakistan" },
         },
         {
           title: "Planning around power and internet cuts",

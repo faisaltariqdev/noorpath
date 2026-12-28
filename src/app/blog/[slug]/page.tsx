@@ -31,7 +31,7 @@ interface Props {
 }
 
 const supportingResourceLinks: Record<string, string[]> = {
-  "benefits-of-online-quran-classes": ["quran-learning-method-comparisons"],
+  "is-online-quran-learning-as-effective-as-in-person": ["quran-learning-method-comparisons"],
   "how-to-choose-online-quran-teacher": [
     "quran-learning-method-comparisons",
     "quran-practice-and-progress-guide",

@@ -381,7 +381,7 @@ export default function InteractiveNooraniQaidaSection() {
               </Link>{" "}
               · <Link href="/noorani-qaida/guides/with-animation">Qaida with animation</Link> ·{" "}
               <Link href="/noorani-qaida/guides/games">Practice games guide</Link> ·{" "}
-              <Link href="/noorani-qaida/guides/for-parents">Parent guide</Link> ·{" "}
+              <Link href="/noorani-qaida/guides/how-to-teach-noorani-qaida">Parent guide</Link> ·{" "}
               <Link href="/islamic-resources">Islamic resources</Link>
             </p>
           </aside>

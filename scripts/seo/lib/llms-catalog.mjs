@@ -28,7 +28,6 @@ export const TOPIC_INTENTS = [
       "/online-quran-for-beginners",
       "/quran-teacher-online",
       "/free-quran-classes-online",
-      "/blog/benefits-of-online-quran-classes",
       "/blog/is-online-quran-learning-as-effective-as-in-person",
     ],
   },
@@ -83,7 +82,6 @@ export const TOPIC_INTENTS = [
     supporting: [
       "/learn-quran-as-a-revert",
       "/blog/learn-quran-online-adult-beginner-guide",
-      "/blog/learn-quran-as-an-adult-never-too-late",
       "/blog/adult-embarrassed-to-learn-quran-beginner",
       "/blog/new-muslim-guide-to-reading-quran",
     ],
@@ -314,7 +312,6 @@ export const TOPIC_INTENTS = [
       "/blog/how-to-teach-quran-when-theres-no-mosque-nearby",
       "/blog/raising-muslim-child-in-non-muslim-country",
       "/blog/online-quran-classes-for-muslim-families-abroad",
-      "/blog/online-quran-classes-for-homeschool-families",
       "/blog/quran-classes-for-expat-families",
       "/blog/weekend-quran-classes-for-nordic-families",
       "/blog/trustworthy-online-quran-teacher-live-abroad",
@@ -447,8 +444,6 @@ export const TOPIC_INTENTS = [
     ],
     supporting: [
       "/online-quran-classes/mumbai",
-      "/blog/after-school-quran-classes-for-kids-in-india",
-      "/blog/balancing-school-and-online-quran-in-pakistan",
       "/noorani-qaida",
       "/female-quran-teacher-online",
       "/free-quran-classes-online",
@@ -624,8 +619,6 @@ export const BLOG_CLUSTERS = [
       { slug: "after-school-quran-classes-australia-for-kids", label: "Australia after-school Quran classes for kids" },
       { slug: "online-quran-classes-new-zealand-for-kids", label: "New Zealand kids online Quran classes guide" },
       { slug: "online-quran-for-malaysian-and-singaporean-families", label: "Online Quran for Malaysian and Singaporean families" },
-      { slug: "after-school-quran-classes-for-kids-in-india", label: "India after-school online Quran classes for kids" },
-      { slug: "balancing-school-and-online-quran-in-pakistan", label: "Balancing school and online Quran in Pakistan" },
       { slug: "after-school-quran-classes-for-gulf-families", label: "After-school online Quran classes for Gulf families" },
       { slug: "timezone-friendly-quran-classes-uk-europe", label: "Timezone-friendly Quran classes UK & Europe" },
       { slug: "muslim-families-europe-balance-school-quran", label: "Muslim families in Europe balancing school and Quran" },
@@ -633,13 +626,11 @@ export const BLOG_CLUSTERS = [
       { slug: "quran-classes-for-expat-families", label: "Quran classes for expat families" },
       { slug: "online-quran-classes-for-muslim-families-abroad", label: "Online Quran classes for Muslim families abroad" },
       { slug: "raising-muslim-child-in-non-muslim-country", label: "Raising a Muslim child in a non-Muslim country" },
-      { slug: "online-quran-classes-for-homeschool-families", label: "Online Quran classes for homeschool families" },
     ],
   },
   {
     heading: "Online Quran Learning Guides",
     items: [
-      { slug: "benefits-of-online-quran-classes", label: "Benefits of online Quran classes" },
       { slug: "is-online-quran-learning-as-effective-as-in-person", label: "Online vs in-person Quran learning" },
       { slug: "how-to-choose-online-quran-teacher", label: "How to choose an online Quran teacher" },
       { slug: "questions-to-ask-before-booking-a-quran-tutor", label: "Questions before booking a Quran tutor" },
@@ -685,7 +676,6 @@ export const BLOG_CLUSTERS = [
     heading: "Beginner & Adult Learning Guides",
     items: [
       { slug: "learn-quran-online-adult-beginner-guide", label: "Adult beginner guide to learning Quran online" },
-      { slug: "learn-quran-as-an-adult-never-too-late", label: "Learning Quran as an adult" },
       { slug: "adult-embarrassed-to-learn-quran-beginner", label: "Adult beginners who feel embarrassed to start" },
       { slug: "new-muslim-guide-to-reading-quran", label: "New Muslim guide to reading Quran" },
       { slug: "how-long-does-noorani-qaida-take", label: "How long Noorani Qaida can take" },

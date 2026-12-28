@@ -41,7 +41,7 @@ export const LEGACY_PATHS: Record<string, string> = {
   "/blog/best-age-to-start-quran-learning.html": "/blog/best-age-to-start-quran-learning",
   "/blog/how-to-memorize-quran-faster.html": "/blog/how-to-memorize-quran-faster",
   "/blog/dua-e-qunoot-arabic-english.html": "/blog/dua-e-qunoot-arabic-english",
-  "/blog/benefits-of-online-quran-classes.html": "/blog/benefits-of-online-quran-classes",
+  "/blog/benefits-of-online-quran-classes.html": "/blog/is-online-quran-learning-as-effective-as-in-person",
   "/blog/duas-for-kids-to-memorize.html": "/blog/duas-for-kids-to-memorize",
   "/blog/how-to-teach-quran-to-kids.html": "/blog/how-to-teach-quran-to-kids",
   "/blog/how-to-pray-salah-step-by-step.html": "/blog/how-to-pray-salah-step-by-step",

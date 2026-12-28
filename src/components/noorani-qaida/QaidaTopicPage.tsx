@@ -176,7 +176,7 @@ export default function QaidaTopicPage({ topic }: { topic: QaidaTopic }) {
             links={[
               ...(previous ? [{ href: `${QAIDA_BASE_PATH}/${segment}/${previous.slug}`, label: previous.title, description: "Review the preceding concept." }] : []),
               ...(next ? [{ href: `${QAIDA_BASE_PATH}/${segment}/${next.slug}`, label: next.title, description: "Continue to the next concept." }] : []),
-              { href: `${QAIDA_BASE_PATH}/guides/practice`, label: "Practice guide", description: "Build a short recognise, model, retrieve, and review routine." },
+              { href: `${QAIDA_BASE_PATH}/guides/how-to-teach-noorani-qaida`, label: "Home practice guide", description: "Plan ten calm minutes of practice at home." },
               { href: topic.category === "tajweed" ? "/learn-tajweed-online" : `${QAIDA_BASE_PATH}/guides/pronunciation`, label: topic.category === "tajweed" ? "Live Tajweed classes" : "Pronunciation guide", description: "Know when audible modelling and teacher feedback matter." },
             ]}
           />

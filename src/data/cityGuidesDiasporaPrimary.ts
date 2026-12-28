@@ -344,7 +344,6 @@ export const cityGuidesDiasporaPrimary: Record<string, CityGuideContent> = {
         ],
         relatedLinks: [
           { href: "/locations/online-quran-classes-india", label: "India online Quran classes hub" },
-          { href: "/blog/after-school-quran-classes-for-kids-in-india", label: "After-school guide for kids in India" },
         ],
       },
     ],

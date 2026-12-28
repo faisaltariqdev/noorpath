@@ -293,7 +293,7 @@ export const studyingQuranOnline: Omit<KeywordLandingPageProps, "canonicalPath">
     { href: "/learn-quran-online", label: "Learn Quran Online" },
     { href: "/online-quran-classes", label: "Online Quran Academy" },
     { href: "/online-quran-for-beginners", label: "Quran for Beginners" },
-    { href: "/blog/benefits-of-online-quran-classes", label: "Benefits of Online Classes" },
+    { href: "/blog/is-online-quran-learning-as-effective-as-in-person", label: "Online or In-Person Lessons?" },
   ],
 };
 
@@ -406,7 +406,7 @@ export const noMasjidNearby: Omit<KeywordLandingPageProps, "canonicalPath"> & { 
     { href: "/blog/dua-for-muslims-living-abroad", label: "Duas & Adhkar for Muslims Living Abroad" },
     { href: "/blog/raising-muslim-child-in-non-muslim-country", label: "Raising a Muslim Child in a Non-Muslim Country" },
     { href: "/blog/online-quran-classes-for-muslim-families-abroad", label: "Quran Classes for Muslim Families Abroad" },
-    { href: "/blog/online-quran-classes-for-homeschool-families", label: "Quran Classes for Homeschool Families" },
+    { href: "/blog/muslim-homeschool-quran-curriculum", label: "Quran Plan for Homeschool Families" },
     { href: "/blog/quran-classes-for-expat-families", label: "Quran Classes for Expat Families" },
     { href: "/blog/weekend-quran-classes-for-nordic-families", label: "Weekend Quran Classes for Nordic Families" },
     { href: "/blog/trustworthy-online-quran-teacher-live-abroad", label: "Finding a Trustworthy Tutor Abroad" },
@@ -737,7 +737,7 @@ export const learnQuranAsRevert: Omit<KeywordLandingPageProps, "canonicalPath"> 
     { href: "/online-quran-for-beginners", label: "Quran for Complete Beginners" },
     { href: "/online-quran-classes-for-adults", label: "Quran Classes for Adults" },
     { href: "/blog/adult-embarrassed-to-learn-quran-beginner", label: "Embarrassed to Learn as an Adult? Read This" },
-    { href: "/blog/learn-quran-as-an-adult-never-too-late", label: "Learning Quran as an Adult — Never Too Late" },
+    { href: "/blog/learn-quran-online-adult-beginner-guide", label: "Adult Beginner Guide" },
     { href: "/courses/noorani-qaida-online", label: "Noorani Qaida Course" },
     { href: "/noorani-qaida", label: "Free Interactive Noorani Qaida" },
     { href: "/female-quran-teacher-online", label: "Request a Female Tutor" },

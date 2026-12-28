@@ -26,7 +26,7 @@ export const QAIDA_MODULES: QaidaModule[] = [
   { order: 7, title: "Letter Joining", arabicTitle: "وَصْلُ الحُرُوف", description: "Compare isolated, initial, medial, and final forms.", href: `${QAIDA_BASE_PATH}/lessons/joining-letters` },
   { order: 8, title: "Word Reading", arabicTitle: "قِرَاءَةُ الكَلِمَات", description: "Blend signs and joined forms into short words.", href: `${QAIDA_BASE_PATH}/lessons/word-reading` },
   { order: 9, title: "Quranic Practice", arabicTitle: "تَدْرِيبٌ قُرْآنِيّ", description: "Apply familiar reading clues to guided words and phrases.", href: `${QAIDA_BASE_PATH}/lessons/quranic-practice` },
-  { order: 10, title: "Revision", arabicTitle: "المُرَاجَعَة", description: "Mix recognition, pronunciation, joining, and reading practice.", href: `${QAIDA_BASE_PATH}/guides/practice` },
+  { order: 10, title: "Revision", arabicTitle: "المُرَاجَعَة", description: "Mix recognition, pronunciation, joining, and reading practice.", href: `${QAIDA_BASE_PATH}/guides/how-to-teach-noorani-qaida` },
   { order: 11, title: "Final Review", arabicTitle: "المُرَاجَعَةُ النِّهَائِيَّة", description: "Review with parent and teacher guidance before the next reading stage.", href: `${QAIDA_BASE_PATH}/guides/for-teachers` },
 ];
 
