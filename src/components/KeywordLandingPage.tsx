@@ -4,10 +4,11 @@ import TrustPolicyStrip from "@/components/TrustPolicyStrip";
 import FaqJsonLd from "@/components/FaqJsonLd";
 import { ORGANIZATION_REF, WEBSITE_ID } from "@/lib/organizationSchema";
 import type { ReactNode } from "react";
+import { PageCopyFaqs, PageCopySections } from "@/components/PageCopySections";
+import type { PageCopy } from "@/lib/pageCopy";
 import {
   CANCELLATION_NOTICE_DAYS,
   FAMILY_DISCOUNTS,
-  PRICING_PLANS,
   SERVICE_FACTS,
   TRIAL,
   TRIAL_OFFER,
@@ -54,6 +55,8 @@ export interface LandingLocation {
 }
 
 export interface KeywordLandingPageProps {
+  /** Approved page text. When set, it replaces the hero text, feature cards, roadmap, steps, comparison and FAQs. */
+  copy?: PageCopy;
   canonicalPath: string;
   serviceName: string;
   serviceDescription: string;
@@ -113,13 +116,14 @@ const DEFAULT_LOCATIONS: LandingLocation[] = [
 ];
 
 export default function KeywordLandingPage({
+  copy,
   canonicalPath,
   serviceName,
   serviceDescription,
   audience,
   areaServed,
   whoThisIsFor,
-  h1,
+  h1: h1Prop,
   heroText,
   eyebrow = "📖 NoorPath Academy",
   sectionTitle,
@@ -131,7 +135,7 @@ export default function KeywordLandingPage({
   steps = DEFAULT_STEPS,
   compareRows,
   locations = DEFAULT_LOCATIONS,
-  faqs,
+  faqs: faqsProp,
   breadcrumbs,
   ctaHeadline,
   ctaSubtext,
@@ -147,6 +151,8 @@ export default function KeywordLandingPage({
   heroCtaHref = "/free-quran-classes-online",
   formNotesLabel,
 }: KeywordLandingPageProps) {
+  const h1 = copy?.h1 ?? h1Prop;
+  const faqs = copy?.faqs ?? faqsProp;
   const url = `https://www.noorpath.online${canonicalPath}`;
 
   const jsonLd = {
@@ -227,10 +233,10 @@ export default function KeywordLandingPage({
             ))}
           </nav>
           <h1>{h1}</h1>
-          <p dangerouslySetInnerHTML={{ __html: heroText }} />
+          {copy ? <p className="np-quick-answer" style={{ maxWidth: 760 }}>{copy.answer}</p> : <p dangerouslySetInnerHTML={{ __html: heroText }} />}
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 24, alignItems: "center" }}>
             <Link href={heroCtaHref} className="btn-primary-np">
-              Book Free Trial →
+              {copy?.button ?? "Book Free Trial"} →
             </Link>
             <Link href="/pricing" className="btn-outline-np" style={{ color: "#fff", borderColor: "rgba(255,255,255,.5)" }}>
               View Pricing
@@ -321,6 +327,12 @@ export default function KeywordLandingPage({
             />
           )}
 
+          {copy ? (
+            <div style={{ marginBottom: 56 }}>
+              <PageCopySections copy={copy} />
+            </div>
+          ) : (
+            <>
           <div style={{ textAlign: "center", marginBottom: 48 }}>
             <span className="section-eyebrow">{eyebrow}</span>
             <h2 className="section-title">{sectionTitle}</h2>
@@ -426,6 +438,9 @@ export default function KeywordLandingPage({
             </>
           )}
 
+            </>
+          )}
+
           {extraContent}
 
           {/* Pricing teaser */}
@@ -518,6 +533,10 @@ export default function KeywordLandingPage({
           )}
 
           <FaqJsonLd faqs={faqs} pageUrl={url} />
+          {copy ? (
+            <PageCopyFaqs copy={copy} />
+          ) : (
+            <>
           <h2 style={{ fontFamily: "var(--font-playfair), serif", fontSize: "1.6rem", textAlign: "center", marginBottom: 28 }}>
             Frequently Asked Questions
           </h2>
@@ -531,6 +550,8 @@ export default function KeywordLandingPage({
               </details>
             ))}
           </div>
+            </>
+          )}
         </div>
       </section>
 

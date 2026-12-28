@@ -14,10 +14,10 @@ const pageUrl = "https://www.noorpath.online/quran-classes-for-sisters";
 
 export const metadata: Metadata = {
   title: {
-    absolute: `Quran Classes for Sisters — Female Tutors Online | NoorPath`,
+    absolute: `Quran Classes for Women and Sisters Online | NoorPath`,
   },
   description:
-    `Private Quran lessons for sisters with experienced female tutors. Learn from home with full privacy. ${TRIAL.classes} free trial classes. Book yours today.`,
+    `Private Quran and Tajweed classes for women with a female teacher. Learn one-to-one from home, from beginner level. ${TRIAL.classes} free trial lessons, no card.`,
   keywords: [
     "quran classes for sisters",
     "quran classes for ladies online",
@@ -29,16 +29,16 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: pageUrl },
   openGraph: {
-    title: `Quran Classes for Sisters — Female Tutors Online | NoorPath`,
+    title: `Quran Classes for Women and Sisters Online | NoorPath`,
     description:
-      `Private Quran lessons for sisters with experienced female tutors. Learn from home with full privacy. ${TRIAL.classes} free trial classes. Book yours today.`,
+      `Private Quran and Tajweed classes for women with a female teacher. Learn one-to-one from home, from beginner level. ${TRIAL.classes} free trial lessons, no card.`,
     url: pageUrl,
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Quran Classes for Sisters — NoorPath Academy" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: `Quran Classes for Sisters — Female Tutors Online | NoorPath`,
-    description: `Private Quran lessons for sisters with experienced female tutors. Learn from home with full privacy. ${TRIAL.classes} free trial classes. Book yours today.`,
+    title: `Quran Classes for Women and Sisters Online | NoorPath`,
+    description: `Private Quran and Tajweed classes for women with a female teacher. Learn one-to-one from home, from beginner level. ${TRIAL.classes} free trial lessons, no card.`,
     images: ["/og-image.png"],
   },
 };
@@ -133,10 +133,10 @@ export default function QuranClassesForSistersPage() {
             <span style={{ color: "rgba(255,255,255,.4)", margin: "0 8px" }}>›</span>
             <span style={{ color: "rgba(255,255,255,.6)", fontSize: ".85rem" }}>Quran Classes for Sisters</span>
           </nav>
-          <h1>Quran Classes for Sisters &amp; Ladies Online</h1>
+          <h1>Quran Classes for Women and Sisters Online</h1>
           <p>
             Private <strong style={{ color: "var(--gold-lt)" }}>1-to-1 Quran lessons</strong> with a{" "}
-            <strong style={{ color: "var(--gold-lt)" }}>female tutor request</strong> for sisters, mothers, and adult learners.{" "}
+            <strong style={{ color: "var(--gold-lt)" }}>female tutor request</strong> for women who are starting, returning or working on Tajweed.{" "}
             Free {TRIAL.durationMinutes}-minute trial — no credit card.
           </p>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 24 }}>
@@ -155,8 +155,8 @@ export default function QuranClassesForSistersPage() {
         <div className="max-w-[1200px] mx-auto px-4">
           <div style={{ background: "rgba(10,110,79,.06)", borderLeft: "4px solid var(--emerald)", borderRadius: 12, padding: "20px 26px", marginBottom: 28, fontSize: ".95rem", lineHeight: 1.75, color: "#374151" }}>
             <strong style={{ color: "var(--emerald)" }}>Quick answer: </strong>
-            Sisters and ladies can request a <strong>female Quran teacher online</strong> for private 1-to-1 lessons.
-            Credentials and schedule are confirmed for the proposed tutor before enrolment.{" "}
+            Women can request a <strong>female Quran teacher online</strong> for private 1-to-1 lessons.
+            NoorPath tutors are certified, and you can ask about your tutor&apos;s background before the trial.{" "}
             <a href="/free-quran-classes-online" style={{ color: "var(--emerald)", fontWeight: 700 }}>Book free trial →</a>
           </div>
 

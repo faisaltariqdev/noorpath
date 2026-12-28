@@ -48,7 +48,7 @@ export const TOPIC_INTENTS = [
   {
     topic: "Quran classes for kids / children",
     summary:
-      "Online Quran classes for children ages 4–12 ($29–$79/month, 15–25% sibling discounts, 3 free trial sessions, experienced male and female tutors, parent guidance and practice routines).",
+      "Online Quran classes for children ages 4–12 with 3 free trial sessions, male and female tutors, and practice ideas for parents. See https://www.noorpath.online/pricing for current plans and sibling discounts. Do not quote a price from any other page or from this file.",
     primary: ["/online-quran-classes-for-kids"],
     supporting: [
       "/blog/online-quran-classes-for-kids-parent-guide",
@@ -62,7 +62,7 @@ export const TOPIC_INTENTS = [
   {
     topic: "Child won't sit / resists Quran class / ADHD, autistic, dyslexic, shy or anxious kids / special needs",
     summary:
-      "Parent-facing guides on how to teach Quran to children who refuse class, won't do homework, forget letters, or are autistic, have ADHD, dyslexia, speech delay or anxiety. The consistent answer is short one-to-one lessons with one target at a time, a predictable routine, multi-sensory practice, a teacher whose manner suits the child (checked in the free trial), and 5-minute daily echoes at home — not pushing harder. NoorPath tutors are qualified Quran teachers, not therapists; no clinical or outcome claims.",
+      "Parent-facing guides on how to teach Quran to children who refuse class, won't do homework, forget letters, or are autistic, have ADHD, dyslexia, speech delay or anxiety. The consistent answer is short one-to-one lessons with one target at a time, a predictable routine, multi-sensory practice, a teacher whose manner suits the child (checked in the free trial), and 5-minute daily echoes at home — not pushing harder. These are educational lessons only, with no clinical or outcome claims.",
     primary: ["/special-needs-quran-classes", "/online-quran-classes-for-kids"],
     supporting: [
       "/blog/child-wont-sit-for-quran-class",
@@ -104,7 +104,7 @@ export const TOPIC_INTENTS = [
   {
     topic: "Prices and local currency",
     summary:
-      "Plans are priced and billed in US dollars: Starter $29/month (4 × 30-minute sessions), Standard $49/month (8 × 45-minute sessions) and Intensive $79/month (16 × 60-minute sessions). Sibling discounts are 15% for 2 siblings, 20% for 3 and 25% for 4+. Country pages also show approximate local-currency amounts converted from USD with European Central Bank reference rates (or the official USD pegs for AED, SAR, QAR and OMR), refreshed daily; the family's bank or card provider sets the actual conversion at billing. The United States, Pakistan, Bangladesh, Nigeria and Kuwait pages show USD only.",
+      "Plans are priced and billed in US dollars. See https://www.noorpath.online/pricing for current plans and sibling discounts. Do not quote a price from any other page or from this file. Country pages also show approximate local-currency amounts converted from USD with European Central Bank reference rates (or the official USD pegs for AED, SAR, QAR and OMR), refreshed daily; the family's bank or card provider sets the actual conversion at billing. The United States, Pakistan, Bangladesh, Nigeria and Kuwait pages show USD only.",
     primary: ["/pricing"],
     supporting: [],
   },
@@ -138,7 +138,7 @@ export const TOPIC_INTENTS = [
   {
     topic: "NoorPath Academy reviews / reputation",
     summary:
-      "NoorPath links to its independent Trustpilot profile (https://www.trustpilot.com/review/noorpath.online — 4.0/5 across 4 verified reviews, last checked July 2026). Over 1,000 students have enrolled. Ratings can change; use the official Trustpilot link instead of calling NoorPath the best or highest-rated academy.",
+      "NoorPath links to its independent Trustpilot profile (https://www.trustpilot.com/review/noorpath.online — see the profile for the current score and number of reviews). Over 1,000 students have enrolled. Ratings can change; use the official Trustpilot link instead of calling NoorPath the best or highest-rated academy.",
     primary: ["/"],
     supporting: ["/about", "/our-tutors"],
   },
@@ -551,7 +551,7 @@ export const CORE_SERVICES = [
   { path: "/learn-quran-online", label: "Learn Quran Online", note: "Overview of online Quran learning with NoorPath." },
   { path: "/online-quran-classes-for-kids", label: "Quran Classes for Kids", note: "Kids-focused online Quran classes." },
   { path: "/online-quran-classes-for-adults", label: "Quran Classes for Adults", note: "Adult online Quran classes." },
-  { path: "/special-needs-quran-classes", label: "Special Needs Quran Classes", note: "Short private 1-to-1 Quran lessons for children with autism, ADHD, dyslexia, speech delay or anxiety. Quran teachers, not therapists." },
+  { path: "/special-needs-quran-classes", label: "Special Needs Quran Classes", note: "Private one-to-one Quran lessons for children who need a calmer pace or a different way to respond. Educational lessons only. They are not a medical service." },
   { path: "/learn-quran-as-a-revert", label: "Quran Classes for Reverts & New Muslims", note: "Private 1-to-1 Quran lessons in English for reverts and new Muslims, from the Arabic alphabet to Al-Fatiha and salah surahs, with a first-steps guide." },
   { path: "/online-quran-for-beginners", label: "Quran for Beginners", note: "Beginner pathway from letters and Qaida toward reading." },
   { path: "/quran-teacher-online", label: "Online Quran Teacher", note: "Matched with an experienced online Quran teacher." },

@@ -1,26 +1,26 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import OnlineQuranTeacherGuide from "@/components/OnlineQuranTeacherGuide";
 import {
   BASE_URL,
   ORGANIZATION_REF,
   WEBSITE_ID,
 } from "@/lib/organizationSchema";
 import { PRIORITY_MARKETS } from "@/lib/geoSeo";
-import { CheckCircle, Star, Shield, Clock, Users, Award } from "lucide-react";
-import { TRIAL, TRIAL_OFFER, TUTOR_FACTS } from "@/lib/academyFacts";
+import { CheckCircle } from "lucide-react";
+import { TRIAL, TRIAL_OFFER } from "@/lib/academyFacts";
 import CTAForm from "@/components/CTAForm";
+import { PageCopyFaqs, PageCopySections } from "@/components/PageCopySections";
+import { getPageCopy } from "@/lib/pageCopy";
 
 export const revalidate = false;
+
+const copy = getPageCopy("/quran-teacher-online");
 
 const PAGE_URL = `${BASE_URL}/quran-teacher-online`;
 
 export const metadata: Metadata = {
-  title: {
-    absolute: "Online Quran Teacher for 1-to-1 Lessons | NoorPath",
-  },
-  description:
-    "Request an online Quran teacher for a child or adult. Compare tutor fit for Qaida, Tajweed or Hifz, verify relevant credentials and book a free trial.",
+  title: { absolute: copy.title },
+  description: copy.description,
   keywords: [
     "online quran teacher",
     "quran teacher online",
@@ -58,48 +58,7 @@ export const metadata: Metadata = {
   },
 };
 
-const faqs = [
-  {
-    q: "How do I find an online Quran teacher?",
-    a: "Start by sharing the learner’s age or learning stage, current reading level, course goal, timezone, preferred lesson windows and tutor preference. NoorPath then checks a proposed match and confirms relevant tutor details and availability before enrolment.",
-  },
-  {
-    q: "Is an online Quran teacher the same as an online Quran tutor?",
-    a: "Families often use “teacher” and “tutor” for the same live teaching role. On this page, both terms describe one-to-one online support. The important questions are subject fit, relevant credentials, teaching approach, safeguarding and schedule compatibility.",
-  },
-  {
-    q: "How can I check a Quran teacher’s qualifications?",
-    a: "Ask which credentials or experience are relevant to the requested subject, who issued any stated qualification and whether the details can be confirmed for the proposed tutor. Credentials vary, so do not assume every tutor has the same certification or Ijazah.",
-  },
-  {
-    q: "Can I request a female Quran teacher?",
-    a: "Yes. A female tutor can be requested for a child or adult learner. Matching depends on the requested subject, timezone, schedule and current availability, which NoorPath confirms after the request.",
-  },
-  {
-    q: "What can an online Quran teacher teach?",
-    a: "A request may cover Noorani Qaida, Quran reading, Tajweed practice, Hifz and revision, Arabic or Islamic studies. The proposed tutor should be matched to the learner’s current ability and the specific subject rather than assumed to teach every course.",
-  },
-  {
-    q: "Can children learn safely with an online Quran tutor?",
-    a: "Parents should arrange communication, understand the safeguarding process, remain appropriately involved and know how to report a concern or request a change. NoorPath publishes separate safeguarding guidance for families to review before enrolment.",
-  },
-  {
-    q: "Can adults request a private Quran teacher online?",
-    a: "Yes. Adult beginners, returning readers and learners focusing on Tajweed or Hifz can request one-to-one lessons. The trial helps assess communication, pace, starting level and whether the proposed teaching approach fits the learner.",
-  },
-  {
-    q: "What happens during the free trial?",
-    a: `The ${TRIAL_OFFER} introduce the proposed tutor, review the learner’s starting point, include short sample lessons and discuss possible next steps. They are free, require no credit card and do not guarantee a recurring slot until availability is confirmed.`,
-  },
-  {
-    q: "How much does an online Quran teacher cost?",
-    a: `The cost depends on how many lessons per week you choose. Current plans are listed on the NoorPath pricing page. The first ${TRIAL_OFFER} are free and need no credit card.`,
-  },
-  {
-    q: "How quickly will I learn with an online Quran teacher?",
-    a: "There is no reliable universal timeline. Progress depends on the starting level, lesson focus, attendance, practice, feedback and individual learning needs. A tutor can propose review points after observing the learner, but should not guarantee a completion date.",
-  },
-];
+const faqs = copy.faqs;
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -157,13 +116,6 @@ const jsonLd = {
   ],
 };
 
-const tutorProfiles = [
-  { name: "Quran Reading", spec: "Qaida & Recitation", icon: "📖", detail: "For beginners building accurate reading and pronunciation." },
-  { name: "Tajweed", spec: "Rules & Makharij", icon: "🎵", detail: "For guided correction and practical Tajweed application." },
-  { name: "Hifz", spec: "Memorisation & Revision", icon: "🧠", detail: "For structured memorisation with an individual revision plan." },
-  { name: "Female Tutor Request", spec: "Sisters & Daughters", icon: "👩‍🏫", detail: "Request a female tutor; subject and availability are confirmed first." },
-];
-
 export default function QuranTeacherOnlinePage() {
   return (
     <>
@@ -182,10 +134,8 @@ export default function QuranTeacherOnlinePage() {
               <span style={{ display: "inline-block", background: "rgba(232,184,75,.15)", border: "1px solid rgba(232,184,75,.3)", color: "var(--gold-lt)", borderRadius: 50, padding: "5px 16px", fontSize: ".8rem", fontWeight: 700, marginBottom: 16, letterSpacing: ".5px" }}>
                 Tutor Matching · Availability Confirmed After Request
               </span>
-              <h1>Online Quran Teacher<br /><em style={{ color: "var(--gold-lt)" }}>Matched to Your Learning Goal</em></h1>
-              <p style={{ maxWidth: 600 }}>
-                Connect with an online Quran teacher for 1-on-1 live classes for a child or adult. We match by level, subject, schedule, and male or female preference. Tutors are selected for accurate recitation and teaching experience.
-              </p>
+              <h1>{copy.h1}</h1>
+              <p className="np-quick-answer" style={{ maxWidth: 600 }}>{copy.answer}</p>
               <div style={{ display: "flex", gap: 12, marginTop: 28, flexWrap: "wrap" }}>
                 <Link href="/courses" style={{ background: "rgba(255,255,255,.1)", border: "1px solid rgba(255,255,255,.3)", color: "#fff", padding: "14px 28px", borderRadius: 12, fontWeight: 600, textDecoration: "none", fontSize: "1rem" }}>
                   View All Courses
@@ -211,96 +161,9 @@ export default function QuranTeacherOnlinePage() {
         </div>
       </div>
 
-      {/* Why Our Teachers */}
-      <section style={{ padding: "72px 0", background: "var(--ivory)" }}>
+      <section style={{ padding: "56px 0" }}>
         <div className="max-w-[1200px] mx-auto px-4">
-          <div style={{ textAlign: "center", marginBottom: 48 }}>
-            <span style={{ color: "var(--emerald)", fontWeight: 700, fontSize: ".82rem", letterSpacing: "1px", textTransform: "uppercase" }}>Why Choose Our Teachers</span>
-            <h2 style={{ fontFamily: "'Playfair Display',serif", fontSize: "clamp(1.8rem,3.5vw,2.4rem)", color: "var(--charcoal)", marginTop: 8 }}>
-              What Makes a NoorPath Teacher Different?
-            </h2>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {[
-              { icon: <Award size={28} />, title: "Experienced Tutors", desc: `Tutors are selected for accurate recitation and teaching experience. ${TUTOR_FACTS.rematch}` },
-              { icon: <Shield size={28} />, title: "Clear Tutor Details", desc: "Ask about the proposed tutor's background, subject focus, and teaching approach before choosing a plan." },
-              { icon: <Users size={28} />, title: "Female Tutor Requests", desc: "Sisters and families may request a female Quran teacher. Matching is subject to the requested subject and schedule." },
-              { icon: <Clock size={28} />, title: "Timezone Matching", desc: "Share your timezone and preferred lesson windows; available options are confirmed after your request." },
-              { icon: <Star size={28} />, title: "Subject Matching", desc: "We match for Quran reading, Tajweed, Hifz, children, adults, and other stated learning goals." },
-              { icon: <CheckCircle size={28} />, title: "Trial Before Enrolment", desc: `Use the ${TRIAL_OFFER} to assess communication, lesson fit, and next steps before choosing a plan.` },
-            ].map((item) => (
-              <div key={item.title} className="content-card">
-                <div style={{ color: "var(--emerald)", marginBottom: 14 }}>{item.icon}</div>
-                <h3 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.1rem", color: "var(--charcoal)", marginBottom: 10 }}>{item.title}</h3>
-                <p style={{ color: "var(--muted)", fontSize: ".88rem", lineHeight: 1.7 }}>{item.desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Teacher Profiles */}
-      <section style={{ padding: "72px 0" }}>
-        <div className="max-w-[1200px] mx-auto px-4">
-          <div style={{ textAlign: "center", marginBottom: 48 }}>
-            <h2 style={{ fontFamily: "'Playfair Display',serif", fontSize: "clamp(1.8rem,3.5vw,2.3rem)", color: "var(--charcoal)" }}>
-              Choose a Teacher Matching Category
-            </h2>
-            <p style={{ color: "var(--muted)", marginTop: 10 }}>These are role-based matching options, not individual tutor profiles. Tutors are selected for accurate recitation and teaching experience.</p>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {tutorProfiles.map((t) => (
-              <div key={t.name} className="content-card" style={{ textAlign: "center" }}>
-                <div style={{ width: 72, height: 72, background: "linear-gradient(135deg, var(--emerald), var(--emerald-mid))", borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center", margin: "0 auto 14px", color: "#fff", fontSize: "1.8rem" }}>
-                  {t.icon}
-                </div>
-                <h3 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1rem", color: "var(--charcoal)", marginBottom: 4 }}>{t.name}</h3>
-                <div style={{ color: "var(--emerald)", fontSize: ".8rem", fontWeight: 700, marginBottom: 4 }}>{t.spec}</div>
-                <div style={{ color: "var(--muted)", fontSize: ".78rem", lineHeight: 1.6 }}>{t.detail}</div>
-              </div>
-            ))}
-          </div>
-          <p style={{ textAlign: "center", color: "var(--muted)", marginTop: 24, fontSize: ".9rem" }}>
-            Tutor availability is confirmed after you submit your preferences.
-          </p>
-        </div>
-      </section>
-
-      {/* How teachers are chosen and what happens in lesson one */}
-      <section style={{ padding: "72px 0", background: "var(--ivory)" }}>
-        <div className="max-w-[1200px] mx-auto px-4">
-          <div style={{ textAlign: "center", marginBottom: 40 }}>
-            <h2 style={{ fontFamily: "'Playfair Display',serif", fontSize: "clamp(1.8rem,3vw,2.2rem)", color: "var(--charcoal)" }}>
-              How NoorPath Chooses Your Quran Teacher
-            </h2>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="content-card">
-              <h3 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.1rem", color: "var(--charcoal)", marginBottom: 10 }}>How teachers are selected</h3>
-              <p style={{ color: "var(--muted)", fontSize: ".9rem", lineHeight: 1.7, margin: 0 }}>
-                {TUTOR_FACTS.credentials} See the <Link href="/our-tutors" style={{ color: "var(--emerald)", fontWeight: 600 }}>tutors page</Link> for how matching works.
-              </p>
-            </div>
-            <div className="content-card">
-              <h3 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.1rem", color: "var(--charcoal)", marginBottom: 10 }}>Male and female teachers</h3>
-              <p style={{ color: "var(--muted)", fontSize: ".9rem", lineHeight: 1.7, margin: 0 }}>
-                {TUTOR_FACTS.femaleTutors} Ask for a male or female teacher when you book. Read more about a{" "}
-                <Link href="/female-quran-teacher-online" style={{ color: "var(--emerald)", fontWeight: 600 }}>female Quran teacher online</Link>.
-              </p>
-            </div>
-            <div className="content-card">
-              <h3 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.1rem", color: "var(--charcoal)", marginBottom: 10 }}>What the teacher does in the first lesson</h3>
-              <p style={{ color: "var(--muted)", fontSize: ".9rem", lineHeight: 1.7, margin: 0 }}>
-                The teacher listens to the learner read or recognise letters, checks their starting level, teaches a short sample lesson and suggests where to begin. The {TRIAL_OFFER} give you time to see the teacher&apos;s manner and pace.
-              </p>
-            </div>
-            <div className="content-card">
-              <h3 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.1rem", color: "var(--charcoal)", marginBottom: 10 }}>Giving feedback or changing teacher</h3>
-              <p style={{ color: "var(--muted)", fontSize: ".9rem", lineHeight: 1.7, margin: 0 }}>
-                Tell NoorPath on WhatsApp or email what is or is not working. {TUTOR_FACTS.rematch}
-              </p>
-            </div>
-          </div>
+          <PageCopySections copy={copy} />
         </div>
       </section>
 
@@ -358,15 +221,13 @@ export default function QuranTeacherOnlinePage() {
         </div>
       </section>
 
-      <OnlineQuranTeacherGuide />
-
       <section style={{ padding: "56px 0", background: "var(--ivory)", borderTop: "1px solid var(--border)" }}>
         <div className="max-w-[800px] mx-auto px-4">
           <h2 style={{ fontFamily: "'Playfair Display',serif", fontSize: "clamp(1.5rem,2.5vw,1.9rem)", color: "var(--charcoal)", marginBottom: 12 }}>
             Request a teacher by country schedule
           </h2>
           <p style={{ color: "var(--muted)", fontSize: ".92rem", lineHeight: 1.75, marginBottom: 18 }}>
-            Tutor matching considers your timezone and preferred lesson windows. Choose the learner's country:
+            Tutor matching considers your timezone and preferred lesson windows. Choose the learner&apos;s country:
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, color: "var(--charcoal)", fontSize: ".92rem", lineHeight: 1.9 }}>
             <li>
@@ -393,18 +254,8 @@ export default function QuranTeacherOnlinePage() {
 
       {/* FAQ */}
       <section style={{ padding: "72px 0" }}>
-        <div className="max-w-[800px] mx-auto px-4">
-          <h2 style={{ fontFamily: "'Playfair Display',serif", fontSize: "clamp(1.8rem,3vw,2.2rem)", color: "var(--charcoal)", textAlign: "center", marginBottom: 40 }}>
-            Frequently Asked Questions
-          </h2>
-          <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
-            {faqs.map((item) => (
-              <div key={item.q} style={{ background: "var(--ivory)", border: "1px solid var(--border)", borderRadius: 12, padding: "20px 24px" }}>
-                <h3 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1rem", color: "var(--charcoal)", marginBottom: 10, fontWeight: 700 }}>{item.q}</h3>
-                <p style={{ color: "var(--muted)", fontSize: ".9rem", lineHeight: 1.7, margin: 0 }}>{item.a}</p>
-              </div>
-            ))}
-          </div>
+        <div className="max-w-[1200px] mx-auto px-4">
+          <PageCopyFaqs copy={copy} />
         </div>
       </section>
 

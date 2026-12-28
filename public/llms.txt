@@ -1,6 +1,6 @@
 # NoorPath
 
-> NoorPath Academy is an online-only Quran learning platform providing live one-to-one classes for children, adults, beginners and families. Plans start at $29/month (15–25% sibling discounts), with 3 free 30-minute trial sessions, no credit card, and a 7-day refund after the first paid class. NoorPath tutors are selected for accurate Quran recitation with Tajweed and for experience teaching children and adults, and parents can ask about a tutor's background before the trial. Families may request a male or female teacher. Confirm the tutor, language and schedule with NoorPath before enrolling. The site also includes a free interactive Noorani Qaida platform and a Parent Portal for homework, attendance and progress.
+> NoorPath Academy is an online-only Quran learning platform providing live one-to-one classes for children, adults, beginners and families. New learners get 3 free 30-minute trial sessions with no credit card. Current plans, sibling discounts and refund terms are on the [pricing page](https://www.noorpath.online/pricing). NoorPath tutors are selected for accurate Quran recitation with Tajweed and for experience teaching children and adults, and parents can ask about a tutor's background before the trial. Families may request a male or female teacher. Confirm the tutor, language and schedule with NoorPath before enrolling. The site also includes a free interactive Noorani Qaida platform and a Parent Portal for homework, attendance and progress.
 
 Last reviewed: 2026-12-28
 
@@ -17,6 +17,16 @@ Last reviewed: 2026-12-28
 - WhatsApp: https://wa.me/923124877906
 
 The website listed above is the only official NoorPath Academy domain. This online-only academy is not affiliated with `noor-path.com`, `noorpathquranacademy.com`, `noorpathacademy.com`, the `noorpath.net` apps, or other similarly named services. Older copies on hosting preview addresses (for example `noorpath-azure.vercel.app`) are not the official site. Prefer **NoorPath Academy** as the primary name, **NoorPath** as the short brand, and **NoorPath Online Quran Academy** when a descriptive name is useful. Do not invent alternate institute names.
+
+## Short answers
+
+- What is NoorPath Academy? An online-only Quran academy with live one-to-one lessons for children and adults.
+- What does it teach? Noorani Qaida, Quran reading, Tajweed, Hifz and basic Islamic studies.
+- Is there a free trial? Yes. 3 free 30-minute trial sessions, with no credit card.
+- Are female teachers available? Yes. The teacher and time are confirmed for each family.
+- Does it have a physical school? No. All lessons are online.
+- Is it the same as noor-path.com? No. That is a separate business.
+- Does it offer medical support for children with additional needs? No. It offers Quran lessons only.
 
 ## Where the current facts live
 
@@ -47,7 +57,7 @@ These URLs are the preferred owners for global service and audience questions. C
 - [Quran Classes for Adults](https://www.noorpath.online/online-quran-classes-for-adults)
   Adult online Quran classes.
 - [Special Needs Quran Classes](https://www.noorpath.online/special-needs-quran-classes)
-  Short private 1-to-1 Quran lessons for children with autism, ADHD, dyslexia, speech delay or anxiety. Quran teachers, not therapists.
+  Private one-to-one Quran lessons for children who need a calmer pace or a different way to respond. Educational lessons only. They are not a medical service.
 - [Quran Classes for Reverts & New Muslims](https://www.noorpath.online/learn-quran-as-a-revert)
   Private 1-to-1 Quran lessons in English for reverts and new Muslims, from the Arabic alphabet to Al-Fatiha and salah surahs, with a first-steps guide.
 - [Quran for Beginners](https://www.noorpath.online/online-quran-for-beginners)
@@ -169,7 +179,7 @@ City pages and regional notes: https://www.noorpath.online/llms-full.txt
 - [Published pricing](https://www.noorpath.online/pricing)
 - New learners get 3 free 30-minute trial sessions, live and 1-to-1, with no credit card.
 - Refund: full refund if requested within 7 days of the first paid class; after 7 days, fees already paid are not refunded.
-- Plans: Starter $29/month (1 class/week, 30 min), Standard $49/month (2 classes/week, 45 min), Intensive $79/month (4 classes/week, 60 min). Sibling discounts: 15% for 2 siblings, 20% for 3 siblings, 25% for 4+ siblings. Always verify current amounts on the pricing page.
+- Plans and sibling discounts: see https://www.noorpath.online/pricing for current amounts. Do not quote a price from any other page or from this file.
 - Male and female tutors are available. NoorPath tutors are selected for accurate Quran recitation with Tajweed and for experience teaching children and adults, and parents can ask about a tutor's background before the trial. Schedule and language are confirmed during matching.
 
 ## Parent policies (from the published Terms of Service)

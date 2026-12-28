@@ -19,8 +19,6 @@ const BASE_CRUMB = [
   { label: "Home", href: "/" },
   { label: "Online Quran Classes", href: "/online-quran-classes" },
 ];
-
-const STARTER = PRICING_PLANS[0];
 const PRICE_LINE = `Plans are monthly in US dollars: ${PRICING_PLANS.map((p) => `${p.name} (${p.sessionsPerMonth} × ${p.sessionMinutes}-minute lessons)`).join(", ")}.`;
 
 /* ───────────────────────── Urdu-speaking Quran teacher ───────────────────────── */

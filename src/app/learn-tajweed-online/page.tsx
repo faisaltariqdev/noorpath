@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import KeywordLandingPage from "@/components/KeywordLandingPage";
+import { getPageCopy } from "@/lib/pageCopy";
 import { learnTajweedOnline } from "@/lib/landingPageData";
 import { buildStandardCourseJsonLd } from "@/lib/courseJsonLd";
 
 export const revalidate = false;
 
-const PATH = "/learn-tajweed-online";
+const PATH = "/learn-tajweed-online" as const;
 const { metaTitle, metaDescription, keywords, ...props } = learnTajweedOnline;
 
 const tajweedCourseJsonLd = buildStandardCourseJsonLd({
@@ -40,6 +41,7 @@ export default function LearnTajweedOnlinePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(tajweedCourseJsonLd) }}
       />
       <KeywordLandingPage
+        copy={getPageCopy(PATH)}
         canonicalPath={PATH}
         {...props}
         extraContent={

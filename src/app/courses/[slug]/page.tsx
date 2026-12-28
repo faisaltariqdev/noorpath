@@ -9,6 +9,7 @@ import { serializeJsonLd } from "@/lib/jsonLd";
 import { buildStandardCourseJsonLd } from "@/lib/courseJsonLd";
 import { absolutePageTitle } from "@/lib/pageTitle";
 import FaqJsonLd from "@/components/FaqJsonLd";
+import { PageCopySections } from "@/components/PageCopySections";
 import InlineTrialCTA from "@/components/InlineTrialCTA";
 
 interface Props {
@@ -97,8 +98,8 @@ export default async function CourseDetailPage({ params }: Props) {
             <span style={{ color: "rgba(255,255,255,.6)", fontSize: ".85rem" }}>{course.shortTitle}</span>
           </nav>
           <div style={{ fontSize: "3rem", marginBottom: 12 }}>{course.icon}</div>
-          <h1>{course.title}</h1>
-          <p style={{ maxWidth: 640 }}>{course.desc}</p>
+          <h1>{course.copy?.h1 ?? course.title}</h1>
+          <p style={{ maxWidth: 640 }}>{course.copy?.answer ?? course.desc}</p>
           <div style={{ display: "flex", gap: 20, marginTop: 20, flexWrap: "wrap" }}>
             {[
               { icon: "🎓", label: course.level },
@@ -161,12 +162,18 @@ export default async function CourseDetailPage({ params }: Props) {
             <div className="lg:col-span-2">
 
               {/* About the course */}
+              {course.copy ? (
+                <div style={{ marginBottom: 28 }}>
+                  <PageCopySections copy={course.copy} />
+                </div>
+              ) : (
               <div className="content-card" style={{ marginBottom: 28 }}>
                 <h2 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.6rem", color: "var(--charcoal)", marginBottom: 16 }}>
                   About This Course
                 </h2>
                 <p style={{ color: "var(--muted)", lineHeight: 1.8, fontSize: "1.05rem" }}>{course.fullDesc}</p>
               </div>
+              )}
 
               {course.extraSections?.map((section) => (
                 <div key={section.heading} className="content-card" style={{ marginBottom: 28 }}>

@@ -3,7 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { BASE_URL } from "@/lib/academyFacts";
 import { absolutePageTitle } from "@/lib/pageTitle";
-import { ArrowRight, BookOpen, ShieldCheck } from "lucide-react";
+import { ArrowRight, ShieldCheck } from "lucide-react";
 
 export const revalidate = false;
 

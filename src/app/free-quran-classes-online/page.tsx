@@ -5,16 +5,17 @@ import TrustPolicyStrip from "@/components/TrustPolicyStrip";
 import AcademyFactsBlock from "@/components/AcademyFactsBlock";
 import { ORGANIZATION_REF } from "@/lib/organizationSchema";
 import { Gift } from "lucide-react";
-import { REFUND_WINDOW_DAYS, TRIAL, TRIAL_OFFER, TRUSTPILOT } from "@/lib/academyFacts";
+import { TRIAL, TRIAL_OFFER, TRUSTPILOT } from "@/lib/academyFacts";
+import { PageCopyFaqs, PageCopySections } from "@/components/PageCopySections";
+import { getPageCopy } from "@/lib/pageCopy";
 
 export const revalidate = false;
 
+const copy = getPageCopy("/free-quran-classes-online");
+
 export const metadata: Metadata = {
-  title: {
-    absolute: "Online Quran Classes: 3 Free Trial Sessions | NoorPath",
-  },
-  description:
-    "Book 3 free 30-minute live 1-to-1 online Quran trial sessions for kids or adults. No credit card — we confirm your tutor and class time before you pay.",
+  title: { absolute: copy.title },
+  description: copy.description,
   keywords: [
     "free quran classes online",
     "quran classes free trial no credit card",
@@ -44,28 +45,7 @@ export const metadata: Metadata = {
   },
 };
 
-const faqs = [
-  {
-    q: "Is the free Quran class really free?",
-    a: `Yes. NoorPath Academy offers ${TRIAL_OFFER}, live and one-to-one. No credit card is required and there is no automatic paid enrolment. ${TRIAL.availabilityNote}`,
-  },
-  {
-    q: "What happens in the free trial Quran class?",
-    a: "The tutor discusses your current level and learning goals, teaches part of a live lesson, and explains suitable next steps. Progress varies by learner — no fixed completion timeline is promised.",
-  },
-  {
-    q: "Who can join the free online Quran class?",
-    a: "Children (from about age 4), teenagers, adults and seniors can request a trial. Matching considers age, level and schedule; availability is confirmed after your request.",
-  },
-  {
-    q: "How do I book a free online Quran class?",
-    a: "Use the form on this page with your name, WhatsApp number and preferred timing. The team confirms a slot and sends the meeting link after matching.",
-  },
-  {
-    q: "What happens after the free trial?",
-    a: `If you continue, you choose a monthly plan by the number of lessons you want each week. You only pay if you choose a plan, and you get a full refund if you ask within ${REFUND_WINDOW_DAYS} days of your first paid class — see the pricing page for current USD amounts.`,
-  },
-];
+const faqs = copy.faqs;
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -142,15 +122,8 @@ export default function FreeQuranClassesPage() {
               {TRIAL.classes} FREE TRIAL SESSIONS — No credit card
             </span>
           </div>
-          <h1>
-            Online Quran Classes with a Free Trial
-            <br />
-            <em style={{ color: "var(--gold-lt)" }}>{TRIAL.classes} Free Live Trial Sessions</em>
-          </h1>
-          <p style={{ maxWidth: 580 }}>
-            Book {TRIAL_OFFER}, live and 1-to-1, for a child or adult. NoorPath confirms an available tutor and
-            suitable time after you submit the form — online only, no campus or home visit.
-          </p>
+          <h1>{copy.h1}</h1>
+          <p className="np-quick-answer" style={{ maxWidth: 580 }}>{copy.answer}</p>
           <div style={{ display: "flex", gap: 12, marginTop: 28, flexWrap: "wrap" }}>
             <Link
               href="#trial"
@@ -164,7 +137,7 @@ export default function FreeQuranClassesPage() {
                 fontSize: "1rem",
               }}
             >
-              Start {TRIAL.classes} Free Trial Sessions →
+              {copy.button} →
             </Link>
             <Link
               href="/pricing"
@@ -236,215 +209,9 @@ export default function FreeQuranClassesPage() {
         </div>
       </div>
 
-      <section style={{ padding: "56px 0 24px" }}>
-        <div className="max-w-[760px] mx-auto px-4">
-          <div
-            style={{
-              background: "rgba(10,110,79,.06)",
-              borderLeft: "4px solid var(--emerald)",
-              borderRadius: 12,
-              padding: "20px 26px",
-              fontSize: ".95rem",
-              lineHeight: 1.75,
-              color: "#374151",
-            }}
-          >
-            <strong style={{ color: "var(--emerald)" }}>Quick answer: </strong>
-            “Free Quran classes online” at NoorPath means {TRIAL_OFFER}, live and one-to-one —
-            not an unlimited free course. After the trial, paid plans are published in USD on the{" "}
-            <Link href="/pricing" style={{ color: "var(--emerald)", fontWeight: 700 }}>
-              pricing page
-            </Link>
-            . {TRIAL.availabilityNote}
-          </div>
-        </div>
-      </section>
-
-      <section style={{ padding: "48px 0 72px", background: "var(--ivory)" }}>
+      <section style={{ padding: "56px 0" }}>
         <div className="max-w-[1200px] mx-auto px-4">
-          <div style={{ textAlign: "center", marginBottom: 48 }}>
-            <h2
-              style={{
-                fontFamily: "'Playfair Display',serif",
-                fontSize: "clamp(1.8rem,3.5vw,2.3rem)",
-                color: "var(--charcoal)",
-              }}
-            >
-              What is included in the free trial?
-            </h2>
-            <p style={{ color: "var(--muted)", marginTop: 10 }}>
-              {TRIAL.classes} real live 1-to-1 sessions — not a recording or group webinar.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {[
-              {
-                title: "Level check",
-                desc: "The tutor listens to current reading (or starts from letters) to suggest a suitable course route — Qaida, reading, Tajweed or Hifz.",
-              },
-              {
-                title: "Live 1-to-1 teaching",
-                desc: `${TRIAL.classes} classes of ${TRIAL.durationMinutes} minutes, shaped to age, goals and ability — not a generic recording.`,
-              },
-              {
-                title: "Honest next steps",
-                desc: "You leave with a clear suggested focus and practice ideas. No guaranteed timeline or Hifz completion date is promised.",
-              },
-              {
-                title: "Q&A for parents",
-                desc: "Ask about curriculum, schedule preferences, female-tutor requests, family plans and safeguarding expectations.",
-              },
-              {
-                title: "Beginner-friendly start",
-                desc: "Complete beginners can be introduced to Arabic letters and sound formation at a calm pace.",
-              },
-              {
-                title: "Match confirmation",
-                desc: "Relevant tutor details and schedule availability are confirmed after matching — preferences are requests until then.",
-              },
-            ].map((item) => (
-              <div key={item.title} className="content-card">
-                <h3
-                  style={{
-                    fontFamily: "'Playfair Display',serif",
-                    fontSize: "1.05rem",
-                    color: "var(--charcoal)",
-                    marginBottom: 8,
-                  }}
-                >
-                  {item.title}
-                </h3>
-                <p style={{ color: "var(--muted)", fontSize: ".87rem", lineHeight: 1.7 }}>{item.desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section style={{ padding: "72px 0" }}>
-        <div className="max-w-[1200px] mx-auto px-4">
-          <div style={{ textAlign: "center", marginBottom: 40 }}>
-            <h2
-              style={{
-                fontFamily: "'Playfair Display',serif",
-                fontSize: "clamp(1.8rem,3.5vw,2.3rem)",
-                color: "var(--charcoal)",
-              }}
-            >
-              How matching and enrolment work
-            </h2>
-            <p style={{ color: "var(--muted)", marginTop: 10, maxWidth: 640, marginLeft: "auto", marginRight: "auto" }}>
-              Here is what happens from your request to your first paid lesson.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6" style={{ maxWidth: 900, margin: "0 auto" }}>
-            {[
-              {
-                step: "1",
-                title: "Submit the trial request",
-                desc: "Share learner age/level, preferred local time windows and any female-tutor preference.",
-              },
-              {
-                step: "2",
-                title: "Tutor and slot confirmation",
-                desc: TRIAL.availabilityNote,
-              },
-              {
-                step: "3",
-                title: "Attend the live lesson",
-                desc: "Join from home on a known video platform. Parents should supervise younger learners in a shared space.",
-              },
-              {
-                step: "4",
-                title: "Choose only if it fits",
-                desc: `Review the published plans on the pricing page. There is no automatic charge after the trial.`,
-              },
-            ].map((item) => (
-              <div key={item.step} className="content-card" style={{ display: "flex", gap: 14 }}>
-                <div
-                  style={{
-                    width: 36,
-                    height: 36,
-                    borderRadius: 10,
-                    background: "var(--emerald)",
-                    color: "#fff",
-                    fontWeight: 800,
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    flexShrink: 0,
-                  }}
-                >
-                  {item.step}
-                </div>
-                <div>
-                  <h3 style={{ fontSize: "1.05rem", color: "var(--charcoal)", marginBottom: 6 }}>{item.title}</h3>
-                  <p style={{ color: "var(--muted)", fontSize: ".88rem", lineHeight: 1.7, margin: 0 }}>{item.desc}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section style={{ padding: "72px 0", background: "var(--ivory)" }}>
-        <div className="max-w-[1200px] mx-auto px-4">
-          <div style={{ textAlign: "center", marginBottom: 36 }}>
-            <h2
-              style={{
-                fontFamily: "'Playfair Display',serif",
-                fontSize: "clamp(1.8rem,3.5vw,2.3rem)",
-                color: "var(--charcoal)",
-              }}
-            >
-              Who the free trial is for
-            </h2>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {[
-              {
-                label: "Young children",
-                desc: "Ages about 4–8. Short attention spans, letter recognition and gentle correction — subject to tutor match.",
-              },
-              {
-                label: "School-age kids",
-                desc: "Noorani Qaida, Quran reading, Tajweed basics and short duas around school routines.",
-              },
-              {
-                label: "Teens & adults",
-                desc: "Beginner to returning learners who want discreet one-to-one correction or Hifz structure.",
-              },
-              {
-                label: "Sisters (female tutor)",
-                desc: "Request a female tutor for daughters or adult sisters via the female teacher page.",
-              },
-            ].map((item) => (
-              <div key={item.label} className="content-card">
-                <h3
-                  style={{
-                    fontFamily: "'Playfair Display',serif",
-                    fontSize: "1.05rem",
-                    color: "var(--charcoal)",
-                    marginBottom: 8,
-                  }}
-                >
-                  {item.label}
-                </h3>
-                <p style={{ color: "var(--muted)", fontSize: ".85rem", lineHeight: 1.65 }}>{item.desc}</p>
-              </div>
-            ))}
-          </div>
-          <p style={{ textAlign: "center", marginTop: 28, color: "var(--muted)", fontSize: ".9rem" }}>
-            Prefer a female tutor?{" "}
-            <Link href="/female-quran-teacher-online" style={{ color: "var(--emerald)", fontWeight: 700 }}>
-              Female Quran teacher online
-            </Link>
-            {" · "}
-            Beginners hub:{" "}
-            <Link href="/online-quran-for-beginners" style={{ color: "var(--emerald)", fontWeight: 700 }}>
-              Online Quran for beginners
-            </Link>
-          </p>
+          <PageCopySections copy={copy} />
         </div>
       </section>
 
@@ -518,7 +285,7 @@ export default function FreeQuranClassesPage() {
               marginBottom: 20,
             }}
           >
-            Country scheduling hubs (online only)
+            Lesson times by country
           </h2>
           <p style={{ color: "var(--muted)", textAlign: "center", marginBottom: 24, lineHeight: 1.7 }}>
             See your country page for lesson times, then book your trial here. All lessons are online.
@@ -557,39 +324,7 @@ export default function FreeQuranClassesPage() {
 
       <section style={{ padding: "72px 0" }}>
         <div className="max-w-[760px] mx-auto px-4">
-          <h2
-            style={{
-              fontFamily: "'Playfair Display',serif",
-              fontSize: "2rem",
-              color: "var(--charcoal)",
-              textAlign: "center",
-              marginBottom: 36,
-            }}
-          >
-            Common questions about the free trial
-          </h2>
-          <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
-            {faqs.map((item) => (
-              <div
-                key={item.q}
-                className="faq-acc"
-                style={{ background: "var(--ivory)", border: "1px solid var(--border)", borderRadius: 12, padding: "18px 22px" }}
-              >
-                <h3
-                  style={{
-                    fontFamily: "'Playfair Display',serif",
-                    fontWeight: 700,
-                    fontSize: ".95rem",
-                    color: "var(--charcoal)",
-                    marginBottom: 8,
-                  }}
-                >
-                  {item.q}
-                </h3>
-                <p style={{ color: "var(--muted)", fontSize: ".88rem", lineHeight: 1.7, margin: 0 }}>{item.a}</p>
-              </div>
-            ))}
-          </div>
+          <PageCopyFaqs copy={copy} heading="Common questions about the free trial" />
 
           {/* Parent trust policy — who teaches, missed class, switch tutor, cancel */}
           <TrustPolicyStrip heading="What happens after the trial — four straight answers" className="mt-10" />

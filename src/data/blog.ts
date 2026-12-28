@@ -1345,12 +1345,12 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "finish-quran-in-ramadan-30-day-plan",
-    title: "How to Finish the Quran in Ramadan — 30-Day Khatm Plan",
+    title: "How to Finish the Quran in Ramadan 2027: 30-Day Plan",
     description:
-      "Finish the Quran in Ramadan with a 30-day Khatm plan: 4 pages after each salah, a juz-per-day table and versions for busy schedules and working parents.",
+      "Plan to finish the Quran in Ramadan 2027: 4 pages after each prayer, versions for busy days, and what to do if you fall behind.",
     category: "Quran Learning",
     date: "2026-07-14",
-    updatedAt: "2026-07-14",
+    updatedAt: "2026-12-28",
     readTime: "10 min",
     keywords: [
       "how to finish quran in ramadan", "quran khatm in 30 days", "ramadan quran reading plan",

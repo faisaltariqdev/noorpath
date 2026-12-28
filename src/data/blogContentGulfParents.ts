@@ -2,7 +2,7 @@
  * Gulf lifestyle commercial guide (UAE & Qatar evenings) — online-only, no campuses.
  */
 
-import { PRICING_PLANS, TRIAL } from "@/lib/academyFacts";
+import { TRIAL } from "@/lib/academyFacts";
 
 const S = `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151; }
   .article-body h2 { font-size: 1.55rem; font-weight: 700; color: var(--charcoal); margin: 44px 0 16px; scroll-margin-top: 90px; }

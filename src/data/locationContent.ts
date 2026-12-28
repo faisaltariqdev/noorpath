@@ -1,8 +1,6 @@
 import type { Location } from "./locations";
-import { FAMILY_DISCOUNTS, PRICING_PLANS, TRIAL } from "@/lib/academyFacts";
+import { FAMILY_DISCOUNTS } from "@/lib/academyFacts";
 import { getCurrencyNote, getPriorityContent, getPriorityMarket } from "@/lib/geoSeo";
-
-const starterPlan = PRICING_PLANS[0];
 const familyDiscountSummary = FAMILY_DISCOUNTS.map(
   ({ siblings, discountPercent }) => `${siblings}: ${discountPercent}%`
 ).join(", ");

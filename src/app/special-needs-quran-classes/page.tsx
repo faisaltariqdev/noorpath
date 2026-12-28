@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import KeywordLandingPage from "@/components/KeywordLandingPage";
+import { getPageCopy } from "@/lib/pageCopy";
 import { specialNeedsQuranClasses } from "@/lib/landingPageData";
-import { SpecialNeedsIntro, SpecialNeedsLearningKit } from "@/components/special-needs/SpecialNeedsSections";
+import { SpecialNeedsLearningKit } from "@/components/special-needs/SpecialNeedsSections";
 import { BASE_URL } from "@/lib/academyFacts";
 
 export const revalidate = false;
 
-const PATH = "/special-needs-quran-classes";
+const PATH = "/special-needs-quran-classes" as const;
 const { metaTitle, metaDescription, keywords, ...props } = specialNeedsQuranClasses;
 
 export const metadata: Metadata = {
@@ -27,9 +28,9 @@ export const metadata: Metadata = {
 export default function SpecialNeedsQuranClassesPage() {
   return (
     <KeywordLandingPage
+      copy={getPageCopy(PATH)}
       canonicalPath={PATH}
       {...props}
-      introContent={<SpecialNeedsIntro />}
       extraContent={<SpecialNeedsLearningKit />}
     />
   );

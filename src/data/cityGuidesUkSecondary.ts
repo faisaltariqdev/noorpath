@@ -158,7 +158,7 @@ export const cityGuidesUkSecondary: Record<string, CityGuideContent> = {
         ],
         relatedLinks: [
           { href: "/free-quran-classes-online", label: "Free trial" },
-          { href: "/locations/online-quran-classes-uk", label: "Country hub" },
+          { href: "/locations/online-quran-classes-uk", label: "Classes in your country" },
           { href: "/female-quran-teacher-online", label: "Female Quran teacher" },
           { href: "/pricing", label: "Pricing (USD)" },
         ],
@@ -323,7 +323,7 @@ export const cityGuidesUkSecondary: Record<string, CityGuideContent> = {
         ],
         relatedLinks: [
           { href: "/free-quran-classes-online", label: "Free trial" },
-          { href: "/locations/online-quran-classes-uk", label: "Country hub" },
+          { href: "/locations/online-quran-classes-uk", label: "Classes in your country" },
           { href: "/female-quran-teacher-online", label: "Female Quran teacher" },
           { href: "/pricing", label: "Pricing (USD)" },
         ],
@@ -488,7 +488,7 @@ export const cityGuidesUkSecondary: Record<string, CityGuideContent> = {
         ],
         relatedLinks: [
           { href: "/free-quran-classes-online", label: "Free trial" },
-          { href: "/locations/online-quran-classes-uk", label: "Country hub" },
+          { href: "/locations/online-quran-classes-uk", label: "Classes in your country" },
           { href: "/female-quran-teacher-online", label: "Female Quran teacher" },
           { href: "/pricing", label: "Pricing (USD)" },
         ],

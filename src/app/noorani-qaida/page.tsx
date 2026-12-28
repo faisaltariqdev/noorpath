@@ -14,9 +14,7 @@ import {
 } from "@/data/noorani-qaida";
 import { QAIDA_WORKSHEETS } from "@/data/noorani-qaida/worksheets";
 import { validateQaidaContent } from "@/data/noorani-qaida/validate";
-import ParentShareButtons from "@/components/noorani-qaida/ParentShareButtons";
 import QaidaTeacherPanel from "@/components/noorani-qaida/QaidaTeacherPanel";
-import QaidaGamesWorksheetsGrid from "@/components/noorani-qaida/QaidaGamesWorksheetsGrid";
 import {
   QAIDA_BASE_URL,
   QaidaBreadcrumbs,
@@ -26,17 +24,18 @@ import {
 } from "@/components/noorani-qaida/QaidaSeoComponents";
 import { serializeJsonLd } from "@/lib/jsonLd";
 import { TRIAL } from "@/lib/academyFacts";
+import { PageCopySections } from "@/components/PageCopySections";
+import { getPageCopy } from "@/lib/pageCopy";
 
 validateQaidaContent();
 
 export const revalidate = false;
 
+const copy = getPageCopy("/noorani-qaida");
+
 export const metadata: Metadata = {
-  title: {
-    absolute: "Noorani Qaida for Kids | Free Lessons and Games | NoorPath",
-  },
-  description:
-    "Free interactive Noorani Qaida for kids with 11 modules of Arabic letters, Harakaat, pronunciation, tracing and games, with tips for parents.",
+  title: { absolute: copy.title },
+  description: copy.description,
   keywords: [
     "interactive Noorani Qaida",
     "Interactive Noorani Qaida online",
@@ -70,32 +69,7 @@ export const metadata: Metadata = {
   },
 };
 
-const hubFaqs = [
-  {
-    question: "What is the Interactive Noorani Qaida?",
-    answer: "It is NoorPath’s structured Interactive Noorani Qaida online learning-platform experience for ages 3–12. The 11-module journey covers Arabic letters, short and double vowels, Sukoon, Shaddah, Madd, joining, word reading, guided Quranic practice, revision, and review.",
-  },
-  {
-    question: "Is Interactive Noorani Qaida online free to explore?",
-    answer: "Yes. The public hub, letter pages, and free browser games can be opened without an account. Live one-to-one classes are a separate enrolment path with tutor matching.",
-  },
-  {
-    question: "Does the platform replace a Quran teacher?",
-    answer: "No. It supports recognition, guided practice, replay, tracing, games, and progress. A qualified teacher or approved recitation remains important for correcting uncertain pronunciation and Tajweed.",
-  },
-  {
-    question: "Are modules or lessons locked?",
-    answer: "No. Learners can open modules and lessons freely. Progress, stars, badges, and rewards acknowledge activity without blocking curriculum access.",
-  },
-  {
-    question: "Is the platform suitable for children in the UK and USA?",
-    answer: "The English-language platform can support families worldwide. Live classes for ages 4+ are arranged separately through NoorPath’s existing timezone-based tutor-matching process.",
-  },
-  {
-    question: "Can I download a Noorani Qaida PDF here?",
-    answer: "NoorPath does not publish a full Noorani Qaida book as a PDF. We do have free worksheets you can print or save as a PDF. The PDF comparison guide explains how to evaluate authorised resources and combine print with interactive practice.",
-  },
-];
+const hubFaqs = copy.faqs;
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -148,8 +122,8 @@ const jsonLd = {
       "@type": "FAQPage",
       mainEntity: hubFaqs.map((faq) => ({
         "@type": "Question",
-        name: faq.question,
-        acceptedAnswer: { "@type": "Answer", text: faq.answer },
+        name: faq.q,
+        acceptedAnswer: { "@type": "Answer", text: faq.a },
       })),
     },
     {
@@ -172,11 +146,8 @@ export default function NooraniQaidaHubPage() {
           <div>
             <QaidaBreadcrumbs inverse items={[{ label: "Home", href: "/" }, { label: "Noorani Qaida" }]} />
             <span className="qaida-eyebrow">Interactive Quran reading foundations · Free home practice</span>
-            <h1>Interactive Noorani Qaida for Kids</h1>
-            <p>
-              Can your child spot a letter when it moves to a new place? Try a short game,
-              then read the same letter with a vowel. Start at the first step that needs help.
-            </p>
+            <h1>{copy.h1}</h1>
+            <p className="np-quick-answer">{copy.answer}</p>
             <p>
               These lessons and games are free. For pronunciation checked by a live teacher, see the{" "}
               <Link href="/courses/noorani-qaida-online" style={{ color: "var(--gold-lt)", fontWeight: 700 }}>
@@ -225,6 +196,10 @@ export default function NooraniQaidaHubPage() {
                 </article>
               ))}
             </div>
+          </section>
+
+          <section className="qaida-section">
+            <PageCopySections copy={copy} />
           </section>
 
           <section id="curriculum" className="qaida-section" aria-labelledby="curriculum-heading">
@@ -378,9 +353,9 @@ export default function NooraniQaidaHubPage() {
             <h2 id="hub-faq-heading">Interactive Noorani Qaida questions</h2>
             <div className="qaida-faq-list">
               {hubFaqs.map((faq) => (
-                <details key={faq.question}>
-                  <summary>{faq.question}</summary>
-                  <p>{faq.answer}</p>
+                <details key={faq.q}>
+                  <summary>{faq.q}</summary>
+                  <p>{faq.a}</p>
                 </details>
               ))}
             </div>

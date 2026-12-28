@@ -2,24 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { TRIAL } from "@/lib/academyFacts";
 import { buildStandardCourseJsonLd } from "@/lib/courseJsonLd";
-import { absolutePageTitle } from "@/lib/pageTitle";
-import { CheckCircle, BookOpen, Clock, Star } from "lucide-react";
+import { BookOpen, Clock, Star } from "lucide-react";
+import { PageCopyFaqs, PageCopySections } from "@/components/PageCopySections";
+import { getPageCopy } from "@/lib/pageCopy";
 
-/** Shown on the page and used for FAQPage schema, so both always match. */
-const BEGINNER_FAQS = [
-  { q: "Can I learn Quran online as a complete beginner?", a: "Absolutely. NoorPath Academy specialises in complete beginners. Our Noorani Qaida program starts from the very first letter with no prior knowledge of Arabic required." },
-  { q: "Where do I start when learning Quran from scratch?", a: "Beginners commonly start with Noorani Qaida — learning Arabic letters, pronunciation, vowel signs, and foundational rules. The tutor can adjust the starting point after hearing the learner read." },
-  { q: "How long does it take a beginner to read the Quran?", a: "There is no universal timeframe. Progress depends on starting level, lesson frequency, attendance and practice. The trial helps identify a suitable routine." },
-  { q: "What age is best to start learning Quran?", a: "Children and adults can begin at a level suited to their reading ability and attention span. Parents can use the trial to discuss whether the format suits their child." },
-  { q: "Is online Quran learning effective for beginners?", a: "A live 1-on-1 lesson lets the tutor hear the learner, correct pronunciation and adjust the pace. Results still depend on consistent attendance and practice." },
-  { q: "Do I need special equipment to learn Quran online?", a: "A smartphone, tablet, or laptop with a stable internet connection and the agreed meeting app is sufficient. The tutor can share Quran or Qaida material during the lesson." },
-];
 
 export const revalidate = false;
 
+const copy = getPageCopy("/online-quran-for-beginners");
+
 export const metadata: Metadata = {
-  title: absolutePageTitle("Online Quran Classes for Beginners, 1-to-1 | NoorPath"),
-  description: "Learn Quran online from zero through Arabic letters, Noorani Qaida and Quran recitation in live one-to-one lessons. Request a free trial.",
+  title: { absolute: copy.title },
+  description: copy.description,
   keywords: ["online quran for beginners", "quran for beginners", "learn quran for beginners", "quran beginners course", "start learning quran online", "quran from scratch", "noorani qaida for beginners", "how to learn quran online", "quran learning for beginners adults", "quran basics online"],
   alternates: { canonical: "https://www.noorpath.online/online-quran-for-beginners" },
   openGraph: {
@@ -49,7 +43,7 @@ const jsonLd = {
     }),
     {
       "@type": "FAQPage",
-      mainEntity: BEGINNER_FAQS.map((item) => ({
+      mainEntity: copy.faqs.map((item) => ({
         "@type": "Question",
         name: item.q,
         acceptedAnswer: { "@type": "Answer", text: item.a },
@@ -64,15 +58,6 @@ const jsonLd = {
     },
   ],
 };
-
-const steps = [
-  { num: "01", title: "Arabic Letters (Huroof)", desc: "Learn to recognise a letter on its own, find it inside a word and practise where its sound is made (makhraj).", duration: "Learner-paced" },
-  { num: "02", title: "Vowel Signs (Harakat)", desc: "Learn Fathah, Kasrah, Dammah and how they change the sound of letters. Start joining letters into syllables.", duration: "Learner-paced" },
-  { num: "03", title: "Noorani Qaida Completion", desc: "Work through the full Noorani Qaida — Tanwin, Sukoon, Shaddah, Madd, and all foundational rules for Quran reading.", duration: "Learner-paced" },
-  { num: "04", title: "Quran Recitation Begins", desc: "Start reading from Surah Al-Fatiha and short surahs of Juz Amma. Apply pronunciation skills to real Quran verses.", duration: "Ongoing" },
-  { num: "05", title: "Basic Tajweed Rules", desc: "Learn the rules of beautiful recitation — Noon Sakinah, Meem Sakinah, Madd rules — to recite the Quran correctly.", duration: "Learner-paced" },
-  { num: "06", title: "Fluent Quran Reading", desc: "Continue building fluency and Tajweed through regular guided reading and practice.", duration: "Ongoing" },
-];
 
 export default function OnlineQuranBeginnersPage() {
   return (
@@ -90,13 +75,11 @@ export default function OnlineQuranBeginnersPage() {
           <span style={{ display: "inline-block", background: "rgba(255,255,255,.08)", border: "1px solid rgba(255,255,255,.2)", color: "rgba(255,255,255,.85)", borderRadius: 50, padding: "5px 16px", fontSize: ".8rem", fontWeight: 600, marginBottom: 16 }}>
             📖 Start from Zero — No Prior Knowledge Needed
           </span>
-          <h1>Online Quran for Beginners<br /><em style={{ color: "var(--gold-lt)" }}>From First Letter to Full Recitation</em></h1>
-          <p style={{ maxWidth: 600 }}>
-            If you know Al-Fatiha by heart but cannot read it from the page, tell your tutor. You can start with letters and vowel marks in a private lesson and use the words you already know to practise.
-          </p>
+          <h1>{copy.h1}</h1>
+          <p className="np-quick-answer" style={{ maxWidth: 760 }}>{copy.answer}</p>
           <div style={{ display: "flex", gap: 12, marginTop: 28, flexWrap: "wrap" }}>
             <Link href="/free-quran-classes-online" style={{ background: "var(--gold)", color: "var(--charcoal)", padding: "14px 28px", borderRadius: 12, fontWeight: 700, textDecoration: "none", fontSize: "1rem" }}>
-              Request Free Trial →
+              {copy.button} →
             </Link>
             <Link href="/courses/noorani-qaida-online" style={{ background: "rgba(255,255,255,.1)", border: "1px solid rgba(255,255,255,.3)", color: "#fff", padding: "14px 28px", borderRadius: 12, fontWeight: 600, textDecoration: "none", fontSize: "1rem" }}>
               View Noorani Qaida Course
@@ -116,46 +99,16 @@ export default function OnlineQuranBeginnersPage() {
         </div>
       </div>
 
-      {/* Step-by-step journey */}
-      <section style={{ padding: "72px 0" }}>
+      <section style={{ padding: "56px 0" }}>
         <div className="max-w-[1200px] mx-auto px-4">
-          <div style={{ textAlign: "center", marginBottom: 56 }}>
-            <span style={{ color: "var(--emerald)", fontWeight: 700, fontSize: ".82rem", letterSpacing: "1px", textTransform: "uppercase" }}>Beginner Journey</span>
-            <h2 style={{ fontFamily: "'Playfair Display',serif", fontSize: "clamp(1.8rem,3.5vw,2.4rem)", color: "var(--charcoal)", marginTop: 8 }}>
-              Your Step-by-Step Path to Reading the Quran
-            </h2>
-            <p style={{ color: "var(--muted)", marginTop: 10, maxWidth: 580, margin: "10px auto 0" }}>
-              This common learning sequence is adapted to each learner&apos;s starting point, pace and practice.
-            </p>
-          </div>
-          <div style={{ display: "flex", flexDirection: "column", gap: 20, maxWidth: 820, margin: "0 auto" }}>
-            {steps.map((step, i) => (
-              <div key={step.num} style={{ display: "flex", gap: 24, alignItems: "flex-start", padding: "24px 28px", background: i % 2 === 0 ? "#fff" : "var(--ivory)", border: "1px solid var(--border)", borderRadius: 16 }}>
-                <div style={{ flexShrink: 0, width: 52, height: 52, background: "linear-gradient(135deg, var(--emerald), var(--emerald-mid))", borderRadius: 14, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontWeight: 800, fontSize: "1rem" }}>
-                  {step.num}
-                </div>
-                <div style={{ flex: 1 }}>
-                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", flexWrap: "wrap", gap: 8, marginBottom: 6 }}>
-                    <h3 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.05rem", color: "var(--charcoal)", margin: 0 }}>{step.title}</h3>
-                    <span style={{ background: "rgba(10,110,79,.1)", color: "var(--emerald)", borderRadius: 20, padding: "3px 12px", fontSize: ".75rem", fontWeight: 700, flexShrink: 0 }}>{step.duration}</span>
-                  </div>
-                  <p style={{ color: "var(--muted)", fontSize: ".88rem", lineHeight: 1.65, margin: 0 }}>{step.desc}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-          <div style={{ textAlign: "center", marginTop: 40 }}>
-            <Link href="/free-quran-classes-online" style={{ display: "inline-block", background: "var(--emerald)", color: "#fff", padding: "14px 32px", borderRadius: 12, fontWeight: 700, textDecoration: "none", fontSize: ".95rem" }}>
-              Start Your Journey — Free Trial →
-            </Link>
-          </div>
+          <PageCopySections copy={copy} />
         </div>
       </section>
 
       {/* Why start now */}
       <section style={{ padding: "72px 0", background: "var(--ivory)" }}>
         <div className="max-w-[1200px] mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div className="max-w-[760px] mx-auto">
             <div>
               <span style={{ color: "var(--emerald)", fontWeight: 700, fontSize: ".82rem", letterSpacing: "1px", textTransform: "uppercase" }}>Start Today</span>
               <h2 style={{ fontFamily: "'Playfair Display',serif", fontSize: "clamp(1.8rem,3vw,2.2rem)", color: "var(--charcoal)", marginTop: 8, marginBottom: 20 }}>
@@ -178,47 +131,14 @@ export default function OnlineQuranBeginnersPage() {
                 ))}
               </div>
             </div>
-            <div className="content-card" style={{ padding: 32 }}>
-              <h3 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.3rem", color: "var(--charcoal)", marginBottom: 20 }}>
-                What Beginners Achieve at NoorPath
-              </h3>
-              {[
-                { label: "Foundation", outcome: "Arabic letters, sounds and pronunciation points" },
-                { label: "Qaida", outcome: "Joining letters, vowel signs and foundational reading rules" },
-                { label: "Quran reading", outcome: "Guided reading with correction during live lessons" },
-                { label: "Tajweed", outcome: "Applying relevant Tajweed rules during recitation" },
-                { label: "Next goals", outcome: "Continue fluency, Tajweed or discuss a suitable Hifz path" },
-              ].map((item) => (
-                <div key={item.label} style={{ display: "flex", gap: 14, alignItems: "flex-start", padding: "12px 0", borderBottom: "1px solid var(--border)" }}>
-                  <div style={{ flexShrink: 0, background: "rgba(10,110,79,.1)", color: "var(--emerald)", borderRadius: 8, padding: "4px 10px", fontSize: ".78rem", fontWeight: 700, whiteSpace: "nowrap" }}>{item.label}</div>
-                  <div style={{ fontSize: ".88rem", color: "var(--slate)", lineHeight: 1.5 }}>
-                    <CheckCircle size={13} style={{ display: "inline", color: "var(--emerald)", marginRight: 6 }} />
-                    {item.outcome}
-                  </div>
-                </div>
-              ))}
-              <Link href="/free-quran-classes-online" style={{ display: "block", textAlign: "center", background: "var(--emerald)", color: "#fff", padding: "13px", borderRadius: 10, fontWeight: 700, textDecoration: "none", marginTop: 20, fontSize: ".95rem" }}>
-                Start Your Journey Free →
-              </Link>
-            </div>
           </div>
         </div>
       </section>
 
       {/* FAQ */}
       <section style={{ padding: "72px 0" }}>
-        <div className="max-w-[760px] mx-auto px-4">
-          <h2 style={{ fontFamily: "'Playfair Display',serif", fontSize: "2rem", color: "var(--charcoal)", textAlign: "center", marginBottom: 36 }}>
-            Beginner Questions Answered
-          </h2>
-          <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
-            {BEGINNER_FAQS.map((item) => (
-              <div key={item.q} style={{ background: "var(--ivory)", border: "1px solid var(--border)", borderRadius: 12, padding: "18px 22px" }}>
-                <h3 style={{ fontFamily: "'Playfair Display',serif", fontWeight: 700, fontSize: ".95rem", color: "var(--charcoal)", marginBottom: 8 }}>{item.q}</h3>
-                <p style={{ color: "var(--muted)", fontSize: ".88rem", lineHeight: 1.7, margin: 0 }}>{item.a}</p>
-              </div>
-            ))}
-          </div>
+        <div className="max-w-[1200px] mx-auto px-4">
+          <PageCopyFaqs copy={copy} />
         </div>
       </section>
 

@@ -8,7 +8,7 @@ import { getCountryLandingPageData, isRebuiltCountry } from "@/data/countryLandi
 import RebuiltCountryView from "@/components/RebuiltCountryView";
 import CountryLandingPage, { countryLandingMetadata } from "@/components/country/CountryLandingPage";
 import { getCountryContent } from "@/data/countryMarkets";
-import { getCitiesByCountrySlug, isCityIndexable } from "@/data/cities";
+import { getCitiesByCountrySlug } from "@/data/cities";
 import { getLocationFaqs, getLocationKeywords, getLocationSeoParagraphs } from "@/data/locationContent";
 import { getCountryGuide } from "@/data/countryGuides";
 import { CONTACT, ENROLLED_STUDENTS_DISPLAY, FAMILY_DISCOUNTS, PRICING_PLANS, TRIAL, TRIAL_OFFER, TRUSTPILOT } from "@/lib/academyFacts";

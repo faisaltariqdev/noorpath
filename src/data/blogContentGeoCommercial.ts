@@ -3,7 +3,7 @@
  * Online-only; no campuses; trial/pricing from academyFacts only.
  * Not a scaled doorway factory — one unique angle per market gap.
  */
-import { PRICING_PLANS, TRIAL } from "@/lib/academyFacts";
+import { TRIAL } from "@/lib/academyFacts";
 
 const S = `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151; }
   .article-body h2 { font-size: 1.55rem; font-weight: 700; color: var(--charcoal); margin: 44px 0 16px; scroll-margin-top: 90px; }
@@ -26,7 +26,6 @@ const S = `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151
   @media (max-width: 576px) { .np-table { font-size: .82rem; } .np-table th, .np-table td { padding: 8px 9px; } }`;
 
 const trialMins = TRIAL.durationMinutes;
-const startPrice = PRICING_PLANS[0].monthlyPriceUsd;
 
 export const geoCommercialBlogContent: Record<string, { style: string; content: string }> = {
   "online-quran-classes-canada-for-kids": {

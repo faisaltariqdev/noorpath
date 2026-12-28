@@ -1,6 +1,7 @@
-import { Award, BookOpen, CheckCircle, Clock, Home, Music, Brain, Users, Video, Shield, MapPin, Globe, UserCheck } from "lucide-react";
+import { Award, BookOpen, CheckCircle, Clock, Home, Users, Video, Shield, MapPin, Globe, UserCheck } from "lucide-react";
 import type { KeywordLandingPageProps } from "@/components/KeywordLandingPage";
-import { CANCELLATION_NOTICE_DAYS, PRICING_PLANS, TRIAL, TRIAL_OFFER, TUTOR_FACTS } from "@/lib/academyFacts";
+import { CANCELLATION_NOTICE_DAYS, PRICING_PLANS, TRIAL, TRIAL_OFFER } from "@/lib/academyFacts";
+import { getPageCopy } from "@/lib/pageCopy";
 
 const BASE_CRUMB = [
   { label: "Home", href: "/" },
@@ -135,9 +136,9 @@ export const onlineQuranAcademy: Omit<KeywordLandingPageProps, "canonicalPath"> 
 };
 
 export const learnTajweedOnline: Omit<KeywordLandingPageProps, "canonicalPath"> & { keywords: string[]; metaTitle: string; metaDescription: string } = {
-  metaTitle: "Learn Tajweed Online — Live 1-on-1 Tutors | NoorPath Academy",
-  metaDescription:
-    "Learn Tajweed online in live 1-on-1 classes covering Makharij, Madd, Ghunna and Qalqalah. 3 free 30-minute trial sessions, no credit card.",
+  // Page text is in src/data/page-copy.json
+  metaTitle: getPageCopy("/learn-tajweed-online").title,
+  metaDescription: getPageCopy("/learn-tajweed-online").description,
   keywords: [
     "learn tajweed online", "tajweed classes online", "online tajweed course",
     "learn tajweed online free trial", "tajweed lessons online", "quran tajweed online",
@@ -145,37 +146,11 @@ export const learnTajweedOnline: Omit<KeywordLandingPageProps, "canonicalPath"> 
   ],
   serviceName: "Learn Tajweed Online — Live 1-on-1",
   serviceDescription: "Online Tajweed classes with live one-to-one tutoring and real-time recitation feedback.",
-  h1: "Learn Tajweed Online",
-  heroText:
-    "Which sound keeps coming back on your correction list? Bring it to a live Tajweed lesson and work through it with a tutor, first on its own and then in a verse.",
-  sectionTitle: <>Master Tajweed <em className="accent">Online</em></>,
-  sectionSubtitle: "Tajweed covers Quran recitation rules such as Noon Sakinah, Madd, Ghunna, and Qalqalah, practised using Quran verses.",
-  quickAnswer:
-    "Use a quiet microphone and a clear copy of the page. Read one short passage at normal speed. Ask the teacher to model one correction slowly, then try it in a second word. If you cannot join letters yet, start with <a href='/noorani-qaida/lessons/joining-letters'>joining practice</a>.",
-  seoIntro:
-    '<strong>Learning Tajweed online</strong> gives learners access to live recitation feedback when local lessons are not practical. The programme covers Makharij, Noon Sakinah, Madd, Qalqalah, and Ghunna using Quran verses. It is intended for learners who can already read basic Quran and for advanced students preparing for further study.',
-  phases: [
-    { phase: "Level 1", title: "Basic Tajweed", duration: "Individual pace", desc: "Makharij, Noon/Meem Sakinah, basic Madd and Qalqalah — applied to Juz Amma." },
-    { phase: "Level 2", title: "Intermediate Rules", duration: "Individual pace", desc: "Idgham, Ikhfa, Iqlab, advanced Madd, characteristics of letters (Sifat)." },
-    { phase: "Level 3", title: "Advanced / Ijazah", duration: "Individual pace", desc: "Recitation refinement and preparation for optional Ijazah study with Sanad." },
-  ],
-  compareRows: DEFAULT_COMPARE,
-  features: [
-    { icon: <Music size={22} />, title: "Core Tajweed Rules", desc: "Noon/Meem Sakinah, Madd, Idgham, Ikhfa, Qalqalah, and Ghunna." },
-    { icon: <Award size={22} />, title: "Advanced Study", desc: "Learners may discuss preparation for optional Ijazah study when appropriate." },
-    { icon: <Users size={22} />, title: "Live Feedback", desc: "A tutor can observe recitation and respond during the online lesson." },
-    { icon: <BookOpen size={22} />, title: "Beginner to Ijazah", desc: "Start after basic reading or pursue advanced Tajweed; ask about optional Ijazah study." },
-    { icon: <Clock size={22} />, title: "Flexible Times", desc: "Tutor matching considers your timezone, schedule, and current availability." },
-    { icon: <CheckCircle size={22} />, title: "Practice with Quran", desc: "Rules are practised using Quran ayahs as well as supporting exercises." },
-  ],
-  faqs: [
-    { q: "Can I learn Tajweed online without knowing Arabic?", a: "You should be able to read Quran at a basic level first. If you cannot read yet, start with our Noorani Qaida program, then move to Tajweed." },
-    { q: "How long does it take to learn Tajweed online?", a: "Timing is individual and depends on reading level, lesson frequency, practice, and goals. Any roadmap given after assessment is illustrative rather than a guaranteed completion timeline." },
-    { q: "What Tajweed rules will I learn?", a: "Makharij (articulation points), Noon Sakinah & Tanween rules, Meem Sakinah, Madd (elongation), Qalqalah, Ghunna, and characteristics of letters." },
-    { q: "Do you offer Tajweed classes for kids?", a: "Yes — simplified Tajweed for children ages 7+ who can already read basic Quran." },
-    { q: "Is there a free Tajweed trial?", a: "Yes — book a free 30-minute lesson. Your tutor assesses your level and demonstrates Tajweed correction live." },
-    { q: "What is the difference between reading Quran and Tajweed?", a: "Reading means sounding out Arabic letters correctly. Tajweed is the set of rules that make recitation beautiful and accurate to how the Prophet ﷺ recited — both are essential." },
-  ],
+  h1: getPageCopy("/learn-tajweed-online").h1,
+  heroText: "",
+  sectionTitle: null,
+  features: [],
+  faqs: [],
   breadcrumbs: [...BASE_CRUMB, { label: "Learn Tajweed Online" }],
   ctaHeadline: <>Start Tajweed <em style={{ color: "var(--gold-lt)" }}>Online Today</em></>,
   ctaSubtext: "Request a free Tajweed trial to experience live one-to-one recitation feedback.",
@@ -188,9 +163,9 @@ export const learnTajweedOnline: Omit<KeywordLandingPageProps, "canonicalPath"> 
 };
 
 export const hifzQuranOnline: Omit<KeywordLandingPageProps, "canonicalPath"> & { keywords: string[]; metaTitle: string; metaDescription: string } = {
-  metaTitle: "Online Hifz Program — Quran Memorization Classes | NoorPath",
-  metaDescription:
-    `Structured Hifz memorization with revision goals and a personal Hafiz tutor. 1-on-1 live classes, flexible timings. Start with ${TRIAL_OFFER}.`,
+  // Page text is in src/data/page-copy.json
+  metaTitle: getPageCopy("/hifz-quran-online").title,
+  metaDescription: getPageCopy("/hifz-quran-online").description,
   keywords: [
     "hifz quran online", "hifz online", "quran memorization online", "online hifz program",
     "memorize quran online", "hifz classes online", "online hifz course", "hifz tutor online",
@@ -198,44 +173,11 @@ export const hifzQuranOnline: Omit<KeywordLandingPageProps, "canonicalPath"> & {
   ],
   serviceName: "Online Hifz Program — Quran Memorization",
   serviceDescription: "Structured online Quran memorization with live one-to-one tutoring and a Sabaq, Sabqi, Manzil revision system.",
-  h1: "Online Hifz Program for Kids & Adults",
-  heroText:
-    "A Hifz plan needs room for yesterday’s lines as well as the surahs you learned months ago. Bring a list of both to your first online lesson.",
-  sectionTitle: <>Online Hifz Program with <em className="accent">Live Tutoring</em></>,
-  sectionSubtitle: "Our Hifz program uses the Sabaq–Sabqi–Manzil approach — new memorization plus structured revision to support retention.",
-  quickAnswer:
-    "Begin with a passage you last reviewed a week ago. Mark where you needed help, then choose a smaller new portion if revision needs more time. A NoorPath tutor can listen to both and help you <a href='/blog/hifz-revision-schedule'>plan the next week of revision</a>.",
-  seoIntro:
-    'Studying <strong>Hifz Quran online</strong> involves consistent practice, live tutor guidance, and structured revision. NoorPath\'s online Hifz programme uses Sabaq (new), Sabqi (recent revision), and Manzil (older revision) as a framework for Juz-by-Juz memorization from home.',
-  phases: [
-    { phase: "Stage 1", title: "Foundation", duration: "Individual pace", desc: "Tajweed assessment, memorization rhythm, and building a consistent Hifz habit with short surahs." },
-    { phase: "Stage 2", title: "Juz by Juz", duration: "Individual pace", desc: "Structured new Hifz with Sabqi and Manzil revision, adjusted to the learner." },
-    { phase: "Stage 3", title: "Revision & Further Study", duration: "Individual pace", desc: "Full Quran revision, fluency review, and discussion of optional further study." },
-  ],
-  compareRows: DEFAULT_COMPARE,
-  features: [
-    { icon: <Brain size={22} />, title: "Structured Hifz Plan", desc: "Custom Juz-by-Juz roadmap based on your pace, age, and daily availability." },
-    { icon: <Award size={22} />, title: "Tutor Matching", desc: "Tutor matching considers Hifz goals, learner needs, schedule, and current availability." },
-    { icon: <CheckCircle size={22} />, title: "Revision System", desc: "Sabaq (new), Sabqi (recent), and Manzil (older) provide a structured revision framework." },
-    { icon: <Users size={22} />, title: "Kids & Adults", desc: "The programme is available for children from age 7 and for adult learners." },
-    { icon: <Clock size={22} />, title: "Consistent Schedule", desc: "Lesson frequency is selected according to the learner's plan and available schedule." },
-    { icon: <BookOpen size={22} />, title: "Ijazah Questions", desc: "Advanced students can ask about Ijazah study; whether it is offered depends on the matched tutor." },
-  ],
-  faqs: [
-    { q: "Can I do Hifz Quran online?", a: "Yes. Live online Hifz lessons can support memorization and revision from home. Progress depends on consistency, practice, lesson frequency, and individual pace." },
-    { q: "How long does it take to complete Hifz online?", a: "Completion time is individual and depends on starting level, age, lesson frequency, revision, and pace. Any estimate after assessment is illustrative, not a guaranteed timeline." },
-    { q: "Can adults memorize Quran online?", a: "Yes. Adult learners can follow an online Hifz programme adjusted to their goals, schedule, and pace." },
-    { q: "What is the Sabaq Sabqi Manzil system?", a: "Sabaq is new memorization, Sabqi revises recent portions (last 10 days), and Manzil revises older completed Juz weekly — a widely used Hifz revision method." },
-    { q: "How much does the online Hifz program cost?", a: `Plans are billed monthly in USD: ${PRICING_PLANS.map((p) => `${p.name} (${p.sessionsPerMonth} × ${p.sessionMinutes}-minute sessions)`).join(", ")}. The tutor suggests a lesson frequency after the trial; you choose the plan.` },
-    { q: "Are online Hifz classes free?", a: `The first ${TRIAL_OFFER} cost nothing and need no credit card. Ongoing Hifz lessons are on a paid monthly plan.` },
-    { q: "Can my daughter memorise with a female Hafiza?", a: `${TUTOR_FACTS.femaleTutors} Ask for one when you enquire; she is assigned subject to availability and confirmed before the trial.` },
-    { q: "Do you offer Hifz for kids online?", a: "Yes — ages 7+ with child-friendly Hafiz tutors and shorter initial sessions that grow with progress." },
-    { q: "Is Hifz the same as Quran memorization classes?", a: "Yes. Hifz (also spelled Hifdh) is the Arabic word for memorising the Quran, so NoorPath's online Hifz program and its Quran memorization classes are the same one-to-one lessons." },
-    { q: "Is this an online Hifz course or private Hifz classes?", a: "It is a structured Hifz course taught as private one-to-one online classes. Each learner has their own tutor, their own daily Sabaq and their own revision plan; there are no group classes." },
-    { q: "Can we join the online Hifz program from the USA, UK, Canada or Australia?", a: "Yes. The program is fully online and lesson times are arranged in your own time zone. Share your time zone when you request the trial; the tutor and time are confirmed before it starts." },
-    { q: "I searched for Hifz classes near me. Do you have a local class?", a: "NoorPath is online only and has no physical branch. Lessons are live at home over video, which suits families with no Hifz class or Hafiz teacher nearby." },
-    { q: "How many hours per day should I study Hifz online?", a: "The suitable lesson and revision time varies by learner. A tutor can suggest an illustrative routine based on goals, starting level, and availability." },
-  ],
+  h1: getPageCopy("/hifz-quran-online").h1,
+  heroText: "",
+  sectionTitle: null,
+  features: [],
+  faqs: [],
   breadcrumbs: [...BASE_CRUMB, { label: "Online Hifz Program" }],
   ctaHeadline: <>Begin Your <em style={{ color: "var(--gold-lt)" }}>Hifz Journey Online</em></>,
   ctaSubtext: "Request 3 free trial sessions and discuss an individual memorization and revision plan.",
@@ -792,9 +734,9 @@ export const learnQuranAsRevert: Omit<KeywordLandingPageProps, "canonicalPath"> 
 export const specialNeedsQuranClasses: Omit<KeywordLandingPageProps, "canonicalPath"> & { keywords: string[]; metaTitle: string; metaDescription: string } = {
   heroCtaHref: "#cta",
   formNotesLabel: "What helps your child? e.g. autism, ADHD, noise sensitivity, how long they can focus, what calms them (optional)",
-  metaTitle: "Special Needs Quran Classes: Autism & ADHD | NoorPath",
-  metaDescription:
-    "Calm 1-on-1 online Quran classes for autistic and ADHD kids: short lessons, visual routines, movement breaks and a free home kit. 3 free trial sessions.",
+  // Page text is in src/data/page-copy.json
+  metaTitle: getPageCopy("/special-needs-quran-classes").title,
+  metaDescription: getPageCopy("/special-needs-quran-classes").description,
   keywords: [
     "special needs quran classes online",
     "online quran classes for special needs",
@@ -822,62 +764,11 @@ export const specialNeedsQuranClasses: Omit<KeywordLandingPageProps, "canonicalP
     "United Kingdom", "United States", "Canada", "Australia", "New Zealand", "Ireland",
     "Germany", "France", "Netherlands", "Sweden", "Norway", "Denmark", "Finland", "United Arab Emirates", "Qatar", "Saudi Arabia", "Singapore", "Malaysia",
   ],
-  whoThisIsFor: [
-    "Your child is autistic and a busy madrasah or group class overwhelms them",
-    "Your child has ADHD and loses focus long before a standard lesson ends",
-    "Your child memorises by ear but struggles to read the letters on the page",
-    "Your child has a speech delay and finds some Arabic sounds hard to make",
-    "Your child is shy or anxious and freezes when asked to recite in front of others",
-    "A previous teacher was impatient, and your child now dreads Quran class",
-  ],
-  h1: "Quran Classes for Autistic & ADHD Kids — Calm, 1-on-1, at Their Pace",
-  eyebrow: "Autism · ADHD · dyslexia · speech delay · anxiety",
-  heroText:
-    "What helps your child take a turn? Tell us about their preferred way to respond, what can make a lesson difficult and how they ask for a break.",
-  sectionTitle: <>Why Standard Quran Classes Often <em className="accent">Don’t Fit</em> — and What Helps</>,
-  sectionSubtitle:
-    "Group classes ask every child to sit for the same length of time, at the same pace, with the same noise around them. Many children with additional needs can learn Quran well — just not in that format.",
-  quickAnswer:
-    "Ask for a trial with one small goal, such as choosing a letter from two cards. Stay to watch how the teacher adjusts when your child needs more time. A NoorPath tutor teaches Quran reading. For clinical or therapy advice, speak with the professionals who know your child.",
-  seoIntro:
-    'Parents of children with additional needs often tell the same story: the child loves hearing Quran at home but melts down, drifts off or goes silent in class. That is usually a mismatch of format, not of ability. A one-to-one online lesson removes the noise of a classroom, lets the session stop while your child is still calm, and lets the tutor repeat a letter as many times as needed without a queue of other students waiting. Detailed parent guides: <a href="/blog/quran-classes-for-autistic-kids">how to teach Quran to an autistic child</a>, <a href="/blog/quran-classes-for-adhd-kids">how to teach Quran to a child with ADHD</a>, <a href="/blog/quran-for-children-with-dyslexia">how to teach Quran to a child with dyslexia</a> and <a href="/blog/quran-learning-speech-delay-kids">Quran learning with speech delay</a>.',
-  steps: [
-    { title: "Tell us about your child", desc: "Age, diagnosis if any, what they find hard, what calms them, school or therapy strategies that work, and the time of day they are most settled." },
-    { title: "Meet the tutor in free trial sessions", desc: `${TRIAL_OFFER}. Watch how the tutor paces the lesson and responds to your child before deciding anything.` },
-    { title: "Same slot, same routine, five minutes at home", desc: "Short lessons at the same calm time each week, plus one tiny home task from the free printable kit on this page." },
-  ],
-  compareRows: [
-    { method: "1-on-1 online tutor (NoorPath)", verdict: "Paced to your child", note: "Quiet, private, short sessions; the tutor can stop, repeat and adapt without a class waiting" },
-    { method: "Madrasah or masjid group class", verdict: "Community, fixed pace", note: "Valuable for belonging, but noise, long sitting and a shared pace can overwhelm some children" },
-    { method: "Apps and videos alone", verdict: "Practice aid", note: "Helpful for listening and letter recognition; nothing adapts or listens back" },
-    { method: "Specialist SEN tutor", verdict: "Specialist support", note: "Worth seeking if your child needs clinical-level support; NoorPath tutors are Quran teachers, not therapists" },
-  ],
-  features: [
-    { icon: <Clock size={22} />, title: "Short Focus Blocks", desc: `The shortest plan is ${PRICING_PLANS[0].sessionMinutes} minutes, taught as short focused blocks with a break between them, so your child can stay regulated.` },
-    { icon: <UserCheck size={22} />, title: "One Learner, One Tutor", desc: "No classmates, no waiting, no reciting in front of others. The tutor’s attention is on your child the whole time." },
-    { icon: <BookOpen size={22} />, title: "One Target at a Time", desc: "One letter, one harakah or one short ayah per session, reviewed until secure before moving on." },
-    { icon: <Brain size={22} />, title: "Parent-Briefed", desc: "You tell the tutor about triggers, communication style and what helps. Lessons follow that brief." },
-    { icon: <Shield size={22} />, title: "Safeguarding", desc: "Parents can sit in on every lesson. Male and female tutors are available." },
-    { icon: <Award size={22} />, title: "Qualified Quran Teachers", desc: `${TUTOR_FACTS.credentials} We do not claim clinical or SEN qualifications.` },
-  ],
-  faqs: [
-    { q: "Can children with autism, ADHD or dyslexia learn Quran online?", a: "Many can. The format matters more than the label: short one-to-one sessions, one target at a time, a predictable routine and plenty of review usually work better than a long group class. Progress is individual, so NoorPath does not promise a timeline." },
-    { q: "Are your tutors SEN specialists?", a: "No. NoorPath tutors are qualified Quran teachers, not therapists or special-education clinicians. What we offer is the format — short, private, patient lessons — and a tutor who follows your brief. If your child needs clinical-level support, keep that with their school or therapist." },
-    { q: "How long should each lesson be?", a: `Many children with additional needs focus best in blocks of 10–20 minutes. The shortest NoorPath plan is ${PRICING_PLANS[0].sessionMinutes} minutes, so tell us at booking if your child needs a movement or calm-down break inside the lesson.` },
-    { q: "How do you teach an autistic child the Quran?", a: "With a predictable routine: the same opening and lesson order every week, a heads-up before each change, a quiet setting, clear short instructions and listening and echoing before reading. You brief the tutor on triggers and what helps, and the lessons follow that brief." },
-    { q: "My child has ADHD. Isn't 30 minutes too long?", a: "As one long stretch, often yes. That is why the lesson is split into short focused blocks with movement or game breaks in between, one tiny target per block and praise straight away. Tell us at booking how long your child can usually focus." },
-    { q: "What happens if my child has a meltdown during the lesson?", a: "The lesson pauses. Your child can take a break with you, come back when calm, or stop for the day — nobody is watching and there is no class waiting. Tell the tutor beforehand what helps your child regulate." },
-    { q: "My child doesn't speak much. Can they still learn?", a: "Many children who speak little still learn by listening, pointing to letters and memorising short surahs by ear. Talk to us about your child; the free trial sessions show whether the format suits them before you pay." },
-    { q: "Can autistic or ADHD children memorise the Quran?", a: "Yes, many do. News outlets in the UAE, Qatar and Malaysia have reported autistic children who memorised the whole Quran, and children with ADHD often memorise well in short, lively bursts. Pace is individual, so NoorPath does not promise a timeline — the first goal is a child who is calm and happy in Quran time." },
-    { q: "What if my child won't talk or look at the screen in the trial?", a: "That is common and it is fine. There are three free sessions so your child can warm up: the first can be just a hello, with your child on your lap or watching from across the room. Ask for this when you book." },
-    { q: "Is there a dua for my autistic or ADHD child?", a: "A dua from the Quran many parents make is “Rabbana hab lana min azwajina wa dhurriyyatina qurrata a‘yun waj‘alna lil-muttaqina imama” (Al-Furqan 25:74), asking Allah to make our children the coolness of our eyes. The Prophet ﷺ named a parent's supplication for their child among the prayers that are answered (Sunan Abi Dawud 1536)." },
-    { q: "Is my child sinful if they can't read or pray properly?", a: "The Quran says Allah does not burden a soul beyond what it can bear (Al-Baqarah 2:286). How that applies to your child is a question for a scholar you trust. What we can do is make learning gentle and within your child's ability, so Quran becomes something they love." },
-    { q: "Do we need a diagnosis?", a: "No. Many families come to us before or without a diagnosis. Just tell us what you notice — for example that your child can't sit for long, gets overwhelmed by noise or freezes when asked to read." },
-    { q: "Is there anything we can use at home?", a: "Yes. This page has a free printable kit: a visual lesson schedule, a first–then board, a 5-minute home practice plan, a calm-setup checklist and a letter star chart." },
-    { q: "Can I sit in on the lessons?", a: "Yes. Parents are welcome to stay in the room, and many find it helps their child settle in the first weeks." },
-    { q: "Can my child learn by listening if reading is very hard?", a: "Yes. Memorising short surahs by ear can continue alongside slower reading practice, so your child stays connected to the Quran while reading skills develop." },
-    { q: "What does it cost?", a: `The smallest plan is ${PRICING_PLANS[0].sessionsPerMonth} ${PRICING_PLANS[0].sessionMinutes}-minute one-to-one sessions, cancellable with ${CANCELLATION_NOTICE_DAYS} days' notice. ${TRIAL_OFFER} are free with no credit card.` },
-  ],
+  h1: getPageCopy("/special-needs-quran-classes").h1,
+  heroText: "",
+  sectionTitle: null,
+  features: [],
+  faqs: [],
   locations: [
     { href: "/locations/online-quran-classes-uk", label: "🇬🇧 United Kingdom", note: "GMT/BST — after-school & weekend slots" },
     { href: "/locations/online-quran-classes-usa", label: "🇺🇸 United States", note: "EST to PST" },

@@ -1,3 +1,5 @@
+import { getPageCopy, type PageCopy } from "@/lib/pageCopy";
+
 export interface CourseFaq {
   q: string;
   a: string;
@@ -22,6 +24,8 @@ export interface Course {
   /** Optional meta description; defaults to a templated sentence. */
   metaDescription?: string;
   /** Optional extra content sections shown after "About This Course". */
+  /** Approved page text for the heading, opening answer and sections (src/data/page-copy.json). */
+  copy?: PageCopy;
   extraSections?: { heading: string; body: string }[];
 }
 
@@ -176,29 +180,24 @@ export const courses: Course[] = [
   },
   {
     slug: "islamic-studies-online",
+    copy: getPageCopy("/courses/islamic-studies-online"),
+    metaTitle: getPageCopy("/courses/islamic-studies-online").title,
+    metaDescription: getPageCopy("/courses/islamic-studies-online").description,
     extraSections: [
       { heading: "What would you do with a borrowed pencil?", body: "Imagine a classmate lends you a pencil and you find it in your bag after school. Ask your child what they could do the next morning. Use their answer to talk about looking after something entrusted to you." },
-      { heading: "How Topics Are Matched to Age", body: "Young children learn through stories, daily manners and the steps of wudu and salah. Older children can discuss reasons and ask harder questions. Adults and new Muslims often begin with what they need for daily worship." },
-      { heading: "Differences Between Schools of Thought", body: "Families follow different schools, and details of prayer can differ. Tell the tutor which practice your family follows so your child is not confused. For personal rulings, ask a qualified scholar you trust." },
-      { heading: "Bringing the Lesson Home", body: "Pick one small action from each lesson, such as saying salam first or preparing for prayer on time. Ask your child to teach it to someone at home. It shows you what they understood." },
     ],
     icon: "🕌",
     title: "Islamic Studies Online",
     shortTitle: "Islamic Studies",
-    desc: "Comprehensive Islamic education — Fiqh, Aqeedah, Seerah, Islamic history, and character development for children and adults.",
-    fullDesc: "Our Islamic Studies Program provides a comprehensive foundation in Islamic knowledge — covering the pillars of Islam, Fiqh (jurisprudence), Aqeedah (belief), Seerah (Prophet's biography), Islamic history, and Akhlaq (character). Suitable for all ages and levels.",
-    features: ["Islamic pillars and Fiqh basics", "Seerah (Prophet's biography)", "Aqeedah (Islamic beliefs)", "Islamic history and civilization", "Character and morals (Akhlaq)"],
+    desc: "Private lessons about prayer, daily duas, beliefs, good manners and the life of the Prophet ﷺ, for children and adults.",
+    fullDesc: getPageCopy("/courses/islamic-studies-online").answer,
+    features: ["Steps of wudu and Salah", "Short daily duas", "Pillars of Islam and basic beliefs", "Life of the Prophet ﷺ and stories of the Prophets", "Good manners (Akhlaq)"],
     level: "All levels",
     age: "All ages",
     duration: "Ongoing",
     sessionsPerWeek: "Choose 1–4 sessions/week",
     keywords: ["islamic studies online", "online islamic education", "learn islam online", "islamic classes online", "online islamic classes for children", "fiqh aqeedah online"],
-    faqs: [
-      { q: "What topics are covered in Islamic Studies online?", a: "Our Islamic Studies program covers: Pillars of Islam and Iman, Fiqh (Islamic law — prayer, fasting, Zakat, Hajj), Aqeedah (core Islamic beliefs), Seerah (Prophet Muhammad's ﷺ biography), Islamic history, Tafseer basics (Quran interpretation), and Akhlaq (Islamic character and morals)." },
-      { q: "Is Islamic Studies available for both children and adults?", a: "Yes. We have age-specific Islamic Studies curricula — a children's program (ages 6–14) focused on values, stories, and fundamentals, and an adult program covering deeper Fiqh, Aqeedah, and scholarly discussion." },
-      { q: "Are online Islamic classes for children the same as Quran reading classes?", a: "Not exactly. Online Islamic classes for children usually cover faith basics, manners, Seerah and practical worship understanding. Quran reading and Tajweed are separate tracks that many families combine with Islamic studies." },
-      { q: "Can Islamic Studies be combined with Quran classes?", a: "Yes, and we recommend it. Many families combine Quran recitation classes with Islamic Studies sessions — this builds both practical skills (reading Quran) and understanding (knowing Islam). Our tutors can combine subjects in one session or schedule separately." },
-    ],
+    faqs: getPageCopy("/courses/islamic-studies-online").faqs,
   },
   {
     slug: "daily-duas-for-kids",

@@ -1058,17 +1058,17 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
   },
   "finish-quran-in-ramadan-30-day-plan": {
     style: S,
-    content: `<p>Completing the whole Quran in Ramadan — a full <strong>Khatm</strong> — sounds enormous until you see the math: the standard mushaf has <strong>604 pages across 30 juz</strong>. That is <strong>one juz (about 20 pages) per day</strong> — or just <strong>4 pages after each of the five daily prayers</strong>. This guide gives you the full 30-day plan, realistic versions for workers and parents, and what to do when you fall behind.</p>
-
-          <div class="highlight-box">
-            <strong>Quick answer:</strong> Read <strong>4 pages after every salah</strong> (5 × 4 = 20 pages = 1 juz daily) and you finish the entire Quran in exactly 30 days. If you miss a slot, add it to the next prayer — never let one missed session become a missed day.
+    content: `<div class="highlight-box">
+            <strong>Quick answer:</strong> Ramadan 2027 is expected to begin around 8 February, depending on the moon. A common printed Quran has 604 pages. Reading <strong>4 pages after each of the 5 daily prayers</strong> makes 20 pages a day, or 600 in 30 days. Read the last 4 pages on any day. If Ramadan has 29 days, read about 21 pages a day.
           </div>
+
+          <p>Finishing the whole Quran once is called a <strong>Khatm</strong>. Below is a daily plan, versions for busy people, and what to do if you fall behind. Page counts differ between printed copies, so check the last page number in yours.</p>
 
           <div class="stat-row">
             <div class="stat-pill"><strong>604</strong><span>Pages total</span></div>
             <div class="stat-pill"><strong>20</strong><span>Pages per day</span></div>
             <div class="stat-pill"><strong>4</strong><span>Pages per salah</span></div>
-            <div class="stat-pill"><strong>30</strong><span>Days to Khatm</span></div>
+            <div class="stat-pill"><strong>30</strong><span>Days in this plan</span></div>
           </div>
 
           <h2 id="plan">The classic plan: 4 pages after each prayer</h2>

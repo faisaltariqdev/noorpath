@@ -4,19 +4,9 @@ import Link from "next/link";
 import {
   BarChart3,
   BookOpen,
-  CalendarClock,
   CheckCircle,
-  ChevronRight,
   ClipboardCheck,
-  Clock,
-  GraduationCap,
-  Heart,
-  Home,
   MessageCircle,
-  ShieldCheck,
-  Sparkles,
-  UserCheck,
-  Users,
 } from "lucide-react";
 import CTAForm from "@/components/CTAForm";
 import WhatsAppLink from "@/components/WhatsAppLink";
@@ -34,13 +24,16 @@ import {
 } from "@/lib/academyFacts";
 import { ORGANIZATION_REF, WEBSITE_ID } from "@/lib/organizationSchema";
 import { toWeeklyWorkload } from "@/lib/jsonLd";
+import { PageCopyFaqs, PageCopySections } from "@/components/PageCopySections";
+import { getPageCopy } from "@/lib/pageCopy";
 
 export const revalidate = false;
 
+const copy = getPageCopy("/female-quran-teacher-online");
+
 const PAGE_URL = `${BASE_URL}/female-quran-teacher-online`;
-const META_TITLE = "Female Quran Teacher Online for Kids & Sisters | NoorPath";
-const META_DESCRIPTION =
-  "Learn Quran online with a female teacher at NoorPath Academy. One-to-one lessons for children and sisters, flexible timings and a free trial.";
+const META_TITLE = copy.title;
+const META_DESCRIPTION = copy.description;
 const HERO_IMAGE = {
   src: "/marketing/female-hafiza-tutor.jpg",
   width: 1200,
@@ -83,156 +76,25 @@ export const metadata: Metadata = {
   },
 };
 
-const reasons = [
-  {
-    icon: <Heart size={21} />,
-    title: "A comfortable learning environment",
-    description:
-      "Many girls and sisters recite more freely with a female teacher, especially when they are shy about making mistakes aloud.",
-  },
-  {
-    icon: <UserCheck size={21} />,
-    title: "Individual attention",
-    description: "Every lesson is one-to-one, so the tutor hears each line and corrects it straight away.",
-  },
-  {
-    icon: <Sparkles size={21} />,
-    title: "A suitable learning pace",
-    description: "Lessons move at the learner's pace — slower for new readers, steadier for Tajweed or memorization.",
-  },
-  {
-    icon: <Home size={21} />,
-    title: "Privacy and convenience",
-    description: "Learn from home over live video, with no travel and no group watching.",
-  },
-  {
-    icon: <Users size={21} />,
-    title: "Parent involvement",
-    description:
-      "Parents arrange children's lessons, can stay present or nearby during class, and follow progress in the Parent Portal.",
-  },
-  {
-    icon: <CalendarClock size={21} />,
-    title: "Flexible scheduling",
-    description: "Request lesson windows in your own time zone; the recurring slot is confirmed after tutor matching.",
-  },
-];
-
-const learnerGroups = [
-  {
-    icon: <Sparkles size={20} />,
-    title: "Young girls and children",
-    body: "Daughters can learn with a female tutor using short, encouraging lessons matched to their age and attention span, from letter sounds to fluent reading and daily duas.",
-    links: [
-      { href: "/online-quran-classes-for-kids", label: "Online Quran classes for kids" },
-      { href: "/blog/female-quran-teacher-for-kids", label: "Guide: female Quran teacher for kids" },
-    ],
-  },
-  {
-    icon: <Users size={20} />,
-    title: "Sisters and adult women",
-    body: "Mothers, students and working women can learn privately at their own pace — whether starting from the alphabet or returning to the Quran after years away.",
-    links: [
-      { href: "/online-quran-classes-for-adults", label: "Quran classes for adults" },
-      { href: "/quran-classes-for-sisters", label: "Quran classes for sisters" },
-    ],
-  },
-  {
-    icon: <BookOpen size={20} />,
-    title: "Beginners learning Noorani Qaida",
-    body: "Complete beginners start with Arabic letters, vowel marks and joining, so reading the Quran becomes possible step by step.",
-    links: [
-      { href: "/noorani-qaida", label: "How Noorani Qaida is taught" },
-      { href: "/online-quran-for-beginners", label: "Quran classes for beginners" },
-    ],
-  },
-  {
-    icon: <GraduationCap size={20} />,
-    title: "Quran reading and Tajweed learners",
-    body: "Learners who can already read work on fluency and correct pronunciation, applying Makharij and Tajweed rules with live correction.",
-    links: [{ href: "/learn-tajweed-online", label: "Learn Tajweed online" }],
-  },
-  {
-    icon: <ShieldCheck size={20} />,
-    title: "Students interested in memorization",
-    body: "Girls and women ready to memorize can request a female tutor for Hifz, with new lessons and regular revision paced to the student.",
-    links: [
-      { href: "/hifz-quran-online", label: "Online Hifz program" },
-      { href: "/blog/online-hifz-classes-for-kids", label: "Guide: online Hifz for kids" },
-    ],
-  },
-];
-
-const courses = [
-  { title: "Noorani Qaida", description: "Arabic letters, vowels and joining for complete beginners.", href: "/noorani-qaida" },
-  { title: "Quran Reading", description: "Fluent reading from the Mushaf with steady correction.", href: "/learn-quran-online" },
-  { title: "Tajweed", description: "Makharij and recitation rules applied while you read.", href: "/learn-tajweed-online" },
-  { title: "Hifz Quran", description: "Memorization with new lessons and structured revision.", href: "/hifz-quran-online" },
-  { title: "Daily Duas and Kalmas", description: "Everyday duas, the Kalimas and short Surahs for salah.", href: "/courses/daily-duas-for-kids" },
-  { title: "Islamic Studies", description: "Age-appropriate lessons on beliefs, salah and character.", href: "/courses/islamic-studies-online" },
-];
-
-const steps = [
-  { title: "Submit a trial enquiry", description: "Use the form or WhatsApp to share who will learn, their level and your time zone." },
-  { title: "Request a female tutor", description: "Mention the female teacher preference for your daughter or for yourself." },
-  { title: "NoorPath checks availability", description: `NoorPath checks female tutor availability for the subject and your preferred windows. ${TRIAL.availabilityNote}` },
-  { title: "Confirm a suitable schedule", description: "The trial time is confirmed in your local time once a suitable female tutor is available." },
-  { title: "Attend the trial", description: `You get ${TRIAL_OFFER}, live and one-to-one, with no credit card required.` },
-  { title: "Discuss the learning plan", description: "Agree the starting course, lesson frequency and recurring time before choosing a paid plan." },
-];
-
-const regions = [
-  {
-    region: "USA and Canada",
-    detail: "Request windows in Eastern, Central, Mountain or Pacific time. Clocks change in March and November, so the recurring time is reconfirmed around each change.",
-    links: [
-      { href: "/locations/online-quran-classes-usa", label: "USA" },
-      { href: "/locations/online-quran-classes-canada", label: "Canada" },
-    ],
-  },
-  {
-    region: "UK and Ireland",
-    detail: "Share GMT or BST preferences — Ireland follows GMT in winter and Irish Standard Time in summer. Clocks change on the last Sundays of March and October.",
-    links: [
-      { href: "/locations/online-quran-classes-uk", label: "UK" },
-      { href: "/online-quran-classes/london", label: "London" },
-      { href: "/online-quran-classes/birmingham", label: "Birmingham" },
-      { href: "/online-quran-classes/bradford", label: "Bradford" },
-      { href: "/online-quran-classes/manchester", label: "Manchester" },
-      { href: "/locations/online-quran-classes-ireland", label: "Ireland (incl. Dublin)" },
-    ],
-  },
-  {
-    region: "Australia and New Zealand",
-    detail: "Some Australian states use daylight saving and others (Queensland, Western Australia, Northern Territory) do not, so tell us your state or city.",
-    links: [
-      { href: "/locations/online-quran-classes-australia", label: "Australia" },
-      { href: "/locations/online-quran-classes-new-zealand", label: "New Zealand" },
-    ],
-  },
-  {
-    region: "Europe",
-    detail: "Most of Europe uses CET/CEST, changing clocks on the last Sundays of March and October. Share your city and preferred evenings or weekends.",
-    links: [
-      { href: "/locations/online-quran-classes-germany", label: "Germany" },
-      { href: "/locations/online-quran-classes-france", label: "France" },
-      { href: "/locations/online-quran-classes-spain", label: "Spain" },
-    ],
-  },
-  {
-    region: "Gulf countries",
-    detail: "Gulf time zones (GST, AST) do not change clocks. Share your preferred windows around school and weekend days.",
-    links: [
-      { href: "/locations/online-quran-classes-uae", label: "UAE" },
-      { href: "/locations/online-quran-classes-saudi-arabia", label: "Saudi Arabia" },
-      { href: "/locations/online-quran-classes-qatar", label: "Qatar" },
-      { href: "/locations/online-quran-classes-kuwait", label: "Kuwait" },
-      { href: "/locations/online-quran-classes-oman", label: "Oman" },
-    ],
-  },
-];
-
-const otherRegions = [
+const timeLinks = [
+  { href: "/locations/online-quran-classes-usa", label: "USA" },
+  { href: "/locations/online-quran-classes-canada", label: "Canada" },
+  { href: "/locations/online-quran-classes-uk", label: "UK" },
+  { href: "/online-quran-classes/london", label: "London" },
+  { href: "/online-quran-classes/birmingham", label: "Birmingham" },
+  { href: "/online-quran-classes/bradford", label: "Bradford" },
+  { href: "/online-quran-classes/manchester", label: "Manchester" },
+  { href: "/locations/online-quran-classes-ireland", label: "Ireland (incl. Dublin)" },
+  { href: "/locations/online-quran-classes-australia", label: "Australia" },
+  { href: "/locations/online-quran-classes-new-zealand", label: "New Zealand" },
+  { href: "/locations/online-quran-classes-germany", label: "Germany" },
+  { href: "/locations/online-quran-classes-france", label: "France" },
+  { href: "/locations/online-quran-classes-spain", label: "Spain" },
+  { href: "/locations/online-quran-classes-uae", label: "UAE" },
+  { href: "/locations/online-quran-classes-saudi-arabia", label: "Saudi Arabia" },
+  { href: "/locations/online-quran-classes-qatar", label: "Qatar" },
+  { href: "/locations/online-quran-classes-kuwait", label: "Kuwait" },
+  { href: "/locations/online-quran-classes-oman", label: "Oman" },
   { href: "/locations/online-quran-classes-singapore", label: "Singapore" },
   { href: "/locations/online-quran-classes-hong-kong", label: "Hong Kong" },
   { href: "/locations/online-quran-classes-nigeria", label: "Nigeria" },
@@ -241,6 +103,7 @@ const otherRegions = [
   { href: "/online-quran-classes/port-harcourt", label: "Port Harcourt" },
 ];
 
+
 const portalFeatures = [
   { icon: <ClipboardCheck size={18} />, label: "Attendance for each class" },
   { icon: <BookOpen size={18} />, label: "Homework and quizzes" },
@@ -248,44 +111,7 @@ const portalFeatures = [
   { icon: <MessageCircle size={18} />, label: "Teacher reports" },
 ];
 
-const faqs = [
-  {
-    q: "Can I request a female Quran teacher?",
-    a: `Yes. Mention the preference in your trial enquiry. ${TUTOR_FACTS.femaleTutors} A female tutor is assigned subject to availability for your subject and time window, and confirmed before the trial.`,
-  },
-  {
-    q: "Are female teachers available for children?",
-    a: "Yes, female tutors teach daughters and young children. Parents arrange the lessons, can stay present or nearby during class, and the specific tutor and time are confirmed before the trial.",
-  },
-  {
-    q: "Can adult women learn Quran online?",
-    a: "Yes. Sisters can learn from the Arabic alphabet, improve fluency and Tajweed, or memorize, in private one-to-one lessons at their own pace.",
-  },
-  {
-    q: "Is there a female Quran teacher near me?",
-    a: "NoorPath is online only, so where you live does not limit the choice. A female Quran teacher (Ustadha) teaches you or your daughter live at home, in your own time zone, which helps where no local female teacher is available. Availability for your time window is confirmed before the trial.",
-  },
-  {
-    q: "Are lessons one-to-one?",
-    a: "Yes. Every NoorPath lesson is one student with one tutor, live over video.",
-  },
-  {
-    q: "Can beginners join?",
-    a: "Yes. Complete beginners usually start with Noorani Qaida — Arabic letters, vowel marks and joining — before moving on to Quran reading.",
-  },
-  {
-    q: "Can I request Tajweed lessons?",
-    a: "Yes. Learners who can already read can request Tajweed with a female tutor, focusing on correct pronunciation and the rules of recitation.",
-  },
-  {
-    q: "Are timings flexible?",
-    a: `Request the windows that suit you in your own time zone; the recurring time is confirmed after tutor matching. A class can be moved with ${RESCHEDULE_NOTICE_HOURS} hours' notice, subject to tutor availability.`,
-  },
-  {
-    q: "How can I book a trial?",
-    a: `Fill in the short form on this page or message NoorPath on WhatsApp and mention the female tutor request. Once a suitable tutor is confirmed, you get ${TRIAL_OFFER} with no credit card required.`,
-  },
-];
+const faqs = copy.faqs;
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -294,7 +120,7 @@ const jsonLd = {
       "@type": "WebPage",
       "@id": `${PAGE_URL}#webpage`,
       url: PAGE_URL,
-      name: "Learn Quran Online with a Female Quran Teacher",
+      name: copy.h1,
       description: META_DESCRIPTION,
       isPartOf: { "@id": WEBSITE_ID },
       about: { "@id": `${PAGE_URL}#service` },
@@ -346,7 +172,7 @@ const jsonLd = {
       provider: ORGANIZATION_REF,
       inLanguage: "en",
       isAccessibleForFree: false,
-      teaches: courses.map((course) => course.title),
+      teaches: ["Noorani Qaida", "Quran reading", "Tajweed", "Hifz"],
       hasCourseInstance: PRICING_PLANS.map((plan) => ({
         "@type": "CourseInstance",
         name: `${plan.name} — ${plan.sessionsPerWeek}x ${plan.sessionMinutes} min per week`,
@@ -392,35 +218,6 @@ const jsonLd = {
   ],
 };
 
-const cardStyle = {
-  border: "1px solid var(--border)",
-  borderRadius: 18,
-  background: "#fff",
-  padding: 24,
-  boxShadow: "var(--shadow-sm)",
-} as const;
-
-const iconBadgeStyle = {
-  width: 42,
-  height: 42,
-  borderRadius: 12,
-  display: "inline-flex",
-  alignItems: "center",
-  justifyContent: "center",
-  background: "rgba(13,92,74,.08)",
-  color: "var(--emerald)",
-  marginBottom: 12,
-} as const;
-
-const inlineLinkStyle = {
-  color: "var(--emerald)",
-  fontWeight: 700,
-  display: "inline-flex",
-  alignItems: "center",
-  gap: 4,
-  fontSize: ".9rem",
-} as const;
-
 const chipLinkStyle = {
   fontSize: ".8rem",
   fontWeight: 600,
@@ -430,35 +227,6 @@ const chipLinkStyle = {
   padding: "4px 12px",
   background: "#fff",
 } as const;
-
-function TrialCtaBand({ text, whatsappUrl }: { text: string; whatsappUrl: string }) {
-  return (
-    <div
-      style={{
-        marginTop: 36,
-        padding: "20px 22px",
-        borderRadius: 16,
-        background: "var(--ivory)",
-        border: "1px solid var(--border)",
-        display: "flex",
-        flexWrap: "wrap",
-        gap: 14,
-        alignItems: "center",
-        justifyContent: "space-between",
-      }}
-    >
-      <p style={{ margin: 0, fontWeight: 600, color: "var(--charcoal)", maxWidth: 620 }}>{text}</p>
-      <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
-        <a href="#trial" className="btn-primary-np">
-          {CTA_LABEL}
-        </a>
-        <WhatsAppLink href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn-outline-np">
-          Contact Us on WhatsApp
-        </WhatsAppLink>
-      </div>
-    </div>
-  );
-}
 
 export default function FemaleQuranTeacherPage() {
   const whatsappUrl = `${CONTACT.whatsappUrl}?text=${encodeURIComponent(WHATSAPP_TEXT)}`;
@@ -500,11 +268,8 @@ export default function FemaleQuranTeacherPage() {
               >
                 Female Quran tutor requests
               </span>
-              <h1 id="female-hero-title">Learn Quran Online with a Female Quran Teacher</h1>
-              <p style={{ maxWidth: 610, marginBottom: 24 }}>
-                Private one-to-one Quran lessons from home, with a female tutor for your daughter or for yourself.
-                Beginners are welcome, and lesson times are arranged around your week.
-              </p>
+              <h1 id="female-hero-title">{copy.h1}</h1>
+              <p className="np-quick-answer" style={{ maxWidth: 610, marginBottom: 24 }}>{copy.answer}</p>
 
               <ul style={{ listStyle: "none", padding: 0, margin: "0 0 24px", display: "grid", gap: 11 }}>
                 {[
@@ -527,7 +292,7 @@ export default function FemaleQuranTeacherPage() {
 
               <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
                 <a href="#trial" className="btn-primary-np">
-                  {CTA_LABEL}
+                  {copy.button}
                 </a>
                 <WhatsAppLink
                   href={whatsappUrl}
@@ -610,28 +375,10 @@ export default function FemaleQuranTeacherPage() {
         </div>
       </section>
 
-      {/* Why a female teacher */}
-      <section aria-labelledby="female-why-heading">
+      <section>
         <div className="max-w-[1200px] mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center" style={{ marginBottom: 36 }}>
-            <div>
-              <span className="section-eyebrow">Why it helps</span>
-              <h2 id="female-why-heading" className="section-title">
-                Why choose a <em className="accent">female Quran teacher?</em>
-              </h2>
-              <p className="section-desc">
-                For many families, a female tutor makes Quran lessons feel more comfortable — for a shy daughter, a
-                teenage girl or a sister learning as an adult. Every lesson is part of NoorPath&apos;s live{" "}
-                <Link href="/online-quran-classes" style={{ color: "var(--emerald)", fontWeight: 600 }}>
-                  online Quran classes
-                </Link>
-                , taught one-to-one.
-              </p>
-              <h3 style={{ fontSize: "1.05rem", fontWeight: 700, margin: "18px 0 6px" }}>How female tutors are chosen</h3>
-              <p style={{ color: "var(--muted)", fontSize: ".92rem", lineHeight: 1.7, margin: 0 }}>
-                {TUTOR_FACTS.credentials} {TUTOR_FACTS.rematch}
-              </p>
-            </div>
+          <PageCopySections copy={copy} />
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center" style={{ marginTop: 40 }}>
             <div style={{ position: "relative", aspectRatio: "3 / 2", borderRadius: 20, overflow: "hidden" }}>
               <Image
                 src={HERO_IMAGE.src}
@@ -641,166 +388,13 @@ export default function FemaleQuranTeacherPage() {
                 style={{ objectFit: "cover" }}
               />
             </div>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {reasons.map((reason) => (
-              <div key={reason.title} style={cardStyle}>
-                <span style={iconBadgeStyle} aria-hidden="true">
-                  {reason.icon}
-                </span>
-                <h3 style={{ fontSize: "1.05rem", fontWeight: 700, marginBottom: 6 }}>{reason.title}</h3>
-                <p style={{ color: "var(--muted)", fontSize: ".92rem", lineHeight: 1.65, margin: 0 }}>
-                  {reason.description}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Learner groups */}
-      <section aria-labelledby="female-learners-heading" style={{ background: "var(--ivory)" }}>
-        <div className="max-w-[1200px] mx-auto px-4">
-          <span className="section-eyebrow">Who it&apos;s for</span>
-          <h2 id="female-learners-heading" className="section-title">
-            Female Quran classes for <em className="accent">different learners</em>
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5" style={{ marginTop: 8 }}>
-            {learnerGroups.map((group) => (
-              <div key={group.title} style={cardStyle}>
-                <span style={iconBadgeStyle} aria-hidden="true">
-                  {group.icon}
-                </span>
-                <h3 style={{ fontSize: "1.1rem", fontWeight: 700, marginBottom: 8 }}>{group.title}</h3>
-                <p style={{ color: "var(--muted)", fontSize: ".93rem", lineHeight: 1.7, marginBottom: 12 }}>
-                  {group.body}
-                </p>
-                <div style={{ display: "flex", flexWrap: "wrap", gap: "6px 18px" }}>
-                  {group.links.map((link) => (
-                    <Link key={link.href} href={link.href} style={inlineLinkStyle}>
-                      {link.label} <ChevronRight size={16} aria-hidden="true" />
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-          <TrialCtaBand
-            text="Tell us who will learn and we'll check female tutor availability for your time zone."
-            whatsappUrl={whatsappUrl}
-          />
-        </div>
-      </section>
-
-      {/* Courses */}
-      <section aria-labelledby="female-courses-heading">
-        <div className="max-w-[1200px] mx-auto px-4">
-          <span className="section-eyebrow">Courses</span>
-          <h2 id="female-courses-heading" className="section-title">
-            What students can learn with <em className="accent">a female tutor</em>
-          </h2>
-          <p className="section-desc">
-            Each course is taught one-to-one. Female tutor availability is confirmed for the requested subject and
-            schedule.
-          </p>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {courses.map((course) => (
-              <Link
-                key={course.title}
-                href={course.href}
-                style={{ ...cardStyle, display: "block", textDecoration: "none", color: "inherit" }}
-              >
-                <h3 style={{ fontSize: "1.05rem", fontWeight: 700, marginBottom: 6, color: "var(--charcoal)" }}>
-                  {course.title}
-                </h3>
-                <p style={{ color: "var(--muted)", fontSize: ".9rem", lineHeight: 1.6, margin: 0 }}>{course.description}</p>
-              </Link>
-            ))}
-          </div>
-          <p style={{ color: "var(--muted)", fontSize: ".88rem", marginTop: 16 }}>
-            Arabic is also available —{" "}
-            <Link href="/courses/arabic-language-online" style={{ color: "var(--emerald)", fontWeight: 600 }}>
-              see the Arabic language course
-            </Link>
-            .
-          </p>
-        </div>
-      </section>
-
-      {/* How classes work */}
-      <section aria-labelledby="female-steps-heading" style={{ background: "var(--ivory)" }}>
-        <div className="max-w-[1200px] mx-auto px-4">
-          <span className="section-eyebrow">Getting started</span>
-          <h2 id="female-steps-heading" className="section-title">
-            How classes <em className="accent">work</em>
-          </h2>
-          <p className="section-desc">
-            Female tutors are not assigned instantly — NoorPath confirms a suitable tutor and time before your trial.
-          </p>
-          <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4" style={{ listStyle: "none", padding: 0, margin: 0 }}>
-            {steps.map((step, index) => (
-              <li key={step.title} style={{ ...cardStyle, padding: 20 }}>
-                <span
-                  aria-hidden="true"
-                  style={{ color: "#a8721a", fontWeight: 800, fontSize: "1.4rem", display: "block", marginBottom: 6 }}
-                >
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <h3 style={{ fontSize: "1rem", fontWeight: 700, marginBottom: 6 }}>{step.title}</h3>
-                <p style={{ color: "var(--muted)", fontSize: ".88rem", lineHeight: 1.6, margin: 0 }}>{step.description}</p>
-              </li>
-            ))}
-          </ol>
-          <p style={{ color: "var(--muted)", fontSize: ".9rem", lineHeight: 1.7, marginTop: 20 }}>
-            After the trial, you choose how many lessons per week suit the learner.{" "}
-            <Link href="/pricing" style={{ color: "var(--emerald)", fontWeight: 700 }}>
-              Compare plans and pricing
-            </Link>
-            .
-          </p>
-          <TrialCtaBand text={`Ready to start? Book ${TRIAL_OFFER} — no card required.`} whatsappUrl={whatsappUrl} />
-        </div>
-      </section>
-
-      {/* International timings */}
-      <section aria-labelledby="female-timings-heading">
-        <div className="max-w-[1200px] mx-auto px-4">
-          <span className="section-eyebrow">Scheduling</span>
-          <h2 id="female-timings-heading" className="section-title">
-            Lesson times for <em className="accent">UK, US and Australian families</em>
-          </h2>
-          <p className="section-desc" style={{ maxWidth: 760 }}>
-            Share your preferred windows in your local time. Exact female tutor availability is confirmed for each
-            family individually — there is no fixed public timetable.
-          </p>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-            {regions.map((region) => (
-              <div key={region.region} style={cardStyle}>
-                <span style={iconBadgeStyle} aria-hidden="true">
-                  <Clock size={20} />
-                </span>
-                <h3 style={{ fontSize: "1.02rem", fontWeight: 700, marginBottom: 6 }}>{region.region}</h3>
-                <p style={{ color: "var(--muted)", fontSize: ".88rem", lineHeight: 1.6, marginBottom: 12 }}>{region.detail}</p>
-                <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
-                  {region.links.map((link) => (
-                    <Link key={link.href} href={link.href} style={chipLinkStyle}>
-                      {link.label}
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            ))}
-            <div style={cardStyle}>
-              <span style={iconBadgeStyle} aria-hidden="true">
-                <Clock size={20} />
-              </span>
-              <h3 style={{ fontSize: "1.02rem", fontWeight: 700, marginBottom: 6 }}>Other regions</h3>
-              <p style={{ color: "var(--muted)", fontSize: ".88rem", lineHeight: 1.6, marginBottom: 12 }}>
-                Families in Asia and Africa can request a female tutor the same way — share your city and preferred
-                windows.
+            <div>
+              <h2 style={{ fontSize: "1.35rem", marginBottom: 10 }}>Lesson times in your country</h2>
+              <p style={{ color: "var(--slate)", lineHeight: 1.75 }}>
+                All lessons are online and use your local time. Choose your country or city for more about lesson times.
               </p>
               <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
-                {otherRegions.map((link) => (
+                {timeLinks.map((link) => (
                   <Link key={link.href} href={link.href} style={chipLinkStyle}>
                     {link.label}
                   </Link>
@@ -852,23 +446,10 @@ export default function FemaleQuranTeacherPage() {
       </section>
 
       {/* FAQ */}
-      <section aria-labelledby="female-faq-heading">
+      <section>
         <div className="max-w-[900px] mx-auto px-4">
-          <span className="section-eyebrow">FAQ</span>
-          <h2 id="female-faq-heading" className="section-title">
-            Female Quran teacher: <em className="accent">common questions</em>
-          </h2>
           <FaqJsonLd faqs={faqs} pageUrl={PAGE_URL} />
-          <div style={{ display: "grid", gap: 12, marginTop: 8 }}>
-            {faqs.map((faq) => (
-              <details key={faq.q} style={{ ...cardStyle, padding: "18px 22px" }}>
-                <summary style={{ cursor: "pointer", listStyle: "revert" }}>
-                  <h3 style={{ display: "inline", fontSize: "1rem", fontWeight: 700 }}>{faq.q}</h3>
-                </summary>
-                <p style={{ color: "var(--muted)", fontSize: ".93rem", lineHeight: 1.7, margin: "10px 0 0" }}>{faq.a}</p>
-              </details>
-            ))}
-          </div>
+          <PageCopyFaqs copy={copy} />
         </div>
       </section>
 

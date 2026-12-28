@@ -132,9 +132,8 @@ export default function NooraniQaidaGamesHubPage() {
           <span className="qaida-eyebrow">Free interactive practice · Ages 3–12 · No login</span>
           <h1 style={{ maxWidth: 860 }}>{title}</h1>
           <p>
-            Free <strong>Noorani Qaida games</strong> for letter recognition, Arabic harakat (Fatha, Kasra, Damma),
-            and a parent progress checklist. Built for phones, short sessions, and calm practice between live lessons —
-            without replacing a teacher for pronunciation correction.
+            These free <strong>Noorani Qaida games</strong> help children practise Arabic letters and short vowels. They work
+            in a browser with no login. They are for practice between lessons and do not replace a teacher listening to your child.
           </p>
           <p style={{ marginTop: 12 }}>
             <a href="#play" style={{ color: "var(--gold-lt)", fontWeight: 700 }}>Play now ↓</a>

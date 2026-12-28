@@ -13,10 +13,13 @@ export default function TrustPolicyStrip({
   heading = "Before you book — four straight answers",
   compact = false,
   className,
+  learner = "child",
 }: {
   heading?: string | null;
   compact?: boolean;
   className?: string;
+  /** "me" words the first question for an adult who is booking for themselves. */
+  learner?: "child" | "me";
 }) {
   return (
     <section
@@ -49,7 +52,7 @@ export default function TrustPolicyStrip({
       >
         {PARENT_POLICY_FACTS.map((item) => (
           <div key={item.id} style={{ background: "#fff", border: "1px solid var(--border)", borderRadius: 12, padding: compact ? "12px 14px" : "16px 18px" }}>
-            <dt style={{ fontWeight: 700, color: "var(--emerald)", fontSize: ".9rem", marginBottom: 6 }}>{item.q}</dt>
+            <dt style={{ fontWeight: 700, color: "var(--emerald)", fontSize: ".9rem", marginBottom: 6 }}>{learner === "me" ? item.q.replace("my child", "me") : item.q}</dt>
             <dd style={{ margin: 0, color: "var(--muted)", fontSize: ".85rem", lineHeight: 1.65 }}>{item.a}</dd>
           </div>
         ))}

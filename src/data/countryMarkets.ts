@@ -8,7 +8,7 @@
  * claim must come from academyFacts or an official source noted beside it.
  */
 
-import { PRICING_PLANS, RESCHEDULE_NOTICE_HOURS, TRIAL_OFFER, TUTOR_FACTS } from "@/lib/academyFacts";
+import { RESCHEDULE_NOTICE_HOURS, TRIAL_OFFER, TUTOR_FACTS } from "@/lib/academyFacts";
 
 export interface CountryTimeZone {
   zone: string;

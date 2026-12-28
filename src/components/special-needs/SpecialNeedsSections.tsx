@@ -3,11 +3,8 @@ import Link from "next/link";
 import PrintKitButton from "@/components/special-needs/PrintKitButton";
 import WhatsAppLink from "@/components/WhatsAppLink";
 import {
-  CANCELLATION_NOTICE_DAYS,
   CONTACT,
-  REFUND_WINDOW_DAYS,
   TRIAL_OFFER,
-  TUTOR_FACTS,
 } from "@/lib/academyFacts";
 
 const WHATSAPP_ASK_FIRST = `${CONTACT.whatsappUrl}?text=${encodeURIComponent(
@@ -50,7 +47,7 @@ function TrialCta({ heading, text }: { heading: string; text: string }) {
 
 /**
  * Parent-first sections for /special-needs-quran-classes (autism & ADHD focus).
- * Rules: no clinical claims (tutors are Quran teachers, not therapists), no
+ * Rules: no clinical claims, no
  * invented students or results — every progress visual is labelled as an example.
  */
 
@@ -178,24 +175,6 @@ const ADHD_METHOD = [
   { t: "Hifz in tiny portions", d: "One or two lines at a time: listen, repeat together, then repeat alone — and review before adding more." },
 ];
 
-const SAMPLE_LESSON = [
-  { min: 3, label: "Salam & same opening", color: "#0f8f66" },
-  { min: 7, label: "Block 1: one new letter", color: "#0a6e4f" },
-  { min: 3, label: "Movement break", color: "#e8b84b" },
-  { min: 7, label: "Block 2: review + read", color: "#0a6e4f" },
-  { min: 3, label: "Game or calm break", color: "#e8b84b" },
-  { min: 5, label: "Short surah by ear", color: "#0f8f66" },
-  { min: 2, label: "Star & “next week”", color: "#c9922a" },
-];
-
-const MILESTONES = [
-  { n: 1, t: "Comes to the lesson calmly", d: "Quran time stops being a battle." },
-  { n: 2, t: "Stays for one full block", d: "Focus builds a few minutes at a time." },
-  { n: 3, t: "Knows the first letters", d: "Recognises and says them with the tutor." },
-  { n: 4, t: "Reads letters with harakat", d: "Joins sounds with fatha, kasra and damma." },
-  { n: 5, t: "Recites Al-Fatiha", d: "By ear, from the page, or both — ready for salah." },
-];
-
 const HOME_PLAN = [
   { day: "Mon", task: "Listen to today's surah once and echo one line" },
   { day: "Tue", task: "Trace this week's letter with a finger or crayon" },
@@ -222,15 +201,6 @@ const SCHEDULE_CARDS = [
   { icon: "⭐", label: "Star!" },
 ];
 
-const PARENT_RELIEF = [
-  { t: "You stop being teacher and referee", d: "The tutor teaches. You sit nearby — or have a cup of tea." },
-  { t: "No audience if it's a hard day", d: "No waiting room, no stares. If your child needs to pause, the lesson pauses." },
-  { t: "No guessing about progress", d: "The Parent Portal shows attendance, homework and teacher reports for each lesson." },
-  { t: "A tutor who fits your child", d: TUTOR_FACTS.rematch },
-  { t: "No long contract", d: `Cancel with ${CANCELLATION_NOTICE_DAYS} days' notice. Full refund if you ask within ${REFUND_WINDOW_DAYS} days of the first paid class.` },
-  { t: "Nothing to lose by trying", d: `${TRIAL_OFFER}, no card needed. Watch the tutor with your child first.` },
-];
-
 function MethodColumn({ title, subtitle, items, accent }: { title: string; subtitle: string; items: { t: string; d: string }[]; accent: string }) {
   return (
     <div className="content-card" style={{ borderTop: `4px solid ${accent}` }}>
@@ -250,71 +220,7 @@ function MethodColumn({ title, subtitle, items, accent }: { title: string; subti
   );
 }
 
-function LetterTracker() {
-  const mastered = 9;
-  return (
-    <div className="content-card">
-      <span style={exampleTag}>Example tracker</span>
-      <h3 style={{ fontFamily: "var(--font-playfair), serif", fontSize: "1.05rem", margin: "0 0 4px" }}>Letters your child knows</h3>
-      <p style={{ margin: "0 0 14px", color: "var(--muted)", fontSize: ".85rem" }}>Each letter is coloured in once it’s secure — {mastered} of 28 in this example.</p>
-      <div dir="rtl" style={{ display: "grid", gridTemplateColumns: "repeat(7, 1fr)", gap: 6 }}>
-        {ARABIC_LETTERS.map((l, i) => {
-          const done = i < mastered;
-          return (
-            <span
-              key={l}
-              style={{
-                fontFamily: "var(--font-amiri), serif",
-                fontSize: "1.25rem",
-                lineHeight: 1,
-                textAlign: "center",
-                padding: "8px 0",
-                borderRadius: 8,
-                background: done ? "var(--emerald)" : "var(--ivory)",
-                color: done ? "#fff" : "var(--muted)",
-                border: done ? "none" : "1px dashed rgba(10,110,79,.25)",
-              }}
-            >
-              {l}
-            </span>
-          );
-        })}
-      </div>
-    </div>
-  );
-}
-
-function StarChart() {
-  const weeks = [
-    { w: "Week 1", stars: 1 },
-    { w: "Week 2", stars: 2 },
-    { w: "Week 3", stars: 2 },
-    { w: "Week 4", stars: 3 },
-    { w: "Week 5", stars: 4 },
-    { w: "Week 6", stars: 5 },
-  ];
-  return (
-    <div className="content-card">
-      <span style={exampleTag}>Example star chart</span>
-      <h3 style={{ fontFamily: "var(--font-playfair), serif", fontSize: "1.05rem", margin: "0 0 4px" }}>Small wins, every week</h3>
-      <p style={{ margin: "0 0 14px", color: "var(--muted)", fontSize: ".85rem" }}>One star per goal met — calm start, a full block, a new letter, a home task, a surah line.</p>
-      <div style={{ display: "grid", gap: 8 }}>
-        {weeks.map((row) => (
-          <div key={row.w} style={{ display: "flex", alignItems: "center", gap: 12 }}>
-            <span style={{ width: 62, fontSize: ".8rem", color: "var(--muted)" }}>{row.w}</span>
-            <span aria-label={`${row.stars} of 5 stars`} style={{ letterSpacing: 4, fontSize: "1.05rem", color: "var(--gold)" }}>
-              {"★".repeat(row.stars)}
-              <span style={{ color: "rgba(201,146,42,.25)" }}>{"★".repeat(5 - row.stars)}</span>
-            </span>
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
-
 export function SpecialNeedsLearningKit() {
-  const total = SAMPLE_LESSON.reduce((sum, s) => sum + s.min, 0);
   return (
     <div style={{ marginBottom: 56 }}>
       {/* How we teach */}
@@ -338,101 +244,15 @@ export function SpecialNeedsLearningKit() {
         <MethodColumn title="For children with ADHD" subtitle="Short, active, quick wins" items={ADHD_METHOD} accent="var(--gold)" />
       </div>
       <p style={{ fontSize: ".85rem", color: "var(--muted)", textAlign: "center", maxWidth: 760, margin: "0 auto 56px", lineHeight: 1.7 }}>
-        Many children have both, or don’t have a diagnosis at all — the tutor mixes what works. NoorPath tutors are qualified Quran
-        teachers, not therapists; keep clinical support with your child’s school or therapist.
+        Many children have both, or don’t have a diagnosis at all — the tutor mixes what works. NoorPath tutors are Quran
+        teachers. They do not give medical or clinical advice.
       </p>
-
-      {/* Sample lesson */}
-      <h2 style={h2Style}>What a 30-minute lesson looks like</h2>
-      <p style={leadStyle}>An example plan. Your tutor adjusts the blocks and breaks to your child.</p>
-      <div className="content-card" style={{ marginBottom: 56 }}>
-        <div role="img" aria-label="Example 30-minute lesson split into short blocks and breaks" style={{ display: "flex", height: 18, borderRadius: 999, overflow: "hidden", marginBottom: 18 }}>
-          {SAMPLE_LESSON.map((s) => (
-            <span key={s.label} style={{ flex: s.min, background: s.color }} />
-          ))}
-        </div>
-        <ol style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: 10, gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))" }}>
-          {SAMPLE_LESSON.map((s) => (
-            <li key={s.label} style={{ display: "flex", gap: 10, alignItems: "center", fontSize: ".9rem", color: "var(--slate)" }}>
-              <span aria-hidden="true" style={{ width: 12, height: 12, borderRadius: 3, background: s.color, flexShrink: 0 }} />
-              <span>
-                <strong>{s.min} min</strong> — {s.label}
-              </span>
-            </li>
-          ))}
-        </ol>
-        <p style={{ margin: "14px 0 0", fontSize: ".8rem", color: "var(--muted)" }}>Total: {total} minutes.</p>
-      </div>
-
-      {/* Progress */}
-      <h2 style={h2Style}>Progress you can actually see</h2>
-      <p style={leadStyle}>
-        For our children, progress isn’t “finished the Qaida by March”. It’s a calm start, then a full block, then a first letter.
-        These are the milestones we track — every child moves through them at their own pace.
-      </p>
-      <div className="content-card" style={{ marginBottom: 20 }}>
-        <span style={exampleTag}>Typical milestones — timing differs for every child</span>
-        <ol style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: 14, gridTemplateColumns: "repeat(auto-fit, minmax(170px, 1fr))" }}>
-          {MILESTONES.map((m) => (
-            <li key={m.n} style={{ display: "flex", gap: 10, alignItems: "flex-start" }}>
-              <span
-                aria-hidden="true"
-                style={{
-                  width: 30,
-                  height: 30,
-                  borderRadius: "50%",
-                  background: "var(--emerald)",
-                  color: "#fff",
-                  display: "grid",
-                  placeItems: "center",
-                  fontWeight: 800,
-                  fontSize: ".85rem",
-                  flexShrink: 0,
-                }}
-              >
-                {m.n}
-              </span>
-              <span style={{ fontSize: ".88rem", lineHeight: 1.5 }}>
-                <strong style={{ color: "var(--charcoal)", display: "block" }}>{m.t}</strong>
-                <span style={{ color: "var(--muted)" }}>{m.d}</span>
-              </span>
-            </li>
-          ))}
-        </ol>
-      </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6" style={{ marginBottom: 12 }}>
-        <LetterTracker />
-        <StarChart />
-      </div>
-      <p style={{ fontSize: ".8rem", color: "var(--muted)", textAlign: "center", margin: "0 0 56px" }}>
-        Examples only, not a real student’s results. Enrolled families see their own child’s attendance, homework and teacher
-        reports in the Parent Portal.
-      </p>
-
-      {/* Hope, honestly */}
-      <div className="content-card" style={{ marginBottom: 56, borderLeft: "4px solid var(--emerald)" }}>
-        <h2 style={{ ...h2Style, textAlign: "left", fontSize: "1.3rem" }}>Can autistic and ADHD children memorise the Quran?</h2>
-        <p style={{ margin: "0 0 10px", color: "var(--slate)", lineHeight: 1.75 }}>
-          Yes — many do. News outlets in the UAE, Qatar and Malaysia have reported autistic children who memorised the whole
-          Quran, and many autistic learners have a strong memory for sound and pattern. Children with ADHD often memorise well
-          in short, lively bursts.
-        </p>
-        <p style={{ margin: 0, color: "var(--muted)", lineHeight: 1.75, fontSize: ".92rem" }}>
-          What we won’t do is promise you a timeline. Some children memorise quickly by ear and read slowly; others need months
-          just to feel safe in a lesson. Both are progress. The goal is a child who loves Quran time — the memorising follows
-          from that.
-        </p>
-        <TrialCta
-          heading="Every child starts somewhere"
-          text="Tell us where your child is today. The tutor starts there — not where a textbook says they should be."
-        />
-      </div>
 
       {/* Printable kit */}
       <div style={{ textAlign: "center" }}>
         <h2 style={h2Style}>Free printable kit for home</h2>
         <p style={leadStyle}>
-          The same tools our tutors use, for the days in between. Print it, stick it on the fridge, and keep Quran time
+          Simple tools for the days between lessons. Print it, stick it on the fridge, and keep Quran time
           predictable all week.
         </p>
         <div style={{ marginBottom: 24 }}>
@@ -533,44 +353,6 @@ export function SpecialNeedsLearningKit() {
           </Link>{" "}
           — no account needed.
         </p>
-      </div>
-
-      {/* Trial worries */}
-      <h2 style={h2Style}>“What if my child won’t engage in the trial?”</h2>
-      <p style={leadStyle}>
-        It’s the most common worry we hear — and it’s exactly why there are three free sessions, not one. A gentle way to use
-        them:
-      </p>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-5" style={{ marginBottom: 12 }}>
-        {[
-          { n: "Session 1", t: "Just say hello", d: "Your child can sit on your lap, wave, or watch from across the room. No reading is needed. Ask for this when you book." },
-          { n: "Session 2", t: "One small try", d: "Listening and echoing one short phrase, or pointing to one letter. If that's all, that's a win." },
-          { n: "Session 3", t: "A short real lesson", d: "A few minutes in the shape of a normal lesson, so you can see how the tutor paces your child." },
-        ].map((s) => (
-          <div key={s.n} className="content-card" style={{ borderTop: "3px solid var(--gold)" }}>
-            <div style={{ fontSize: ".72rem", fontWeight: 700, letterSpacing: ".08em", textTransform: "uppercase", color: "var(--gold)", marginBottom: 6 }}>
-              {s.n}
-            </div>
-            <h3 style={{ fontFamily: "var(--font-playfair), serif", fontSize: "1rem", margin: "0 0 6px" }}>{s.t}</h3>
-            <p style={{ margin: 0, color: "var(--muted)", fontSize: ".87rem", lineHeight: 1.6 }}>{s.d}</p>
-          </div>
-        ))}
-      </div>
-      <p style={{ fontSize: ".85rem", color: "var(--muted)", textAlign: "center", maxWidth: 720, margin: "0 auto 56px", lineHeight: 1.7 }}>
-        A suggestion, not a fixed script — tell us what your child needs and the tutor follows it. If the tutor isn’t the right
-        fit, ask for another one.
-      </p>
-
-      {/* Parent relief */}
-      <h2 style={h2Style}>What gets lighter for you</h2>
-      <p style={leadStyle}>You carry a lot already. This shouldn’t be one more fight.</p>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5" style={{ marginBottom: 32 }}>
-        {PARENT_RELIEF.map((r) => (
-          <div key={r.t} className="content-card">
-            <h3 style={{ fontFamily: "var(--font-playfair), serif", fontSize: ".98rem", margin: "0 0 6px", color: "var(--charcoal)" }}>{r.t}</h3>
-            <p style={{ margin: 0, color: "var(--muted)", fontSize: ".87rem", lineHeight: 1.6 }}>{r.d}</p>
-          </div>
-        ))}
       </div>
 
       <blockquote

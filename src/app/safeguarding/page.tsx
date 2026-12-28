@@ -2,42 +2,19 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CONTACT } from "@/lib/academyFacts";
 import WhatsAppLink from "@/components/WhatsAppLink";
+import { PageCopyFaqs, PageCopySections } from "@/components/PageCopySections";
+import { getPageCopy } from "@/lib/pageCopy";
+import FaqJsonLd from "@/components/FaqJsonLd";
 
 export const revalidate = false;
 
+const copy = getPageCopy("/safeguarding");
+
 export const metadata: Metadata = {
-  title: "Online Class Safeguarding for Parents",
-  description:
-    "NoorPath Academy's parent guidance for safe one-to-one online Quran classes, communication, supervision, recording and reporting concerns.",
+  title: { absolute: copy.title },
+  description: copy.description,
   alternates: { canonical: "https://www.noorpath.online/safeguarding" },
 };
-
-const practices = [
-  {
-    title: "Parent-managed arrangements",
-    text: "A parent or guardian should submit a child's trial request, agree the schedule and remain the main contact for class administration.",
-  },
-  {
-    title: "Parent visibility",
-    text: "Parents may remain present or nearby during a child's online lesson and should use a suitable shared learning space where practical.",
-  },
-  {
-    title: "Official communication",
-    text: "Scheduling and service messages for children should go through the parent or guardian using NoorPath's official email or WhatsApp contact.",
-  },
-  {
-    title: "Recording consent",
-    text: "A lesson must not be recorded or distributed without permission from the participants and the child's parent or guardian.",
-  },
-  {
-    title: "Tutor information",
-    text: "Before paid enrolment, parents may ask NoorPath to explain the proposed tutor's teaching focus and the credentials NoorPath has confirmed.",
-  },
-  {
-    title: "Tutor changes",
-    text: "If a parent or learner is uncomfortable with a match, they should pause the session and contact NoorPath, and the tutor will be changed immediately.",
-  },
-];
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -76,52 +53,17 @@ export default function SafeguardingPage() {
               Safeguarding
             </span>
           </nav>
-          <h1>Safe One-to-One Online Learning</h1>
-          <p>
-            Clear expectations for parents, learners and tutors during online
-            Quran classes.
-          </p>
+          <h1>{copy.h1}</h1>
+          <p className="np-quick-answer" style={{ maxWidth: 760 }}>{copy.answer}</p>
+          <Link href="/contact" className="btn-primary-np" style={{ marginTop: 20 }}>
+            {copy.button} →
+          </Link>
         </div>
       </div>
 
       <section>
-        <div className="max-w-[900px] mx-auto px-4">
-          <div className="content-card" style={{ marginBottom: 28 }}>
-            <h2
-              style={{
-                fontFamily: "var(--font-playfair), serif",
-                fontSize: "1.4rem",
-                marginBottom: 12,
-              }}
-            >
-              Parent and learner guidance
-            </h2>
-            <p style={{ color: "var(--muted)", lineHeight: 1.8, margin: 0 }}>
-              Online tutoring works best when parents know how classes are
-              arranged, how communication happens and where to raise a concern.
-              These practices apply to NoorPath&apos;s one-to-one lessons for
-              children.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {practices.map((practice) => (
-              <div key={practice.title} className="content-card">
-                <h2
-                  style={{
-                    fontFamily: "var(--font-playfair), serif",
-                    fontSize: "1.05rem",
-                    marginBottom: 9,
-                  }}
-                >
-                  {practice.title}
-                </h2>
-                <p style={{ color: "var(--muted)", lineHeight: 1.7, margin: 0 }}>
-                  {practice.text}
-                </p>
-              </div>
-            ))}
-          </div>
+        <div className="max-w-[1200px] mx-auto px-4">
+          <PageCopySections copy={copy} />
 
           <div className="content-card" style={{ marginTop: 28 }}>
             <h2
@@ -131,13 +73,8 @@ export default function SafeguardingPage() {
                 marginBottom: 12,
               }}
             >
-              Report a concern
+              Contact us about a concern
             </h2>
-            <p style={{ color: "var(--muted)", lineHeight: 1.8, marginBottom: 12 }}>
-              Stop the session if you believe a learner is uncomfortable or at
-              risk. Contact NoorPath with the learner&apos;s name, lesson date,
-              tutor name and a clear description of the concern.
-            </p>
             <p style={{ color: "var(--muted)", lineHeight: 1.8, margin: 0 }}>
               Email{" "}
               <Link href={`mailto:${CONTACT.email}`} style={{ color: "var(--emerald)" }}>
@@ -155,6 +92,11 @@ export default function SafeguardingPage() {
               . Contact local emergency or child-protection services when
               immediate help is required.
             </p>
+          </div>
+
+          <FaqJsonLd faqs={copy.faqs} pageUrl="https://www.noorpath.online/safeguarding" />
+          <div style={{ marginTop: 40 }}>
+            <PageCopyFaqs copy={copy} />
           </div>
         </div>
       </section>

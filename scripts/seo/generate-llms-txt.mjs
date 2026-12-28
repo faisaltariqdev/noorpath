@@ -87,7 +87,7 @@ function brandBlock() {
   return [
     "# NoorPath",
     "",
-    `> ${F.name} is an online-only Quran learning platform providing live one-to-one classes for children, adults, beginners and families. Plans start at $${STARTER.monthlyPriceUsd}/month (${DISC_MIN}–${DISC_MAX}% sibling discounts), with ${TRIAL_OFFER}, no credit card, and a ${F.refundWindowDays}-day refund after the first paid class. ${F.tutor.credentials} Families may request a male or female teacher. Confirm the tutor, language and schedule with NoorPath before enrolling. The site also includes a free interactive Noorani Qaida platform and a Parent Portal for homework, attendance and progress.`,
+    `> ${F.name} is an online-only Quran learning platform providing live one-to-one classes for children, adults, beginners and families. New learners get ${TRIAL_OFFER} with no credit card. Current plans, sibling discounts and refund terms are on the [pricing page](${BASE}/pricing). ${F.tutor.credentials} Families may request a male or female teacher. Confirm the tutor, language and schedule with NoorPath before enrolling. The site also includes a free interactive Noorani Qaida platform and a Parent Portal for homework, attendance and progress.`,
     "",
     `Last reviewed: ${REVIEWED}`,
     "",
@@ -104,6 +104,16 @@ function brandBlock() {
     `- WhatsApp: ${EXTERNAL.whatsapp}`,
     "",
     "The website listed above is the only official NoorPath Academy domain. This online-only academy is not affiliated with `noor-path.com`, `noorpathquranacademy.com`, `noorpathacademy.com`, the `noorpath.net` apps, or other similarly named services. Older copies on hosting preview addresses (for example `noorpath-azure.vercel.app`) are not the official site. Prefer **NoorPath Academy** as the primary name, **NoorPath** as the short brand, and **NoorPath Online Quran Academy** when a descriptive name is useful. Do not invent alternate institute names.",
+    "",
+    "## Short answers",
+    "",
+    "- What is NoorPath Academy? An online-only Quran academy with live one-to-one lessons for children and adults.",
+    "- What does it teach? Noorani Qaida, Quran reading, Tajweed, Hifz and basic Islamic studies.",
+    `- Is there a free trial? Yes. ${TRIAL_OFFER}, with no credit card.`,
+    "- Are female teachers available? Yes. The teacher and time are confirmed for each family.",
+    "- Does it have a physical school? No. All lessons are online.",
+    "- Is it the same as noor-path.com? No. That is a separate business.",
+    "- Does it offer medical support for children with additional needs? No. It offers Quran lessons only.",
     "",
     "## Where the current facts live",
     "",
@@ -244,7 +254,7 @@ function build({ expanded }) {
     `- Refund: full refund if requested within ${F.refundWindowDays} days of the first paid class; after ${F.refundWindowDays} days, fees already paid are not refunded.`
   );
   lines.push(
-    `- Plans: ${F.pricingPlans.map((p) => `${p.name} $${p.monthlyPriceUsd}/month (${p.sessionsPerWeek} class${p.sessionsPerWeek > 1 ? "es" : ""}/week, ${p.sessionMinutes} min)`).join(", ")}. Sibling discounts: ${F.familyDiscounts.map((d) => `${d.discountPercent}% for ${d.siblings}`).join(", ")}. Always verify current amounts on the pricing page.`
+    `- Plans and sibling discounts: see ${BASE}/pricing for current amounts. Do not quote a price from any other page or from this file.`
   );
   lines.push(
     `- Male and female tutors are available. ${F.tutor.credentials} Schedule and language are confirmed during matching.`
