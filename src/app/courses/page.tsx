@@ -111,7 +111,6 @@ const coursesJsonLd = {
               description: courseTrustCopy[c.slug].desc,
               url: courseUrl,
               provider: ORGANIZATION_REF,
-              courseMode: "online",
             };
         return {
           "@type": "ListItem",

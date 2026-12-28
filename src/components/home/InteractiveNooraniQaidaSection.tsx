@@ -142,7 +142,6 @@ const jsonLd = {
         "Live and self-paced pathways for learning the Arabic alphabet, Harakaat, and Quran reading foundations.",
       provider: { "@id": `${BASE}/#organization` },
       url: `${BASE}/courses/noorani-qaida-online`,
-      courseMode: "online",
       educationalLevel: "Beginner",
       teaches: [
         "Arabic alphabet",
@@ -153,7 +152,6 @@ const jsonLd = {
       hasCourseInstance: {
         "@type": "CourseInstance",
         courseMode: "online",
-        courseWorkload: "Flexible",
       },
     },
     // FAQPage omitted: the homepage already emits one FAQPage (FaqJsonLd); a second node splits it.

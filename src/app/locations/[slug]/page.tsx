@@ -220,7 +220,6 @@ export default async function LocationDetailPage({ params }: Props) {
         url: pageUrl,
         provider: ORGANIZATION_REF,
         inLanguage: locale,
-        courseMode: "online",
         isAccessibleForFree: false,
         teaches: [
           "Noorani Qaida",

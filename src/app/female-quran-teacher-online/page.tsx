@@ -345,7 +345,6 @@ const jsonLd = {
       url: PAGE_URL,
       provider: ORGANIZATION_REF,
       inLanguage: "en",
-      courseMode: "online",
       isAccessibleForFree: false,
       teaches: courses.map((course) => course.title),
       hasCourseInstance: PRICING_PLANS.map((plan) => ({

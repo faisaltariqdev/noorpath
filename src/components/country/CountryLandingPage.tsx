@@ -202,7 +202,6 @@ function buildJsonLd(slug: string, content: CountryContent, countryLabel: string
         url,
         provider: ORGANIZATION_REF,
         inLanguage,
-        courseMode: "online",
         isAccessibleForFree: false,
         teaches: COURSES.map((course) => course.title),
         hasCourseInstance: PRICING_PLANS.map((plan) => ({

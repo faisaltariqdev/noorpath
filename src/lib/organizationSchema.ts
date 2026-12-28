@@ -59,6 +59,23 @@ const PRIORITY_COUNTRIES = [
   "China",
 ] as const;
 
+/**
+ * Sitewide list of what the academy teaches. These are Service entries, not Course:
+ * full Course markup belongs only on the page that describes that course.
+ */
+const CATALOG_SERVICES = [
+  { name: "Online Quran Classes", description: "Live one-to-one online Quran classes for children and adults.", path: "/online-quran-classes" },
+  { name: "Learn Quran Online", description: "Live one-to-one online Quran classes for children and adults, with 3 free trial classes.", path: "/learn-quran-online" },
+  { name: "Noorani Qaida Online", description: "Online Noorani Qaida lessons for beginners.", path: "/courses/noorani-qaida-online" },
+  { name: "Tajweed Classes Online", description: "Live online Tajweed lessons with recitation feedback.", path: "/learn-tajweed-online" },
+  { name: "Hifz Program Online", description: "Online Quran memorisation lessons for children and adults.", path: "/hifz-quran-online" },
+  { name: "Quran Classes for Kids", description: "Live one-to-one online Quran classes for children.", path: "/online-quran-classes-for-kids" },
+  { name: "Quran Classes for Adults", description: "Live one-to-one online Quran classes for adults.", path: "/online-quran-classes-for-adults" },
+  { name: "Arabic Language Online", description: "Online Arabic language lessons.", path: "/courses/arabic-language-online" },
+  { name: "Islamic Studies Online", description: "Online Islamic studies lessons.", path: "/courses/islamic-studies-online" },
+  { name: "Daily Duas for Kids", description: "Online daily duas lessons for children.", path: "/courses/daily-duas-for-kids" },
+] as const;
+
 export function getOrganizationJsonLd() {
   return {
     "@context": "https://schema.org",
@@ -135,125 +152,23 @@ export function getOrganizationJsonLd() {
             })),
           },
         ],
-        hasCourse: [
-          { "@type": "Course", name: "Noorani Qaida Online", url: `${BASE_URL}/courses/noorani-qaida-online` },
-          { "@type": "Course", name: "Learn Tajweed Online", url: `${BASE_URL}/learn-tajweed-online` },
-          { "@type": "Course", name: "Hifz Quran Online", url: `${BASE_URL}/hifz-quran-online` },
-          { "@type": "Course", name: "Online Quran Classes for Kids", url: `${BASE_URL}/online-quran-classes-for-kids` },
-          { "@type": "Course", name: "Online Quran Classes for Adults", url: `${BASE_URL}/online-quran-classes-for-adults` },
-          { "@type": "Course", name: "Arabic Language Online", url: `${BASE_URL}/courses/arabic-language-online` },
-          { "@type": "Course", name: "Islamic Studies Online", url: `${BASE_URL}/courses/islamic-studies-online` },
-          { "@type": "Course", name: "Daily Duas for Kids", url: `${BASE_URL}/courses/daily-duas-for-kids` },
-        ],
         sameAs: [TRUSTPILOT.url, GOOGLE_BUSINESS_URL, ...SOCIAL_PROFILE_URLS],
-        hasOfferCatalog: [
-          {
-            "@type": "OfferCatalog",
-            name: "Online Quran & Islamic Courses",
-            itemListElement: [
-            {
-              "@type": "Offer",
-              itemOffered: {
-                "@type": "Course",
-                name: "Online Quran Classes",
-                description: "Live one-to-one online Quran classes for children and adults.",
-                provider: { "@id": ORGANIZATION_ID },
-                url: `${BASE_URL}/online-quran-classes`,
-                courseMode: "online",
-              },
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: "Online Quran & Islamic Courses",
+          itemListElement: CATALOG_SERVICES.map(({ name, description, path }) => ({
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name,
+              description,
+              serviceType: "Online Quran Education",
+              provider: ORGANIZATION_REF,
+              url: `${BASE_URL}${path}`,
             },
-            {
-              "@type": "Offer",
-              itemOffered: {
-                "@type": "Course",
-                name: "Learn Quran Online",
-                description: "Live one-to-one online Quran classes for children and adults, with 3 free trial classes.",
-                provider: { "@id": ORGANIZATION_ID },
-                url: `${BASE_URL}/learn-quran-online`,
-                courseMode: "online",
-              },
-            },
-            {
-              "@type": "Offer",
-              itemOffered: {
-                "@type": "Course",
-                name: "Noorani Qaida Online",
-                description: "Online Noorani Qaida lessons for beginners.",
-                provider: { "@id": ORGANIZATION_ID },
-                url: `${BASE_URL}/courses/noorani-qaida-online`,
-                courseMode: "online",
-              },
-            },
-            {
-              "@type": "Offer",
-              itemOffered: {
-                "@type": "Course",
-                name: "Tajweed Classes Online",
-                description: "Live online Tajweed lessons with recitation feedback.",
-                provider: { "@id": ORGANIZATION_ID },
-                url: `${BASE_URL}/learn-tajweed-online`,
-                courseMode: "online",
-              },
-            },
-            {
-              "@type": "Offer",
-              itemOffered: {
-                "@type": "Course",
-                name: "Hifz Program Online",
-                description: "Online Quran memorisation lessons for children and adults.",
-                provider: { "@id": ORGANIZATION_ID },
-                url: `${BASE_URL}/hifz-quran-online`,
-                courseMode: "online",
-              },
-            },
-            {
-              "@type": "Offer",
-              itemOffered: {
-                "@type": "Course",
-                name: "Quran Classes for Kids",
-                description: "Live one-to-one online Quran classes for children.",
-                provider: { "@id": ORGANIZATION_ID },
-                url: `${BASE_URL}/online-quran-classes-for-kids`,
-                courseMode: "online",
-              },
-            },
-            {
-              "@type": "Offer",
-              itemOffered: {
-                "@type": "Course",
-                name: "Arabic Language Online",
-                description: "Online Arabic language lessons.",
-                provider: { "@id": ORGANIZATION_ID },
-                url: `${BASE_URL}/courses/arabic-language-online`,
-                courseMode: "online",
-              },
-            },
-            {
-              "@type": "Offer",
-              itemOffered: {
-                "@type": "Course",
-                name: "Islamic Studies Online",
-                description: "Online Islamic studies lessons.",
-                provider: { "@id": ORGANIZATION_ID },
-                url: `${BASE_URL}/courses/islamic-studies-online`,
-                courseMode: "online",
-              },
-            },
-            {
-              "@type": "Offer",
-              itemOffered: {
-                "@type": "Course",
-                name: "Daily Duas for Kids",
-                description: "Online daily duas lessons for children.",
-                provider: { "@id": ORGANIZATION_ID },
-                url: `${BASE_URL}/courses/daily-duas-for-kids`,
-                courseMode: "online",
-              },
-            },
-          ],
+          })),
         },
-      ],
-    },
+      },
     {
       "@type": "WebSite",
         "@id": WEBSITE_ID,

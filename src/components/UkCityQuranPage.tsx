@@ -263,7 +263,6 @@ export default function UkCityQuranPage({
         url: pageUrl,
         provider: ORGANIZATION_REF,
         inLanguage: "en-GB",
-        courseMode: "online",
         isAccessibleForFree: false,
         teaches: [
           "Noorani Qaida",

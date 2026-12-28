@@ -16,6 +16,7 @@
     "seo:agent": "node scripts/seo/seo-agent.mjs",
     "seo:agent:staged": "node scripts/seo/seo-agent.mjs --staged",
     "seo:schema": "node scripts/seo/validate-schema-inventory.mjs",
+    "seo:course-schema": "node scripts/seo/check-course-schema.mjs",
     "seo:faq-honesty": "node scripts/seo/validate-blog-faq-honesty.mjs",
     "seo:links": "node scripts/seo/check-internal-links.mjs",
     "seo:recovery-guard": "node scripts/seo/check-built-recovery.mjs",

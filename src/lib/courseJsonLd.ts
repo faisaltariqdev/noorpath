@@ -49,7 +49,6 @@ export function buildCourseWithPricingJsonLd(course: CourseDefinition, showPrice
     description: course.description,
     provider: ORGANIZATION_REF,
     url: course.url,
-    courseMode: "online",
     category: "Quran Education",
     hasCourseInstance: PRICING_PLANS.map((plan) => ({
       "@type": "CourseInstance",

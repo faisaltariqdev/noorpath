@@ -187,7 +187,6 @@ export default async function CityPage({ params }: Props) {
               url: pageUrl,
               provider: ORGANIZATION_REF,
               inLanguage: locale,
-              courseMode: "online",
               isAccessibleForFree: false,
               teaches: [
                 "Noorani Qaida",
