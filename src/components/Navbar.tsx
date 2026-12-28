@@ -4,7 +4,6 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Menu, X, GraduationCap, ChevronDown, Video } from "lucide-react";
 import { CONTACT, TRIAL } from "@/lib/academyFacts";
-import { NOORANI_QAIDA_LIVE_PREVIEW_URL } from "@/lib/nooraniQaidaPlatform";
 
 /* Primary nav — brand SERP sitelink hubs (Classes, Courses, Holy Quran, Trial, Pricing, Blog) */
 const primaryLinks = [
@@ -366,12 +365,10 @@ export default function Navbar() {
               </details>
             </li>
 
-            {/* Live demo — admin platform preview (lesson-only) */}
+            {/* Interactive lesson section on the home page, which holds the link to the live preview */}
             <li style={{ marginLeft: 6 }}>
-              <a
-                href={NOORANI_QAIDA_LIVE_PREVIEW_URL}
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                href="/#interactive-noorani-qaida"
                 style={{
                   background: "rgba(10,110,79,.25)",
                   border: "1px solid rgba(10,110,79,.6)",
@@ -389,8 +386,8 @@ export default function Navbar() {
                 }}
                 className="btn-nav-demo"
               >
-                <Video size={13} aria-hidden="true" /> Live Demo
-              </a>
+                <Video size={13} aria-hidden="true" /> Try a Lesson
+              </Link>
             </li>
 
             {/* Free Trial CTA */}
@@ -507,10 +504,8 @@ export default function Navbar() {
                 </details>
               </li>
               <li style={{ marginTop: 10 }}>
-                <a
-                  href={NOORANI_QAIDA_LIVE_PREVIEW_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  href="/#interactive-noorani-qaida"
                   style={{
                     display: "flex",
                     alignItems: "center",
@@ -528,8 +523,8 @@ export default function Navbar() {
                   }}
                   onClick={() => setOpen(false)}
                 >
-                  <Video size={15} aria-hidden="true" /> View Live Demo
-                </a>
+                  <Video size={15} aria-hidden="true" /> Try a Lesson
+                </Link>
               </li>
               <li>
                 <Link
