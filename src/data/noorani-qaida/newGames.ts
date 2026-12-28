@@ -142,7 +142,7 @@ export const NEW_QAIDA_GAMES: NewQaidaGameMeta[] = [
   {
     slug: "makharij-quiz",
     title: "Makharij Quiz — Arabic Letter Articulation Points Game",
-    metaTitle: "Makharij Quiz — Arabic Letter Articulation Points Game",
+    metaTitle: "Makharij Quiz: Arabic Letter Sounds Game",
     description:
       "Free interactive Makharij quiz for kids and beginners. Test your knowledge of throat letters, tongue points, and lips articulation in Quranic Arabic reading.",
     keywords: [
@@ -264,7 +264,7 @@ export const NEW_QAIDA_GAMES: NewQaidaGameMeta[] = [
   {
     slug: "madd-quiz",
     title: "Madd Quiz — Arabic Long Vowels Practice Game",
-    metaTitle: "Madd Quiz — Arabic Long Vowels Practice Game Online",
+    metaTitle: "Madd Quiz: Arabic Long Vowels Game",
     description:
       "Play this free Madd quiz to test recognition of Alif Madd, Waw Madd, and Yaa Madd. Master two-count elongation rules with instant scoring for kids.",
     keywords: [
@@ -390,7 +390,7 @@ export const NEW_QAIDA_GAMES: NewQaidaGameMeta[] = [
   {
     slug: "tanween-quiz",
     title: "Tanween Quiz — Double Harakat Recognition Game",
-    metaTitle: "Tanween Quiz — Double Harakat Recognition Game Online",
+    metaTitle: "Tanween Quiz: Double Harakat Game",
     description:
       "Practise Fathatain, Kasratain, and Dammatain with our free interactive Tanween quiz. Test noon-sakinah sound endings on Arabic letters with instant feedback.",
     keywords: [
@@ -657,7 +657,7 @@ export const NEW_QAIDA_GAMES: NewQaidaGameMeta[] = [
   {
     slug: "shaddah-quiz",
     title: "Shaddah Quiz — Doubled Arabic Letters Practice Game",
-    metaTitle: "Shaddah Quiz — Doubled Letter Practice Game for Kids",
+    metaTitle: "Shaddah Quiz: Doubled Letters Game for Kids",
     description:
       "Master Tashdeed with this free interactive Shaddah quiz. Test how to hold and connect doubled Arabic consonants with short vowels through fun quiz rounds.",
     keywords: [
@@ -793,7 +793,7 @@ export const NEW_QAIDA_GAMES: NewQaidaGameMeta[] = [
   {
     slug: "joining-letters-quiz",
     title: "Joining Letters Quiz — Arabic Connected Forms Game",
-    metaTitle: "Joining Letters Quiz — Arabic Connected Forms Game",
+    metaTitle: "Joining Letters Quiz: Arabic Connected Forms",
     description:
       "Test recognition of initial, medial, and final Arabic letter forms. Interactive joining letters quiz helps kids transition from single letters to words.",
     keywords: [
@@ -924,7 +924,7 @@ export const NEW_QAIDA_GAMES: NewQaidaGameMeta[] = [
   {
     slug: "word-reading-quiz",
     title: "Word Reading Quiz — Noorani Qaida Blending Practice",
-    metaTitle: "Word Reading Quiz — Noorani Qaida Blending Practice",
+    metaTitle: "Word Reading Quiz: Noorani Qaida Practice",
     description:
       "Blend short vowels, sukoon, and joining shapes into complete Quranic words. Free interactive word reading quiz with instant feedback for beginner readers.",
     keywords: [

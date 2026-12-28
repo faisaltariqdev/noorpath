@@ -26,7 +26,7 @@ const PRICE_LINE = `Plans are monthly in US dollars: ${PRICING_PLANS.map((p) => 
 /* ───────────────────────── Urdu-speaking Quran teacher ───────────────────────── */
 
 export const quranClassesInUrdu: LandingData = {
-  metaTitle: "Online Quran Classes in Urdu — Urdu-Speaking Teacher | NoorPath",
+  metaTitle: "Online Quran Classes in Urdu for Kids & Adults | NoorPath",
   metaDescription:
     `Online Quran classes explained in Urdu, English or both. One-to-one Qaida, Nazra, Tajweed and Hifz with an Urdu-speaking teacher, male or female. Free trial.`,
   keywords: [
@@ -212,7 +212,7 @@ export const nazraQuranOnline: LandingData = {
 /* ───────────────────────── Online madrasah ───────────────────────── */
 
 export const onlineMadrasah: LandingData = {
-  metaTitle: "Online Madrasah for Kids — One-to-One Quran & Islamic Studies",
+  metaTitle: "Online Madrasah for Kids: 1-to-1 Quran & Islamic Studies",
   metaDescription:
     `An online madrasah at home: one-to-one Quran reading, duas and Islamic studies for children, at times you choose. Male and female teachers. Free trial.`,
   keywords: [

@@ -32,7 +32,7 @@ export const QAIDA_WORKSHEETS: QaidaWorksheetMeta[] = [
   {
     slug: "harakat-worksheet",
     title: "Noorani Qaida Harakat Worksheet — Free Printable PDF",
-    metaTitle: "Noorani Qaida Harakat Worksheet — Free Printable PDF",
+    metaTitle: "Noorani Qaida Harakat Worksheet: Free to Print",
     description:
       "Free printable Harakat worksheet for kids learning Fatha, Kasra, and Damma. Includes tracing grids, matching drills, and short vowel reading exercises.",
     keywords: [
@@ -304,7 +304,7 @@ export const QAIDA_WORKSHEETS: QaidaWorksheetMeta[] = [
   {
     slug: "tanween-worksheet",
     title: "Tanween Worksheet — Free Printable Double Harakat PDF",
-    metaTitle: "Tanween Worksheet — Free Printable Double Harakat PDF",
+    metaTitle: "Tanween Worksheet: Double Harakat, Free to Print",
     description:
       "Free printable Tanween practice worksheet. Exercises for Fathatain, Kasratain, and Dammatain with pronunciation hints and letter identification grids.",
     keywords: [

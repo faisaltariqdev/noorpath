@@ -251,7 +251,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "ayat-al-shifa-quranic-verses-of-healing",
-    title: "Ayat al-Shifa — 6 Quranic Verses of Healing (Arabic & English)",
+    title: "Ayat al-Shifa: 6 Quran Verses of Healing, Arabic & English",
     description:
       "Ayat al-Shifa: the six Quran verses that mention healing, in Arabic with transliteration and English meaning, and how to recite them when seeking a cure.",
     category: "Dhikr & Duas",
@@ -270,7 +270,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "noorpath-academy-vision-online-quran-education",
-    title: "NoorPath Academy — The Vision for Modern Online Quran Education",
+    title: "NoorPath Academy: Our Vision for Online Quran Education",
     description: "How NoorPath Academy approaches online Quran education: our mission, tutor vetting, the Parent Portal and a people-first teaching model for kids and adults.",
     category: "About NoorPath",
     date: "2026-08-20",
@@ -431,7 +431,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dua-entering-leaving-home",
-    title: "Dua for Entering & Leaving Home — Arabic, English & Protection",
+    title: "Dua for Leaving and Entering Home in Arabic & English",
     description: "Dua for entering and leaving home in Islam: Arabic, transliteration and English meaning, protection from Shaytan, and how to teach these short duas to kids.",
     category: "Dhikr & Duas",
     date: "2026-07-13",
@@ -449,7 +449,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-to-pray-witr",
-    title: "How to Pray Witr — Step by Step, Rakats, Dua e Qunoot & Timing",
+    title: "How to Pray Witr Step by Step: Rakats, Qunoot and Time",
     description: "How to pray Witr step by step: number of rakats (1, 3, 5+), Hanafi and other methods, when to pray it, Dua e Qunoot, and what to do if you miss it.",
     category: "Salah & Worship",
     date: "2026-07-13",
@@ -502,7 +502,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dua-before-sleeping-islam",
-    title: "Dua Before Sleeping in Islam — Arabic, English & Bedtime Adhkar",
+    title: "Dua Before Sleeping in Islam: Arabic, English & Adhkar",
     description: "Dua before sleeping in Islam: Bismika Allahumma amutu wa ahya, Ayatul Kursi, the last two ayats of Baqarah and the 3 Quls, in Arabic and English.",
     category: "Dhikr & Duas",
     date: "2026-07-10",
@@ -539,7 +539,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "morning-evening-adhkar-dhikr",
-    title: "Morning & Evening Adhkar — Full Dhikr List in Arabic & English",
+    title: "Morning and Evening Adhkar in Arabic and English",
     description: "Morning and evening adhkar in Arabic and English: Ayatul Kursi, the three Quls, Sayyid al-Istighfar and more, with hadith references and timing.",
     category: "Dhikr & Duas",
     date: "2026-07-10",
@@ -596,7 +596,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "surah-ikhlas-benefits",
-    title: "Surah Ikhlas — Arabic, English Translation, Meaning & Benefits",
+    title: "Surah Ikhlas in Arabic: English Translation & Benefits",
     description: "Surah Ikhlas (112) in Arabic with English translation, transliteration and meaning. Why it equals one-third of the Quran, when to recite it and its benefits.",
     category: "Quran",
     date: "2026-07-10",
@@ -739,7 +739,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "ayat-e-karima",
-    title: "Ayat e Karima — Arabic, English Translation, Meaning & Benefits",
+    title: "Ayat e Karima in Arabic: English Translation and Meaning",
     description: "Ayat e Karima — La ilaha illa anta subhanaka inni kuntu minaz-zalimin, the dua of Prophet Yunus — in Arabic and English, its benefits and when to recite it.",
     category: "Dhikr & Duas",
     date: "2026-07-07",
@@ -846,7 +846,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "surah-mulk-benefits",
-    title: "Surah Mulk Benefits — Arabic, English & Why to Read It Nightly",
+    title: "Surah Mulk Benefits: Arabic, English & Nightly Reading",
     description: "Surah Mulk (67) protects from the punishment of the grave. Its benefits, Arabic text, English translation and why the Prophet ﷺ recited it every night.",
     category: "Quran",
     date: "2026-07-03",
@@ -956,7 +956,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dua-e-qunoot-arabic-english",
-    title: "Dua e Qunoot: Arabic Text, English Translation & Transliteration",
+    title: "Dua e Qunoot: Arabic, English Meaning & Transliteration",
     description: "Dua e Qunoot in Arabic with English translation and transliteration: both common wordings, when it is recited in Witr and how to memorise it.",
     category: "Prayers & Duas",
     date: "2025-09-10",
@@ -1057,7 +1057,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "signs-of-qiyamah",
-    title: "Signs of Qiyamah (Day of Judgment) — Major & Minor Signs in Islam",
+    title: "Signs of Qiyamah: Major and Minor Signs in Islam",
     description: "Signs of Qiyamah from hadith: the minor signs and the ten major signs named in Sahih Muslim 2901, with references and what a Muslim should do.",
     category: "Islamic Knowledge",
     date: "2026-01-20",
@@ -1069,7 +1069,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "surah-yaseen-arabic-english",
-    title: "Surah Yaseen — Full Arabic Text, English Translation & Benefits",
+    title: "Surah Yaseen: Full Arabic Text and English Translation",
     description: "Complete Surah Yaseen with full Arabic text, English translation, transliteration, and the spiritual benefits of reciting it daily.",
     category: "Quran",
     date: "2026-02-01",
@@ -1136,7 +1136,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-to-do-wudu-step-by-step",
-    title: "How to Do Wudu Step by Step — Complete Islamic Guide with Duas",
+    title: "How to Do Wudu Step by Step, with Duas",
     description: "Learn how to perform Wudu (ablution) correctly in Islam — step-by-step guide with Arabic duas, common mistakes, and Fiqh rulings for beginners.",
     category: "Prayer & Worship",
     date: "2026-06-08",
@@ -1218,7 +1218,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-long-to-memorize-quran",
-    title: "How Long Does It Take to Memorize the Quran? A Realistic Guide",
+    title: "How Long Does It Take to Memorize the Quran?",
     description:
       "How long does it take to memorize the Quran? Typical Hifz timelines by age, lessons per week and method, with the Sabaq–Sabqi–Manzil revision system.",
     category: "Hifz & Memorization",
@@ -1456,7 +1456,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-long-does-noorani-qaida-take",
-    title: "How Long Does Noorani Qaida Take for Kids? Realistic Timeline",
+    title: "How Long Does Noorani Qaida Take for Kids?",
     description:
       "How long does Noorani Qaida take for kids? Realistic 3–9 month timelines by age, what 'finished' should mean, weekly plans and when to slow down.",
     category: "Parenting & Education",
@@ -1474,7 +1474,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "parents-dont-speak-arabic-child-learn-quran",
-    title: "Can My Child Learn Quran If I Don’t Speak Arabic? A Parent Guide",
+    title: "Can My Child Learn Quran If I Don’t Speak Arabic?",
     description:
       "Can my child learn Quran if I don't speak Arabic? Yes. Your role vs the tutor's, how to practise at home without Arabic, and tips for convert parents.",
     category: "Parenting & Education",
@@ -1511,7 +1511,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "quran-practice-routine-at-home-kids",
-    title: "Quran Practice Routine at Home for Kids — 12-Minute Daily Plan",
+    title: "Quran Practice Routine for Kids: A 12-Minute Daily Plan",
     description:
       "A Quran practice routine at home for kids: a 12-minute daily plan, a weekly rhythm around school, focus by level and the mistakes that break consistency.",
     category: "Kids & Parenting",
@@ -1567,7 +1567,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "muslim-families-europe-balance-school-quran",
-    title: "Balancing School and Quran Learning for Muslim Families in Europe",
+    title: "Balancing School and Quran for Muslim Families in Europe",
     description:
       "Practical CET/CEST scheduling for European Muslim families — homework, siblings, sustainable plans, and how to use published pricing wisely.",
     category: "Kids & Parenting",
@@ -1587,7 +1587,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "trustworthy-online-quran-teacher-live-abroad",
-    title: "Finding a Trustworthy Online Quran Teacher When You Live Abroad",
+    title: "How to Find a Trustworthy Online Quran Teacher Abroad",
     description:
       "A diaspora parent checklist for online Quran tutor trust — safeguarding, trial evidence, matching red flags, and where to verify academy policies.",
     category: "Quran Learning",
@@ -1607,7 +1607,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "timezone-friendly-quran-classes-uk-europe",
-    title: "Timezone-Friendly Quran Classes for Families in the UK & Europe",
+    title: "Online Quran Classes at UK and Europe Times",
     description:
       "How timezone-based tutor matching works for UK GMT/BST and European CET/CEST evenings — what to request and how to keep slots stable.",
     category: "Quran Learning",
@@ -1696,7 +1696,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "islamic-knowledge-for-kids-stories-hadith",
-    title: "Islamic Knowledge for Kids — Stories, Hadith & Manners (3–12)",
+    title: "Islamic Knowledge for Kids: Stories, Hadith and Manners",
     description:
       "Islamic knowledge for kids aged 3–12: who is Allah, stories of the prophets, child-friendly hadith and manners — building iman without heavy textbooks.",
     category: "Kids & Parenting",
@@ -1798,7 +1798,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "quran-for-children-with-dyslexia",
-    title: "How to Teach Quran to a Child with Dyslexia — Calm Parent Guide",
+    title: "How to Teach Quran to a Child with Dyslexia",
     description:
       "How to teach Quran to a child with dyslexia: 7 steps, one letter at a time, look-alike letters, harakat, multi-sensory practice and realistic pacing.",
     category: "Kids & Parenting",
@@ -1873,7 +1873,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "child-forgets-arabic-letters",
-    title: "My Child Forgets Arabic Letters — Fix It Without Starting Over",
+    title: "My Child Forgets Arabic Letters: What to Do Next",
     description:
       "Child keeps forgetting Arabic letters? A quick check, 7- and 14-day recovery plans, a look-alike letter chart, 8 review games and spaced repetition.",
     category: "Kids & Parenting",
@@ -2110,7 +2110,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "is-online-quran-learning-as-effective-as-in-person",
-    title: "Is Online Quran Learning as Effective as In-Person? Honest Guide",
+    title: "Is Online Quran Learning as Effective as In-Person?",
     description:
       "Is online Quran learning as effective as in-person? Live 1-to-1 online vs local classes compared on correction, schedule, cost and safety.",
     category: "Online Learning",
@@ -2269,7 +2269,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "after-school-quran-classes-for-kids-in-india",
-    title: "After-School Quran Classes for Kids in India — IST Parent Guide",
+    title: "After-School Online Quran Classes for Kids in India",
     description:
       "After-school Quran classes for kids in India: IST routines, Noorani Qaida vs Hifz placement, female tutor requests, USD/INR budgeting, and a free trial path.",
     category: "Kids & Parenting",
@@ -2479,7 +2479,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-to-memorize-juz-amma",
-    title: "How to Memorize Juz Amma — Step-by-Step Plan for Kids & Adults",
+    title: "How to Memorize Juz Amma: A Plan for Kids and Adults",
     description:
       "How to memorize Juz Amma: readiness checks, small daily method, revision (Sabqi/Manzil), suggested surah order, common mistakes, and live tutor tips.",
     category: "Quran Learning",
@@ -2501,7 +2501,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "benefits-of-reading-quran-daily",
-    title: "Benefits of Reading Quran Daily — Guidance, Reward & Habit Tips",
+    title: "Benefits of Reading Quran Daily and How to Build the Habit",
     description:
       "Benefits of reading Quran daily from Quran and Sunnah: guidance, mercy, reward for every letter, salah fluency, and a practical micro-habit plan to start today.",
     category: "Quran Learning",
@@ -2543,7 +2543,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "when-to-change-your-online-quran-tutor",
-    title: "When to Change Your Online Quran Tutor — Fair Trial vs Rematch",
+    title: "When to Change Your Online Quran Tutor",
     description:
       "When to change your online Quran tutor: fair wait times, rematch reasons vs impatience, progress handoff, and how to request a rematch without burning bridges.",
     category: "Kids & Parenting",
@@ -2732,7 +2732,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-to-start-hifz-for-kids",
-    title: "How to Start Hifz for Kids — Readiness, First 30 Days & Revision",
+    title: "How to Start Hifz for Kids: Readiness and First 30 Days",
     description:
       "How to start Hifz for kids: readiness signs, first-30-day plan, sabaq and revision habits, weekly class rhythm, and how to book a placement trial.",
     category: "Kids & Parenting",
@@ -2815,7 +2815,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "hasbunallahu-wa-nimal-wakeel-meaning",
-    title: "Hasbunallahu Wa Ni'mal Wakeel Meaning — Arabic & When to Recite",
+    title: "Hasbunallahu Wa Ni'mal Wakeel: Meaning and When to Say It",
     description:
       "Hasbunallahu wa ni'mal wakeel means 'Allah is enough for us, and He is the best disposer of affairs'. Arabic, Quran 3:173 context and when to say it.",
     category: "Dhikr & Duas",
@@ -2835,7 +2835,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "la-hawla-wa-la-quwwata-illallah-meaning",
-    title: "La Hawla Wa La Quwwata Illallah Meaning — Treasure of Paradise",
+    title: "La Hawla Wa La Quwwata Illa Billah: Meaning and Arabic",
     description:
       "La hawla wa la quwwata illallah meaning: Arabic, longer form, word-by-word English, when to say it, daily use ideas, and honest limits vs fake wazifa counts.",
     category: "Dhikr & Duas",
@@ -2855,7 +2855,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dua-for-hajat-arabic-english",
-    title: "Dua for Hajat — Arabic, English & How to Ask Allah for a Need",
+    title: "Dua for Hajat in Arabic & English: Asking Allah for a Need",
     description:
       "Dua for hajat: Quranic and prophetic duas (2:201, Musa, Yunus), adab of asking, Salat al-Hajah notes, need map, and warnings against guaranteed viral wazaif.",
     category: "Dhikr & Duas",
@@ -3023,7 +3023,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "online-quran-classes-canada-for-kids",
-    title: "Online Quran Classes Canada for Kids — Time Zones & Free Trial",
+    title: "Online Quran Classes in Canada for Kids: Times and Trial",
     description:
       "Online Quran classes for kids in Canada: after-school slots in ET, CT, MT and PT, female tutors on request, CAD cost guide and 3 free trial sessions.",
     category: "Kids & Parenting",

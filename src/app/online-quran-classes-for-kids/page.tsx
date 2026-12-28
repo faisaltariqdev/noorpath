@@ -44,7 +44,7 @@ export const revalidate = false;
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Online Quran Classes for Kids | One-to-One Lessons – NoorPath",
+    absolute: "Online Quran Classes for Kids, One-to-One | NoorPath",
   },
   description:
     "Help your child learn the Quran online with one-to-one lessons, qualified teachers, flexible timings and 3 free trial sessions at NoorPath Academy.",
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "https://www.noorpath.online/online-quran-classes-for-kids" },
   openGraph: {
-    title: "Online Quran Classes for Kids | One-to-One Lessons – NoorPath",
+    title: "Online Quran Classes for Kids, One-to-One | NoorPath",
     description:
       "Help your child learn the Quran online with one-to-one lessons, qualified teachers, flexible timings and 3 free trial sessions at NoorPath Academy.",
     url: "https://www.noorpath.online/online-quran-classes-for-kids",
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Online Quran Classes for Kids | One-to-One Lessons – NoorPath",
+    title: "Online Quran Classes for Kids, One-to-One | NoorPath",
     description:
       "Help your child learn the Quran online with one-to-one lessons, qualified teachers, flexible timings and 3 free trial sessions at NoorPath Academy.",
     images: ["/marketing/kids-online-quran-class.jpg"],

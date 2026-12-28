@@ -367,7 +367,7 @@ export const studyingQuranOnline: Omit<KeywordLandingPageProps, "canonicalPath">
  * is DIY guidance for parents teaching alone; this page is the tutor-matching service.
  */
 export const noMasjidNearby: Omit<KeywordLandingPageProps, "canonicalPath"> & { keywords: string[]; metaTitle: string; metaDescription: string } = {
-  metaTitle: "Online Quran Classes With No Masjid Nearby | NoorPath Academy",
+  metaTitle: "Online Quran Classes With No Masjid Nearby | NoorPath",
   metaDescription:
     "No masjid or Quran teacher near you? Live 1-on-1 online Quran classes in English, in your timezone, with female tutors available. 3 free trial sessions.",
   keywords: [
@@ -792,7 +792,7 @@ export const learnQuranAsRevert: Omit<KeywordLandingPageProps, "canonicalPath"> 
 export const specialNeedsQuranClasses: Omit<KeywordLandingPageProps, "canonicalPath"> & { keywords: string[]; metaTitle: string; metaDescription: string } = {
   heroCtaHref: "#cta",
   formNotesLabel: "What helps your child? e.g. autism, ADHD, noise sensitivity, how long they can focus, what calms them (optional)",
-  metaTitle: "Special Needs Quran Classes for Autism & ADHD Kids | NoorPath",
+  metaTitle: "Special Needs Quran Classes: Autism & ADHD | NoorPath",
   metaDescription:
     "Calm 1-on-1 online Quran classes for autistic and ADHD kids: short lessons, visual routines, movement breaks and a free home kit. 3 free trial sessions.",
   keywords: [

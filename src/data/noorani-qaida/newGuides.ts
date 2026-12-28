@@ -74,7 +74,7 @@ export const NEW_QAIDA_GUIDES: ExtendedQaidaGuide[] = [
   },
   {
     slug: "noorani-qaida-lesson-plan",
-    title: "Noorani Qaida Lesson Plan — Curriculum & Milestones",
+    title: "Noorani Qaida Lesson Plan and Milestones",
     description:
       "Complete Noorani Qaida lesson plan and milestone framework for parents and tutors. Detailed 11-module breakdown with timing, weekly goals, and checklists.",
     audience: "Quran tutors, homeschoolers, and parents seeking curriculum structure",

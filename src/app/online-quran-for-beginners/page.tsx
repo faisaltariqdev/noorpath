@@ -18,12 +18,12 @@ const BEGINNER_FAQS = [
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: absolutePageTitle("Online Quran for Beginners — Learn from Zero | NoorPath Academy"),
+  title: absolutePageTitle("Online Quran Classes for Beginners, 1-to-1 | NoorPath"),
   description: "Learn Quran online from zero through Arabic letters, Noorani Qaida and Quran recitation in live one-to-one lessons. Request a free trial.",
   keywords: ["online quran for beginners", "quran for beginners", "learn quran for beginners", "quran beginners course", "start learning quran online", "quran from scratch", "noorani qaida for beginners", "how to learn quran online", "quran learning for beginners adults", "quran basics online"],
   alternates: { canonical: "https://www.noorpath.online/online-quran-for-beginners" },
   openGraph: {
-    title: "Online Quran for Beginners — Learn from Zero | NoorPath Academy",
+    title: "Online Quran Classes for Beginners, 1-to-1 | NoorPath",
     description: "Start learning Quran from scratch with Noorani Qaida and a step-by-step live lesson path. Free trial request.",
     url: "https://www.noorpath.online/online-quran-for-beginners",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Online Quran for Beginners — NoorPath Academy" }],

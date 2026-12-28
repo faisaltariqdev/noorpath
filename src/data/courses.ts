@@ -130,6 +130,7 @@ export const courses: Course[] = [
     ],
     icon: "🌙",
     title: "Kids Quran Course with Duas and Islamic Manners",
+    metaTitle: "Kids Quran Course with Duas and Manners | NoorPath",
     shortTitle: "Kids Quran Classes",
     desc: "Combine reading practice with a daily dua, a short hadith and a chance to use what your child learned at home.",
     fullDesc: "Designed for children aged 4–12, Kids Quran Classes can blend Noorani Qaida or Quran recitation with daily duas, short Hadith, and Islamic character topics. Lesson content is adjusted to the child's current level and agreed course goals.",
