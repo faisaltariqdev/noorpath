@@ -599,6 +599,21 @@ function NewMuslimFirstSteps() {
   );
 }
 
+function RevertReadingStart() {
+  return (
+    <div style={{ margin: "0 0 40px" }}>
+      <h2 id="revert-reading-start" style={{ fontFamily: "var(--font-playfair), serif", fontSize: "1.5rem", color: "var(--charcoal)", margin: "0 0 8px" }}>
+        Learn Quran for Reverts: Where Do I Start?
+      </h2>
+      <p style={{ margin: 0, color: "var(--slate)", lineHeight: 1.7, fontSize: ".95rem" }}>
+        Start with the Arabic letters and their sounds. Next, learn the vowel signs and how letters join into words. You can try
+        the letters today on our free <a href="/noorani-qaida" style={{ color: "var(--emerald)", fontWeight: 700 }}>Noorani Qaida pages</a>,
+        then ask a tutor to listen to you in the first free trial lesson.
+      </p>
+    </div>
+  );
+}
+
 export const learnQuranAsRevert: Omit<KeywordLandingPageProps, "canonicalPath"> & { keywords: string[]; metaTitle: string; metaDescription: string } = {
   metaTitle: "Quran Classes for Reverts & New Muslims (1-on-1) | NoorPath",
   metaDescription:
@@ -728,6 +743,7 @@ export const learnQuranAsRevert: Omit<KeywordLandingPageProps, "canonicalPath"> 
     { href: "/female-quran-teacher-online", label: "Request a Female Tutor" },
     { href: "/quran-classes-near-me", label: "No Class Near You? Online Alternative" },
   ],
+  introContent: <RevertReadingStart />,
   extraContent: <NewMuslimFirstSteps />,
 };
 

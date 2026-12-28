@@ -117,7 +117,8 @@ export const geoCommercialBlogContent: Record<string, { style: string; content: 
           </table>
           <p>SGT (UTC+8) does not observe daylight saving — still label the invite in SGT and confirm tutor-side clock changes in writing.</p>
 
-          <h2 id="placement">Adult placement — say the truth</h2>
+          <h2 id="placement">Iqra classes for adults in Singapore: where would you start?</h2>
+          <p>If you used Iqra books before, show the tutor the last page you could read. NoorPath lessons are online and use Noorani Qaida for the letters. Your starting point depends on what you can read now:</p>
           <ul>
             <li>Never learned letters → start Noorani Qaida without apology</li>
             <li>Read slowly with mistakes → guided reading + Tajweed focus</li>

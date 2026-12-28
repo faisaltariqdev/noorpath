@@ -45,7 +45,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "Can I take online Quran classes around a full-time job?",
-    a: "Yes. Share evening, early-morning, or weekend windows in your timezone. Tutor availability is confirmed after matching — slots are not guaranteed for every timezone.",
+    a: "Yes. Choose a time that suits you, such as early morning, evening or the weekend, and tell us your time zone. We confirm your tutor after your request.",
   },
   {
     q: "Are lessons short enough for busy professionals?",
@@ -66,7 +66,7 @@ const faqs = [
 ];
 
 const benefits = [
-  { icon: <Clock size={22} />, title: "Evening & weekend windows", desc: "Tell us when you are free after work or on weekends; we match against current tutor availability." },
+  { icon: <Clock size={22} />, title: "Evening & weekend windows", desc: "Tell us when you are free after work or on weekends; we arrange lessons around that time and confirm your tutor." },
   { icon: <Briefcase size={22} />, title: "Built for busy adults", desc: "Private 1-to-1 lessons — no travel, no group pace that moves without you." },
   { icon: <Calendar size={22} />, title: "Steady weekly rhythm", desc: "One to several sessions per week depending on your plan and practice capacity." },
   { icon: <Moon size={22} />, title: "Timezone matching", desc: "UK, US, Gulf, Canada, Australia and more — remote lessons with schedule confirmation after enquiry." },
@@ -154,8 +154,8 @@ export default function QuranClassesForWorkingProfessionalsPage() {
         <div className="max-w-[1200px] mx-auto px-4">
           <div style={{ background: "rgba(10,110,79,.06)", borderLeft: "4px solid var(--emerald)", borderRadius: 12, padding: "20px 26px", marginBottom: 28, fontSize: ".95rem", lineHeight: 1.75, color: "#374151" }}>
             <strong style={{ color: "var(--emerald)" }}>Quick answer: </strong>
-            Working professionals can request <strong>online Quran classes</strong> around evening or weekend availability.
-            Tutor and schedule are confirmed after your request — not every slot is available in every timezone.{" "}
+            Working professionals can take <strong>online Quran classes</strong> before or after work. Choose the time that
+            suits you, including evenings and weekends. We confirm your tutor after your request.{" "}
             <a href="/free-quran-classes-online" style={{ color: "var(--emerald)", fontWeight: 700 }}>Book free trial →</a>
           </div>
 

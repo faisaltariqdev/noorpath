@@ -280,12 +280,13 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       },
       whyIntro:
         "Canadian winters, long distances and busy school weeks make regular trips to a masjid class hard for many families. Online lessons give your child individual recitation time at home, whatever the weather.",
+      // Alberta, Manitoba, NWT: timeanddate.com 2027 pages and news.gov.mb.ca release of 17 Sep 2026 (checked 28 Dec 2026).
       // Source for B.C.: www2.gov.bc.ca "Permanent daylight saving time" (checked 4 Nov 2026).
-      timeZonesIntro: "Canada has six time zones, and not every province changes its clocks — tell us your province when you enquire.",
+      timeZonesIntro: "B.C., Alberta, Manitoba and the Northwest Territories stopped changing their clocks in 2026. Ontario, Quebec and the Atlantic provinces still change. Tell us your province when you enquire.",
       timeZones: [
         { zone: "Pacific Time", detail: "Most of British Columbia: UTC−7 all year since 8 March 2026 — clocks no longer change" },
-        { zone: "Mountain Time", detail: "Alberta and NWT (clocks change); Yukon and northeastern B.C. stay on UTC−7 all year" },
-        { zone: "Central Time", detail: "Manitoba (clocks change); most of Saskatchewan stays on CST all year" },
+        { zone: "Mountain Time", detail: "Alberta and NWT: UTC−6 all year since 2026, clocks no longer change. Yukon and northeastern B.C.: UTC−7 all year" },
+        { zone: "Central Time", detail: "Manitoba: UTC−5 all year since 2026, clocks no longer change. Most of Saskatchewan: UTC−6 all year" },
         { zone: "Eastern Time", detail: "Most of Ontario and Quebec (clocks change)" },
         { zone: "Atlantic Time", detail: "Nova Scotia, New Brunswick, PEI and most of Labrador (clocks change)" },
         { zone: "Newfoundland Time", detail: "Newfoundland and southeastern Labrador, UTC−3:30 in winter (clocks change)" },

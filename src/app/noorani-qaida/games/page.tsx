@@ -169,10 +169,11 @@ export default function NooraniQaidaGamesHubPage() {
 
           <section id="play" className="qaida-section" aria-labelledby="games-list-heading">
             <span className="qaida-eyebrow">Choose a game</span>
-            <h2 id="games-list-heading">Playable Noorani Qaida activities</h2>
+            <h2 id="games-list-heading">Noorani Qaida quiz and games to play</h2>
             <p>
               Start with the letter matching game if the alphabet is still new. Use the harakat quiz once letters
-              are familiar. Use the progress checklist anytime you want a clear parent overview.
+              are familiar. It is a short Noorani Qaida quiz on Fatha, Kasra and Damma. Use the progress checklist
+              anytime you want a clear parent overview.
             </p>
             <div className="qaida-grid qaida-grid-topics" style={{ marginTop: "1.5rem" }}>
               {QAIDA_GAMES.map((game) => (

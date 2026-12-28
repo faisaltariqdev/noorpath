@@ -1071,7 +1071,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
             <div class="stat-pill"><strong>30</strong><span>Days in this plan</span></div>
           </div>
 
-          <h2 id="plan">The classic plan: 4 pages after each prayer</h2>
+          <h2 id="plan">Ramadan Quran reading schedule: 4 pages after each prayer</h2>
           <table class="np-table">
             <tr><th>Prayer</th><th>Pages</th><th>Tip</th></tr>
             <tr><td>Fajr</td><td>4</td><td>Best focus of the day — never skip this slot</td></tr>
