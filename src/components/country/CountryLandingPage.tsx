@@ -10,7 +10,7 @@ import WhatsAppLink from "@/components/WhatsAppLink";
 import FaqJsonLd from "@/components/FaqJsonLd";
 import LocationConversionBar from "@/components/LocationConversionBar";
 import CountryQuranClassesGuide from "@/components/CountryQuranClassesGuide";
-import UkQuranClassesGuide from "@/components/UkQuranClassesGuide";
+import PlainCountryGuide, { plainText, richText } from "@/components/country/PlainCountryGuide";
 import {
   BASE_URL,
   CONTACT,
@@ -23,22 +23,13 @@ import { ORGANIZATION_REF, WEBSITE_ID } from "@/lib/organizationSchema";
 import { getCountryHubHreflang, getLocale, getOpenGraphLocale } from "@/lib/geoSeo";
 import { toWeeklyWorkload } from "@/lib/jsonLd";
 import { getCountryGuide } from "@/data/countryGuides";
+import { plainCountryGuides } from "@/data/plainCountryGuides";
 import { getCountryMarket, isSharedCountryFaq, type CountryContent } from "@/data/countryMarkets";
 import { getLocation } from "@/data/locations";
 import { getCitiesByCountrySlug, isCityIndexable } from "@/data/cities";
 import { trustpilotReviews } from "@/data/trustpilotReviews";
 
 const CTA_LABEL = `Start ${TRIAL.classes} Free Trial Sessions`;
-
-/** Article metadata for the UK guide, which lives in UkQuranClassesGuide rather than countryGuides. */
-const UK_GUIDE_ARTICLE = {
-  headline: "Online Quran Classes UK: A Practical Guide for Families and Adults",
-  description:
-    "UK-specific guidance on GMT and BST scheduling, course selection, tutor checks, safeguarding, pricing and progress in online Quran classes.",
-  author: { "@type": "Person", name: "Faisal Tariq", url: `${BASE_URL}/founder` },
-  datePublished: "2026-07-14",
-  dateModified: "2026-07-15",
-};
 
 const COURSES = [
   { title: "Noorani Qaida", href: "/noorani-qaida" },
@@ -137,9 +128,15 @@ function buildJsonLd(slug: string, content: CountryContent, countryLabel: string
   const url = pageUrl(slug);
   const inLanguage = getLocale(slug);
   const countryGuide = content.guide === "country" ? getCountryGuide(slug) : undefined;
+  const plainGuide = content.guide === "plain" ? plainCountryGuides[slug] : undefined;
   const article =
-    content.guide === "uk"
-      ? UK_GUIDE_ARTICLE
+    plainGuide
+      ? {
+          headline: plainGuide.title,
+          description: content.metaDescription,
+          author: ORGANIZATION_REF,
+          dateModified: isoFromReviewedDate(plainGuide.reviewedDate),
+        }
       : countryGuide
         ? {
             headline: countryGuide.title,
@@ -249,7 +246,6 @@ function buildJsonLd(slug: string, content: CountryContent, countryLabel: string
               mainEntityOfPage: { "@id": `${url}#webpage` },
               author: article.author,
               publisher: ORGANIZATION_REF,
-              ...("datePublished" in article ? { datePublished: article.datePublished } : {}),
               ...(article.dateModified ? { dateModified: article.dateModified } : {}),
               inLanguage,
             },
@@ -299,6 +295,7 @@ export default async function CountryLandingPage({ slug }: { slug: string }) {
   ];
 
   const countryGuide = content.guide === "country" ? getCountryGuide(slug) : undefined;
+  const plainGuide = content.guide === "plain" ? plainCountryGuides[slug] : undefined;
   const reviewCountry = content.reviewCountry;
   const localReviews = reviewCountry ? trustpilotReviews.filter((review) => review.country.includes(reviewCountry)) : [];
   const whatsappUrl = `${CONTACT.whatsappUrl}?text=${encodeURIComponent(content.whatsappText)}`;
@@ -306,6 +303,7 @@ export default async function CountryLandingPage({ slug }: { slug: string }) {
   const jsonLd = buildJsonLd(slug, content, countryLabel);
   const url = pageUrl(slug);
 
+  const ctaLabel = plainGuide ? `Book ${TRIAL.classes} Free Trial Lessons` : CTA_LABEL;
   // One zone (or one summer/winter pair) is already named in the intro; cards only help multi-zone countries.
   const showZoneCards = content.timeZones.length > 2;
 
@@ -362,7 +360,7 @@ export default async function CountryLandingPage({ slug }: { slug: string }) {
 
               <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
                 <a href="#trial" className="btn-primary-np">
-                  {CTA_LABEL}
+                  {ctaLabel}
                 </a>
                 <WhatsAppLink
                   href={whatsappUrl}
@@ -406,7 +404,7 @@ export default async function CountryLandingPage({ slug }: { slug: string }) {
       </div>
 
       {/* Quick answer + why online */}
-      <section aria-labelledby="country-why-heading">
+      <section aria-labelledby={plainGuide ? "country-quick-answer" : "country-why-heading"}>
         <div className="max-w-[1200px] mx-auto px-4">
           <div
             className="np-quick-answer"
@@ -415,13 +413,14 @@ export default async function CountryLandingPage({ slug }: { slug: string }) {
               borderLeft: "4px solid var(--emerald)",
               borderRadius: 12,
               padding: "20px 24px",
-              marginBottom: 40,
+              marginBottom: plainGuide ? 0 : 40,
             }}
           >
-            <h2 style={{ fontSize: "1.1rem", fontWeight: 700, marginBottom: 6 }}>{content.quickAnswer.q}</h2>
+            <h2 id="country-quick-answer" style={{ fontSize: "1.1rem", fontWeight: 700, marginBottom: 6 }}>{content.quickAnswer.q}</h2>
             <p style={{ margin: 0, color: "var(--slate)", lineHeight: 1.75 }}>{content.quickAnswer.a}</p>
           </div>
 
+          {!plainGuide && (
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center" style={{ marginBottom: 36 }}>
             <div>
               <span className="section-eyebrow">Learning from home</span>
@@ -440,8 +439,17 @@ export default async function CountryLandingPage({ slug }: { slug: string }) {
               <Image src={content.heroImage.src} alt={content.heroImage.alt} fill sizes="(max-width: 1024px) 100vw, 50vw" style={{ objectFit: "cover" }} />
             </div>
           </div>
+          )}
         </div>
       </section>
+
+      {plainGuide && (
+        <section id="country-guide" style={{ background: "var(--ivory)" }}>
+          <div className="max-w-[1000px] mx-auto px-4">
+            <PlainCountryGuide guide={plainGuide} />
+          </div>
+        </section>
+      )}
 
       {/* Time zones */}
       <section aria-labelledby="country-timezones-heading" style={{ background: "var(--ivory)" }}>
@@ -449,11 +457,13 @@ export default async function CountryLandingPage({ slug }: { slug: string }) {
           <h2 id="country-timezones-heading" className="section-title">
             Class times in <em className="accent">{content.countryName}</em>
           </h2>
-          <p className="section-desc" style={{ maxWidth: 760 }}>
-            {content.timeZonesIntro}
-          </p>
-          <LocalTrialPlanner country={countryLabel} timezone={getLocation(slug)?.timezone ?? "your city’s time zone"} />
-          {showZoneCards && (
+          {!plainGuide && (
+            <p className="section-desc" style={{ maxWidth: 760 }}>
+              {content.timeZonesIntro}
+            </p>
+          )}
+          <LocalTrialPlanner country={content.countryName} timezone={getLocation(slug)?.timezone ?? "your city’s time zone"} />
+          {showZoneCards && !plainGuide && (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {content.timeZones.map((tz) => (
               <div key={tz.zone} style={{ ...cardStyle, padding: 20 }}>
@@ -466,13 +476,14 @@ export default async function CountryLandingPage({ slug }: { slug: string }) {
             ))}
           </div>
           )}
+          {!plainGuide && (
           <div style={{ ...cardStyle, marginTop: 20, background: "rgba(201,146,42,.06)" }}>
-            <LocalTrialPlanner country={countryLabel} timezone={getLocation(slug)?.timezone ?? "your city’s time zone"} />
           {showZoneCards && (
               <p style={{ color: "var(--muted)", fontSize: ".92rem", lineHeight: 1.7, margin: "0 0 8px" }}>{content.clockNote}</p>
             )}
             <p style={{ color: "var(--muted)", fontSize: ".92rem", lineHeight: 1.7, margin: 0 }}>{content.schoolWeek}</p>
           </div>
+          )}
           {allCityLinks.length > 0 && (
             <div style={{ marginTop: 20 }}>
               <h3 style={{ fontSize: "1rem", fontWeight: 700, marginBottom: 10 }}>City scheduling notes</h3>
@@ -558,13 +569,6 @@ export default async function CountryLandingPage({ slug }: { slug: string }) {
       </section>
 
       {/* Long-form guide */}
-      {content.guide === "uk" && (
-        <section id="country-guide" style={{ background: "var(--ivory)" }}>
-          <div className="max-w-[1000px] mx-auto px-4">
-            <UkQuranClassesGuide />
-          </div>
-        </section>
-      )}
       {countryGuide && (
         <section id="country-guide" style={{ background: "var(--ivory)" }}>
           <div className="max-w-[1000px] mx-auto px-4">
@@ -602,14 +606,14 @@ export default async function CountryLandingPage({ slug }: { slug: string }) {
           <h2 id="country-faq-heading" className="section-title">
             Online Quran classes in {content.countryName}: <em className="accent">common questions</em>
           </h2>
-          <FaqJsonLd faqs={faqs} pageUrl={url} />
+          <FaqJsonLd faqs={faqs.map((faq) => ({ q: faq.q, a: plainText(faq.a) }))} pageUrl={url} />
           <div style={{ display: "grid", gap: 12, marginTop: 8 }}>
             {faqs.map((faq) => (
               <details key={faq.q} style={{ ...cardStyle, padding: "18px 22px" }}>
                 <summary style={{ cursor: "pointer", listStyle: "revert" }}>
                   <h3 style={{ display: "inline", fontSize: "1rem", fontWeight: 700 }}>{faq.q}</h3>
                 </summary>
-                <p style={{ color: "var(--muted)", fontSize: ".93rem", lineHeight: 1.7, margin: "10px 0 0" }}>{faq.a}</p>
+                <p style={{ color: "var(--muted)", fontSize: ".93rem", lineHeight: 1.7, margin: "10px 0 0" }}>{richText(faq.a)}</p>
               </details>
             ))}
           </div>
@@ -651,7 +655,7 @@ export default async function CountryLandingPage({ slug }: { slug: string }) {
               {content.northAmericaLine && <NorthAmericaPhoneLine />}
             </div>
             <div style={{ background: "rgba(255,255,255,.07)", border: "1px solid rgba(255,255,255,.16)", borderRadius: 20, padding: "24px 22px" }}>
-              <h3 style={{ color: "#fff", fontSize: "1.2rem", textAlign: "center", marginBottom: 14 }}>{CTA_LABEL}</h3>
+              <h3 style={{ color: "#fff", fontSize: "1.2rem", textAlign: "center", marginBottom: 14 }}>{ctaLabel}</h3>
               <CTAForm defaultCountry={content.formCountry} idPrefix="country-final-trial" formVariant="country-final" />
             </div>
           </div>

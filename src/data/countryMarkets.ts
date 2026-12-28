@@ -8,6 +8,7 @@
  * claim must come from academyFacts or an official source noted beside it.
  */
 
+import { plainCountryGuides } from "@/data/plainCountryGuides";
 import { RESCHEDULE_NOTICE_HOURS, TRIAL_OFFER, TUTOR_FACTS } from "@/lib/academyFacts";
 
 export interface CountryTimeZone {
@@ -42,8 +43,8 @@ export interface CountryContent {
   heroImage: { src: string; width: number; height: number; alt: string };
   /** Show the US & Canada call/SMS line. */
   northAmericaLine?: boolean;
-  /** "uk" renders UkQuranClassesGuide; "country" renders the guide from countryGuides. */
-  guide: "uk" | "country";
+  /** "plain" renders the short guide from plainCountryGuides; "country" renders the guide from countryGuides. */
+  guide: "plain" | "country";
   /** Short country-specific practical notes for parents. */
   localNotes?: { title: string; body: string; link?: { href: string; label: string } }[];
   /** Show verified Trustpilot reviews whose country tag contains this value. */
@@ -121,15 +122,15 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       countryName: "the USA",
       formCountry: "United States",
       h1: "Online Quran Classes in the USA for Kids and Adults",
-      metaTitle: "Online Quran Classes in USA for Kids & Adults | NoorPath",
+      metaTitle: "Online Quran Classes USA for Kids and Adults | NoorPath",
       metaDescription:
-        "Learn Quran online with one-to-one classes for kids and adults across the USA. Flexible scheduling, experienced teachers and a free trial at NoorPath Academy.",
+        "One-to-one Quran lessons for kids across the USA, in ET, CT, MT or PT. See after-school times and what a first month looks like. 3 free trial lessons.",
       eyebrow: "For families across the United States",
       hook: "Looking for a Quran teacher your child will look forward to, without another weekend drive across town? Live one-to-one lessons from home, in your own US time zone.",
       scheduleBullet: "Scheduling across ET, CT, MT and PT, confirmed after tutor matching",
       quickAnswer: {
         q: "How do online Quran classes work for families in the USA?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video for children and adults in any US state. You share your time zone, the learner's level and the windows that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: "Your child can learn to read the Quran at home with a live teacher, one child at a time. NoorPath teaches online in every US state. Choose an after-school, evening or weekend time in your own time zone, and we confirm your tutor after your request. The first three 30-minute lessons are free and need no card.",
       },
       whyIntro:
         "For many American Muslim families, the nearest weekend Islamic school is a long drive away, or its timetable clashes with school, sport and work. A live tutor at home gives your child individual recitation time without the commute.",
@@ -144,28 +145,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
         "Most of the US moves clocks forward on the second Sunday of March and back on the first Sunday of November; Hawaii and most of Arizona do not. Tutors' clocks may change on different dates, so NoorPath reconfirms your recurring lesson time in your local time around each change.",
       schoolWeek:
         "Most US families ask for weekday slots after school and before dinner, or Saturday and Sunday mornings.",
-      faqs: [
-        {
-          q: "Are Quran classes available throughout the USA?",
-          a: "Yes. Classes are fully online, so families in any US state can join from home. NoorPath has no physical US office; every lesson takes place live over video.",
-        },
-        {
-          q: "Can children start as complete beginners?",
-          a: "Yes. Young beginners usually start with Noorani Qaida — Arabic letters, vowel marks and joining — before moving on to Quran reading.",
-        },
-        { q: "Are classes one-to-one?", a: ONE_TO_ONE_ANSWER },
-        { q: "Can I request a female Quran teacher?", a: femaleTeacherAnswer("US") },
-        {
-          q: "Are classes available after school?",
-          a: "Yes. Request after-school, evening or weekend windows in ET, CT, MT or PT; the recurring time is confirmed after tutor matching.",
-        },
-        {
-          q: "Can adults join?",
-          a: "Yes. Adults can start from the alphabet, return to reading after a long gap, or work on Tajweed or memorization, at their own pace.",
-        },
-        { q: "How do the free trial sessions work?", a: trialAnswer("your US time zone") },
-        { q: "How can parents monitor progress?", a: PARENT_PORTAL_ANSWER },
-      ],
+      faqs: plainCountryGuides["online-quran-classes-usa"].faqs,
       cityLinks: [
         { label: "New York", href: "/online-quran-classes/new-york" },
         { label: "Houston", href: "/online-quran-classes/houston" },
@@ -180,7 +160,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
         alt: "A child taking a live one-to-one online Quran lesson on a laptop at home",
       },
       northAmericaLine: true,
-      guide: "country",
+      guide: "plain",
       whatsappText:
         "Assalamu Alaikum. I am in the USA and would like to book free online Quran trial sessions. Please share tutor availability for my time zone.",
     },
@@ -191,15 +171,15 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
       countryName: "the UK",
       formCountry: "United Kingdom",
       h1: "Online Quran Classes in the UK for Kids and Adults",
-      metaTitle: "Online Quran Classes UK for Kids & Adults | NoorPath Academy",
+      metaTitle: "Online Quran Classes UK for Kids and Adults | NoorPath",
       metaDescription:
-        "One-to-one online Quran classes in the UK for kids and adults: Noorani Qaida for beginners, Quran reading and Tajweed, in UK time, with free trial sessions.",
+        "Live one-to-one Quran lessons at home in UK time. See after-school times, a sample week, and how online compares with a madrasah. 3 free trial lessons.",
       eyebrow: "For families across the United Kingdom",
       hook: "Want your child to read the Quran properly, without fitting another evening trip into the school week? Live one-to-one lessons at home, arranged around UK school and work.",
       scheduleBullet: "Flexible UK scheduling in GMT or BST",
       quickAnswer: {
         q: "How do online Quran classes work for UK families?",
-        a: `NoorPath teaches live one-to-one Quran lessons over video for children and adults anywhere in the UK. You share the learner's level and the after-school, evening or weekend times that suit you; NoorPath confirms a tutor and schedule, and you start with ${TRIAL_OFFER} — no credit card needed.`,
+        a: "NoorPath teaches live one-to-one Quran lessons over video to children and adults anywhere in the UK. You choose the time that suits you after school, in the evening or at the weekend. We confirm your tutor after your request. The first three 30-minute lessons are free and need no card.",
       },
       whyIntro:
         "Between school runs, clubs and homework, a regular trip to madrasah is hard for many UK families. Online lessons give your child individual recitation time at home — some families use them alongside their local mosque, others instead of it.",
@@ -212,28 +192,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
         "UK clocks change on the last Sunday of March and the last Sunday of October. Tutors' clocks may not change on the same dates, so NoorPath reconfirms your recurring lesson time in UK time around each change.",
       schoolWeek:
         "Most UK families ask for weekday slots after school and before bedtime, or Saturday and Sunday mornings when weekdays are full.",
-      faqs: [
-        {
-          q: "Are online Quran classes available across the UK?",
-          a: "Yes — in England, Scotland, Wales and Northern Ireland. Lessons are fully online; NoorPath has no UK branches or offices.",
-        },
-        {
-          q: "Do you teach Noorani Qaida online for children in the UK?",
-          a: "Yes. Complete beginners start with Noorani Qaida — Arabic letters, vowel marks and joining — in live one-to-one lessons in UK time, then move on to Quran reading. If your child has already started Qaida at a mosque or madrasah, the tutor continues from the same lesson.",
-        },
-        { q: "Do you offer one-to-one classes?", a: ONE_TO_ONE_ANSWER },
-        { q: "Can I request a female Quran teacher?", a: femaleTeacherAnswer("UK") },
-        {
-          q: "Are classes available after school?",
-          a: "Yes. Request after-school, evening or weekend windows in GMT or BST; the recurring time is confirmed after tutor matching.",
-        },
-        {
-          q: "Can adults join?",
-          a: "Yes. Adults can start from the alphabet, return to reading after a long gap, or work on Tajweed or memorization, at their own pace.",
-        },
-        { q: "How does the free trial work?", a: trialAnswer("UK time") },
-        { q: "How can parents monitor progress?", a: PARENT_PORTAL_ANSWER },
-      ],
+      faqs: plainCountryGuides["online-quran-classes-uk"].faqs,
       cityLinks: [
         { label: "London", href: "/online-quran-classes/london" },
         { label: "Birmingham", href: "/online-quran-classes/birmingham" },
@@ -250,14 +209,7 @@ export const COUNTRY_MARKETS: Record<string, CountryMarket> = {
         height: 800,
         alt: "A mother and two children joining an online Quran lesson on a tablet at home in the evening",
       },
-      localNotes: [
-        {
-          title: "Noorani Qaida for UK children",
-          body: "Many UK children begin Noorani Qaida at a mosque class. If that class has stopped or clashes with school clubs, a one-to-one tutor can carry on from the same page, and parents can try the free online Qaida games between lessons.",
-          link: { href: "/noorani-qaida", label: "How Noorani Qaida is taught" },
-        },
-      ],
-      guide: "uk",
+      guide: "plain",
       whatsappText:
         "Assalamu Alaikum. I would like to book free online Quran trial sessions in the UK. Please share GMT/BST tutor availability and the next steps.",
     },
