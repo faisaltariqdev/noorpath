@@ -136,7 +136,7 @@ export default function QuranClassesForWorkingProfessionalsPage() {
           <p>
             Live <strong style={{ color: "var(--gold-lt)" }}>1-to-1 online Quran lessons</strong> with{" "}
             <strong style={{ color: "var(--gold-lt)" }}>evening and weekend</strong> schedule matching —
-            for busy adults who cannot attend daytime madrassah. Free {TRIAL.durationMinutes}-minute trial, no credit card.
+            for busy adults who cannot attend daytime madrassah. {TRIAL.classes} free {TRIAL.durationMinutes}-minute trials, no credit card.
           </p>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 24 }}>
             <Link href="/free-quran-classes-online" className="btn-primary-np">Book Free Trial →</Link>

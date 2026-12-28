@@ -493,7 +493,7 @@ export const problemSolvingLeadsBlogContent: Record<string, { style: string; con
 
           <h2 id="faq">FAQ</h2>
           <details class="faq-acc"><summary>Is the online Quran trial really free?<span>+</span></summary>
-            <p>NoorPath’s trial is ${TRIAL.durationMinutes} minutes at $${TRIAL.price} with no credit card required. Other academies vary — always read their checkout terms.</p>
+            <p>Yes. NoorPath gives you ${TRIAL.classes} free ${TRIAL.durationMinutes}-minute trial sessions, with no credit card. Other academies vary — always read their checkout terms.</p>
           </details>
           <details class="faq-acc"><summary>Do I need a credit card for the demo?<span>+</span></summary>
             <p>Not for NoorPath. ${TRIAL.requiresCreditCard ? "Card required." : "No card required for the trial."}</p>

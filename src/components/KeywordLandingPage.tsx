@@ -140,7 +140,7 @@ export default function KeywordLandingPage({
   ctaHeadline,
   ctaSubtext,
   ctaBullets = [
-    `✓ Free ${TRIAL.durationMinutes}-minute trial — no credit card`,
+    `✓ ${TRIAL.classes} free ${TRIAL.durationMinutes}-minute trials, no credit card`,
     "✓ Live one-to-one online lessons",
     "✓ Kids, adults & family plans",
     "✓ Tutor matching based on timezone and availability",

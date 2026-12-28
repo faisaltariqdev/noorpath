@@ -137,7 +137,7 @@ export default function QuranClassesForSistersPage() {
           <p>
             Private <strong style={{ color: "var(--gold-lt)" }}>1-to-1 Quran lessons</strong> with a{" "}
             <strong style={{ color: "var(--gold-lt)" }}>female tutor request</strong> for women who are starting, returning or working on Tajweed.{" "}
-            Free {TRIAL.durationMinutes}-minute trial — no credit card.
+            {TRIAL.classes} free {TRIAL.durationMinutes}-minute trials, no credit card.
           </p>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 24 }}>
             <Link href="/free-quran-classes-online" className="btn-primary-np">Book Free Trial →</Link>
