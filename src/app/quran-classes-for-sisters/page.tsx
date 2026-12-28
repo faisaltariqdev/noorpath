@@ -4,7 +4,7 @@ import CTAForm from "@/components/CTAForm";
 import InlineTrialCTA from "@/components/InlineTrialCTA";
 import { ORGANIZATION_REF } from "@/lib/organizationSchema";
 import { CheckCircle, Heart, Shield, Clock, BookOpen, Users } from "lucide-react";
-import { TRIAL, TRIAL_OFFER, VERIFIED_TRUST_CLAIMS } from "@/lib/academyFacts";
+import { TRIAL, TRIAL_OFFER, TUTOR_FACTS, VERIFIED_TRUST_CLAIMS } from "@/lib/academyFacts";
 import { serializeJsonLd } from "@/lib/jsonLd";
 import { buildStandardCourseJsonLd } from "@/lib/courseJsonLd";
 
@@ -156,7 +156,7 @@ export default function QuranClassesForSistersPage() {
           <div style={{ background: "rgba(10,110,79,.06)", borderLeft: "4px solid var(--emerald)", borderRadius: 12, padding: "20px 26px", marginBottom: 28, fontSize: ".95rem", lineHeight: 1.75, color: "#374151" }}>
             <strong style={{ color: "var(--emerald)" }}>Quick answer: </strong>
             Women can request a <strong>female Quran teacher online</strong> for private 1-to-1 lessons.
-            NoorPath tutors are certified, and you can ask about your tutor&apos;s background before the trial.{" "}
+            {TUTOR_FACTS.credentials}{" "}
             <a href="/free-quran-classes-online" style={{ color: "var(--emerald)", fontWeight: 700 }}>Book free trial →</a>
           </div>
 

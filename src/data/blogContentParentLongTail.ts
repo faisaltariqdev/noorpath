@@ -2195,7 +2195,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
           <p>Relationship stability matters. Give a gentle tutor at least a few sessions unless there is a clear safeguarding or harshness issue.</p>
 
           <h2 id="when-more-help">When anxiety needs more than a tutor change</h2>
-          <p>If the child has panic symptoms, school refusal patterns, or broader anxiety that Quran class only triggers, consider support from a qualified mental health professional alongside — not instead of — a patient Quran plan. Tutors teach Quran; they are not therapists.</p>
+          <p>If the child has panic symptoms, school refusal patterns, or broader anxiety that Quran class only triggers, consider support from a qualified mental health professional alongside — not instead of — a patient Quran plan. Tutors teach Quran. They do not give medical or clinical advice.</p>
 
           <h2 id="closing">Closing</h2>
           <p>Shy and anxious kids can love Quran. They need a doorway that respects their nervous system. Start smaller than you think, praise courage more than polish, and choose tutors who understand that a whispered correct letter is a victory.</p>

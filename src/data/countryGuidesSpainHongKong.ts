@@ -313,7 +313,7 @@ export const countryGuidesSpainHongKong: Record<string, CountryGuideContent> = {
           "Note two preferred HKT windows, an honest course goal and any female-tutor preference, then request 3 free 30-minute trial sessions with no credit card.",
         paragraphs: [
           "Protect five to ten minutes on non-lesson days for a short home echo of what was corrected. Continuity across exam weeks matters more than an intense plan that collapses mid-term.",
-          "For UTC+8 household planning, the Singapore and Malaysia country hubs describe related evening patterns without inventing a Hong Kong campus.",
+          "Singapore and Malaysia share the same clock time as Hong Kong, so their pages also have ideas for evening lessons.",
         ],
         relatedLinks: [
           { href: "/free-quran-classes-online", label: "Free trial details" },

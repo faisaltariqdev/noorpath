@@ -337,7 +337,7 @@ export const countryGuidesCanadaAustralia: Record<string, CountryGuideContent> =
         directAnswer:
           "Request 3 free 30-minute trial sessions with no credit card, state your city or territory so the booking uses the correct AEST/AEDT/ACST/ACDT/AWST conversion, then review published USD pricing after tutor matching.",
         paragraphs: [
-          "Use this country hub as the main enquiry page for Australia. Thin city templates are not the primary SEO owners for Australian searches — your state time zone and school routine matter more than a near-duplicate city URL. Bring a short learner brief to the trial and confirm the wall-clock time in writing around daylight-saving boundaries.",
+          "Lessons are arranged by your state or territory time zone and your child’s school routine. Bring a short learner brief to the trial and confirm the wall-clock time in writing around daylight-saving boundaries.",
         ],
         bullets: [
           "Published plans are priced in USD; check the AUD debit your bank shows at payment.",
