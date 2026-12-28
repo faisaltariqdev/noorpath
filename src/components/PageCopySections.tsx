@@ -30,7 +30,7 @@ export function PageCopySections({ copy }: { copy: PageCopy }) {
   return (
     <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
       {copy.sections.map((s) => (
-        <div key={s.heading} className="content-card">
+        <div key={s.heading} className="content-card lg:last:odd:col-span-2">
           <h2 style={headingStyle}>{s.heading}</h2>
           {s.paragraphs.map((p) => (
             <p key={p} style={{ color: "var(--slate)", lineHeight: 1.75, margin: "0 0 10px" }}>
