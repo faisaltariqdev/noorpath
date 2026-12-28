@@ -212,9 +212,7 @@ export default function IslamicResourcesPage() {
               Research, statistics and <em className="accent">infographics</em>
             </h2>
             <p className="section-desc center">
-              Ten canonical resources with source notes, update dates and
-              reusable files. Link to the article page when quoting data or
-              embedding an infographic.
+              Free guides and printables with sources and update dates. Please link to the article when you quote it.
             </p>
           </div>
 

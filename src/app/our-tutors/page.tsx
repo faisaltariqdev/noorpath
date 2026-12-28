@@ -176,9 +176,9 @@ export default function OurTutorsPage() {
             ))}
           </div>
           <div className="content-card" style={{ marginTop: 28 }}>
-            <h3 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.15rem", marginBottom: 12 }}>Verified academy promises (not competitor slogans)</h3>
+            <h3 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.15rem", marginBottom: 12 }}>What you get</h3>
             <p style={{ color: "var(--muted)", fontSize: ".88rem", lineHeight: 1.7, marginBottom: 14 }}>
-              We do not advertise a money-back guarantee, completion certificates, or blanket Al-Azhar status for every tutor unless separately confirmed. What we can state today:
+              We do not promise completion dates or completion certificates. This is what you do get:
             </p>
             <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: 10 }}>
               {VERIFIED_TRUST_CLAIMS.map((c) => (
@@ -234,7 +234,7 @@ export default function OurTutorsPage() {
             ))}
           </div>
           <div className="max-w-[720px] mx-auto" style={{ marginTop: 40 }}>
-            <TrustpilotSnippet count={3} title="Parents who booked a tutor match" />
+            <TrustpilotSnippet count={3} title="Trustpilot reviews (4.3 out of 5 from 7 reviews)" />
           </div>
 
           <div style={{ textAlign: "center", marginTop: 48, padding: "36px 24px", background: "var(--ivory)", borderRadius: 20, border: "1px solid var(--border)" }}>

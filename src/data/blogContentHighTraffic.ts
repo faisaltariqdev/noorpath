@@ -2,14 +2,9 @@
 
 import { FAMILY_DISCOUNTS, PRICING_PLANS, TRIAL_OFFER } from "@/lib/academyFacts";
 
-const perLessonCosts = PRICING_PLANS.map((p) => p.monthlyPriceUsd / p.sessionsPerMonth);
-/** NoorPath's cost per one-to-one lesson across plans, e.g. "$4.94–$7.25". */
-const NOORPATH_PER_LESSON = `$${Math.min(...perLessonCosts).toFixed(2)}–$${Math.max(...perLessonCosts).toFixed(2)}`;
-const NOORPATH_MONTHLY = `$${PRICING_PLANS[0].monthlyPriceUsd}–$${PRICING_PLANS[PRICING_PLANS.length - 1].monthlyPriceUsd}`;
-
-/** NoorPath's own published plans, shown in the pricing guide next to market ranges. */
+/** NoorPath's own published plans, shown in the pricing guide. Fees themselves are only on /pricing. */
 const NOORPATH_PRICES_BOX = `<div class="highlight-box">
-            <strong>NoorPath Academy's published prices:</strong> ${PRICING_PLANS.map((p) => `${p.name} $${p.monthlyPriceUsd}/month (${p.sessionsPerMonth} × ${p.sessionMinutes}-minute sessions)`).join(", ")}. Plans are billed monthly in US dollars; sibling discounts are ${FAMILY_DISCOUNTS.map((d) => `${d.discountPercent}% for ${d.siblings}`).join(", ")}. <a href="/pricing">Compare all plans on the pricing page</a> or <a href="/free-quran-classes-online">request ${TRIAL_OFFER}</a> — no credit card required.
+            <strong>NoorPath Academy's plans:</strong> ${PRICING_PLANS.map((p, i) => `${p.name} (${p.sessionsPerMonth} × ${p.sessionMinutes}-minute sessions${i === 0 ? " a month" : ""})`).join(", ")}. Plans are billed monthly in US dollars; sibling discounts are ${FAMILY_DISCOUNTS.map((d) => `${d.discountPercent}% for ${d.siblings}`).join(", ")}. <a href="/pricing">Compare all plans on the pricing page</a> or <a href="/free-quran-classes-online">request ${TRIAL_OFFER}</a> — no credit card required.
           </div>`;
 
 const S = `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151; }
@@ -723,30 +718,29 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
   "online-quran-classes-cost-pricing-guide": {
     style: S,
     content: `<div class="answer-box">
-            <strong>Quick Answer:</strong> Online Quran class prices vary widely between academies, depending on tutor credentials, the course (such as Hifz or Tajweed), lesson length and how many lessons you take each week. As a reference point, NoorPath's published plans cost ${NOORPATH_MONTHLY} a month — about ${NOORPATH_PER_LESSON} per one-to-one lesson. Compare per-lesson cost, lesson length and what's included, and use a free trial before paying.
+            <strong>Quick Answer:</strong> Online Quran class prices vary widely between academies, depending on tutor credentials, the course (such as Hifz or Tajweed), lesson length and how many lessons you take each week. NoorPath's current plans are on the <a href="/pricing">pricing page</a>. Compare per-lesson cost, lesson length and what's included, and use a free trial before paying.
           </div>
 
           ${NOORPATH_PRICES_BOX}
 
-          <p>Before booking any academy, every parent asks the same question: <strong>how much do online Quran classes cost?</strong> The honest answer: <strong>it varies a lot between academies</strong> — and the difference is rarely explained. This guide breaks down real per-hour and per-month prices, what actually changes the price, and the red flags that mean you are overpaying.</p>
+          <p>Before booking any academy, every parent asks the same question: <strong>how much do online Quran classes cost?</strong> The honest answer: <strong>it varies a lot between academies</strong> — and the difference is rarely explained. This guide explains what changes the price, how to compare two quotes fairly, and the warning signs to look for.</p>
 
           <div class="stat-row">
-            <div class="stat-pill"><strong>${NOORPATH_PER_LESSON}</strong><span>Per NoorPath lesson</span></div>
-            <div class="stat-pill"><strong>${NOORPATH_MONTHLY}</strong><span>NoorPath monthly plans</span></div>
-            <div class="stat-pill"><strong>2–5×</strong><span>Classes per week</span></div>
+            <div class="stat-pill"><strong>30–60 min</strong><span>Lesson length</span></div>
+            <div class="stat-pill"><strong>1, 2 or 4</strong><span>Lessons a week</span></div>
             <div class="stat-pill"><strong>3 free</strong><span>Trial sessions</span></div>
           </div>
 
           <h2 id="table">How much do online Quran classes cost in 2026?</h2>
           <table class="np-table">
-            <tr><th>Course type</th><th>Illustrative per 30-min class*</th><th>Illustrative monthly (2×/week)*</th><th>Notes</th></tr>
-            <tr><td>Noorani Qaida (beginners)</td><td>$4–$10</td><td>$30–$60</td><td>Best starting point for kids and adult beginners — explore <a href="/courses/noorani-qaida-online">Noorani Qaida online</a></td></tr>
-            <tr><td>Quran reading (Nazra)</td><td>$5–$12</td><td>$35–$70</td><td>Fluency and daily recitation</td></tr>
-            <tr><td>Tajweed course</td><td>$6–$15</td><td>$40–$90</td><td>Requires a genuinely certified tutor — explore <a href="/courses/tajweed-classes-online">Tajweed classes online</a></td></tr>
-            <tr><td>Hifz (memorisation)</td><td>$8–$25</td><td>$60–$150</td><td>Needs 4–5 days/week with a Hafiz — see <a href="/hifz-quran-online">Hifz online</a></td></tr>
-            <tr><td>Arabic language</td><td>$7–$18</td><td>$50–$100</td><td>Grammar-based, longer sessions</td></tr>
+            <tr><th>Course</th><th>What changes the price</th><th>What to ask</th></tr>
+            <tr><td><a href="/courses/noorani-qaida-online">Noorani Qaida</a> (beginners)</td><td>Lesson length, one-to-one or group</td><td>How many lessons a month, and how long is each?</td></tr>
+            <tr><td>Quran reading</td><td>Lessons a week</td><td>Can we change the number of lessons later?</td></tr>
+            <tr><td><a href="/courses/tajweed-classes-online">Tajweed</a></td><td>The tutor's training</td><td>What certificate does the tutor hold?</td></tr>
+            <tr><td><a href="/hifz-quran-online">Hifz</a> (memorisation)</td><td>More lessons a week, plus revision time</td><td>Who listens to old revision, and how often?</td></tr>
+            <tr><td>Arabic language</td><td>Course level and lesson length</td><td>Which book or course is used?</td></tr>
           </table>
-          <p style="font-size:.85rem;color:#6b7280;">*Illustrative ranges only, not a survey. Prices vary by academy and change often — always check each academy's current prices. NoorPath's own prices are on the <a href="/pricing">pricing page</a>.</p>
+          <p>NoorPath's current fees are on the <a href="/pricing">pricing page</a>.</p>
 
           <h2 id="factors">What factors change the price of online Quran classes?</h2>
           <ul>
@@ -765,7 +759,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
             <li><strong>No free trial:</strong> a serious academy lets you test the tutor first.</li>
             <li><strong>Long lock-in contracts:</strong> monthly rolling plans are the fair standard.</li>
             <li><strong>"Certified" with no proof:</strong> ask which institution issued the Ijazah or degree.</li>
-            <li><strong>Suspiciously cheap Hifz:</strong> real memorisation needs an experienced Hafiz 4–5 days a week — $20/month Hifz is not real Hifz.</li>
+            <li><strong>Suspiciously cheap Hifz:</strong> real memorisation needs an experienced Hafiz 4–5 days a week — ask how many lessons that price includes.</li>
             <li><strong>Upfront yearly payment demands:</strong> pay monthly until trust is earned.</li>
           </ol>
 
@@ -787,7 +781,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           <h2 id="faq">Frequently asked questions about online Quran class pricing</h2>
           <details class="faq-acc">
             <summary>How much do online Quran classes cost per month?<span>+</span></summary>
-            <p>It depends on the academy, lesson length and how many lessons a week. At NoorPath, plans run from $${PRICING_PLANS[0].monthlyPriceUsd} a month (${PRICING_PLANS[0].sessionsPerMonth} × ${PRICING_PLANS[0].sessionMinutes}-minute lessons) to $${PRICING_PLANS[PRICING_PLANS.length - 1].monthlyPriceUsd} a month (${PRICING_PLANS[PRICING_PLANS.length - 1].sessionsPerMonth} × ${PRICING_PLANS[PRICING_PLANS.length - 1].sessionMinutes}-minute lessons).</p>
+            <p>It depends on the academy, lesson length and how many lessons a week. NoorPath's plans run from four 30-minute lessons to sixteen 60-minute lessons a month. See the <a href="/pricing">pricing page</a>.</p>
           </details>
           <details class="faq-acc">
             <summary>Why do Hifz memorization classes cost more?<span>+</span></summary>
@@ -926,7 +920,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
     content: `<p>Between school, soccer practice and the 40-minute drive to the nearest masjid, American Muslim parents know the struggle: <strong>consistent Quran education is hard to maintain in the USA</strong>. Weekend Islamic school covers two hours a week; kids forget by Wednesday. This guide shows how online 1-on-1 Quran classes fit US schedules and timezones, what they cost, and the safety checklist to use before booking anything.</p>
 
           <div class="highlight-box">
-            <strong>Quick answer:</strong> Yes — kids across all US timezones (EST, CST, MST, PST) get live 1-on-1 Quran classes after school or on weekends, with experienced male or <a href="/female-quran-teacher-online">female tutors</a>. Typical cost: <strong>$35–$80/month</strong>. <a href="/online-quran-classes-for-kids">Book a free 30-minute kids trial</a>.
+            <strong>Quick answer:</strong> Yes — kids across all US timezones (EST, CST, MST, PST) get live 1-on-1 Quran classes after school or on weekends, with experienced male or <a href="/female-quran-teacher-online">female tutors</a>. See current plans on the <a href="/pricing">pricing page</a>. <a href="/free-quran-classes-online">Book 3 free 30-minute trials</a>.
           </div>
 
           <div class="stat-row">
@@ -951,9 +945,9 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
 
           <h2 id="cost">What US families actually pay</h2>
           <ul>
-            <li><strong>Group online classes:</strong> $25–$40/month — cheaper, slower progress.</li>
-            <li><strong>1-on-1 online classes:</strong> $35–$80/month for 2 classes/week — the standard choice.</li>
-            <li><strong>In-person home tutor (US):</strong> $25–$50 <em>per hour</em> — 3–5× the cost of online.</li>
+            <li><strong>Group online classes:</strong> usually cheaper, with less time for each child.</li>
+            <li><strong>1-on-1 online classes:</strong> the tutor listens to one child for the whole lesson. See NoorPath's plans on the <a href="/pricing">pricing page</a>.</li>
+            <li><strong>In-person home tutor:</strong> ask for the price per lesson and compare lesson length.</li>
             <li><strong>Siblings:</strong> family discounts of 15–25% — see <a href="/pricing">pricing</a> and the full <a href="/blog/online-quran-classes-cost-pricing-guide">cost guide</a>.</li>
           </ul>
 
@@ -963,7 +957,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
             <li>Parents can <strong>join or observe any session</strong>, anytime, unannounced.</li>
             <li>Ask about tutor credentials: an Ijazah or teaching certificate (<a href="/our-tutors">meet our tutors</a>).</li>
             <li>Option to request a <strong>female tutor</strong> for daughters.</li>
-            <li>Weekly written <strong>progress reports</strong> to the parent, not just verbal claims.</li>
+            <li>A clear way for parents to <strong>see progress</strong>, not just verbal claims.</li>
             <li>Monthly rolling payment — never long contracts upfront.</li>
           </ol>
 
@@ -984,7 +978,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
     content: `<p>Online academies may use phrases such as "experienced tutors" and "best Quran teachers" without showing evidence for the specific tutor offered. This <strong>12-point checklist</strong> explains how to ask for relevant credentials, what to assess in a trial class, and which pricing or safeguarding gaps need clarification.</p>
 
           <div class="highlight-box">
-            <strong>Quick answer:</strong> A good online Quran teacher has (1) verifiable certification, (2) teaches 1-on-1 with live correction, (3) offers a free trial, (4) sends written progress reports, and (5) works under an academy with clear safety rules. Test all five in the <a href="/free-quran-classes-online">3 free trial sessions</a> before paying anyone.
+            <strong>Quick answer:</strong> A good online Quran teacher has (1) verifiable certification, (2) teaches 1-on-1 with live correction, (3) offers a free trial, (4) shows parents their child's progress, and (5) works under an academy with clear safety rules. Test all five in the <a href="/free-quran-classes-online">3 free trial sessions</a> before paying anyone.
           </div>
 
           <h2 id="checklist">The 12-point checklist</h2>
@@ -1007,7 +1001,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           <h3>Academy standards (check before paying)</h3>
           <ol start="9">
             <li><strong>Free trial with the actual tutor</strong> — not a "demo teacher" who disappears after you pay.</li>
-            <li><strong>Written weekly/monthly progress reports</strong> to the parent.</li>
+            <li><strong>A clear, regular way to share progress</strong> with the parent.</li>
             <li><strong>Platform safety:</strong> Zoom/Meet only, parents may observe anytime, no private chats with children.</li>
             <li><strong>Monthly rolling payments</strong> — no long lock-in, no large upfront demands. Compare rates in the <a href="/blog/online-quran-classes-cost-pricing-guide">cost guide</a>.</li>
           </ol>
@@ -1119,7 +1113,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
   },
   "attahiyat-full-arabic-english-tashahhud": {
     style: S,
-    content: `<p class="answer-box"><strong>Attahiyat</strong> is the opening word of the Tashahhud, recited while sitting in prayer. If you lose your place halfway through, listen for the change from <em>ʿalayka</em> (upon you) to <em>ʿalaynā</em> (upon us).</p>
+    content: `<p class="answer-box"><strong>Attahiyat</strong>, which begins “Attahiyatu lillahi wa salawatu,” is the Tashahhud recited while sitting in prayer. If you lose your place halfway through, listen for the change from <em>ʿalayka</em> (upon you) to <em>ʿalaynā</em> (upon us).</p>
           <h2 id="full">Full Tashahhud in Arabic and English</h2>
           <div class="verse-card">
                       <span class="vnum">Full Attahiyat · Arabic + English</span>
@@ -1321,7 +1315,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
           </ol>
 
           <div class="gold-box">
-            <strong>Want a tutor to teach your child all the daily duas with correct Arabic?</strong> Ages 4+ welcome. <a href="/online-quran-classes-for-kids">Book a free 30-minute kids trial</a> — no credit card needed.
+            <strong>Want a tutor to teach your child all the daily duas with correct Arabic?</strong> Ages 4+ welcome. <a href="/online-quran-classes-for-kids">Book 3 free 30-minute trial lessons</a> — no credit card needed.
           </div>
 
           <div style="margin-top:48px;border-top:1px solid var(--border);padding-top:32px;">

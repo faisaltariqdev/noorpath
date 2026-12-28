@@ -31,7 +31,7 @@ const S = `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151
 export const prayerRecitationBlogContent: Record<string, { style: string; content: string }> = {
   "dua-e-masura-arabic-english": {
     style: S,
-    content: `<p class="answer-box">In many South Asian prayer books, <strong>Dua Masura</strong> refers to the supplication beginning <em>Allāhumma innī ẓalamtu nafsī</em>. Abu Bakr asked the Prophet ﷺ to teach him a dua for his prayer. You can read the narration in <a href="https://sunnah.com/bukhari:834">Sahih al-Bukhari 834</a>.</p>
+    content: `<p class="answer-box">In many South Asian prayer books, Dua e Masura (also written <strong>Dua Masura</strong>) is the supplication that begins <em>Allāhumma innī ẓalamtu nafsī</em>. Abu Bakr asked the Prophet ﷺ to teach him a dua for his prayer. You can read the narration in <a href="https://sunnah.com/bukhari:834">Sahih al-Bukhari 834</a>.</p>
           <h2 id="full-text">Arabic text, transliteration and meaning</h2>
           <div class="verse-card">
                       <span class="vnum">DUA AFTER TASHAHHUD · COMMON TEXT</span>

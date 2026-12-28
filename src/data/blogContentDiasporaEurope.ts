@@ -219,7 +219,7 @@ export const diasporaEuropeBlogContent: Record<string, { style: string; content:
           <p>Ask what preparation supports the teaching you need. A patient beginner teacher for a five-year-old may matter more than a long title list. For advanced Tajweed or Hifz, ask how correction is structured and how revision is planned. Request clarification for any claim that influences your decision.</p>
 
           <h2 id="female-tutor-requests">Female tutor requests and dignity</h2>
-          <p>Many families abroad request a female tutor for daughters. That preference is reasonable. Availability still depends on matching — treat it as a request to confirm, not a guaranteed inventory item on a landing page.</p>
+          <p>Many families abroad request a female tutor for daughters. That preference is reasonable. We confirm availability after you send your request.</p>
 
           <h2 id="payment-and-contracts">Payment clarity without fear</h2>
           <p>Trustworthy providers state currency, plan length, cancellation notice and what happens if a tutor becomes unavailable. Prefer monthly clarity over opaque “packages” that are hard to exit. Keep receipts and written confirmations of the plan name. If someone refuses to put basic terms in writing, that is a safeguarding-adjacent warning even when the topic is money.</p>

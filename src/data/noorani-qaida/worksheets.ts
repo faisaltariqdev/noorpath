@@ -51,7 +51,7 @@ export const QAIDA_WORKSHEETS: QaidaWorksheetMeta[] = [
       "Short vowels (Harakat) are the heartbeat of Arabic reading. While digital screens build quick recall, physically tracing and identifying vowel marks on paper activates fine motor memory. This free printable worksheet equips parents and teachers with structured drills for Fatha, Kasra, and Damma.",
     printableFeatures: [
       "Standard A4 print-ready layout with high-contrast Arabic font",
-      "Stroke direction arrows for upper Fatha, lower Kasra, and curled Damma",
+      "Six letters with Fatha, Kasra or Damma to read and copy",
       "Letter-matching column linking vowel marks to phonetic names",
       "Read-and-tick completion box for daily home study tracking",
     ],
@@ -82,7 +82,7 @@ export const QAIDA_WORKSHEETS: QaidaWorksheetMeta[] = [
     worksheetExercises: [
       {
         title: "Section 1: Trace the Short Vowel Marks",
-        instruction: "Trace the Harakat along the dotted lines from right to left, observing baseline alignment:",
+        instruction: "Copy each letter with its vowel mark on the line, from right to left:",
         items: [
           { arabic: "بَ", label: "Fatha (above)", transliteration: "Ba" },
           { arabic: "تِ", label: "Kasra (below)", transliteration: "Ti" },
@@ -126,7 +126,7 @@ export const QAIDA_WORKSHEETS: QaidaWorksheetMeta[] = [
     title: "Arabic Letters Tracing Worksheet — Printable Alphabet PDF",
     metaTitle: "Arabic Letters Tracing Worksheet — Free PDF",
     description:
-      "Download free printable Arabic alphabet tracing worksheets for kids. Practice stroke order, dot placement, and letter shapes for all 28 Arabic letters.",
+      "Download free printable Arabic alphabet tracing worksheets for kids. Eight letters to copy: Baa, Taa, Thaa, Noon, Jeem, Haa, Khaa and Ayn.",
     keywords: [
       "arabic letters tracing worksheet",
       "arabic alphabet tracing pdf",
@@ -135,16 +135,16 @@ export const QAIDA_WORKSHEETS: QaidaWorksheetMeta[] = [
       "noorani qaida letters tracing",
       "arabic alphabet printable sheets",
     ],
-    summary: "Free printable handwriting practice for all 28 Arabic letters with stroke arrows.",
+    summary: "Free printable handwriting practice for 8 Arabic letters.",
     href: `${WORKSHEETS_BASE}/arabic-letters-tracing`,
     answerBox:
-      "The Arabic letters tracing worksheet offers stroke-by-stroke handwriting practice for all twenty-eight Arabic alphabet characters. Guided arrows show directional flow, proper baseline alignment, and accurate dot positioning for similar letter families. Print this free PDF activity sheet to build muscle memory and letter shape recognition before children begin joining letters.",
+      "This sheet gives handwriting practice for 8 Arabic letters in two shape families. Each letter is shown with its name, its dots and a line to copy it on. Print this free PDF activity sheet to build muscle memory and letter shape recognition before children begin joining letters.",
     seoIntro:
-      "Writing Arabic letters from right to left builds a cognitive map of the alphabet that reading alone cannot match. This free printable tracing worksheet covers all 28 Arabic letters with dotted guideline grids, directional arrows, and dot-placement checkpoints.",
+      "Writing Arabic letters from right to left builds a cognitive map of the alphabet that reading alone cannot match. This free practice sheet covers 8 letters: Baa, Taa, Thaa, Noon, Jeem, Haa, Khaa and Ayn, each with a line to write on.",
     printableFeatures: [
-      "Comprehensive 28-letter coverage arranged in pedagogical letter families",
-      "Right-to-left directional arrows indicating authentic Arabic pen strokes",
-      "Distinct dotted guidelines showing letters that sit on or drop below the baseline",
+      "Eight letters in two shape families",
+      "A writing line beside every letter",
+      "The number and position of dots for each letter",
       "Child-friendly large cell dimensions suitable for pencils and crayons",
     ],
     instructionalSections: [
@@ -160,7 +160,7 @@ export const QAIDA_WORKSHEETS: QaidaWorksheetMeta[] = [
       },
       {
         heading: "Baseline Discipline: Which Letters Drop Below the Line?",
-        body: "A key aspect of Arabic calligraphy is baseline discipline. Letters like Alif (ا), Baa (ب), Taa (ت), and Kaaf (ك) sit squarely on the horizontal line. In contrast, letters like Raa (ر), Zay (ز), Meem (م), and Waw (و) plunge their tails below the baseline. Our tracing grids feature an explicit dashed baseline so children learn exact proportions.",
+        body: "A key aspect of Arabic calligraphy is baseline discipline. Letters like Alif (ا), Baa (ب), Taa (ت), and Kaaf (ك) sit squarely on the horizontal line. In contrast, letters like Raa (ر), Zay (ز), Meem (م), and Waw (و) plunge their tails below the baseline. Use the dashed line on the sheet as the baseline.",
       },
       {
         heading: "Dot Placement and Family Discrimination",
@@ -318,14 +318,14 @@ export const QAIDA_WORKSHEETS: QaidaWorksheetMeta[] = [
     summary: "Printable noon-sakinah sound drills and word ending identification grids.",
     href: `${WORKSHEETS_BASE}/tanween-worksheet`,
     answerBox:
-      "This Tanween worksheet trains young readers to recognise and pronounce double Harakat marks—Fathatain, Kasratain, and Dammatain—accurately. Exercises include matching vowel endings to word transliterations, circling Tanween in short phrases, and tracing ending shapes. Print this free PDF resource to solidify noon-sakinah sound rules between live online Quran lessons.",
+      "This Tanween worksheet trains young readers to recognise and pronounce double Harakat marks—Fathatain, Kasratain, and Dammatain—accurately. It has six Tanween syllables and four words to read and copy. Print this free PDF resource to solidify noon-sakinah sound rules between live online Quran lessons.",
     seoIntro:
       "Tanween marks the transition from reading isolated syllables to understanding grammatical endings in the Holy Quran. This free printable Tanween worksheet provides systematic exercises to distinguish Fathatain (-an), Kasratain (-in), and Dammatain (-un), teaching children to identify the unwritten Noon sound with confidence.",
     printableFeatures: [
       "Clear visual diagrams of Fathatain, Kasratain, and Dammatain positions",
-      "Fill-in-the-sound exercise connecting Arabic Tanween letters to English phonetic endings",
+      "Six Tanween syllables with a writing line",
       "Word-hunting grid: identify Tanween in sacred Quranic phrases",
-      "Orthographic Alif reminder box explaining why Fathatain carries an extra Alif",
+      "Four words with Tanween to read and copy",
     ],
     instructionalSections: [
       {

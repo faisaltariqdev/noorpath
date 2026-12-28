@@ -98,7 +98,7 @@ export const backlinkContentInfographics: Record<
   </ul>
 
   <h2>Source and method note</h2>
-  <p>This guide was created as a practical interpretation of the three-lane structure shown in the infographic. It separates descriptive planning advice from research claims, links directly to the two requested research records, and states the limits of applying general learning literature to Hifz. It does not derive numerical targets from those sources. Recommendations are deliberately conditional because neither source evaluates this exact infographic or proves one Quran memorisation timetable. Content should be reviewed alongside the learner’s teacher and the text, recitation convention and method used in lessons.</p>
+  <p>This plan is general advice. The two studies linked here are about memory in general, not Hifz, so follow your teacher where their advice differs.</p>
 
   <h2>How to cite or embed the infographic</h2>
   <p>You may link to this page or embed the SVG in a relevant educational article. Keep the image unaltered, use meaningful alternative text, place it near explanatory context, and credit “NoorPath — Hifz Revision Schedule” with a link to <a href="/blog/hifz-revision-schedule">the original resource page</a>. Do not use the graphic to imply guaranteed results, research endorsement, or that NoorPath or the cited authors approved a modified schedule. If your platform cannot display SVG safely, link to the download instead of removing attribution or accessibility text.</p>
@@ -106,7 +106,7 @@ export const backlinkContentInfographics: Record<
 
   <h2>Related guidance</h2>
   <ul>
-    <li><a href="/hifz-quran-online">Explore online Hifz classes</a> for a commercial parent service where lesson suitability and teacher feedback can be discussed.</li>
+    <li><a href="/hifz-quran-online">Explore online Hifz classes</a> to talk through your child's revision plan with a teacher.</li>
     <li><a href="/blog/quran-memorization-retention-research">Read the Quran memorisation retention research review</a> for a fuller treatment of evidence and its limits.</li>
     <li><a href="/blog/quran-practice-and-progress-guide">Use the Quran practice and progress guide</a> to structure observations without promising outcomes.</li>
     <li><a href="/editorial-policy">Read our editorial policy</a> for sourcing, review and correction principles.</li>
@@ -218,7 +218,7 @@ export const backlinkContentInfographics: Record<
   <p>The flow also cannot decide whether a particular teacher is suitable. Learners should ask how assessment works, what relevant study and experience supports instruction, how corrections are communicated, and what safeguarding and privacy arrangements apply. Do not infer credentials that have not been stated and checked by the responsible provider.</p>
 
   <h2>Source and method note</h2>
-  <p>This resource is method-led rather than a quantitative research summary. It was written by separating observable troubleshooting steps from conclusions that require direct listening. The sequence prioritises a verified text, reliable audio, small examples, live feedback, controlled practice and review. No statistics, completion times, clinical claims, credentials or guaranteed outcomes were used. The absence of external source links in the asset record should not be mistaken for evidence that every pronunciation tradition uses identical terminology or correction methods; the learner’s teacher and adopted recitation method remain authoritative for the lesson context.</p>
+  <p>This resource is method-led rather than a quantitative research summary. It was written by separating observable troubleshooting steps from conclusions that require direct listening. The sequence prioritises a verified text, reliable audio, small examples, live feedback, controlled practice and review. Teachers may use different terms and correction methods, so follow your own teacher's method.</p>
 
   <h2>How to cite or embed the infographic</h2>
   <p>You may link to this page or embed the SVG in a relevant educational resource. Keep the flow intact, include descriptive alternative text, and credit “NoorPath — Quran Pronunciation Troubleshooting” with a link to <a href="/blog/quran-pronunciation-troubleshooting">the original resource page</a>. Do not crop away the live-feedback message, present the diagram as a diagnostic instrument, or suggest that it remotely confirms correct recitation. When discussing a specific rule, add an appropriate primary teaching source or teacher-reviewed explanation rather than treating the infographic as exhaustive authority.</p>
@@ -226,7 +226,7 @@ export const backlinkContentInfographics: Record<
 
   <h2>Related guidance</h2>
   <ul>
-    <li><a href="/learn-tajweed-online">Explore learning Tajweed online</a> as the approved commercial parent for discussing level, format and live teacher feedback.</li>
+    <li><a href="/learn-tajweed-online">Learn Tajweed online</a> with a live tutor who can check your level and correct you.</li>
     <li><a href="/blog/tajweed-learning-format-comparison">Compare Tajweed learning formats</a>, including their different opportunities and limits for correction.</li>
     <li><a href="/blog/tajweed-rules-complete-guide">Read the complete Tajweed rules guide</a> for broader editorial context while continuing to verify application through listening.</li>
     <li><a href="/editorial-policy">Read our editorial policy</a> for sourcing, scope, review and corrections.</li>

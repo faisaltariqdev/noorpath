@@ -20,7 +20,7 @@ const EXTRA_LOCATION_FAQS: Record<string, Array<{ q: string; a: string }>> = {
     },
     {
       q: "How do euros (€) relate to NoorPath pricing for families in France?",
-      a: `Plans are published and charged in USD (for example the ${starterPlan.name} plan at $${starterPlan.monthlyPriceUsd} USD). Convert the live USD amount to euros (€) for your own budget using your bank’s rate; NoorPath does not publish a fixed EUR price list. ${getCurrencyNote("online-quran-classes-france")}`,
+      a: `Plans are charged in US dollars, and current fees are on the pricing page. Convert the amount to euros (€) for your own budget using your bank’s rate; NoorPath does not publish a fixed EUR price list. ${getCurrencyNote("online-quran-classes-france")}`,
     },
     {
       q: "What class times work after school in France?",
@@ -38,7 +38,7 @@ const EXTRA_LOCATION_FAQS: Record<string, Array<{ q: string; a: string }>> = {
     },
     {
       q: "How should Dutch families budget USD fees in euros (€)?",
-      a: `Use published USD plans (such as ${starterPlan.name} at $${starterPlan.monthlyPriceUsd} USD) and convert to € for household planning. Card FX fees may change the final euro amount. ${getCurrencyNote("online-quran-classes-netherlands")}`,
+      a: `Plans are charged in US dollars, and current fees are on the pricing page. Convert to € for household planning. Card FX fees may change the final euro amount. ${getCurrencyNote("online-quran-classes-netherlands")}`,
     },
     {
       q: "Can lessons fit around Dutch school and club activities?",
@@ -98,7 +98,7 @@ const EXTRA_LOCATION_FAQS: Record<string, Array<{ q: string; a: string }>> = {
     },
     {
       q: "How should New Zealand families budget USD fees in NZD?",
-      a: `Plans are published and charged in USD (for example the ${starterPlan.name} plan at $${starterPlan.monthlyPriceUsd} USD). Convert to NZD for household planning using your bank’s rate; NoorPath does not publish a fixed NZD price list. ${getCurrencyNote("online-quran-classes-new-zealand")}`,
+      a: `Plans are charged in US dollars, and current fees are on the pricing page. Convert to NZD for household planning using your bank’s rate; NoorPath does not publish a fixed NZD price list. ${getCurrencyNote("online-quran-classes-new-zealand")}`,
     },
   ],
   "online-quran-classes-sweden": [
@@ -112,7 +112,7 @@ const EXTRA_LOCATION_FAQS: Record<string, Array<{ q: string; a: string }>> = {
     },
     {
       q: "How do USD prices relate to euros (€) or kronor for Sweden?",
-      a: `NoorPath publishes USD plans (for example ${starterPlan.name} at $${starterPlan.monthlyPriceUsd} USD). Convert to € for optional Europe-wide comparison or expect SEK on some card statements after FX. ${getCurrencyNote("online-quran-classes-sweden")}`,
+      a: `Plans are charged in US dollars, and current fees are on the pricing page. Convert to € for optional Europe-wide comparison or expect SEK on some card statements after FX. ${getCurrencyNote("online-quran-classes-sweden")}`,
     },
     {
       q: "What times are typically requested in Sweden?",
@@ -208,7 +208,7 @@ const EXTRA_LOCATION_FAQS: Record<string, Array<{ q: string; a: string }>> = {
     },
     {
       q: "How should Kuwait families budget USD fees in KWD?",
-      a: `Plans are published and charged in USD (for example the ${starterPlan.name} plan at $${starterPlan.monthlyPriceUsd} USD). Convert to Kuwaiti dinars for household planning using your bank’s rate; NoorPath does not publish a fixed KWD price list. ${getCurrencyNote("online-quran-classes-kuwait")}`,
+      a: `Plans are charged in US dollars, and current fees are on the pricing page. Convert to Kuwaiti dinars for household planning using your bank’s rate; NoorPath does not publish a fixed KWD price list. ${getCurrencyNote("online-quran-classes-kuwait")}`,
     },
   ],
   "online-quran-classes-qatar": [
@@ -226,7 +226,7 @@ const EXTRA_LOCATION_FAQS: Record<string, Array<{ q: string; a: string }>> = {
     },
     {
       q: "How should Qatar families budget USD fees in QAR?",
-      a: `Plans are published and charged in USD (for example the ${starterPlan.name} plan at $${starterPlan.monthlyPriceUsd} USD). Convert to Qatari riyals for household planning using your bank’s rate; NoorPath does not publish a fixed QAR price list. ${getCurrencyNote("online-quran-classes-qatar")}`,
+      a: `Plans are charged in US dollars, and current fees are on the pricing page. Convert to Qatari riyals for household planning using your bank’s rate; NoorPath does not publish a fixed QAR price list. ${getCurrencyNote("online-quran-classes-qatar")}`,
     },
   ],
   "online-quran-classes-usa": [
@@ -278,7 +278,7 @@ const EXTRA_LOCATION_FAQS: Record<string, Array<{ q: string; a: string }>> = {
     },
     {
       q: "How should Canadian families budget USD fees in CAD?",
-      a: `Plans are published and charged in USD (for example the ${starterPlan.name} plan at $${starterPlan.monthlyPriceUsd} USD). Convert to Canadian dollars for household planning using your bank’s rate; NoorPath does not publish a fixed CAD price list. ${getCurrencyNote("online-quran-classes-canada")}`,
+      a: `Plans are charged in US dollars, and current fees are on the pricing page. Convert to Canadian dollars for household planning using your bank’s rate; NoorPath does not publish a fixed CAD price list. ${getCurrencyNote("online-quran-classes-canada")}`,
     },
   ],
   // ── Phase B: template-heavy Asia / Africa hubs (unique EXTRA FAQs only) ──
@@ -321,7 +321,7 @@ const EXTRA_LOCATION_FAQS: Record<string, Array<{ q: string; a: string }>> = {
     },
     {
       q: "How should Indian families budget USD fees in INR?",
-      a: `Plans are published and charged in USD (for example the ${starterPlan.name} plan at $${starterPlan.monthlyPriceUsd} USD). Convert to INR for household planning using your bank’s rate; NoorPath does not publish a fixed INR price list. ${getCurrencyNote("online-quran-classes-india")}`,
+      a: `Plans are charged in US dollars, and current fees are on the pricing page. Convert to INR for household planning using your bank’s rate; NoorPath does not publish a fixed INR price list. ${getCurrencyNote("online-quran-classes-india")}`,
     },
   ],
   "online-quran-classes-pakistan": [
@@ -353,7 +353,7 @@ const EXTRA_LOCATION_FAQS: Record<string, Array<{ q: string; a: string }>> = {
     },
     {
       q: "How should Malaysian families read USD prices in ringgit (MYR)?",
-      a: `Plans are published and charged in USD (for example the ${starterPlan.name} plan at $${starterPlan.monthlyPriceUsd} USD). Convert to MYR for budgeting; NoorPath does not publish a fixed MYR price list. ${getCurrencyNote("online-quran-classes-malaysia")}`,
+      a: `Plans are charged in US dollars, and current fees are on the pricing page. Convert to MYR for budgeting; NoorPath does not publish a fixed MYR price list. ${getCurrencyNote("online-quran-classes-malaysia")}`,
     },
   ],
   "online-quran-classes-bangladesh": [
@@ -395,7 +395,7 @@ const EXTRA_LOCATION_FAQS: Record<string, Array<{ q: string; a: string }>> = {
     },
     {
       q: "How should Singapore families budget USD fees in SGD?",
-      a: `Plans are published and charged in USD (for example the ${starterPlan.name} plan at $${starterPlan.monthlyPriceUsd} USD). Convert to SGD for household planning; NoorPath does not publish a fixed SGD price list. ${getCurrencyNote("online-quran-classes-singapore")}`,
+      a: `Plans are charged in US dollars, and current fees are on the pricing page. Convert to SGD for household planning; NoorPath does not publish a fixed SGD price list. ${getCurrencyNote("online-quran-classes-singapore")}`,
     },
   ],
   "online-quran-classes-turkey": [
@@ -443,7 +443,7 @@ const EXTRA_LOCATION_FAQS: Record<string, Array<{ q: string; a: string }>> = {
     },
     {
       q: "How should Spanish families budget USD fees in euros (€)?",
-      a: `Plans are published and charged in USD (for example the ${starterPlan.name} plan at $${starterPlan.monthlyPriceUsd} USD). Convert to euros (€) for household planning using your bank’s rate; NoorPath does not publish a fixed EUR price list. ${getCurrencyNote("online-quran-classes-spain")}`,
+      a: `Plans are charged in US dollars, and current fees are on the pricing page. Convert to euros (€) for household planning using your bank’s rate; NoorPath does not publish a fixed EUR price list. ${getCurrencyNote("online-quran-classes-spain")}`,
     },
   ],
   "online-quran-classes-hong-kong": [
@@ -473,7 +473,7 @@ const EXTRA_LOCATION_FAQS: Record<string, Array<{ q: string; a: string }>> = {
     },
     {
       q: "How should Hong Kong families budget USD fees in HKD?",
-      a: `Plans are published and charged in USD (for example the ${starterPlan.name} plan at $${starterPlan.monthlyPriceUsd} USD). Convert to HKD for household planning using your bank’s rate; NoorPath does not publish a fixed HKD price list. ${getCurrencyNote("online-quran-classes-hong-kong")}`,
+      a: `Plans are charged in US dollars, and current fees are on the pricing page. Convert to HKD for household planning using your bank’s rate; NoorPath does not publish a fixed HKD price list. ${getCurrencyNote("online-quran-classes-hong-kong")}`,
     },
   ],
   "online-quran-classes-nigeria": [
@@ -511,7 +511,7 @@ const EXTRA_LOCATION_FAQS: Record<string, Array<{ q: string; a: string }>> = {
     },
     {
       q: "How should Nigerian families budget USD fees in NGN?",
-      a: `Plans are published and charged in USD (for example the ${starterPlan.name} plan at $${starterPlan.monthlyPriceUsd} USD). Convert to NGN for household planning using your bank’s rate; NoorPath does not publish a fixed naira price list. ${getCurrencyNote("online-quran-classes-nigeria")}`,
+      a: `Plans are charged in US dollars, and current fees are on the pricing page. Convert to NGN for household planning using your bank’s rate; NoorPath does not publish a fixed naira price list. ${getCurrencyNote("online-quran-classes-nigeria")}`,
     },
   ],
   "online-quran-classes-australia": [
@@ -545,7 +545,7 @@ const EXTRA_LOCATION_FAQS: Record<string, Array<{ q: string; a: string }>> = {
     },
     {
       q: "How should Australian families budget USD fees in AUD?",
-      a: `Plans are published and charged in USD (for example the ${starterPlan.name} plan at $${starterPlan.monthlyPriceUsd} USD). Convert to AUD for household planning using your bank’s rate; NoorPath does not publish a fixed AUD price list. ${getCurrencyNote("online-quran-classes-australia")}`,
+      a: `Plans are charged in US dollars, and current fees are on the pricing page. Convert to AUD for household planning using your bank’s rate; NoorPath does not publish a fixed AUD price list. ${getCurrencyNote("online-quran-classes-australia")}`,
     },
   ],
   "online-quran-classes-south-africa": [
@@ -559,7 +559,7 @@ const EXTRA_LOCATION_FAQS: Record<string, Array<{ q: string; a: string }>> = {
     },
     {
       q: "How should South African families budget USD fees in rand (ZAR)?",
-      a: `Plans are published and charged in USD (for example the ${starterPlan.name} plan at $${starterPlan.monthlyPriceUsd} USD). Convert to ZAR for budgeting; NoorPath does not publish a fixed ZAR price list. ${getCurrencyNote("online-quran-classes-south-africa")}`,
+      a: `Plans are charged in US dollars, and current fees are on the pricing page. Convert to ZAR for budgeting; NoorPath does not publish a fixed ZAR price list. ${getCurrencyNote("online-quran-classes-south-africa")}`,
     },
   ],
 };
@@ -571,7 +571,7 @@ export function getLocationFaqs(loc: Location) {
   const standard = [
     {
       q: `How do online Quran classes work in ${loc.country}?`,
-      a: `NoorPath Academy offers live 1-on-1 online Quran classes for learners in ${loc.country} via Zoom or Google Meet. Request a weekly schedule in ${loc.timezone}; tutor and time availability are confirmed after matching. The ${TRIAL.classes} ${TRIAL.durationMinutes}-minute trial sessions are free and do not require a credit card.`,
+      a: `NoorPath Academy offers live 1-on-1 online Quran classes for learners in ${loc.country} via Zoom or Google Meet. Request a weekly schedule in ${loc.timezone}; tutor and time availability are confirmed after matching. Your three 30-minute trial sessions are free and do not require a credit card.`,
     },
     {
       q: `How can I choose an online Quran academy in ${loc.country}?`,
@@ -579,7 +579,7 @@ export function getLocationFaqs(loc: Location) {
     },
     {
       q: `How much do online Quran classes cost in ${loc.country}?`,
-      a: `The ${starterPlan.name} plan is $${starterPlan.monthlyPriceUsd} USD per month for ${starterPlan.sessionsPerMonth} ${starterPlan.sessionMinutes}-minute sessions. The ${TRIAL.classes} ${TRIAL.durationMinutes}-minute trial sessions are free, with no credit card required. Published family discounts are ${familyDiscountSummary}. ${currencyNote}`,
+      a: `Plans are monthly and depend on how many lessons you take each week. Current fees are on the pricing page. Your three 30-minute trial sessions are free, with no credit card required. Published family discounts are ${familyDiscountSummary}. ${currencyNote}`,
     },
     {
       q: `What time are the Quran classes held in ${loc.country}?`,
@@ -619,7 +619,7 @@ export function getLocationSeoParagraphs(loc: Location): string[] {
       `Request a suitable morning, after-school, evening, or weekend window in ${loc.timezone}. Exact tutor and recurring-time availability is confirmed after matching.`,
     market?.schedulingGuidance ??
       `Scheduling requests are handled in ${loc.timezone}, with exact availability confirmed after matching.`,
-    `NoorPath offers Noorani Qaida, Tajweed, Quran memorisation (Hifz), Arabic language, Islamic studies, and daily duas through online lessons. The ${starterPlan.name} plan is $${starterPlan.monthlyPriceUsd} USD per month, and the ${TRIAL.classes} ${TRIAL.durationMinutes}-minute trial sessions are free, with no credit card required.`,
+    `NoorPath offers Noorani Qaida, Tajweed, Quran memorisation (Hifz), Arabic language, Islamic studies, and daily duas through online lessons. Plans are monthly, and you start with 3 free 30-minute trial sessions with no credit card required.`,
     getCurrencyNote(loc.slug),
     `Learners in ${loc.country} can request female tutor options, one-to-one lessons, and family pricing. Published sibling discounts are ${familyDiscountSummary}. NoorPath operates online and does not imply a physical branch or established local customer base in ${loc.country}.`,
   ];

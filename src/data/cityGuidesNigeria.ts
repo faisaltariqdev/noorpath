@@ -230,7 +230,7 @@ export const cityGuidesNigeria: Record<string, CityGuideContent> = {
           "Remote video lessons only",
           "No Port Harcourt campus or home visits",
           "WAT matching after your request",
-          "Free 30-minute trial — no credit card",
+          "3 free 30-minute trials — no credit card",
         ],
       },
       {

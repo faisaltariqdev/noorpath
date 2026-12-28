@@ -18,7 +18,7 @@ export const revalidate = false;
 
 export const metadata: Metadata = {
   title: { absolute: "Online Quran Classes by Country | NoorPath" },
-  description: `Explore online Quran class guides for ${PRIORITY_MARKETS.length} priority markets and ${locations.length} country hubs. Request live one-to-one lessons in your local timezone.`,
+  description: `Find your country&apos;s online Quran class guide. Live one-to-one lessons in your local time, with 3 free 30-minute trial sessions.`,
   keywords: [
     "online quran classes usa", "online quran classes uk", "online quran classes canada",
     "online quran classes australia", "learn quran online worldwide", "quran teacher online",
@@ -47,7 +47,7 @@ const faqs = [
   { q: "Are online Quran classes available in the UK?", a: "You can request GMT or BST lessons for a learner in the UK. After-school and weekend preferences are subject to tutor matching. See our UK Quran classes page for local scheduling context." },
   { q: "Can I learn Quran online if I live in the USA?", a: "You can request EST, CST, MST or PST lessons from anywhere in the USA. Evening and weekend preferences are subject to tutor matching. See our USA online Quran classes page for more." },
   { q: "Can I request a female Quran teacher?", a: "Yes. Request a female tutor when booking your trial; tutor and timezone availability are confirmed after matching." },
-  { q: "Is there a free trial for international students?", a: `Yes. The trial is ${TRIAL.durationMinutes} minutes, costs $${TRIAL.price}, and does not require a credit card. ${TRIAL.availabilityNote}` },
+  { q: "Is there a free trial for international students?", a: `Yes. You get 3 free 30-minute trial sessions, with no credit card. ${TRIAL.availabilityNote}` },
 ];
 
 const priorityLocations = orderByMarketPriority(
@@ -145,7 +145,7 @@ export default function LocationsPage() {
           {/* Priority country cards */}
           <div style={{ textAlign: "center", marginBottom: 32 }}>
             <span className="section-eyebrow"><Globe size={13} style={{ display: "inline", verticalAlign: "middle", marginRight: 4 }} /> Priority Country Guides</span>
-            <h2 className="section-title">Local Planning for <em className="accent">Priority Markets</em></h2>
+            <h2 className="section-title">Choose Your <em className="accent">Country</em></h2>
             <p className="section-desc center">
               These guides lead with local timezone, language and billing context. NoorPath teaches online; listing a country or city does not indicate a physical branch or established local customer base.
             </p>
@@ -175,7 +175,7 @@ export default function LocationsPage() {
             <span className="section-eyebrow">Additional Existing Guides</span>
             <h2 className="section-title">Other <em className="accent">Country Guides</em></h2>
             <p className="section-desc center">
-              These existing pages remain available in natural English with local-time scheduling guidance. They are supporting guides, not claims of local premises.
+              Each guide shows lesson times in your local time zone. NoorPath teaches online only.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
@@ -286,7 +286,7 @@ export default function LocationsPage() {
               "Morning, evening, or weekend scheduling requests",
               "Monthly plans by number of weekly lessons",
               `Sibling discounts: ${FAMILY_DISCOUNTS.map(({ siblings, discountPercent }) => `${siblings} ${discountPercent}%`).join(" · ")}`,
-              `${TRIAL.durationMinutes}-minute trial — $${TRIAL.price}, no credit card`,
+              `3 free 30-minute trials, no credit card`,
               "Qaida, Tajweed, Hifz, Arabic, and Islamic Studies options",
             ].map((item) => (
               <div key={item} style={{ display: "flex", gap: 10, alignItems: "flex-start", background: "var(--ivory)", border: "1px solid var(--border)", borderRadius: 12, padding: "14px 18px" }}>

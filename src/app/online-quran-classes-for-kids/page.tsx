@@ -1039,7 +1039,7 @@ export default function OnlineQuranClassesForKidsPage() {
 
               <div style={{ display: "grid", gap: 10, marginBottom: 28 }}>
                 {[
-                  `3 free 30-minute private lessons ($0 charge, no card)`,
+                  `3 free 30-minute private lessons (no charge, no card)`,
                   "Male & female Quran teachers available",
                   "Scheduled in your local timezone around school hours",
                   `Sibling discounts from ${FAMILY_DISCOUNTS[0].discountPercent}% to ${FAMILY_DISCOUNTS[2].discountPercent}%`,

@@ -44,9 +44,9 @@ export const highDemandGapBlogContent: Record<string, { style: string; content: 
           </div>
 
           <div class="stat-row">
-            <div class="stat-pill"><strong>1× / week</strong><span>${starter.name}: ${starter.sessionsPerWeek}× · ${starter.sessionMinutes} min · $${starter.monthlyPriceUsd}/mo</span></div>
-            <div class="stat-pill"><strong>2× / week</strong><span>${standard.name}: ${standard.sessionsPerWeek}× · ${standard.sessionMinutes} min · $${standard.monthlyPriceUsd}/mo</span></div>
-            <div class="stat-pill"><strong>4× / week</strong><span>${intensive.name}: ${intensive.sessionsPerWeek}× · ${intensive.sessionMinutes} min · $${intensive.monthlyPriceUsd}/mo</span></div>
+            <div class="stat-pill"><strong>1× / week</strong><span>${starter.name}: ${starter.sessionsPerWeek}× · ${starter.sessionMinutes} min</span></div>
+            <div class="stat-pill"><strong>2× / week</strong><span>${standard.name}: ${standard.sessionsPerWeek}× · ${standard.sessionMinutes} min</span></div>
+            <div class="stat-pill"><strong>4× / week</strong><span>${intensive.name}: ${intensive.sessionsPerWeek}× · ${intensive.sessionMinutes} min</span></div>
           </div>
 
           <h2 id="decision-rule">The decision rule that beats “as many as possible”</h2>
@@ -88,10 +88,10 @@ export const highDemandGapBlogContent: Record<string, { style: string; content: 
             <li>Busy households rebuilding consistency after failed intensive packages</li>
             <li>Adults returning after years away who need confidence before intensity</li>
           </ul>
-          <p>The ${starter.name} plan publishes ${starter.sessionsPerWeek}× weekly (${starter.sessionsPerMonth} sessions/month) at ${starter.sessionMinutes} minutes for $${starter.monthlyPriceUsd} USD. Pair it with honest home practice or progress stalls — live time alone cannot carry the week.</p>
+          <p>The ${starter.name} plan publishes ${starter.sessionsPerWeek}× weekly (${starter.sessionsPerMonth} sessions/month) at 30 minutes each. Pair it with honest home practice or progress stalls — live time alone cannot carry the week.</p>
 
           <h2 id="intensive">When 3–4 classes per week makes sense</h2>
-          <p>Higher frequency suits learners with a clear Hifz pathway, stable reading foundations, and a household that can protect revision. The ${intensive.name} plan publishes ${intensive.sessionsPerWeek}× weekly (${intensive.sessionsPerMonth}/month) at ${intensive.sessionMinutes} minutes for $${intensive.monthlyPriceUsd} USD.</p>
+          <p>Higher frequency suits learners with a clear Hifz pathway, stable reading foundations, and a household that can protect revision. The ${intensive.name} plan publishes ${intensive.sessionsPerWeek}× weekly (${intensive.sessionsPerMonth}/month) at 30 minutes each.</p>
           <div class="gold-box">
             <strong>Warning:</strong> Do not buy intensive frequency to relieve parental guilt. If the child already resists short lessons, more live hours usually worsen dread. Fix placement, tutor rapport and session length first — then scale frequency.
           </div>
@@ -165,9 +165,9 @@ export const highDemandGapBlogContent: Record<string, { style: string; content: 
 
           <h2 id="published">How NoorPath session lengths map to plans</h2>
           <ul>
-            <li><strong>${starter.name}</strong> — ${starter.sessionMinutes} minutes · ${starter.sessionsPerWeek}×/week · $${starter.monthlyPriceUsd} USD/month</li>
-            <li><strong>${standard.name}</strong> — ${standard.sessionMinutes} minutes · ${standard.sessionsPerWeek}×/week · $${standard.monthlyPriceUsd} USD/month</li>
-            <li><strong>${intensive.name}</strong> — ${intensive.sessionMinutes} minutes · ${intensive.sessionsPerWeek}×/week · $${intensive.monthlyPriceUsd} USD/month</li>
+            <li><strong>${starter.name}</strong> — ${starter.sessionMinutes} minutes · ${starter.sessionsPerWeek}×/week</li>
+            <li><strong>${standard.name}</strong> — ${standard.sessionMinutes} minutes · ${standard.sessionsPerWeek}×/week</li>
+            <li><strong>${intensive.name}</strong> — ${intensive.sessionMinutes} minutes · ${intensive.sessionsPerWeek}×/week</li>
           </ul>
           <p>Choose length and frequency together. A 60-minute lesson four times weekly is a different product from a 30-minute weekly start. See <a href="/blog/how-many-quran-classes-per-week">how many Quran classes per week</a>.</p>
 

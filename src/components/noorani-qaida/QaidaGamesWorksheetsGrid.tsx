@@ -31,7 +31,7 @@ export const ALL_QAIDA_RESOURCES: QaidaResourceItem[] = [
     title: "Arabic Letters Tracing Worksheet",
     href: "/noorani-qaida/worksheets/arabic-letters-tracing",
     category: "Worksheet",
-    description: "Free printable handwriting practice for all 28 Arabic letters with stroke arrows.",
+    description: "Free printable handwriting practice for 8 Arabic letters.",
   },
   {
     title: "Noorani Qaida Harakat Worksheet",

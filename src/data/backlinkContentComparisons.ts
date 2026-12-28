@@ -159,8 +159,8 @@ export const backlinkContentComparisons: Record<
     <p>The comparison uses practical dimensions that a learner or parent can inspect: feedback, interaction, practice opportunity, scheduling, total cost questions, safety, privacy, accessibility and learner independence. It does not present invented statistics, reviews, credentials or local claims. General educational principles should not be treated as Quran-specific outcome research. Individual progress remains variable.</p>
   </div>
 
-  <h2>Related guidance and commercial option</h2>
-  <p>Readers evaluating remote tuition can review NoorPath’s commercial overview of <a href="/online-quran-classes">online Quran classes</a>. That page describes a provider option and should be assessed with the same questions used here; inclusion is not a finding that it is best for every learner.</p>
+  <h2>Related guides and lessons</h2>
+  <p>NoorPath offers live <a href="/online-quran-classes">online Quran classes</a>. Use the same questions on this page to judge us.</p>
   <ul>
     <li><a href="/blog/online-quran-class-setup">Online Quran Class Setup</a> — a practical device, audio, privacy and study-space guide.</li>
     <li><a href="/blog/tajweed-learning-format-comparison">Tajweed Learning Format Comparison</a> — a narrower comparison focused on live correction and Tajweed practice.</li>
@@ -170,7 +170,7 @@ export const backlinkContentComparisons: Record<
 
   <h2>Citation and sharing guidance</h2>
   <p>You may link to this page when explaining the trade-offs among Quran learning formats. When quoting, preserve the qualification that no method is universally best and that features must be verified for the specific service. Suggested citation: <cite>NoorPath Academy, “Quran Learning Method Comparisons,” updated 15 July 2026, https://www.noorpath.online/blog/quran-learning-method-comparisons.</cite></p>
-  <p>For screenshots or extracts, include the page title, URL and access date. Do not detach a table cell from its verification questions, present a possible strength as a guaranteed feature, or imply that this page evaluated a named local provider. Commercial pages linked above should be labelled as provider information rather than independent evidence.</p>
+  <p>For screenshots or extracts, include the page title, URL and access date. Do not detach a table cell from its verification questions, present a possible strength as a guaranteed feature, or imply that this page evaluated a named local provider. </p>
 </article>
 `,
   },
@@ -318,8 +318,8 @@ export const backlinkContentComparisons: Record<
     <p>No research statistic, review score, local availability claim or tutor credential has been created for this comparison. Features vary substantially within each category. Live feedback may reveal an issue that a fixed recording cannot respond to, but that distinction does not guarantee progress, teaching quality, a suitable tutor or an available timetable. Verify current facts directly and seek qualified guidance for questions beyond this resource’s scope.</p>
   </div>
 
-  <h2>Related guidance and commercial option</h2>
-  <p>Readers considering remote live teaching may review NoorPath’s commercial page about how to <a href="/learn-tajweed-online">learn Tajweed online</a>. Treat it as provider information and evaluate its current tutor arrangement, schedule, terms and trial against this checklist; the link is not a conclusion that NoorPath suits every learner.</p>
+  <h2>Related guides and lessons</h2>
+  <p>NoorPath offers live lessons: see how to <a href="/learn-tajweed-online">learn Tajweed online</a>. Use this checklist to judge us too.</p>
   <ul>
     <li><a href="/blog/quran-pronunciation-troubleshooting">Quran Pronunciation Troubleshooting</a> — a practical process for isolating a difficulty and taking uncertainty to a suitable teacher.</li>
     <li><a href="/blog/quran-learning-method-comparisons">Quran Learning Method Comparisons</a> — a broader comparison including one-to-one, groups, local settings, apps and self-study.</li>
@@ -329,7 +329,7 @@ export const backlinkContentComparisons: Record<
 
   <h2>Citation and sharing guidance</h2>
   <p>You may cite or share this page as a comparison framework. Preserve its central qualification: responsive live feedback can identify individual issues that a fixed recording cannot, but no format or tutor is promised to produce a particular outcome. Suggested citation: <cite>NoorPath Academy, “Tajweed Learning Format Comparison,” updated 15 July 2026, https://www.noorpath.online/blog/tajweed-learning-format-comparison.</cite></p>
-  <p>When reproducing a table or excerpt, include the title, URL and access date. Keep possible strengths alongside limitations and verification questions. Do not use this page to claim that a named app is inaccurate, that a local institution is available or endorsed, or that NoorPath has a tutor for a particular time. Label linked commercial material as provider information rather than independent evidence.</p>
+  <p>When reproducing a table or excerpt, include the title, URL and access date. Keep possible strengths alongside limitations and verification questions. Do not use this page to claim that a named app is inaccurate, that a local institution is available or endorsed, or that NoorPath has a tutor for a particular time. </p>
 </article>
 `,
   },

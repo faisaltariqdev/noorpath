@@ -68,7 +68,7 @@ export default function TripleGuaranteeBadge() {
           Learn with 100% Peace of Mind & Confidence
         </h3>
         <p style={{ color: "var(--muted)", fontSize: "0.88rem", lineHeight: 1.5 }}>
-          We remove all risk so you can focus entirely on your child&apos;s spiritual and Quranic progress.
+          Try 3 lessons free, change tutor if it is not a fit, and ask for a full refund within 7 days of your first paid class.
         </p>
       </div>
 

@@ -178,7 +178,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <p>No. While it is central to Salah, Muslims also say it in the Adhan, on Eid, during dhikr after prayer, when seeing something amazing, and in any moment of glorifying Allah.</p>
           </details>
           <details class="faq-acc"><summary>How can children learn daily Islamic phrases and prayers?<span>+</span></summary>
-            <p>NoorPath Academy provides interactive one-on-one classes in Noorani Qaida and Salah memorization with experienced native tutors.</p>
+            <p>NoorPath Academy provides interactive one-on-one classes in Noorani Qaida and Salah memorization with experienced male and female tutors.</p>
           </details>
 
           <div class="highlight-box">
@@ -1179,7 +1179,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
   },
   "darood-sharif": {
     style: ISLAMIC_STYLE,
-    content: `<p class="answer-box" id="what-is"><strong>Darood Sharif</strong> means asking Allah to bless the Prophet Muhammad ﷺ. The Quran calls on believers to send blessings and greetings in <a href="https://quran.com/33/56">Al-Ahzab 33:56</a>. One form commonly learned for prayer is Darood Ibrahim.</p>
+    content: `<p class="answer-box" id="what-is"><strong>Darood Sharif</strong>, also written Durood Sharif, means asking Allah to bless the Prophet Muhammad ﷺ. The Quran calls on believers to send blessings and greetings in <a href="https://quran.com/33/56">Al-Ahzab 33:56</a>. One form commonly learned for prayer is Darood Ibrahim.</p>
           <p>Do the two halves sound so similar that you repeat the first? Listen for the change from <em>ṣalli</em> to <em>bārik</em>. Place a finger at each opening as you read. <a href="https://sunnah.com/bukhari:3370">Sahih al-Bukhari 3370</a> records a version of this prayer. Different narrations have small differences in wording.</p>
 
           <h2 id="darood-ibrahim">Darood Ibrahim (recited in Salah)</h2>
@@ -1682,15 +1682,15 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <h2 id="cost">How much do online Quran classes cost in the UK?</h2>
-          <p>Pricing depends on how many lessons per week your child takes. Here is a realistic 2026 guide for UK families:</p>
+          <p>The fee depends on how many lessons your child takes each week. These are NoorPath's plans:</p>
 
           <table class="np-table">
             <thead>
-              <tr><th>Plan</th><th>Lessons / week</th><th>Typical UK cost</th><th>Best for</th></tr>
+              <tr><th>Plan</th><th>Lessons / week</th><th>Best for</th></tr>
             </thead>
             <tbody>
-              ${PRICING_PLANS.map((plan) => `<tr><td>${plan.name}</td><td>${plan.sessionsPerWeek}</td><td>$${plan.monthlyPriceUsd} USD / month</td><td>${plan.sessionMinutes}-minute 1-on-1 sessions</td></tr>`).join("")}
-              <tr><td>Family discounts</td><td>Multiple siblings</td><td>${FAMILY_DISCOUNTS.map(({ siblings, discountPercent }) => `${siblings}: ${discountPercent}%`).join(" · ")}</td><td>Published sibling pricing</td></tr>
+              ${PRICING_PLANS.map((plan) => `<tr><td>${plan.name}</td><td>${plan.sessionsPerWeek}</td><td>${plan.sessionMinutes}-minute 1-on-1 sessions</td></tr>`).join("")}
+              <tr><td>Family discounts</td><td>Multiple siblings</td><td>${FAMILY_DISCOUNTS.map(({ siblings, discountPercent }) => `${siblings}: ${discountPercent}%`).join(" · ")}</td></tr>
             </tbody>
           </table>
 
@@ -1773,7 +1773,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <details class="faq-acc">
             <summary>How much do online Quran classes cost in the UK? <span>+</span></summary>
-            <p>NoorPath's ${PRICING_PLANS[0].name} plan is $${PRICING_PLANS[0].monthlyPriceUsd} USD/month for ${PRICING_PLANS[0].sessionsPerMonth} ${PRICING_PLANS[0].sessionMinutes}-minute sessions. Published sibling discounts are ${FAMILY_DISCOUNTS.map(({ siblings, discountPercent }) => `${siblings}: ${discountPercent}%`).join(", ")}. The ${TRIAL.classes} ${TRIAL.durationMinutes}-minute trial sessions are free and do not require a credit card.</p>
+            <p>NoorPath's ${PRICING_PLANS[0].name} plan is four ${PRICING_PLANS[0].sessionMinutes}-minute sessions a month. See the <a href="/pricing">pricing page</a> for current fees. Published sibling discounts are ${FAMILY_DISCOUNTS.map(({ siblings, discountPercent }) => `${siblings}: ${discountPercent}%`).join(", ")}. Your three 30-minute trial sessions are free and do not require a credit card.</p>
           </details>
 
           <details class="faq-acc">
@@ -1818,7 +1818,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <details class="faq-acc">
             <summary>How do I book a free trial Quran class in the UK? <span>+</span></summary>
-            <p>Booking takes two minutes: <a href="/online-quran-classes-for-kids">visit the free trial page</a>, choose a UK-friendly time, tell us your child's age and whether you'd like a male or female tutor, and we'll confirm your free 30-minute session. No credit card and no obligation to continue.</p>
+            <p>Booking takes two minutes: <a href="/online-quran-classes-for-kids">visit the free trial page</a>, choose a UK-friendly time, tell us your child's age and whether you'd like a male or female tutor, and we'll confirm your first free 30-minute session. No credit card and no obligation to continue.</p>
           </details>`,
   },
   "islamic-phrases-meaning": {
@@ -1845,7 +1845,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
     content: `<p>Every day, Muslims around the world use beautiful Arabic phrases — to praise Allah, express gratitude, greet one another, and remember Him in moments of joy and difficulty. If you have ever wondered what <strong>Alhamdulillah</strong>, <strong>Subhanallah</strong> or <strong>JazakAllah Khair</strong> actually mean, this is your complete reference. For a structured way to teach children all of these phrases, explore <a href="/online-quran-classes-for-kids">online Quran classes for kids</a>.</p>
 
           <div class="highlight-box">
-            <strong>Quick answer:</strong> The most common Islamic phrases are <strong>Bismillah</strong> (in the name of Allah), <strong>Alhamdulillah</strong> (all praise to Allah), <strong>Subhanallah</strong> (glory be to Allah), <strong>Allahu Akbar</strong> (Allah is the Greatest), <strong>Mashallah</strong> (what Allah has willed), <strong>Inshallah</strong> (if Allah wills), and <strong>JazakAllah Khair</strong> (may Allah reward you). Below are 30 phrases with Arabic, meaning and when to say each.</p>
+            <strong>Quick answer:</strong> The most common Islamic phrases are <strong>Bismillah</strong> (in the name of Allah), <strong>Alhamdulillah</strong> (all praise to Allah), <strong>Subhanallah</strong> (glory be to Allah), <strong>Allahu Akbar</strong> (Allah is the Greatest), <strong>Mashallah</strong> (what Allah has willed), <strong>Inshallah</strong> (if Allah wills), and <strong>JazakAllah Khair</strong> (may Allah reward you). Below are 14 phrases with Arabic, meaning and when to say each.</p>
           </div>
 
           <p>This guide is a hub — each phrase links to a full in-depth article with pronunciation, Quranic references, benefits and common mistakes.</p>
@@ -2052,7 +2052,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div style="background:linear-gradient(135deg,#0a3d28,var(--emerald));border-radius:16px;padding:32px;text-align:center;margin:44px 0;">
             <h3 style="font-family:var(--font-playfair),serif;color:#fff;font-size:1.6rem;margin-bottom:12px;">Learn to Recite &amp; Understand the Quran</h3>
-            <p style="color:rgba(255,255,255,.82);margin-bottom:24px;line-height:1.7;max-width:560px;margin-left:auto;margin-right:auto;">Deepen your connection with Allah — learn Quran and Arabic with an experienced tutor. Free 30-minute trial, no credit card.</p>
+            <p style="color:rgba(255,255,255,.82);margin-bottom:24px;line-height:1.7;max-width:560px;margin-left:auto;margin-right:auto;">Deepen your connection with Allah — learn Quran and Arabic with an experienced tutor. 3 free 30-minute trials, no credit card.</p>
             <a href="/free-quran-classes-online" style="background:var(--gold);color:var(--charcoal);font-weight:700;padding:13px 28px;border-radius:10px;text-decoration:none;font-size:.95rem;">Start 3 Free Trial Sessions →</a>
           </div>
 
@@ -3560,7 +3560,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div class="highlight-box" style="margin-top:32px;">
             <strong>Learn Asmaul Husna, Tajweed &amp; Quran at NoorPath Academy</strong><br>
-            NoorPath Academy matches students of all ages with experienced native tutors for 1-on-1 personalized lessons. Build strong Quranic foundations in our <a href="/courses/noorani-qaida-online" style="color:var(--emerald);font-weight:700;">Noorani Qaida course</a>, refine your pronunciation with <a href="/courses/tajweed-classes-online" style="color:var(--emerald);font-weight:700;">Tajweed classes online</a>, or explore our comprehensive <a href="/courses/islamic-studies-online" style="color:var(--emerald);font-weight:700;">Islamic Studies classes</a>.<br><br>
+            NoorPath Academy matches students of all ages with experienced male and female tutors for 1-on-1 personalized lessons. Build strong Quranic foundations in our <a href="/courses/noorani-qaida-online" style="color:var(--emerald);font-weight:700;">Noorani Qaida course</a>, refine your pronunciation with <a href="/courses/tajweed-classes-online" style="color:var(--emerald);font-weight:700;">Tajweed classes online</a>, or explore our comprehensive <a href="/courses/islamic-studies-online" style="color:var(--emerald);font-weight:700;">Islamic Studies classes</a>.<br><br>
             <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Start with 3 free trial sessions →</a> &nbsp;|&nbsp;
             <a href="/online-quran-classes-for-kids" style="color:var(--emerald);font-weight:700;">Quran classes for kids →</a> &nbsp;|&nbsp;
             <a href="/hifz-quran-online" style="color:var(--emerald);font-weight:700;">Online Hifz program →</a>
@@ -4141,7 +4141,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="highlight-box" style="margin-top:32px;">
-            <strong>Learn proper Quran recitation and Islamic knowledge at NoorPath Academy.</strong> Our native tutors teach the correct pronunciation of all Islamic phrases including istighfar, as well as Tajweed, Islamic Studies, and Quran for all ages. Start your journey with our <a href="/courses/noorani-qaida-online" style="color:var(--emerald);font-weight:700;">Noorani Qaida course</a>, master rules in <a href="/courses/tajweed-classes-online" style="color:var(--emerald);font-weight:700;">online Tajweed classes</a>, or enroll in the <a href="/hifz-quran-online" style="color:var(--emerald);font-weight:700;">online Hifz program</a>. <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Start with 3 free trial sessions →</a>
+            <strong>Learn proper Quran recitation and Islamic knowledge at NoorPath Academy.</strong> Our tutors teach the correct pronunciation of all Islamic phrases including istighfar, as well as Tajweed, Islamic Studies, and Quran for all ages. Start your journey with our <a href="/courses/noorani-qaida-online" style="color:var(--emerald);font-weight:700;">Noorani Qaida course</a>, master rules in <a href="/courses/tajweed-classes-online" style="color:var(--emerald);font-weight:700;">online Tajweed classes</a>, or enroll in the <a href="/hifz-quran-online" style="color:var(--emerald);font-weight:700;">online Hifz program</a>. <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Start with 3 free trial sessions →</a>
           </div>
         </div>
 
@@ -4575,7 +4575,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
     .benefit-num { min-width: 48px; height: 48px; border-radius: 12px; background: var(--emerald); color: #fff; font-size: 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
     .highlight-box { background: rgba(10,110,79,.06); border-left: 4px solid var(--emerald); border-radius: 8px; padding: 20px 24px; margin: 24px 0; }`,
     content: `<p>The way Muslim families worldwide access Quran education has changed dramatically. Online Quran classes — once considered a compromise — are now recognized as <strong>superior to traditional madrassa for most families</strong> in Western countries.</p>
-          <p>Here are 10 evidence-backed reasons why online Quran learning is the smart choice in 2026.</p>
+          <p>Here are the main reasons families choose online Quran lessons.</p>
 
           <div class="benefit-card">
             <div class="benefit-num">1</div>
@@ -4662,13 +4662,13 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <li>Ask what <strong>certification</strong> the tutor holds, and whether they have an Ijazah (permission to teach with a chain to the Prophet ﷺ)</li>
             <li>Both <strong>male and female tutors</strong> available</li>
             <li><strong>Free trial class</strong> before commitment</li>
-            <li>Regular <strong>progress reports</strong> to parents</li>
+            <li><strong>Progress updates</strong> parents can check</li>
             <li>Flexible scheduling with <strong>your time zone</strong></li>
             <li><strong>Family plans</strong> for multiple children</li>
           </ul>
 
           <div class="highlight-box">
-            NoorPath Academy meets all these criteria. <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Book 3 free trial sessions today</a> — no payment required. JazakAllah Khair.
+            Ask us the same questions. <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Book 3 free trial sessions today</a> — no payment required. JazakAllah Khair.
           </div>
         </div>
 
@@ -5127,10 +5127,10 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
     .dua-meaning { color: var(--muted); font-size: .92rem; }
     .dua-when { display:inline-block; background: rgba(10,110,79,.1); color: var(--emerald); border-radius: 20px; padding: 3px 12px; font-size: .82rem; font-weight: 600; margin-bottom: 12px; }`,
     content: `<p>Teaching children daily duas is one of the most practical and impactful forms of Islamic parenting. When a child learns to say <em>Bismillah</em> before eating, <em>Alhamdulillah</em> in gratitude, and duas before sleeping and waking — <strong>they grow up with Allah in their everyday life.</strong> For structured daily dua practice with a live tutor, explore <a href="/online-quran-classes-for-kids">online Quran classes for kids</a>.</p>
-          <p>This guide contains <strong>20 essential daily duas</strong> — with full Arabic text, easy transliteration, and English meaning — organized by when they are recited. Perfect for children aged 3–12.</p>
+          <p>This guide contains <strong>14 daily duas</strong> — with full Arabic text, easy transliteration, and English meaning — organized by when they are recited. Perfect for children aged 3–12.</p>
 
           <div class="highlight-box">
-            <strong>Teaching Tip:</strong> Don't try to teach all 20 duas at once. Pick 2–3 duas that apply to your child's daily routine and repeat them consistently for 2 weeks before adding new ones. Repetition is key — children learn duas fastest through daily practice, not memorization sessions.
+            <strong>Teaching Tip:</strong> Don't try to teach all 14 duas at once. Pick 2–3 duas that apply to your child's daily routine and repeat them consistently for 2 weeks before adding new ones. Repetition is key — children learn duas fastest through daily practice, not memorization sessions.
           </div>
 
           <h2>Duas for Morning</h2>
@@ -5791,7 +5791,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <li><strong>Tutor credentials:</strong> Ask either provider for the proposed tutor's relevant qualifications and teaching experience without assuming one format is superior.</li>
             <li><strong>No travel:</strong> Especially important in countries like Canada and UK where winter makes madrassa travel difficult.</li>
             <li><strong>Flexible scheduling:</strong> Classes at any time of day to fit around school, sports, and family life.</li>
-            <li><strong>Progress reports:</strong> Parents receive weekly written reports on their child's progress.</li>
+            <li><strong>Progress reports:</strong> Ask how, and how often, progress is shared with parents.</li>
           </ul>
 
           <h2>7. Common Mistakes Parents Make</h2>
@@ -5873,7 +5873,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
     </div>
 
     <p>Choosing an Islamic name for your baby is one of the most sacred responsibilities a Muslim parent carries. A name is not just an identity label — in Islam, it is a <strong>du'a (prayer)</strong>, a <strong>lifelong gift</strong>, and a connection to Islamic heritage that your child will carry until the Day of Judgment.</p>
-    <p>In 2026, Muslim parents around the world are searching for names that strike the perfect balance: spiritually rooted in the Quran and Sunnah, yet easy to pronounce globally and meaningful in the modern world. This guide covers over 200 names — classic Prophetic names, Quranic names, trending modern Islamic names, and rare gems with beautiful meanings.</p>
+    <p>In 2026, Muslim parents around the world are searching for names that strike the perfect balance: spiritually rooted in the Quran and Sunnah, yet easy to pronounce globally and meaningful in the modern world. This guide covers just over 100 names — classic Prophetic names, Quranic names, trending modern Islamic names, and rare gems with beautiful meanings.</p>
 
     <nav style="background:var(--ivory);border:1px solid var(--border);border-radius:12px;padding:20px 24px;margin:32px 0;">
       <h2 style="font-size:1rem;font-weight:700;color:var(--charcoal);margin-bottom:12px;">Table of Contents</h2>
@@ -5960,7 +5960,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
     <!-- BOY TRENDING -->
     <h2 id="boy-trending">Trending Muslim Boy Names 2026 <span class="trend-badge">HOT</span></h2>
-    <p>These names are surging in popularity in 2026 — combining modern sounds with deep Islamic meaning:</p>
+    <p>Modern names some parents choose:</p>
     <table class="name-table">
       <thead><tr><th>Name</th><th>Arabic</th><th>Meaning</th><th>Why Trending</th></tr></thead>
       <tbody>
@@ -6594,7 +6594,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <div class="highlight-box" style="margin-top:32px;">
-            <strong>Teach your children to say Mashallah naturally at NoorPath Academy.</strong> Our native tutors teach everyday Islamic phrases, manners (adab), and proper recitation. Build strong Quranic foundations in our <a href="/courses/noorani-qaida-online" style="color:var(--emerald);font-weight:700;">Noorani Qaida online course</a> or refine your pronunciation in <a href="/courses/tajweed-classes-online" style="color:var(--emerald);font-weight:700;">online Tajweed classes</a>. <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Book 3 free trial sessions today →</a>
+            <strong>Teach your children to say Mashallah naturally at NoorPath Academy.</strong> Our tutors teach everyday Islamic phrases, manners (adab), and proper recitation. Build strong Quranic foundations in our <a href="/courses/noorani-qaida-online" style="color:var(--emerald);font-weight:700;">Noorani Qaida online course</a> or refine your pronunciation in <a href="/courses/tajweed-classes-online" style="color:var(--emerald);font-weight:700;">online Tajweed classes</a>. <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Book 3 free trial sessions today →</a>
           </div>
         </div>
 
@@ -6639,7 +6639,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <strong>Why is it so important?</strong> NoorPath's beginner sequence presents 28 core Arabic letters, while some teaching traditions count Hamza separately. Each sound has an articulation point (Makhraj) in the mouth or throat. Noorani Qaida introduces these foundations before longer Quranic reading, with teacher correction used for uncertain pronunciation.
           </div>
 
-          <h2>What You Learn in Noorani Qaida — All 17 Lessons</h2>
+          <h2>What You Learn in Noorani Qaida</h2>
           <p>Noorani Qaida is divided into chapters (lessons). Here is a summary of what each stage covers:</p>
 
           <div class="lesson-card"><div class="lesson-num">1</div><div><strong>Arabic Alphabet (حروف تہجی):</strong> All 29 Arabic letters in their isolated form, learning the name and basic sound of each letter.</div></div>
@@ -6722,7 +6722,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
                   <div class="blog-card-header" style="padding:20px 24px;"><span class="blog-tag">Tajweed</span><div style="color:var(--white);font-weight:700;font-size:.95rem;margin-top:8px;">Tajweed Rules: The Complete Guide</div></div>
                   <div class="blog-card-body"><span class="read-more">Read <i class="fas fa-arrow-right ms-1"></i></span></div>
                 </div>
-              </a><p>Absolute beginners can also start from the hub page <a href="/online-quran-for-beginners">online Quran for beginners</a>.</p>
+              </a><p>Complete beginners can start with <a href="/online-quran-for-beginners">online Quran for beginners</a>.</p>
           `,
   },
   "signs-of-qiyamah": {
@@ -7690,7 +7690,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div style="background:linear-gradient(135deg,#0a3d28,var(--emerald));border-radius:16px;padding:32px;text-align:center;margin:44px 0;">
             <h3 style="font-family:var(--font-playfair),serif;color:#fff;font-size:1.5rem;margin-bottom:12px;">Recite Surah Yaseen with Correct Tajweed</h3>
-            <p style="color:rgba(255,255,255,.82);margin-bottom:24px;line-height:1.7;max-width:520px;margin-left:auto;margin-right:auto;">Live one-to-one lessons for kids and adults — Tajweed correction, Quran recitation, and optional Hifz. Free 30-minute trial, no credit card.</p>
+            <p style="color:rgba(255,255,255,.82);margin-bottom:24px;line-height:1.7;max-width:520px;margin-left:auto;margin-right:auto;">Live one-to-one lessons for kids and adults — Tajweed correction, Quran recitation, and optional Hifz. 3 free 30-minute trials, no credit card.</p>
             <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
               <a href="/learn-tajweed-online" style="background:var(--gold);color:var(--charcoal);font-weight:700;padding:13px 28px;border-radius:10px;text-decoration:none;font-size:.95rem;">Explore our Tajweed Course →</a>
               <a href="/hifz-quran-online" style="background:rgba(255,255,255,.12);color:#fff;font-weight:600;padding:13px 24px;border-radius:10px;text-decoration:none;font-size:.92rem;border:1px solid rgba(255,255,255,.3);">Memorise Surah Yaseen — Hifz Program</a>
@@ -8063,7 +8063,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
   <em>"Verily, in the remembrance of Allah do hearts find rest."</em>
 </div>
 
-<h2>Islamic Quotes from the Quran — 50 Most Inspiring Verses</h2>
+<h2>Islamic Quotes from the Quran</h2>
 
 <h3>On Patience (Sabr)</h3>
 <div class="arabic" style="font-size:1.3rem;text-align:center;padding:16px;margin:12px 0;">إِنَّ اللّٰهَ مَعَ الصّٰبِرِيۡنَ</div>
@@ -8142,7 +8142,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 <p>The Prophet ﷺ said: <em>"Stay with her, for Paradise is at her feet."</em> — Sunan an-Nasa'i 3104</p>
 <p>Allah says in the Quran (17:23): <em>"Your Lord has decreed that you worship none but Him, and that you be kind to your parents."</em></p>
 
-<h2>Short Islamic Quotes for Sharing</h2>
+<h2>Short Islamic Reminders for Sharing</h2>
 <ul>
   <li>"Alhamdulillah for everything." — Inspired by Quran 1:2</li>
   <li>"Tawakkul: trust Allah's plan."</li>
@@ -8343,7 +8343,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 <h3>1. Ijazah-Certified or Al-Azhar Qualified Tutors</h3>
 <p>The <strong>Ijazah</strong> is an authenticated chain of Quran teaching that connects the student to the Prophet ﷺ himself. Any reputable academy should clearly state whether their tutors hold Ijazah (with the specific Riwayah — e.g. Hafs 'an Asim) or are university-qualified from institutions like Al-Azhar University in Cairo.</p>
 <div class="highlight-box">
-  <strong>🔴 Red flag:</strong> If an academy cannot tell you the specific Ijazah chain or qualification of your tutor, this is a serious warning sign.
+  <strong>🔴 Red flag:</strong> If an academy cannot tell you what qualification your tutor holds, this is a serious warning sign.
 </div>
 
 <h3>2. 1-on-1 Live Classes (Not Pre-Recorded)</h3>
@@ -8359,7 +8359,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 <p>For many Muslim families, having a <strong>female tutor</strong> is a religious or cultural preference. Request this during matching and ask the academy to confirm availability before enrolment.</p>
 
 <h3>6. Progress Reporting & Parent Communication</h3>
-<p>You should receive regular <strong>written progress reports</strong>, know exactly what was covered in each class, and be able to communicate with your tutor directly. Good academies also offer parent calls to discuss the child's development.</p>
+<p>You should be able to <strong>see your child's progress</strong>, know exactly what was covered in each class, and be able to communicate with your tutor directly. Good academies also offer parent calls to discuss the child's development.</p>
 
 <h3>7. Clear Cancellation Terms</h3>
 <p>Read the cancellation policy before paying and ask the academy to confirm notice requirements, billing dates, and any non-refundable charges in writing.</p>
@@ -8376,7 +8376,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
   <tbody>
     <tr><td style="padding:12px 16px;border-bottom:1px solid var(--border);">Tutor credentials</td><td style="padding:12px 16px;border-bottom:1px solid var(--border);text-align:center;color:var(--emerald);font-weight:700;">Ask for the proposed tutor's relevant credentials</td></tr>
     <tr style="background:rgba(10,110,79,.02)"><td style="padding:12px 16px;border-bottom:1px solid var(--border);">Live 1-on-1 classes</td><td style="padding:12px 16px;border-bottom:1px solid var(--border);text-align:center;color:var(--emerald);font-weight:700;">✓ Yes — via Zoom &amp; Skype</td></tr>
-    <tr><td style="padding:12px 16px;border-bottom:1px solid var(--border);">Trial class</td><td style="padding:12px 16px;border-bottom:1px solid var(--border);text-align:center;color:var(--emerald);font-weight:700;">${TRIAL.durationMinutes} minutes · $${TRIAL.price} · no card required</td></tr>
+    <tr><td style="padding:12px 16px;border-bottom:1px solid var(--border);">Trial class</td><td style="padding:12px 16px;border-bottom:1px solid var(--border);text-align:center;color:var(--emerald);font-weight:700;">3 free 30-minute sessions · no card required</td></tr>
     <tr style="background:rgba(10,110,79,.02)"><td style="padding:12px 16px;border-bottom:1px solid var(--border);">Female tutor requests</td><td style="padding:12px 16px;border-bottom:1px solid var(--border);text-align:center;color:var(--emerald);font-weight:700;">Subject to tutor matching</td></tr>
     <tr><td style="padding:12px 16px;border-bottom:1px solid var(--border);">Age-specific curricula</td><td style="padding:12px 16px;border-bottom:1px solid var(--border);text-align:center;color:var(--emerald);font-weight:700;">✓ Ages 4–70+</td></tr>
     <tr style="background:rgba(10,110,79,.02)"><td style="padding:12px 16px;border-bottom:1px solid var(--border);">Parent communication</td><td style="padding:12px 16px;border-bottom:1px solid var(--border);text-align:center;color:var(--emerald);font-weight:700;">Confirm the reporting method before enrolment</td></tr>
@@ -8395,7 +8395,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
 <h2>Frequently Asked Questions</h2>
 <h3>How much should online Quran classes cost?</h3>
-<p>NoorPath's published plans are ${PRICING_PLANS.map((plan) => `${plan.name}: $${plan.monthlyPriceUsd}/month for ${plan.sessionsPerMonth} ${plan.sessionMinutes}-minute sessions`).join("; ")}. Compare other providers using their current written pricing and lesson format rather than inferring tutor quality from price alone.</p>
+<p>NoorPath's plans are monthly: one, two or four lessons a week, from 30 to 60 minutes. See current plans on the <a href="/pricing">pricing page</a>. Compare other providers using their current written pricing and lesson format rather than inferring tutor quality from price alone.</p>
 
 <h3>Are online Quran classes as effective as in-person?</h3>
 <p>Online and in-person formats have different advantages. Live 1-on-1 lessons provide direct feedback and avoid travel, while in-person settings may provide local community learning. Outcomes depend on the learner, tutor fit, attendance, and practice.</p>
@@ -8664,7 +8664,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <h2>How to Learn Quran Online as an Adult — 5 Steps from Zero</h2>
           <p>If you want to <strong>learn Quran online</strong> as a complete beginner, this sequence provides a practical starting framework. The proposed tutor should adapt it after assessing your current level:</p>
           <ol>
-            <li><strong>Book a free trial</strong> — Experience a real 30-minute live lesson before paying anything. No credit card required.</li>
+            <li>Book your free trials — take 3 live 30-minute lessons before paying anything. No credit card required.</li>
             <li><strong>Start Noorani Qaida</strong> — Your tutor assesses your level and begins with Arabic letters and harakat. Never skip this step.</li>
             <li><strong>Fix your schedule</strong> — Lock in 2–3 permanent 30-minute slots (after Fajr, lunch break, or after Isha work best for working adults).</li>
             <li><strong>Practice 15 minutes daily</strong> — Revise what your teacher assigned between lessons. This single habit separates fast progress from stalled progress.</li>
@@ -8679,7 +8679,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <tbody>
               <tr><td><strong>Session length</strong></td><td>30–45 minutes</td><td>20–35 minutes (shorter for ages 4–6)</td></tr>
               <tr><td><strong>Teaching style</strong></td><td>Logic-based Tajweed explanation</td><td>Games, visuals, shorter attention spans</td></tr>
-              <tr><td><strong>Pace</strong></td><td>Self-directed; no peer pressure</td><td>Parent progress reports weekly</td></tr>
+              <tr><td><strong>Pace</strong></td><td>Self-directed; no peer pressure</td><td>Progress updates for parents</td></tr>
               <tr><td><strong>Privacy</strong></td><td>1-on-1 — no classroom embarrassment</td><td>Parent can sit nearby during Zoom</td></tr>
               <tr><td><strong>Goals</strong></td><td>Salah recitation, Hifz, Tajweed mastery</td><td>Qaida foundation, love of Quran</td></tr>
             </tbody>
@@ -8790,14 +8790,14 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </ul>
 
           <h2>How Much Does It Cost to Learn Quran Online as an Adult?</h2>
-          <p>Transparent pricing matters. NoorPath's maintained monthly options for <strong>online quran classes for adults</strong> are:</p>
+          <p>The fee depends on how many lessons you take each week. NoorPath's plans for <strong>online quran classes for adults</strong> are:</p>
           <table class="compare-table">
-            <thead><tr><th>Plan</th><th>Sessions/Week</th><th>Monthly Cost</th><th>Best For</th></tr></thead>
+            <thead><tr><th>Plan</th><th>Sessions/Week</th><th>Best For</th></tr></thead>
             <tbody>
-              ${PRICING_PLANS.map((plan) => `<tr><td><strong>${plan.name}</strong></td><td>${plan.sessionsPerWeek} per week × ${plan.sessionMinutes} min</td><td>$${plan.monthlyPriceUsd}/month</td><td>${plan.description}</td></tr>`).join("")}
+              ${PRICING_PLANS.map((plan) => `<tr><td><strong>${plan.name}</strong></td><td>${plan.sessionsPerWeek} per week × ${plan.sessionMinutes} min</td><td>${plan.description}</td></tr>`).join("")}
             </tbody>
           </table>
-          <p>At <a href="/pricing" style="color:var(--emerald);font-weight:600;">NoorPath Academy</a>, the ${PRICING_PLANS[0].name} plan is <strong>$${PRICING_PLANS[0].monthlyPriceUsd}/month</strong>. Published sibling discounts are ${FAMILY_DISCOUNTS.map(({ siblings, discountPercent }) => `${siblings}: ${discountPercent}%`).join(", ")}. The ${TRIAL.classes} ${TRIAL.durationMinutes}-minute trial sessions are free, with no credit card required.</p>
+          <p>Current monthly plans are on the <a href="/pricing">pricing page</a>. Published sibling discounts are ${FAMILY_DISCOUNTS.map(({ siblings, discountPercent }) => `${siblings}: ${discountPercent}%`).join(", ")}. Your three 30-minute trial sessions are free, with no credit card required.</p>
 
           <h2>Can Women Learn Quran Online with a Female Teacher?</h2>
           <p>Adult women can request a female tutor for comfort and privacy. NoorPath confirms a suitable tutor and schedule according to the learner's goals and current availability. Ask for the proposed tutor's credentials before enrolment. See also our <a href="/learn-tajweed-online" style="color:var(--emerald);font-weight:600;">Learn Tajweed Online</a> page if your goal is pronunciation practice.</p>
@@ -8830,7 +8830,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <li><strong>Teaching your children</strong> — model Quran learning at home (<a href="/blog/how-to-teach-quran-to-kids" style="color:var(--emerald);font-weight:600;">parent guide</a>)</li>
           </ul>
 
-          <h2>15 Benefits of Learning Quran Online as an Adult</h2>
+          <h2>Benefits of Learning Quran Online as an Adult</h2>
           <p>Key advantages covered in depth in our <a href="/blog/benefits-of-online-quran-classes" style="color:var(--emerald);font-weight:600;">Benefits of Online Quran Classes</a> article:</p>
           <ul>
             <li>Learn from anywhere — no commute to madrassa</li>
@@ -8899,13 +8899,13 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <p>This 2026 parent guide covers readiness, safety, tutor questions, published costs, warning signs, and how to request a trial.</p>
 
           <div class="highlight-box">
-            <strong>Quick answer for busy parents:</strong> Compare live versus recorded formats, ask for the proposed tutor's relevant credentials, supervise child sessions, review lesson length, and use a trial to assess fit. NoorPath's trial is ${TRIAL.durationMinutes} minutes for $${TRIAL.price}, with no credit card required.
+            <strong>Quick answer for busy parents:</strong> Compare live versus recorded formats, ask for the proposed tutor's relevant credentials, supervise child sessions, review lesson length, and use a trial to assess fit. NoorPath gives you 3 free 30-minute trial sessions, with no credit card.
           </div>
 
           <div class="stat-row">
             <div class="stat-card"><div class="stat-num">4+</div><div class="stat-label">Minimum age to start</div></div>
             <div class="stat-card"><div class="stat-num">20–45</div><div class="stat-label">Minutes per session by age</div></div>
-            <div class="stat-card"><div class="stat-num">$${PRICING_PLANS[0].monthlyPriceUsd}</div><div class="stat-label">${PRICING_PLANS[0].name} monthly price</div></div>
+            <div class="stat-card"><div class="stat-num">${TRIAL.classes}</div><div class="stat-label">Free trial sessions</div></div>
             <div class="stat-card"><div class="stat-num">${TRIAL.durationMinutes} min</div><div class="stat-label">Trial duration</div></div>
           </div>
 
@@ -8925,10 +8925,10 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <li><strong>Live 1-on-1 on Zoom</strong> — your child is never one of 20 students in a webinar</li>
             <li><strong>Child-specialist tutors</strong> — teachers who know how to engage a 5-year-old, not just recite rules</li>
             <li><strong>Structured Qaida-first curriculum</strong> — not random surah memorization without foundation</li>
-            <li><strong>Weekly written progress reports</strong> — you always know what your child learned</li>
+            <li><strong>Progress updates</strong> — ask how and how often you will see what your child learned</li>
             <li><strong>Trial terms in writing</strong> — confirm duration, price, card requirement, and tutor availability</li>
           </ul>
-          <p>See how NoorPath compares on our dedicated <a href="/online-quran-classes-for-kids" style="color:var(--emerald);font-weight:600;">Online Quran Classes for Kids</a> landing page — built specifically for parents researching this decision.</p>
+          <p>See how our lessons work on the <a href="/online-quran-classes-for-kids" style="color:var(--emerald);font-weight:600;">Online Quran Classes for Kids</a> page.</p>
 
           <h2>Best Age to Start Online Quran Classes</h2>
           <table class="price-table">
@@ -8959,7 +8959,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <div class="check-item"><strong>✓ 1-on-1 live</strong> — Not group webinars or recorded videos</div>
             <div class="check-item"><strong>✓ Tutor certification</strong> — Ask to see the tutor's certificate or Ijazah before you enrol</div>
             <div class="check-item"><strong>✓ Child specialists</strong> — Teachers experienced with ages 4–12</div>
-            <div class="check-item"><strong>✓ Parent reports</strong> — Weekly progress updates in writing</div>
+            <div class="check-item"><strong>✓ Parent updates</strong> — Attendance, homework and teacher reports in the Parent Portal</div>
             <div class="check-item"><strong>✓ Safe platform</strong> — Zoom/Meet only, no private messaging</div>
             <div class="check-item"><strong>✓ Flexible reschedule</strong> — 24-hour notice policy</div>
             <div class="check-item"><strong>✓ Female tutors</strong> — Available for daughters</div>
@@ -8996,12 +8996,12 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <h2>How Much Do Online Quran Classes for Kids Cost?</h2>
           <table class="price-table">
-            <thead><tr><th>Plan</th><th>Sessions/Week</th><th>Typical Monthly Cost</th></tr></thead>
+            <thead><tr><th>Plan</th><th>Lessons a week</th></tr></thead>
             <tbody>
-              ${PRICING_PLANS.map((plan) => `<tr><td>${plan.name}</td><td>${plan.sessionsPerWeek}× ${plan.sessionMinutes} min</td><td>$${plan.monthlyPriceUsd}/month</td></tr>`).join("")}
+              ${PRICING_PLANS.map((plan) => `<tr><td>${plan.name}</td><td>${plan.sessionsPerWeek}× ${plan.sessionMinutes} min</td></tr>`).join("")}
             </tbody>
           </table>
-          <p>At <a href="/pricing" style="color:var(--emerald);font-weight:600;">NoorPath Academy pricing</a>, the ${PRICING_PLANS[0].name} plan is $${PRICING_PLANS[0].monthlyPriceUsd}/month. The ${TRIAL.classes} ${TRIAL.durationMinutes}-minute trial sessions are free and require no credit card.</p>
+          <p>Current monthly plans are on the <a href="/pricing">pricing page</a>. Your three 30-minute trial sessions are free and require no credit card.</p>
 
           <h2>What Happens in the Free Trial Sessions?</h2>
           <ol>
@@ -9050,7 +9050,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <div class="red-flag"><strong>🚩 Private WhatsApp with child</strong> — All communication must go through the academy.</div>
           <div class="red-flag"><strong>🚩 No progress reports</strong> — You never receive written updates on what was taught.</div>
           <div class="red-flag"><strong>🚩 Skips Noorani Qaida</strong> — Jumps straight to surah memorization without reading foundation.</div>
-          <div class="red-flag"><strong>🚩 Unusually cheap pricing</strong> — Under $15/month often means unqualified tutors or group-only classes.</div>
+          <div class="red-flag"><strong>🚩 Unusually cheap pricing</strong> — Ask whether lessons are one-to-one, how long they are and who teaches.</div>
           <div class="red-flag"><strong>🚩 No female teacher option</strong> — For daughters, this is often essential.</div>
           <div class="red-flag"><strong>🚩 Teacher refuses parent observation</strong> — Walk away immediately.</div>
           <div class="red-flag"><strong>🚩 Pressure to pay upfront for 6+ months</strong> — Monthly plans with trial first are standard.</div>
@@ -9060,7 +9060,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <div class="mistake-box"><strong>❌ Forcing 60-minute sessions:</strong> Children burn out. Short, consistent lessons win every time.</div>
           <div class="mistake-box"><strong>❌ No home practice:</strong> Short revision between classes can reinforce material without guaranteeing a particular pace.</div>
           <div class="mistake-box"><strong>❌ Skipping Noorani Qaida:</strong> Jumping to Quran without Qaida creates permanent pronunciation errors.</div>
-          <div class="mistake-box"><strong>❌ Not checking progress:</strong> Ask for weekly written reports. Silence from the academy is a red flag.</div>
+          <div class="mistake-box"><strong>❌ Not checking progress:</strong> Ask how you will see your child's progress. Silence from the academy is a red flag.</div>
 
           <h2>Frequently Asked Questions — Online Quran Classes for Kids</h2>
           <div class="highlight-box"><strong>When can a child start online Quran classes?</strong><br>Readiness depends on the child's ability to engage with a short guided session, not a universal age or promised pace. Discuss age, attention span, and lesson length during tutor matching.</div>
@@ -9079,7 +9079,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div class="highlight-box" style="margin-top:32px;">
             <strong>Ready to give your child the gift of Quran?</strong><br><br>
-            NoorPath Academy offers <strong>live 1-on-1 online Quran classes for kids</strong>. The ${TRIAL.classes} ${TRIAL.durationMinutes}-minute trial sessions are free, require no credit card, and is subject to tutor matching.<br><br>
+            NoorPath Academy offers <strong>live 1-on-1 online Quran classes for kids</strong>. Your three 30-minute trial sessions are free and need no credit card. Times depend on tutor availability.<br><br>
             <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;font-size:1.1rem;">Book your child's 3 free trial sessions now →</a>
           </div>
 
@@ -9091,7 +9091,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
               <li><a href="/blog/how-to-choose-online-quran-teacher" style="color:var(--emerald);font-weight:600;">How to Choose an Online Quran Teacher</a></li>
               <li><a href="/blog/online-quran-classes-cost-pricing-guide" style="color:var(--emerald);font-weight:600;">Online Quran Classes Cost &amp; Pricing</a></li>
               <li><a href="/blog/how-to-teach-quran-to-kids" style="color:var(--emerald);font-weight:600;">How to Teach Quran to Kids at Home</a></li>
-              <li><a href="/online-quran-classes-for-kids" style="color:var(--emerald);font-weight:600;">Online Quran Classes for Kids — Landing Page</a></li>
+              <li><a href="/online-quran-classes-for-kids" style="color:var(--emerald);font-weight:600;">Online Quran Classes for Kids</a></li>
             </ul>
           </div>`,
   },
@@ -9115,7 +9115,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
     .faq-q { padding: 16px 20px; font-weight: 700; background: var(--ivory); color: var(--charcoal); display: flex; justify-content: space-between; align-items: center; }
     .faq-a { padding: 16px 20px; color: #374151; font-size: .95rem; line-height: 1.7; border-top: 1px solid var(--border); }
     @media (max-width:576px) { .break-grid { grid-template-columns:1fr; } .word-arabic-hero { font-size:2.5rem; } }`,
-    content: `<p class="answer-box"><strong>Bismillah</strong> means “In the name of Allah.” The longer phrase adds two names of Allah that describe His mercy. You can help a child recognise both forms by finding the same opening words in each.</p>
+    content: `<p class="answer-box"><strong>Bismillah</strong> means “In the name of Allah.” The full phrase, Bismillahir Rahmanir Rahim, means “In the name of Allah, the Most Compassionate, the Most Merciful.” You can help a child recognise both forms by finding the same opening words in each.</p>
           <h2 id="variants">The short form and the full Basmala</h2>
           <div class="verse-card"><p class="arabic" dir="rtl" lang="ar">بِسْمِ اللَّهِ</p><p><em>Bismillāh</em>: In the name of Allah.</p></div>
           <div class="verse-card"><p class="arabic" dir="rtl" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p><p><em>Bismillāhi r-Raḥmāni r-Raḥīm</em>: In the name of Allah, the Most Compassionate, the Most Merciful.</p></div>
@@ -9395,8 +9395,6 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
   },
 };
 
-const canonicalStarterPrice = `$${PRICING_PLANS[0].monthlyPriceUsd}/month`;
-
 export const blogContent: Record<string, { style: string; content: string }> =
   Object.fromEntries(
     Object.entries(rawBlogContent).map(([slug, entry]) => [
@@ -9407,8 +9405,7 @@ export const blogContent: Record<string, { style: string; content: string }> =
           // Singular trial wording → the published offer ("3 free 30-minute trial sessions").
           .replace(/\b[Aa] (<a [^>]*>)free 30-minute (adult )?trial\b(?! session)/g, `$1${TRIAL.classes} free 30-minute $2trial sessions`)
           .replace(/\b(?:a )?free <a ([^>]*)>30-minute trial<\/a>/gi, `<a $1>${TRIAL_OFFER}</a>`)
-          .replace(/\b(?:a )?(?<!\d )free 30-min(?:ute)? trial(?: class| lesson)?\b(?! session)/gi, TRIAL_OFFER)
-          .replace(/\$29\/month/gi, canonicalStarterPrice),
+          .replace(/\b(?:a )?(?<!\d )free 30-min(?:ute)? trial(?: class| lesson)?\b(?! session)/gi, TRIAL_OFFER),
       },
     ])
   );

@@ -243,8 +243,6 @@ export default async function LocationDetailPage({ params }: Props) {
           location: { "@type": "VirtualLocation", url: pageUrl },
           offers: {
             "@type": "Offer",
-            price: String(plan.monthlyPriceUsd),
-            priceCurrency: "USD",
             category: "Subscription",
             url: "https://www.noorpath.online/pricing",
             availability: "https://schema.org/InStock",
@@ -263,8 +261,6 @@ export default async function LocationDetailPage({ params }: Props) {
           ...PRICING_PLANS.map((plan) => ({
             "@type": "Offer",
             name: `${plan.name} plan`,
-            price: String(plan.monthlyPriceUsd),
-            priceCurrency: "USD",
             category: "Subscription",
             url: "https://www.noorpath.online/pricing",
             availability: "https://schema.org/InStock",
@@ -354,7 +350,7 @@ export default async function LocationDetailPage({ params }: Props) {
                   "Live 1-on-1 online lessons",
                   `${loc.timezone} scheduling subject to tutor matching`,
                   "Male or female tutor requests",
-                  `${TRIAL.durationMinutes}-minute trial — $${TRIAL.price}, no credit card`,
+                  `3 free 30-minute trials, no credit card`,
                 ].map((b) => (
                   <div key={b} style={{ display: "flex", alignItems: "flex-start", gap: 10 }}>
                     <CheckCircle size={18} style={{ color: "var(--gold-lt)", flexShrink: 0, marginTop: 2 }} />

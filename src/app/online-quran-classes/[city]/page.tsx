@@ -128,7 +128,7 @@ export default async function CityPage({ params }: Props) {
     },
     {
       q: `How much do online Quran classes cost in ${c.city}?`,
-      a: `Plans are monthly and depend on how many lessons you take each week. Current fees are on the pricing page. The ${TRIAL.classes} ${TRIAL.durationMinutes}-minute trial sessions are free, with no credit card required. Published family discounts are ${FAMILY_DISCOUNTS.map(({ siblings, discountPercent }) => `${siblings}: ${discountPercent}%`).join(", ")}.`,
+      a: `Plans are monthly and depend on how many lessons you take each week. Current fees are on the pricing page. Your three 30-minute trial sessions are free, with no credit card required. Published family discounts are ${FAMILY_DISCOUNTS.map(({ siblings, discountPercent }) => `${siblings}: ${discountPercent}%`).join(", ")}.`,
     },
     {
       q: `Do you have a female Quran teacher for daughters in ${c.city}?`,
@@ -406,7 +406,7 @@ export default async function CityPage({ params }: Props) {
                 display: "inline-block", background: "var(--gold)", color: "var(--charcoal)",
                 fontSize: ".72rem", fontWeight: 800, padding: "4px 12px", borderRadius: 20, marginBottom: 10,
               }}>
-                {`$${TRIAL.price} Trial · No card needed`}
+                {`3 free trials · No card needed`}
               </div>
               <h2 style={{ fontFamily: "var(--font-playfair), serif", color: "#fff", fontSize: "1.25rem", marginBottom: 6 }}>
                 Start in {c.city} — Free Trial
@@ -607,7 +607,7 @@ export default async function CityPage({ params }: Props) {
                     "Tutor availability confirmed after matching",
                     "Noorani Qaida, Tajweed, Hifz & Arabic",
                     `Sibling discounts: ${FAMILY_DISCOUNTS.map(({ siblings, discountPercent }) => `${siblings} ${discountPercent}%`).join(" · ")}`,
-                    `${TRIAL.durationMinutes}-minute trial — $${TRIAL.price}, no card`,
+                    `3 free 30-minute trials, no card`,
                   ].map((item) => (
                     <div key={item} style={{ display: "flex", gap: 10, alignItems: "flex-start", padding: 12, background: "rgba(10,110,79,.04)", borderRadius: 10 }}>
                       <CheckCircle size={16} style={{ color: "var(--emerald)", marginTop: 1, flexShrink: 0 }} />

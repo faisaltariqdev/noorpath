@@ -465,7 +465,7 @@ export default function HomePage() {
           <div style={{ textAlign: "center", marginBottom: 48 }}>
             <span className="section-eyebrow" style={{ display: "inline-flex", alignItems: "center", gap: 6 }}><Award size={13} /> Pricing</span>
             <h2 className="section-title">Compare <em className="accent">monthly plans</em></h2>
-            <p className="section-desc center">According to NoorPath Academy&#39;s pricing structure, monthly plans start at ${PRICING_PLANS[0].monthlyPriceUsd} with published sibling discounts and {CANCELLATION_NOTICE_DAYS}-day cancellation terms.</p>
+            <p className="section-desc center">Plans are monthly and depend on how many lessons you take each week. Siblings get a discount, and you can cancel with {CANCELLATION_NOTICE_DAYS} days&apos; notice. See current fees on the <Link href="/pricing">pricing page</Link>.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
             {homepagePlans.map((p) => (
@@ -477,8 +477,8 @@ export default function HomePage() {
                 )}
                 <div style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.3rem", fontWeight: 700, color: p.highlight ? "#fff" : "var(--charcoal)", marginBottom: 10 }}>{p.name}</div>
                 <div style={{ display: "flex", justifyContent: "center", alignItems: "baseline", gap: 2, marginBottom: 8 }}>
-                  <span style={{ fontSize: "2.6rem", fontWeight: 800, color: p.highlight ? "#fff" : "var(--emerald)", lineHeight: 1 }}>${p.monthlyPriceUsd}</span>
-                  <span style={{ color: p.highlight ? "rgba(255,255,255,.55)" : "var(--muted)", fontSize: ".85rem" }}>/month</span>
+                  <span style={{ fontSize: "2.6rem", fontWeight: 800, color: p.highlight ? "#fff" : "var(--emerald)", lineHeight: 1 }}>{p.sessionsPerWeek}</span>
+                  <span style={{ color: p.highlight ? "rgba(255,255,255,.55)" : "var(--muted)", fontSize: ".85rem" }}>{p.sessionsPerWeek === 1 ? "lesson a week" : "lessons a week"}</span>
                 </div>
                 <p style={{ color: p.highlight ? "rgba(255,255,255,.7)" : "var(--muted)", fontSize: ".83rem", marginBottom: 18, lineHeight: 1.5 }}>{p.description}</p>
                 <ul style={{ listStyle: "none", padding: 0, margin: "0 0 24px 0", textAlign: "left", display: "flex", flexDirection: "column", gap: 10 }}>

@@ -27,7 +27,7 @@ export const tutorCredentialStandards: TutorCredential[] = [
     id: "certification",
     title: "Certification & training",
     summary:
-      "Where a tutor holds Quranic certification (such as Ijazah in a stated riwayah) or formal Islamic studies training, NoorPath confirms the details that apply to that proposed tutor before enrolment. Families may ask for the specific credentials of the tutor being proposed — NoorPath does not advertise a single university for every tutor.",
+      "Where a tutor holds Quranic certification (such as Ijazah in a stated riwayah) or formal Islamic studies training, NoorPath confirms the details that apply to that proposed tutor before enrolment. You can ask which certificate the tutor we propose holds.",
     checks: [
       "Ijazah or equivalent Quran teaching certification when claimed for that tutor",
       "Formal Islamic studies or Arabic training when relevant to the course",

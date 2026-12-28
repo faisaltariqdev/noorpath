@@ -60,7 +60,7 @@ export const problemSolvingLeadsBlogContent: Record<string, { style: string; con
             <tr><td>Forgets overnight but recalls with one prompt</td><td>Normal new learning — weak retrieval path</td><td>Same-day 5-minute echo + morning repeat</td></tr>
             <tr><td>Forgets specific letters (ayn, qaf, dha)</td><td>Makharij not stable yet</td><td>Letter drills — <a href="/blog/hard-arabic-letters-for-kids-makharij">hard Arabic letters</a></td></tr>
             <tr><td>Remembers in class, blank at home</td><td>Context dependency — only tutor voice triggers memory</td><td>Parent reads tutor’s echo notes aloud</td></tr>
-            <tr><td>Forgets everything after a 5+ day gap</td><td>Class frequency too low for stage</td><td>Consider Standard rhythm ($${PRICING_PLANS[1].monthlyPriceUsd}/mo) — see <a href="/pricing">pricing</a></td></tr>
+            <tr><td>Forgets everything after a 5+ day gap</td><td>Class frequency too low for stage</td><td>Consider two lessons a week — see <a href="/pricing">pricing</a></td></tr>
             <tr><td>Reads fine until a new surah appears</td><td>Jumped to Quran before Qaida fluency</td><td><a href="/blog/how-long-does-noorani-qaida-take">how long Qaida takes</a></td></tr>
           </table>
 
@@ -72,7 +72,7 @@ export const problemSolvingLeadsBlogContent: Record<string, { style: string; con
           <h3>Step 3 — One echo sheet from the tutor</h3>
           <p>After each lesson the tutor should leave: page number, two lines to repeat, one sound to watch. If homework is vague, ask explicitly — parents who don’t speak Arabic still succeed with a script: <a href="/blog/parents-dont-speak-arabic-child-learn-quran">parents who don’t speak Arabic</a>.</p>
           <h3>Step 4 — Match class frequency to fragility</h3>
-          <p>Beginners who forget Qaida overnight often need twice-weekly live touchpoints. Starter ($${PRICING_PLANS[0].monthlyPriceUsd}/mo) works once foundations stabilise; until then, Standard-style frequency prevents re-teaching the same page every week. Frequency guide: <a href="/blog/how-many-quran-classes-per-week">classes per week</a>.</p>
+          <p>Beginners who forget Qaida overnight often need twice-weekly live touchpoints. One lesson a week works once the basics are steady. Until then, two lessons a week help you avoid re-teaching the same page. Frequency guide: <a href="/blog/how-many-quran-classes-per-week">classes per week</a>.</p>
           <h3>Step 5 — Build a home routine that sticks</h3>
           <p>Layer this onto a calm weekly rhythm — not a battle: <a href="/blog/quran-practice-routine-at-home-kids">Quran practice routine at home for kids</a>.</p>
 
@@ -106,7 +106,7 @@ export const problemSolvingLeadsBlogContent: Record<string, { style: string; con
             <p>Usually no — pause only if every session becomes traumatic. Instead shorten home echo, increase live frequency if affordable, and fix tutor homework clarity.</p>
           </details>
           <details class="faq-acc"><summary>Does more class time guarantee retention?<span>+</span></summary>
-            <p>No guarantee. Retention needs spaced review between classes. Intensive plans ($${PRICING_PLANS[2].monthlyPriceUsd}/mo) help only when daily echo already exists.</p>
+            <p>No guarantee. Retention needs spaced review between classes. Four lessons a week help only when your child already practises daily.</p>
           </details>
           <details class="faq-acc"><summary>What if we only have classes once a week?<span>+</span></summary>
             <p>Once-weekly can work for stable readers. Fragile Qaida stages often forget without a mid-week echo — parent-led or a second short live touchpoint.</p>
@@ -162,7 +162,7 @@ export const problemSolvingLeadsBlogContent: Record<string, { style: string; con
           <h3>Step 4 — Use a reward that is not bribery</h3>
           <p>Praise effort and clarity, not speed. A sticker chart for “showed up five days” works better than cash for pages.</p>
           <h3>Step 5 — Align live frequency with homework load</h3>
-          <p>If homework piles up because classes are weekly, consider Standard ($${PRICING_PLANS[1].monthlyPriceUsd}/mo) twice-weekly rhythm so each task stays tiny. Plans: <a href="/pricing">pricing</a>.</p>
+          <p>If homework piles up because classes are weekly, consider two lessons a week so each task stays small. See the <a href="/pricing">pricing page</a> for plans.</p>
           <h3>Step 6 — Protect practice during exams and holidays</h3>
           <p>During exam weeks, shrink to two minutes or pause without guilt: <a href="/blog/keeping-quran-classes-during-exams-and-holidays">classes during exams and holidays</a>.</p>
 
@@ -205,7 +205,7 @@ export const problemSolvingLeadsBlogContent: Record<string, { style: string; con
             <p>One to two weeks after a harsh incident, replacing practice with listening to short surahs. Then restart with three-minute sessions.</p>
           </details>
           <details class="faq-acc"><summary>Does paying more fix refusal?<span>+</span></summary>
-            <p>Not automatically. Intensive ($${PRICING_PLANS[2].monthlyPriceUsd}/mo) increases live time but can overwhelm a refusing child. Match plan to attention and habit first.</p>
+            <p>Not automatically. Four lessons a week add live time but can overwhelm a child who is refusing. Match plan to attention and habit first.</p>
           </details>
           <p>Homework resistance usually improves when tasks shrink and timing stabilises — not when parents turn every evening into a debate.</p>
           <p>If you have tried every trick for a month and refusal is getting worse, a fresh tutor voice in the ${TRIAL_OFFER} sometimes resets the dynamic — especially when the current teacher assigns vague homework or runs overlong sessions.</p>`,
@@ -277,7 +277,7 @@ export const problemSolvingLeadsBlogContent: Record<string, { style: string; con
           </ul>
 
           <h2 id="tutor">When to rematch vs when to adjust</h2>
-          <p><strong>Adjust first:</strong> shorter lessons, clearer homework, twice-weekly rhythm (Standard $${PRICING_PLANS[1].monthlyPriceUsd}/mo) — <a href="/pricing">pricing</a>.</p>
+          <p><strong>Adjust first:</strong> shorter lessons, clearer homework, two lessons a week — see <a href="/pricing">pricing</a>.</p>
           <p><strong>Rematch:</strong> emotional shutdown persists after adjustments, or zero progress on agreed targets for 6+ weeks with compliant home echo. Full guide: <a href="/blog/when-to-change-your-online-quran-tutor">when to change tutor</a>.</p>
           <p>Kids pathway: <a href="/online-quran-classes-for-kids">online Quran classes for kids</a> · adults: <a href="/online-quran-classes-for-adults">online Quran classes for adults</a>.</p>
 
@@ -306,7 +306,7 @@ export const problemSolvingLeadsBlogContent: Record<string, { style: string; con
           <details class="faq-acc"><summary>Do reviews prove tutor quality?<span>+</span></summary>
             <p>Public reviews help at academy level but do not replace observing your child’s sessions. We publish verified Trustpilot data only — never invent scores.</p>
           </details>
-          <p>Good tutors prove themselves in small weekly wins you can hear — not in slogans on a landing page.</p>
+          <p>Good tutors prove themselves in small weekly wins you can hear.</p>
           <p>Keep a simple scorecard after each month: homework written yes/no, carry-over yes/no, child willingness 1–5. Two weak months with compliant home echo is enough data to request a rematch without guilt.</p>`,
   },
 
@@ -332,7 +332,7 @@ export const problemSolvingLeadsBlogContent: Record<string, { style: string; con
 
           <h2 id="shame">Why adults feel embarrassed to learn Quran</h2>
           <p>Unlike children, adults carry decades of identity. Missing a basic skill can feel like failing faith itself — even though the Prophet’s companions included late learners and converts. Group classes amplify fear: rows of fluent reciters, public correction, or aunties asking why you “still” cannot read.</p>
-          <p>This article focuses on the <em>shame barrier</em>. For general adult pacing and routes, see <a href="/blog/learn-quran-as-an-adult-never-too-late">learning Quran as an adult — never too late</a> — complementary, not duplicate.</p>
+          <p>For general advice on pace and routes, read <a href="/blog/learn-quran-as-an-adult-never-too-late">learning Quran as an adult</a>.</p>
 
           <h2 id="diagnosis">Diagnosis — shame vs other blockers</h2>
           <table class="np-table">
@@ -352,7 +352,7 @@ export const problemSolvingLeadsBlogContent: Record<string, { style: string; con
           <h3>Step 3 — Reframe the niyyah</h3>
           <p>You are fixing a skill gap — like learning to drive later in life — not auditioning for scholar status. Tutors trained for adults expect slow, dignified starts.</p>
           <h3>Step 4 — Micro-sessions beat heroic weekends</h3>
-          <p>Fifteen to twenty minutes four times a week often outlasts two-hour guilt bursts. Starter ($${PRICING_PLANS[0].monthlyPriceUsd}/mo) weekly rhythm suits many embarrassed beginners who want low visibility. Plans: <a href="/pricing">pricing</a>.</p>
+          <p>Fifteen to twenty minutes four times a week often outlasts two-hour guilt bursts. One lesson a week suits many beginners who want a quiet start. See the <a href="/pricing">pricing page</a> for plans.</p>
           <h3>Step 5 — Separate Tajweed polish from first literacy</h3>
           <p>First goal: stable letter recognition and short surah reading. Heavy rule names can come later — <a href="/blog/what-should-my-child-learn-first-in-quran">what to learn first</a> applies to adults too.</p>
 
@@ -360,7 +360,7 @@ export const problemSolvingLeadsBlogContent: Record<string, { style: string; con
           <p>If you leave the demo feeling judged, that tutor is wrong — not you. A good first session sounds like: “We start where you are.” Walkthrough: <a href="/blog/online-quran-trial-what-to-expect">what to expect in a trial</a>.</p>
 
           <div class="gold-box">
-            <strong>We do not claim:</strong> money-back guarantees, Al-Azhar blanket status, or “fluent in 30 days.” Honest pacing only.
+            Lessons move at your pace. If you go on to a paid plan, you can ask for a full refund within 7 days of your first paid class.
           </div>
 
           <h2 id="tutor">When a tutor helps most with shame</h2>
@@ -449,7 +449,7 @@ export const problemSolvingLeadsBlogContent: Record<string, { style: string; con
             <li>Letter stability or reading fluency</li>
             <li>Attention span for session length</li>
             <li>Tajweed priorities (if beyond raw Qaida)</li>
-            <li>Suggested weekly frequency — often Standard ($${PRICING_PLANS[1].monthlyPriceUsd}/mo) for twice-weekly beginners</li>
+            <li>Suggested weekly frequency — often two lessons a week for beginners</li>
           </ol>
           <p>Published plans: <a href="/pricing">pricing</a> · frequency: <a href="/blog/how-many-quran-classes-per-week">classes per week</a>.</p>
 
@@ -464,7 +464,7 @@ export const problemSolvingLeadsBlogContent: Record<string, { style: string; con
           <p>Evaluate quality: <a href="/blog/how-to-know-if-online-quran-tutor-is-good">is your tutor good</a>. Choosing framework: <a href="/blog/how-to-choose-online-quran-teacher">choose a teacher</a>.</p>
 
           <h3>What you are not committing to in a trial</h3>
-          <p>A trial is not a contract, not a package upsell, and not proof your child will finish Quran in any fixed month. It is a fit test: audio, patience, homework clarity, and whether your learner wants to come back. Cancellation on paid plans later requires ${CANCELLATION_NOTICE_DAYS} days notice — not money-back; see <a href="/pricing">pricing</a> for plan terms.</p>
+          <p>A trial is not a contract, not a package upsell, and not proof your child will finish Quran in any fixed month. It is a fit test: audio, patience, homework clarity, and whether your learner wants to come back. If you enrol, you get a full refund if you ask within 7 days of your first paid class. To cancel later, give ${CANCELLATION_NOTICE_DAYS} days' notice before your next billing date. See the <a href="/pricing">pricing page</a> for plan terms.</p>
 
           <h2 id="parents">Parents vs adult learners — different expectations</h2>
           <p><strong>Kids:</strong> shorter talk, more encouragement, parent may need to stay nearby. Path: <a href="/online-quran-classes-for-kids">kids classes</a> · <a href="/blog/online-quran-classes-for-kids-parent-guide">parent guide</a>.</p>
@@ -474,13 +474,13 @@ export const problemSolvingLeadsBlogContent: Record<string, { style: string; con
           <p>Use a laptop or tablet at eye level when possible. Headphones help both sides hear Arabic clearly. For children, keep the door open and follow the academy safeguarding policy — see <a href="/safeguarding">safeguarding</a>. Do not record lessons unless the academy explicitly allows it.</p>
 
           <div class="gold-box">
-            <strong>NoorPath trial facts:</strong> ${TRIAL.durationMinutes} minutes · $${TRIAL.price} · no credit card · online-only academy · tutor match confirmed after request.
+            <strong>NoorPath trial facts:</strong> 3 free 30-minute sessions · no credit card · online-only academy · tutor match confirmed after request.
           </div>
 
           <h2 id="red-flags">Red flags during a trial</h2>
           <ul>
             <li>No live listening — only a sales presentation</li>
-            <li>Guaranteed timelines or money-back claims we do not publish</li>
+            <li>Promises that your child will finish by a fixed date</li>
             <li>Pressure to pay before you discuss with family</li>
             <li>Tutor radically different from who was advertised without explanation</li>
             <li>Unsafe behaviour — report and leave immediately</li>
@@ -586,9 +586,9 @@ export const problemSolvingLeadsBlogContent: Record<string, { style: string; con
           <h2 id="tutor">When live tutor support matters most</h2>
           <p>DIY apps rarely catch subtle letter errors that freeze progress. Live one-to-one correction during the Qaida-to-Quran bridge saves months of unlearning. Plan fit:</p>
           <ul>
-            <li><strong>Starter</strong> ($${PRICING_PLANS[0].monthlyPriceUsd}/mo): steady once echo habit exists</li>
-            <li><strong>Standard</strong> ($${PRICING_PLANS[1].monthlyPriceUsd}/mo): common for twice-weekly bridge phase</li>
-            <li><strong>Intensive</strong> ($${PRICING_PLANS[2].monthlyPriceUsd}/mo): only when child already tolerates frequency</li>
+            <li><strong>Starter</strong> (one lesson a week): steady once your child practises daily</li>
+            <li><strong>Standard</strong> (two lessons a week): common while moving from Qaida to Quran</li>
+            <li><strong>Intensive</strong> (four lessons a week): only when your child already copes well with frequent lessons</li>
           </ul>
           <p><a href="/pricing">Pricing</a> · <a href="/online-quran-classes-for-kids">kids classes</a> · tutor quality: <a href="/blog/how-to-know-if-online-quran-tutor-is-good">evaluate your tutor</a>.</p>
 
@@ -600,7 +600,7 @@ export const problemSolvingLeadsBlogContent: Record<string, { style: string; con
           <p>Eid gatherings expose every family’s different pace. Use tutor notes, not aunties’ opinions, to decide when to move from Qaida to mus-haf. Parent checklist: <a href="/blog/online-quran-class-checklist-for-parents">online class checklist</a> · teaching at home: <a href="/blog/how-to-teach-quran-to-kids">how to teach Quran to kids</a> (support role, not replacement for live correction).</p>
 
           <h3>Standard vs Intensive — timeline myth</h3>
-          <p>More hours do not automatically shorten the calendar if the child is tired or letters are unstable. Many families succeed on Standard ($${PRICING_PLANS[1].monthlyPriceUsd}/mo) for the bridge year; Intensive ($${PRICING_PLANS[2].monthlyPriceUsd}/mo) suits learners who already tolerate frequent sessions. See <a href="/blog/how-many-quran-classes-per-week">how many classes per week</a>.</p>
+          <p>More hours do not automatically shorten the calendar if the child is tired or letters are unstable. Two lessons a week is a sensible starting point for many children; four suits learners who already cope well with frequent sessions. See <a href="/blog/how-many-quran-classes-per-week">how many classes per week</a>.</p>
 
           <h3>Signs you are comparing too early</h3>
           <p>If your child has completed fewer than three Qaida chapters with stable echo, any “months to Quran” guess is premature. Let the tutor name the next milestone — usually a mus-haf trial ayah — before you worry about Surah length or Hifz timelines.</p>

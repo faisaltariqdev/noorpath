@@ -93,7 +93,7 @@ const hubFaqs = [
   },
   {
     question: "Can I download a Noorani Qaida PDF here?",
-    answer: "NoorPath does not currently publish a licensed PDF download. The PDF comparison guide explains how to evaluate authorised resources and combine print with interactive practice.",
+    answer: "NoorPath does not publish a full Noorani Qaida book as a PDF. We do have free worksheets you can print or save as a PDF. The PDF comparison guide explains how to evaluate authorised resources and combine print with interactive practice.",
   },
 ];
 
@@ -341,8 +341,7 @@ export default function NooraniQaidaHubPage() {
             <span className="qaida-eyebrow">Free Printable Resources</span>
             <h2 id="worksheets-heading">Noorani Qaida Printable Worksheets for Kids</h2>
             <p>
-              Download free high-resolution A4 printable PDF worksheets for alphabet tracing, short vowels (Harakat),
-              Madd letters, and Tanween drills. No sign-up required.
+              Free A4 worksheets for Arabic letters, short vowels (Harakat), Madd and Tanween. Print them, or save them as a PDF from your browser. No sign-up required.
             </p>
             <div className="qaida-grid qaida-grid-topics" style={{ marginTop: "1.5rem" }}>
               {QAIDA_WORKSHEETS.map((ws) => (

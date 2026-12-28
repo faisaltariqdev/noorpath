@@ -271,7 +271,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Sheffield?",
-        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors hold an Ijazah or a Quran teaching certificate and you can ask to see it. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
+        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors are certified, and you can ask about your tutor's background before the trial. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -416,7 +416,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Blackburn?",
-        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors hold an Ijazah or a Quran teaching certificate, the free trial comes first, and a tutor is changed immediately if you or your child are not comfortable."
+        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors are certified, the free trials come first, and a tutor is changed immediately if you or your child are not comfortable."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -706,7 +706,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Nottingham?",
-        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors hold an Ijazah or a Quran teaching certificate and you can ask to see it. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
+        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors are certified, and you can ask about your tutor's background before the trial. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -851,7 +851,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Bristol?",
-        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors hold an Ijazah or a Quran teaching certificate, the free trial comes first, and a tutor is changed immediately if you or your child are not comfortable."
+        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors are certified, the free trials come first, and a tutor is changed immediately if you or your child are not comfortable."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -1141,7 +1141,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Edinburgh?",
-        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors hold an Ijazah or a Quran teaching certificate and you can ask to see it. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
+        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors are certified, and you can ask about your tutor's background before the trial. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -1286,7 +1286,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Washington DC?",
-        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors hold an Ijazah or a Quran teaching certificate, the free trial comes first, and a tutor is changed immediately if you or your child are not comfortable."
+        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors are certified, the free trials come first, and a tutor is changed immediately if you or your child are not comfortable."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -1576,7 +1576,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Philadelphia?",
-        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors hold an Ijazah or a Quran teaching certificate and you can ask to see it. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
+        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors are certified, and you can ask about your tutor's background before the trial. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -1721,7 +1721,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Detroit?",
-        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors hold an Ijazah or a Quran teaching certificate, the free trial comes first, and a tutor is changed immediately if you or your child are not comfortable."
+        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors are certified, the free trials come first, and a tutor is changed immediately if you or your child are not comfortable."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -2011,7 +2011,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Minneapolis?",
-        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors hold an Ijazah or a Quran teaching certificate and you can ask to see it. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
+        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors are certified, and you can ask about your tutor's background before the trial. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -2156,7 +2156,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in San Jose?",
-        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors hold an Ijazah or a Quran teaching certificate, the free trial comes first, and a tutor is changed immediately if you or your child are not comfortable."
+        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors are certified, the free trials come first, and a tutor is changed immediately if you or your child are not comfortable."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -2446,7 +2446,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Columbus?",
-        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors hold an Ijazah or a Quran teaching certificate and you can ask to see it. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
+        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors are certified, and you can ask about your tutor's background before the trial. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -2591,7 +2591,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Mississauga?",
-        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors hold an Ijazah or a Quran teaching certificate, the free trial comes first, and a tutor is changed immediately if you or your child are not comfortable."
+        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors are certified, the free trials come first, and a tutor is changed immediately if you or your child are not comfortable."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -2881,7 +2881,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Markham?",
-        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors hold an Ijazah or a Quran teaching certificate and you can ask to see it. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
+        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors are certified, and you can ask about your tutor's background before the trial. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -3026,7 +3026,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Calgary?",
-        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors hold an Ijazah or a Quran teaching certificate, the free trial comes first, and a tutor is changed immediately if you or your child are not comfortable."
+        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors are certified, the free trials come first, and a tutor is changed immediately if you or your child are not comfortable."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -3316,7 +3316,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Ottawa?",
-        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors hold an Ijazah or a Quran teaching certificate and you can ask to see it. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
+        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors are certified, and you can ask about your tutor's background before the trial. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -3461,7 +3461,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Montreal?",
-        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors hold an Ijazah or a Quran teaching certificate, the free trial comes first, and a tutor is changed immediately if you or your child are not comfortable."
+        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors are certified, the free trials come first, and a tutor is changed immediately if you or your child are not comfortable."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -3751,7 +3751,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Winnipeg?",
-        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors hold an Ijazah or a Quran teaching certificate and you can ask to see it. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
+        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors are certified, and you can ask about your tutor's background before the trial. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -3896,7 +3896,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Hamilton?",
-        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors hold an Ijazah or a Quran teaching certificate, the free trial comes first, and a tutor is changed immediately if you or your child are not comfortable."
+        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors are certified, the free trials come first, and a tutor is changed immediately if you or your child are not comfortable."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -4186,7 +4186,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Brisbane?",
-        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors hold an Ijazah or a Quran teaching certificate and you can ask to see it. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
+        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors are certified, and you can ask about your tutor's background before the trial. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -4331,7 +4331,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Perth?",
-        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors hold an Ijazah or a Quran teaching certificate, the free trial comes first, and a tutor is changed immediately if you or your child are not comfortable."
+        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors are certified, the free trials come first, and a tutor is changed immediately if you or your child are not comfortable."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -4621,7 +4621,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Canberra?",
-        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors hold an Ijazah or a Quran teaching certificate and you can ask to see it. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
+        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors are certified, and you can ask about your tutor's background before the trial. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -4766,7 +4766,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Sharjah?",
-        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors hold an Ijazah or a Quran teaching certificate, the free trial comes first, and a tutor is changed immediately if you or your child are not comfortable."
+        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors are certified, the free trials come first, and a tutor is changed immediately if you or your child are not comfortable."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -5056,7 +5056,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Kuwait City?",
-        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors hold an Ijazah or a Quran teaching certificate and you can ask to see it. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
+        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors are certified, and you can ask about your tutor's background before the trial. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -5201,7 +5201,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Berlin?",
-        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors hold an Ijazah or a Quran teaching certificate, the free trial comes first, and a tutor is changed immediately if you or your child are not comfortable."
+        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors are certified, the free trials come first, and a tutor is changed immediately if you or your child are not comfortable."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -5491,7 +5491,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Cologne?",
-        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors hold an Ijazah or a Quran teaching certificate and you can ask to see it. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
+        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors are certified, and you can ask about your tutor's background before the trial. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -5636,7 +5636,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Amsterdam?",
-        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors hold an Ijazah or a Quran teaching certificate, the free trial comes first, and a tutor is changed immediately if you or your child are not comfortable."
+        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors are certified, the free trials come first, and a tutor is changed immediately if you or your child are not comfortable."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -5926,7 +5926,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Stockholm?",
-        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors hold an Ijazah or a Quran teaching certificate and you can ask to see it. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
+        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors are certified, and you can ask about your tutor's background before the trial. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -6071,7 +6071,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Malmö?",
-        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors hold an Ijazah or a Quran teaching certificate, the free trial comes first, and a tutor is changed immediately if you or your child are not comfortable."
+        "a": "Look for credentials you can verify, a trial lesson before you pay, and a clear way to change tutor. NoorPath offers all three: tutors are certified, the free trials come first, and a tutor is changed immediately if you or your child are not comfortable."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",
@@ -6361,7 +6361,7 @@ export const newCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "How do I choose a good Quran teacher for my child in Brussels?",
-        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors hold an Ijazah or a Quran teaching certificate and you can ask to see it. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
+        "a": "A good Quran teacher is patient with your child's age, listens to every word, and is open about credentials. NoorPath tutors are certified, and you can ask about your tutor's background before the trial. Because the trial is free and comes before any payment, you can judge the teaching style first, and a tutor change is immediate if the fit is wrong."
       },
       {
         "q": "How do I keep my child focused during an online Quran lesson?",

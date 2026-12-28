@@ -134,7 +134,7 @@ export const competitorGapBlogContent: Record<string, { style: string; content: 
           <div class="faq-item"><div class="faq-q">Are recorded Quran courses enough?</div><div class="faq-a">Recordings help listening, but beginners usually need live correction for makharij and Tajweed mistakes.</div></div>
           <div class="faq-item"><div class="faq-q">Can adults learn effectively online?</div><div class="faq-a">Yes. Many adults prefer private online lessons around work. See adult classes and the working professionals page.</div></div>
           <div class="faq-item"><div class="faq-q">How do I keep a child safe online?</div><div class="faq-a">Parents should arrange bookings, supervise young learners, keep devices in shared spaces, and use official academy channels. Read NoorPath’s safeguarding guidance.</div></div>
-          <div class="faq-item"><div class="faq-q">How much do effective online classes cost?</div><div class="faq-a">NoorPath plans start from $${PRICING_PLANS[0].monthlyPriceUsd}/month. The trial is free with no credit card. See the pricing page for current plans.</div></div>
+          <div class="faq-item"><div class="faq-q">How much do effective online classes cost?</div><div class="faq-a">You get 3 free 30-minute trials with no credit card. See the pricing page for current plans.</div></div>
     `,
   },
 
@@ -189,7 +189,7 @@ export const competitorGapBlogContent: Record<string, { style: string; content: 
           <p>Not sure? Book a free trial and let the tutor assess — <a href="/free-quran-classes-online">free trial Quran class</a> · <a href="/pricing">see simple pricing plans</a>.</p>
 
           <div class="highlight-box">
-            <strong>Related commercial pages:</strong> <a href="/one-on-one-quran-classes">1-to-1 Quran classes</a> · <a href="/online-quran-classes-for-kids">kids classes</a> · <a href="/quran-classes-for-working-professionals">evening classes for professionals</a>.
+            <strong>You may also want:</strong> <a href="/one-on-one-quran-classes">1-to-1 Quran classes</a> · <a href="/online-quran-classes-for-kids">kids classes</a> · <a href="/quran-classes-for-working-professionals">evening classes for professionals</a>.
           </div>
 
           <p>If you are still at letter/Qaida stage, start with <a href="/online-quran-for-beginners">online Quran for beginners</a> before choosing Hifz or Tajweed tracks.</p>

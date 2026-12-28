@@ -152,7 +152,7 @@ export const cityGuidesUkSecondary: Record<string, CityGuideContent> = {
         id: "bradford-next-steps",
         heading: "What should a Bradford family do next?",
         directAnswer:
-          "Request 3 free 30-minute trial sessions with no credit card, state preferred GMT/BST windows, and use the country hub for market-level scheduling context. This city page is online-only guidance — not a local campus.",
+          "Request 3 free 30-minute trial sessions with no credit card, state preferred GMT/BST windows, and tell us your city. All lessons are online.",
         paragraphs: [
           "Bring a short learner brief: current reading level, course goal and any female-tutor preference. Confirm the recurring wall-clock time in writing around seasonal clock changes. Review published USD pricing only after tutor matching.",
         ],
@@ -317,7 +317,7 @@ export const cityGuidesUkSecondary: Record<string, CityGuideContent> = {
         id: "leicester-next-steps",
         heading: "What should a Leicester family do next?",
         directAnswer:
-          "Request 3 free 30-minute trial sessions with no credit card, state preferred GMT/BST windows, and use the country hub for market-level scheduling context. This city page is online-only guidance — not a local campus.",
+          "Request 3 free 30-minute trial sessions with no credit card, state preferred GMT/BST windows, and tell us your city. All lessons are online.",
         paragraphs: [
           "Bring a short learner brief: current reading level, course goal and any female-tutor preference. Confirm the recurring wall-clock time in writing around seasonal clock changes. Review published USD pricing only after tutor matching.",
         ],
@@ -345,8 +345,8 @@ export const cityGuidesUkSecondary: Record<string, CityGuideContent> = {
         directAnswer:
           'No. The service covered by this guide is live online tuition, not a Glasgow branch, local classroom or home-visiting arrangement. Learners connect remotely from their own suitable space, and course enquiries, tutor matching, lessons and support take place through the provider’s online process.',
         paragraphs: [
-          'Families should understand that boundary before comparing options. There is no journey to a NoorPath venue and no implication that tutors are based in Glasgow. The format can reduce dependence on evening travel, but the household supplies the device, connection, study environment and appropriate supervision. Anyone seeking face-to-face learning should investigate actual local providers directly rather than treating a city landing page as evidence of local premises.',
-          'Remote lessons can sit differently within a Glasgow week. A child’s routine may change between Scottish school terms and holidays, while adult schedules can include office hours, home working, shifts or study. General term patterns should be checked against the learner’s own school or authority calendar; this service does not claim Scottish curriculum expertise and Quran tuition should not be presented as part of school curriculum provision.',
+          'Families should understand that boundary before comparing options. There is no journey to a NoorPath venue and no implication that tutors are based in Glasgow. The format can reduce dependence on evening travel, but the household supplies the device, connection, study environment and appropriate supervision. Anyone seeking face-to-face learning should contact local providers directly.',
+          'Remote lessons can sit differently within a Glasgow week. A child’s routine may change between Scottish school terms and holidays, while adult schedules can include office hours, home working, shifts or study. General term patterns should be checked against the learner’s own school or authority calendar; Quran lessons are separate from school.',
         ],
       },
       {
@@ -369,7 +369,7 @@ export const cityGuidesUkSecondary: Record<string, CityGuideContent> = {
         id: 'glasgow-how-do-i-assess-a-tutor',
         heading: 'How should I assess tutor evidence and matching?',
         directAnswer:
-          'Ask what subject evidence, teaching background, identity checks and safeguarding controls support the proposed tutor. Matching should reflect level, lesson language, communication needs, tutor-gender preference and Glasgow-local availability. It should never be represented as Scottish curriculum expertise or a local Glasgow appointment.',
+          'Ask what subject evidence, teaching background, identity checks and safeguarding controls support the proposed tutor. Matching should reflect level, lesson language, communication needs, male or female tutor preference and the Glasgow times that suit you.',
         paragraphs: [
           'Evidence should relate to the task. For early reading, ask how the tutor introduces sounds and responds when a learner repeatedly confuses them. For recitation and Tajweed, ask what basis is used for correction and how the learner practises after feedback. For memorisation, explore the revision method. The provider should explain what it verifies without adding credentials or claims that cannot be substantiated for the individual tutor.',
           'A match also needs suitable interaction. Tell the service whether the learner is a young beginner, a hesitant adult returning to study or an established reader seeking detailed correction. State the language in which explanations need to be understood and any reasonable communication consideration. A requested male or female tutor can be included, but the available schedule may narrow; ask for current options rather than expecting an unqualified promise.',
@@ -415,7 +415,7 @@ export const cityGuidesUkSecondary: Record<string, CityGuideContent> = {
         paragraphs: [
           'Request current policy information instead of relying on general statements that tutors are safe. Ask which checks the provider uses, whether their scope differs by tutor location, who may message a child and what happens if a tutor proposes another platform. Clarify whether audio or video is recorded, why, for how long and who may view it. The answers should allow an informed decision without requiring disclosure of unnecessary family information.',
           'Prepare the room with privacy in mind. Keep school paperwork, addresses and family photographs out of view where feasible, secure meeting details and avoid sharing accounts between unrelated learners. A parent or carer should remain appropriately available and understand how to end the call. If headphones are needed for pronunciation, supervision can still be maintained through location and periodic awareness rather than leaving a young learner isolated.',
-          'Behaviour is part of safeguarding. Teaching should be respectful, age-appropriate and confined to the agreed educational scope. Questions about private family matters, secret communication or unapproved meetings should prompt the adult to stop and report the interaction. A complaint route is useful only when families know how to access it. The service’s remote nature means no Glasgow centre staff are present locally, making clear online escalation and parental involvement especially important.',
+          'Behaviour is part of safeguarding. Teaching should be respectful, age-appropriate and confined to the agreed educational scope. Questions about private family matters, secret communication or unapproved meetings should prompt the adult to stop and report the interaction. A complaint route is useful only when families know how to access it. Lessons are online, so a parent should stay nearby. See our safeguarding page for how to raise a concern.',
         ],
       },
       {
@@ -482,7 +482,7 @@ export const cityGuidesUkSecondary: Record<string, CityGuideContent> = {
         id: "glasgow-next-steps",
         heading: "What should a Glasgow family do next?",
         directAnswer:
-          "Request 3 free 30-minute trial sessions with no credit card, state preferred GMT/BST windows, and use the country hub for market-level scheduling context. This city page is online-only guidance — not a local campus.",
+          "Request 3 free 30-minute trial sessions with no credit card, state preferred GMT/BST windows, and tell us your city. All lessons are online.",
         paragraphs: [
           "Bring a short learner brief: current reading level, course goal and any female-tutor preference. Confirm the recurring wall-clock time in writing around seasonal clock changes. Review published USD pricing only after tutor matching.",
         ],

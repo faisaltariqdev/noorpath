@@ -334,8 +334,7 @@ export default function FreeQuranClassesPage() {
               How matching and enrolment work
             </h2>
             <p style={{ color: "var(--muted)", marginTop: 10, maxWidth: 640, marginLeft: "auto", marginRight: "auto" }}>
-              Ranking-relevant clarity for families comparing free trials: process first, then decide whether a paid
-              plan fits.
+              Here is what happens from your request to your first paid lesson.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6" style={{ maxWidth: 900, margin: "0 auto" }}>
@@ -460,7 +459,7 @@ export default function FreeQuranClassesPage() {
               marginBottom: 16,
             }}
           >
-            Trust signals we can substantiate
+            What you can check before you book
           </h2>
           <p style={{ color: "var(--muted)", textAlign: "center", marginBottom: 28, lineHeight: 1.7 }}>
             Trustpilot score {TRUSTPILOT.score}/5 from {TRUSTPILOT.reviewCount} reviews (checked {TRUSTPILOT.lastChecked}
@@ -468,7 +467,7 @@ export default function FreeQuranClassesPage() {
             <a href={TRUSTPILOT.url} rel="noopener noreferrer" style={{ color: "var(--emerald)", fontWeight: 700 }}>
               Trustpilot
             </a>
-            . We do not invent testimonial counts or guaranteed learning timelines.
+            . 
           </p>
           <div className="content-card">
             <h3 style={{ fontSize: "1.1rem", marginBottom: 12, color: "var(--charcoal)" }}>
@@ -522,8 +521,7 @@ export default function FreeQuranClassesPage() {
             Country scheduling hubs (online only)
           </h2>
           <p style={{ color: "var(--muted)", textAlign: "center", marginBottom: 24, lineHeight: 1.7 }}>
-            Use your country hub for local-time context, then return here to book the trial. City pages are not
-            campuses.
+            See your country page for lesson times, then book your trial here. All lessons are online.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 10, justifyContent: "center" }}>
             {[

@@ -138,7 +138,7 @@ export const backlinkAssets: BacklinkAsset[] = [
     slug: "muslim-population-statistics-uk-usa",
     title: "Muslim Population UK & USA 2026 — Latest Census Data",
     description:
-      "Muslim population in the UK and USA: latest UK Census and Pew Research figures, demographic charts, a state-by-state breakdown and a free CSV dataset.",
+      "Muslim population in the UK and USA: latest UK Census and Pew Research figures, what each figure covers and a free CSV table.",
     category: CATEGORY,
     date: DATE,
     updatedAt: "2026-11-03",

@@ -112,7 +112,7 @@ export const priorityABlogContent: Record<
 
       <p>This guide gives you a practical improvement system rather than a list of motivational tips. It explains how to establish a baseline, choose the right correction priority, practise without reinforcing mistakes, use recordings responsibly, and decide when self-study has reached its limit. It is written for adults, parents and older learners; younger children will need the routine shortened and supervised.</p>
 
-      <p>The scope is deliberately different from NoorPath's <a href="/blog/quran-pronunciation-troubleshooting">Quran pronunciation troubleshooting guide</a>, which helps isolate a specific sound or rule problem, and the <a href="/blog/tajweed-rules-complete-guide">complete Tajweed rules guide</a>, which explains rule categories. This page owns the broader question: <em>what process should I follow to make my recitation more accurate, controlled and independent over time?</em></p>
+      <p>This guide answers one question: <em>what should I do, week by week, to make my recitation more accurate and steady?</em> If one sound is giving you trouble, start with our <a href="/blog/quran-pronunciation-troubleshooting">Quran pronunciation troubleshooting guide</a>. For the rules themselves, see the <a href="/blog/tajweed-rules-complete-guide">complete Tajweed rules guide</a>.</p>
 
       <div class="toc">
         <strong>In this guide</strong>
@@ -286,7 +286,7 @@ export const priorityABlogContent: Record<
 
       <h3>Complete beginner or hesitant decoder</h3>
 
-      <p>Focus first on recognising letters in different positions, short vowels, sukoon, shaddah and joining. The immediate goal is not a beautiful full-page recitation. It is reliable decoding without frequent guessing. Use a structured primer and audible feedback. NoorPath's <a href="/courses/noorani-qaida-online">Noorani Qaida course page</a> explains the commercial learning route, while the forthcoming Arabic alphabet pillar will own the wider beginner reference topic.</p>
+      <p>Focus first on recognising letters in different positions, short vowels, sukoon, shaddah and joining. The immediate goal is not a beautiful full-page recitation. It is reliable decoding without frequent guessing. Use a structured primer and audible feedback. Our <a href="/courses/noorani-qaida-online">Noorani Qaida course page</a> explains how lessons work.</p>
 
       <p>Keep examples short. Correct one contrast at a time. If the learner cannot identify the letters or vowel pattern in a word, repeatedly playing the whole ayah will not resolve the underlying reading gap.</p>
 
@@ -294,7 +294,7 @@ export const priorityABlogContent: Record<
 
       <p>A developing reader can sound out the text but may pause often, merge words incorrectly or lose control when several rules appear together. Work on short phrases, common rule patterns and suitable stopping. Alternate focused correction with uninterrupted reading so that fluency and accuracy develop together.</p>
 
-      <p>This learner should not rush into advanced labels for every rule. The question is whether the rule can be heard and applied in recitation. Use the <a href="/learn-tajweed-online">Tajweed course owner</a> for programme information and live feedback options.</p>
+      <p>This learner should not rush into advanced labels for every rule. The question is whether the rule can be heard and applied in recitation. See our <a href="/learn-tajweed-online">Tajweed course page</a> for lessons with live feedback.</p>
 
       <h3>Fluent reader refining Tajweed</h3>
 
@@ -402,7 +402,7 @@ export const priorityABlogContent: Record<
 
       <p>For this recitation workflow, use three checks: can you hear the target difference, can you produce the corrected form without an immediate prompt, and does it remain controlled in a new passage? Good progress may also appear as faster recovery after a mistake or fewer repeated prompts. It does not require declaring the learner “finished”.</p>
 
-      <p>Keep detailed scheduling, evidence logs and review decisions in the <a href="/blog/quran-practice-and-progress-guide">practice and progress owner</a>. This page intentionally limits measurement to recitation transfer so the two resources answer different questions.</p>
+      <p>For timetables and practice logs, see our <a href="/blog/quran-practice-and-progress-guide">Quran practice and progress guide</a>.</p>
 
       <h2>Children, adults and accessible practice</h2>
 

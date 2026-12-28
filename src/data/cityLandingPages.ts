@@ -122,7 +122,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. £23/month (£5.75 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -233,7 +233,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. £23/month (£5.75 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -344,7 +344,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. £23/month (£5.75 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -455,7 +455,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. £23/month (£5.75 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -566,7 +566,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. £23/month (£5.75 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -677,7 +677,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. £23/month (£5.75 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -788,7 +788,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. £23/month (£5.75 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -898,8 +898,8 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "$29/month ($7.25 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "display": "Monthly plans in US dollars",
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -934,7 +934,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in New York?",
-        "a": "Pricing is $29/month ($7.25 per 1-on-1 class). Our most popular twice-a-week Standard plan is ideal for steady progress, and we provide generous family sibling discounts of up to 25%."
+        "a": "Plans are monthly and billed in US dollars. Current fees are on the pricing page. Our most popular twice-a-week Standard plan is ideal for steady progress, and we provide generous family sibling discounts of up to 25%."
       }
     ],
     "siblingCities": [
@@ -1009,8 +1009,8 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "$29/month ($7.25 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "display": "Monthly plans in US dollars",
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -1045,7 +1045,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Houston?",
-        "a": "Pricing is $29/month ($7.25 per 1-on-1 class). Our most popular twice-a-week Standard plan is ideal for steady progress, and we provide generous family sibling discounts of up to 25%."
+        "a": "Plans are monthly and billed in US dollars. Current fees are on the pricing page. Our most popular twice-a-week Standard plan is ideal for steady progress, and we provide generous family sibling discounts of up to 25%."
       }
     ],
     "siblingCities": [
@@ -1120,8 +1120,8 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "$29/month ($7.25 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "display": "Monthly plans in US dollars",
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -1156,7 +1156,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Dallas?",
-        "a": "Pricing is $29/month ($7.25 per 1-on-1 class). Our most popular twice-a-week Standard plan is ideal for steady progress, and we provide generous family sibling discounts of up to 25%."
+        "a": "Plans are monthly and billed in US dollars. Current fees are on the pricing page. Our most popular twice-a-week Standard plan is ideal for steady progress, and we provide generous family sibling discounts of up to 25%."
       }
     ],
     "siblingCities": [
@@ -1231,8 +1231,8 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       }
     ],
     "pricing": {
-      "display": "$29/month ($7.25 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "display": "Monthly plans in US dollars",
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -1267,7 +1267,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
       },
       {
         "q": "What is the cost of online Quran lessons in Chicago?",
-        "a": "Pricing is $29/month ($7.25 per 1-on-1 class). Our most popular twice-a-week Standard plan is ideal for steady progress, and we provide generous family sibling discounts of up to 25%."
+        "a": "Plans are monthly and billed in US dollars. Current fees are on the pricing page. Our most popular twice-a-week Standard plan is ideal for steady progress, and we provide generous family sibling discounts of up to 25%."
       }
     ],
     "siblingCities": [
@@ -1343,7 +1343,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. CA$40/month (CA$10.00 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -1454,7 +1454,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. AU$44/month (AU$11.00 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -1565,7 +1565,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. AU$44/month (AU$11.00 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -1676,7 +1676,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. AED 107/month (AED 26.75 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -1787,7 +1787,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. AED 107/month (AED 26.75 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -1898,7 +1898,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. SAR 109/month (SAR 27.25 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -2009,7 +2009,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. SAR 109/month (SAR 27.25 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -2120,7 +2120,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From PKR 8,100/month (PKR 2,025 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -2231,7 +2231,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From PKR 8,100/month (PKR 2,025 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -2342,7 +2342,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From PKR 8,100/month (PKR 2,025 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -2453,7 +2453,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. ₹2,450/month (₹612 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -2564,7 +2564,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. ₦44,000/month (₦11,000 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -2675,7 +2675,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. ₦44,000/month (₦11,000 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -2786,7 +2786,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. ₦44,000/month (₦11,000 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -2897,7 +2897,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. ₦44,000/month (₦11,000 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -3008,7 +3008,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. €27/month (€6.75 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -3119,7 +3119,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. €27/month (€6.75 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -3230,7 +3230,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. €27/month (€6.75 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -3341,7 +3341,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. NZ$48/month (NZ$12.00 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -3452,7 +3452,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. NZ$48/month (NZ$12.00 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -3563,7 +3563,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. NZ$48/month (NZ$12.00 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -3674,7 +3674,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. €27/month (€6.75 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -3785,7 +3785,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. NOK 310/month (NOK 77.50 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -3896,7 +3896,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. NOK 310/month (NOK 77.50 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -4007,7 +4007,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. DKK 200/month (DKK 50.00 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {
@@ -4118,7 +4118,7 @@ const baseCityLandingPages: Record<string, CityLandingPageData> = {
     ],
     "pricing": {
       "display": "From approx. QAR 106/month (QAR 26.50 per 1-on-1 class)",
-      "note": "Public pricing converted from standard USD plans ($29, $49, $79/mo). Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
+      "note": "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2, 20% for 3, 25% for 4+. Free trial included."
     },
     "howItWorks": {
       "step1": {

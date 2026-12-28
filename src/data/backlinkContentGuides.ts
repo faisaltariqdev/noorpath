@@ -525,7 +525,7 @@ export const backlinkContentGuides: Record<
 
 <h2>Source and method note</h2>
 
-<p>This guide is an operational checklist created by decomposing a remote lesson into observable functions: authorised access, two-way audio, usable video where needed, readable materials, lighting, privacy, supervision, accessibility, continuity, and recovery. It does not report a product test, comparative benchmark, user survey, clinical finding, or guaranteed technical specification. No performance metric or platform capability is asserted.</p>
+<p>This is a practical checklist. We did not test or compare devices for it.</p>
 
 <p>Requirements and interfaces can change, and service availability can vary by learner, tutor, location, time, device, and current provider arrangements. Confirm the current joining method, supported technology, accessibility options, privacy terms, recording position, lesson policy, and support route directly. The related <a href="/blog/quran-learning-method-comparisons">Quran learning method comparison</a> can help families compare remote lessons with other formats, while the <a href="/blog/quran-curriculum-and-lesson-planning">curriculum and lesson-planning guide</a> explains how the teaching sequence can respond to observed ability.</p>
 
@@ -533,6 +533,6 @@ export const backlinkContentGuides: Record<
 
 <p>Link to the live page so readers can see its scope and current wording. For a short quotation, attribute “Online Quran Class Setup” to NoorPath, include the page URL and access date, and distinguish quotation from your own additions. You may adapt the blank checklists for a household or organisation, but label the adaptation, recheck it against your current platform and policies, and do not imply NoorPath endorses a device, platform, provider, or security claim. Preserve the no-guarantee and safeguarding limitations when sharing.</p>
 
-<p>Families who wish to explore live tuition may review <a href="/online-quran-classes">online Quran classes</a>. That commercial page is provided as a neutral next step, not proof that online tuition is suitable for every learner. Current tutor matching, schedule, platform, accessibility arrangements, service availability, pricing, and terms must be confirmed directly; no technical or learning outcome is guaranteed.</p>`,
+<p>Families who wish to explore live tuition may review <a href="/online-quran-classes">online Quran classes</a>. Ask us about tutor matching, lesson times and any access needs before you enrol.</p>`,
   },
 };

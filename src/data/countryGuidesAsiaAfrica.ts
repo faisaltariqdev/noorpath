@@ -131,12 +131,12 @@ export const countryGuidesAsiaAfrica: Record<string, CountryGuideContent> = {
       },
       {
         id: "india-cities",
-        heading: "How should Hyderabad, Mumbai, Delhi and other cities use this hub?",
+        heading: "What should I tell NoorPath when I book?",
         directAnswer:
-          "City names on this page describe household planning context for online lessons — not local campuses. Dedicated guides exist for Hyderabad and Mumbai; Delhi, Bengaluru and Lucknow can still request the same remote service from this hub.",
+          "City names on this page describe household planning context for online lessons — not local campuses. There is a separate guide for Mumbai. Families in Hyderabad, Delhi, Bengaluru, Lucknow and elsewhere can book from this page.",
         paragraphs: [
           "Large Indian cities often mean long school days and shared devices. Online one-to-one tuition can protect a short, regular lesson without adding travel — provided the household protects the slot.",
-          "Name your city when booking so after-school timing and language notes are clearer. Indexable city guides add local planning detail; they do not create a branch office.",
+          "Tell us your city, your child's school hours and the language you want lessons in.",
         ],
         relatedLinks: [
           { href: "/online-quran-classes/hyderabad", label: "Online Quran classes in Hyderabad" },
@@ -532,7 +532,7 @@ export const countryGuidesAsiaAfrica: Record<string, CountryGuideContent> = {
           "Note two preferred SGT windows, an honest course goal and any female-tutor preference, then request 3 free 30-minute trial sessions with no credit card.",
         paragraphs: [
           "Protect five to ten minutes on non-lesson days for a short home echo of what was corrected. Continuity across CCA weeks matters more than an intense plan that collapses in Term 3 or 4.",
-          "For Malaysia–Singapore household planning in the same UTC+8 band, the parent blog on Malaysian and Singaporean families links both country hubs without inventing campuses.",
+          "For Malaysia–Singapore household planning in the same UTC+8 band, see our guide for Malaysian and Singaporean families.",
         ],
         relatedLinks: [
           { href: "/free-quran-classes-online", label: "Free trial details" },

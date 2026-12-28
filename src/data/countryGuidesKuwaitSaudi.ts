@@ -321,7 +321,7 @@ export const countryGuidesKuwaitSaudi: Record<string, CountryGuideContent> = {
           'NoorPath publishes tuition prices in US dollars, while Saudi household budgets are commonly kept in riyals. Verify the amount and billing frequency at checkout, then ask the payment provider how it converts USD to SAR and whether fees apply. Compare the resulting recurring cost alongside lesson format and contract terms.',
         paragraphs: [
           `A quick currency calculation is useful for planning but may not equal the final card statement. The payer's bank, card network, wallet, or other payment service may determine the conversion treatment and add a foreign-transaction or service fee. The posting date can also differ from the authorisation date. Unless checkout expressly provides a guaranteed SAR charge, do not attribute the final conversion rate to NoorPath. Review the currency before confirming payment and contact the payment provider if its treatment of USD transactions is unclear.`,
-          `Commercial comparison should include what the package supplies. Record lesson length, expected frequency, individual or group format, course scope, tutor arrangement, and any support or progress communication expressly included. Then inspect rescheduling, missed-lesson, cancellation, renewal, and refund conditions. Dividing a package price by the theoretical number of sessions can mislead if unused lessons expire or the terms restrict changes. Conversely, the cheapest nominal lesson may be poor value if the timing or course placement causes frequent absence.`,
+          `When you compare packages, check what each one includes. Record lesson length, expected frequency, individual or group format, course scope, tutor arrangement, and any support or progress communication expressly included. Then inspect rescheduling, missed-lesson, cancellation, renewal, and refund conditions. Dividing a package price by the theoretical number of sessions can mislead if unused lessons expire or the terms restrict changes. Conversely, the cheapest nominal lesson may be poor value if the timing or course placement causes frequent absence.`,
         ],
         table: {
           headers: ['Budget question', 'Evidence to check'],
@@ -360,7 +360,7 @@ export const countryGuidesKuwaitSaudi: Record<string, CountryGuideContent> = {
         bullets: [
           'Compare identical questions and retain provider answers.',
           'Distinguish essential requirements from negotiable preferences.',
-          'Do not infer a Saudi branch from a country or city landing page.',
+          'NoorPath has no branch in Saudi Arabia. All lessons are online.',
           'Base continuation on observed fit, transparent terms, and learner welfare.',
         ],
       },

@@ -802,7 +802,7 @@ export const highTrafficRefreshBlogContent: Record<string, { style: string; cont
             <li><strong>Raising hands for Qunoot:</strong> practices differ — follow your trusted local imam.</li>
           </ul>
           <div class="gold-box">
-            <strong>Enterprise honesty:</strong> This page is educational, not a personal fatwa. Follow the school/teacher your household trusts. When learning from scratch, see our <a href="/blog/how-to-pray-salah-step-by-step">how to pray salah step by step</a> guide first.
+            <strong>Please note:</strong> This page is educational, not a personal fatwa. Follow the school/teacher your household trusts. When learning from scratch, see our <a href="/blog/how-to-pray-salah-step-by-step">how to pray salah step by step</a> guide first.
           </div>
 
           <h2 id="qunoot">Dua e Qunoot</h2>

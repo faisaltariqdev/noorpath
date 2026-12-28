@@ -366,7 +366,7 @@ export default function QuranTeacherOnlinePage() {
             Request a teacher by country schedule
           </h2>
           <p style={{ color: "var(--muted)", fontSize: ".92rem", lineHeight: 1.75, marginBottom: 18 }}>
-            Tutor matching considers your timezone and preferred lesson windows. Start from a country hub if you already know where the learner is based:
+            Tutor matching considers your timezone and preferred lesson windows. Choose the learner's country:
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, color: "var(--charcoal)", fontSize: ".92rem", lineHeight: 1.9 }}>
             <li>

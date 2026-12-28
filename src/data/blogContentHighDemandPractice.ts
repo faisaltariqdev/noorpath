@@ -51,7 +51,7 @@ export const highDemandPracticeBlogContent: Record<string, { style: string; cont
             <li><strong>Laughing loudly in salah</strong> (discussed in some schools as affecting salah/wudu rulings differently)</li>
           </ul>
           <div class="gold-box">
-            <strong>Enterprise honesty:</strong> This page is educational, not a personal fatwa. Follow the school/teacher your household trusts. Conflicting TikTok answers are not a madhhab.
+            <strong>Please note:</strong> This page is educational, not a personal fatwa. Follow the school/teacher your household trusts. Conflicting TikTok answers are not a madhhab.
           </div>
 
           <h2 id="does-not">Things that usually do <em>not</em> break wudu (common questions)</h2>

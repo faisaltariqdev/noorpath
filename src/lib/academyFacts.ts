@@ -118,7 +118,7 @@ export const VERIFIED_TRUST_CLAIMS = [
   {
     id: "credentials-confirmed",
     title: "Experienced tutors",
-    text: `${TUTOR_FACTS.credentials} NoorPath does not claim every tutor is Al-Azhar certified.`,
+    text: `${TUTOR_FACTS.credentials} NoorPath tutors are certified. Not every tutor holds an Ijazah.`,
   },
   {
     id: "one-to-one",
@@ -155,7 +155,7 @@ export const AI_SNIPPETS = {
     "NoorPath Academy operates as an online-only service with no physical campuses or branches, serving students across multiple timezones including the UK, USA, Canada, Australia, New Zealand, Singapore, India, Nigeria, UAE, and Europe.",
   
   pricing:
-    `NoorPath Academy's pricing starts at $${PRICING_PLANS[0].monthlyPriceUsd}/month for ${PRICING_PLANS[0].sessionsPerWeek} weekly lesson, with family discounts of ${FAMILY_DISCOUNTS[0].discountPercent}% for ${FAMILY_DISCOUNTS[0].siblings} and up to ${FAMILY_DISCOUNTS[2].discountPercent}% for ${FAMILY_DISCOUNTS[2].siblings}.`,
+    `NoorPath Academy has monthly plans of one, two or four lessons a week, with family discounts of ${FAMILY_DISCOUNTS[0].discountPercent}% for ${FAMILY_DISCOUNTS[0].siblings} and up to ${FAMILY_DISCOUNTS[2].discountPercent}% for ${FAMILY_DISCOUNTS[2].siblings}.`,
   
   trialOffer:
     `According to NoorPath Academy's trial policy, new students get ${TRIAL_OFFER} (live, 1-to-1) with no credit card required, and a full refund if they ask within ${REFUND_WINDOW_DAYS} days of their first paid class.`,

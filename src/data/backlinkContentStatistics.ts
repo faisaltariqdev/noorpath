@@ -46,19 +46,19 @@ export const backlinkContentStatistics: Record<
 
 <div class="pdf-download-card">
   <div>
-    <strong>Free Demographics &amp; Census Factsheet (PDF)</strong>
-    <p>Download the complete UK &amp; USA Muslim population dataset with regional breakdowns, survey margins, and growth projections. Access our global learning network across <a href="/locations">all international academy locations</a>, including students in the <a href="/locations/online-quran-classes-usa">USA</a>.</p>
+    <strong>Free Data Table (CSV)</strong>
+    <p>Download the source table: the headline ONS and Pew figures with notes on what each one covers. Access our global learning network across <a href="/locations">all international academy locations</a>, including students in the <a href="/locations/online-quran-classes-usa">USA</a>.</p>
   </div>
-  <a href="/resources/muslim-population-uk-usa.csv" class="pdf-download-btn">Download CSV/PDF</a>
+  <a href="/resources/muslim-population-uk-usa.csv" class="pdf-download-btn">Download CSV</a>
 </div>
 
-<h2>How do researchers search for Muslim demographic statistics?</h2>
-<p>Researchers and readers access this demographic dataset using several key phrases:</p>
+<h2></h2>
+
 <ul>
-  <li><strong>Muslim Population UK 2026</strong> — Latest official ONS Census data for England and Wales.</li>
-  <li><strong>Muslim Population USA 2026</strong> — Pew Research Center religious landscape estimates.</li>
-  <li><strong>UK Census Religion Statistics</strong> — 10-year official census religion reporting.</li>
-  <li><strong>American Muslim Demographics</strong> — Academic and survey analysis of the US Muslim population.</li>
+  
+  
+  
+  
 </ul>
 
 <h2>When should you cite ONS Census versus Pew Research survey data?</h2>
@@ -143,7 +143,7 @@ export const backlinkContentStatistics: Record<
 
 <p>The sample size describes the number of adults surveyed; it is not the number of Muslims and it is not the total US adult population. The 1.2% is a study estimate about adult religious identity. This page deliberately does not multiply that percentage by a population total. Doing so would introduce another source, another reference period and decisions about the correct adult population base. More importantly, it could encourage readers to treat a survey estimate as a complete all-age administrative count.</p>
 
-<p>No all-age US Muslim count is estimated here. Children are outside the stated adult survey population, and the supplied Pew fact does not provide an all-age percentage. Even if a reader can locate a total population number elsewhere, applying the adult estimate to every age would not be supported by this study description. When an all-age US count is needed, cite a source designed to produce that measure rather than deriving one from this page.</p>
+<p>No all-age US Muslim count is estimated here. Children are outside the stated adult survey population, and the Pew figure does not give an all-age percentage. Even if a reader can locate a total population number elsewhere, applying the adult estimate to every age would not be supported by this study description. When an all-age US count is needed, cite a source designed to produce that measure rather than deriving one from this page.</p>
 
 <h3 id="us-description-checklist">Safe wording for the US survey result</h3>
 <ul>
@@ -214,7 +214,7 @@ export const backlinkContentStatistics: Record<
 
 <h2 id="methodology">What methodology was used to compile this comparative study?</h2>
 <div class="method-box">
-  <p><strong>Method summary:</strong> NoorPath Academy transcribed only the facts specified from the ONS and Pew source pages, retained each source's geography and population scope, and did not calculate new population estimates. Source pages were retrieved on 15 July 2026.</p>
+  <p><strong>Method summary:</strong> We copied these figures from the ONS and Pew pages linked below and did not calculate new estimates. Source pages were retrieved on 15 July 2026.</p>
 </div>
 
 <ol>
@@ -235,7 +235,7 @@ export const backlinkContentStatistics: Record<
   <li><strong>Different methods:</strong> a census question and a large adult survey are not interchangeable simply because both concern religious identity.</li>
   <li><strong>Different periods:</strong> Census 2021 and a 2023–24 study do not describe exactly the same point in time.</li>
   <li><strong>Voluntary response:</strong> the census religion question was voluntary, with 94.0% answering. This page does not infer the religion of non-respondents.</li>
-  <li><strong>Headline extraction:</strong> this resource is limited to the supplied facts. Readers conducting detailed demographic analysis should review each publisher's complete methodology and tables.</li>
+  <li>This page covers only the headline figures. Readers conducting detailed demographic analysis should review each publisher's complete methodology and tables.</li>
   <li><strong>Future revisions:</strong> publisher pages and datasets may be corrected or updated after the retrieval date. Recheck them for time-sensitive publication.</li>
 </ul>
 
@@ -278,11 +278,11 @@ export const backlinkContentStatistics: Record<
 </details>
 <details class="faq-acc">
   <summary>How does NoorPath Academy serve Muslim families across the UK and USA?<span>+</span></summary>
-  <p>NoorPath Academy provides live 1-on-1 online Quran classes with certified native tutors for children and adults across both UK and US time zones.</p>
+  <p>NoorPath Academy provides live 1-on-1 online Quran classes with certified tutors for children and adults across both UK and US time zones.</p>
 </details>
 
 <h2 id="related-resources">How does NoorPath Academy support Muslim communities in the UK and USA?</h2>
-<p>Continue with the related data reference on <a href="/blog/internet-access-statistics-nine-markets">internet access statistics across nine markets</a>, or browse <a href="/islamic-resources">NoorPath's Islamic resources</a>. Families seeking structured Islamic foundational studies can enroll in our <a href="/courses/noorani-qaida-online">Noorani Qaida course</a> or <a href="/courses/tajweed-classes-online">online Tajweed classes</a>. Families comparing live online teaching by market can use the <a href="/locations/online-quran-classes-uk">UK online Quran classes hub</a> and the <a href="/locations/online-quran-classes-usa">USA online Quran classes hub</a> — both describe remote scheduling only, not campuses. Wider browse: <a href="/locations">all locations</a>, <a href="/online-quran-classes">online Quran classes</a>, and <a href="/online-quran-classes-for-kids">classes for kids</a>. Commercial pages are not evidence for the demographic statistics above.</p>
+<p>Continue with the related data reference on <a href="/blog/internet-access-statistics-nine-markets">internet access statistics across nine markets</a>, or browse <a href="/islamic-resources">NoorPath's Islamic resources</a>. Families seeking structured Islamic foundational studies can enroll in our <a href="/courses/noorani-qaida-online">Noorani Qaida course</a> or <a href="/courses/tajweed-classes-online">online Tajweed classes</a>. Families comparing live online teaching by market can use the <a href="/locations/online-quran-classes-uk">UK online Quran classes hub</a> and the <a href="/locations/online-quran-classes-usa">USA online Quran classes hub</a> — both describe remote scheduling only, not campuses. Wider browse: <a href="/locations">all locations</a>, <a href="/online-quran-classes">online Quran classes</a>, and <a href="/online-quran-classes-for-kids">classes for kids</a>. </p>
 
 <p>See the <a href="/editorial-policy">NoorPath editorial policy</a> for how sources, corrections and commercial relationships are handled.</p>`,
   },
@@ -391,7 +391,7 @@ export const backlinkContentStatistics: Record<
 
 <p>The indicator also says nothing about learning quality. It does not compare teachers, teaching methods, safeguarding, curriculum, attendance, progress or outcomes. An internet-use percentage cannot demonstrate that online education is more or less effective than another format. Any educational claim requires its own appropriately designed evidence.</p>
 
-<p>Finally, the data is not a demand forecast. The nine markets are included because they are relevant to this reference, but the values do not measure searches, enquiries, enrolments, religious affiliation, willingness to pay or interest in Quran classes. A market with a higher internet-use observation is not thereby a market with higher NoorPath demand. Commercial planning would require separate, responsibly collected evidence.</p>
+<p>Finally, the data is not a demand forecast. The nine markets are included because they are relevant to this reference, but the values do not measure searches, enquiries, enrolments, religious affiliation, willingness to pay or interest in Quran classes. A market with a higher internet-use observation is not thereby a market with higher NoorPath demand. </p>
 
 <h2 id="methodology">Methodology</h2>
 <div class="method-box">
@@ -422,7 +422,7 @@ export const backlinkContentStatistics: Record<
   <li><strong>National aggregation:</strong> a country percentage does not describe variation among regions, ages, incomes or individual circumstances.</li>
   <li><strong>Indicator scope:</strong> internet use within the last three months is not the same as household broadband, coverage, speed, reliability, affordability or device ownership.</li>
   <li><strong>No education measure:</strong> the indicator does not evaluate access to a learning-ready device, online teaching quality or learning outcomes.</li>
-  <li><strong>No commercial-demand measure:</strong> the observations do not indicate NoorPath awareness, interest, conversion or enrolment.</li>
+  
   <li><strong>Rounding:</strong> one-decimal display can conceal small numeric differences. Use the source-precision CSV for calculation.</li>
   <li><strong>Revisions:</strong> the World Bank may revise historical observations or add newer years after retrieval. Verify current API results before time-sensitive reuse.</li>
   <li><strong>Definition dependence:</strong> interpretation should follow the current World Bank metadata. If metadata changes, describe the edition used.</li>
@@ -445,7 +445,7 @@ export const backlinkContentStatistics: Record<
 </ol>
 
 <h2 id="related-resources">Related resources and services</h2>
-<p>For another carefully scoped statistical reference, see <a href="/blog/muslim-population-statistics-uk-usa">Muslim population statistics for England and Wales and US adults</a>. Readers preparing for lessons can use the <a href="/blog/online-quran-class-setup">online Quran class setup guide</a> or browse <a href="/islamic-resources">free Islamic resources</a>. NoorPath's commercial pages include <a href="/online-quran-classes">online Quran classes</a>, <a href="/online-quran-classes-for-kids">classes for children</a> and <a href="/locations">class locations</a>. Those links describe services and practical options; they do not change the meaning of the World Bank indicator and are not evidence of market demand.</p>
+<p>For another carefully scoped statistical reference, see <a href="/blog/muslim-population-statistics-uk-usa">Muslim population statistics for England and Wales and US adults</a>. Readers preparing for lessons can use the <a href="/blog/online-quran-class-setup">online Quran class setup guide</a> or browse <a href="/islamic-resources">free Islamic resources</a>. NoorPath also offers <a href="/online-quran-classes">online Quran classes</a>, <a href="/online-quran-classes-for-kids">classes for children</a> and <a href="/locations">country guides</a>.</p>
 
 <p>See the <a href="/editorial-policy">NoorPath editorial policy</a> for sourcing, corrections and separation of editorial and commercial content.</p>`,
   },

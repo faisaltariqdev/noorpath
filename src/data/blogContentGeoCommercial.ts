@@ -69,10 +69,10 @@ export const geoCommercialBlogContent: Record<string, { style: string; content: 
           </table>
 
           <h2 id="female">Female tutor requests in Canada</h2>
-          <p>State a female-tutor preference when booking. Availability is confirmed after matching. See <a href="/blog/female-quran-teacher-online-canada">female Quran teacher online Canada</a> and the commercial <a href="/female-quran-teacher-online">female Quran teacher</a> page.</p>
+          <p>State a female-tutor preference when booking. Availability is confirmed after matching. See <a href="/blog/female-quran-teacher-online-canada"><a href="/female-quran-teacher-online">female Quran teacher</a> online Canada</a> and our female Quran teacher page.</p>
 
           <h2 id="pricing">USD plans in CAD</h2>
-          <p>Published plans start from $${startPrice}/month for ${PRICING_PLANS[0].sessionsPerWeek} class per week (USD). Convert to CAD with your bank rate; NoorPath does not publish a fixed CAD list. Compare lengths on the <a href="/pricing">pricing</a> page.</p>
+          <p>Plans are billed in US dollars, so check the CAD amount with your bank. Compare plans on the <a href="/pricing">pricing page</a>.</p>
 
           <h2 id="start">Start this week</h2>
           <ol>
@@ -83,7 +83,7 @@ export const geoCommercialBlogContent: Record<string, { style: string; content: 
 
           <h2 id="faq">FAQ</h2>
           <details class="faq-acc"><summary>Do you have a Quran school campus in Canada?<span>+</span></summary>
-            <p>No. NoorPath teaches online only. Country and city pages explain scheduling for Canadian households — not physical branches.</p>
+            <p>No. NoorPath teaches online only. Tell us your province so we use the right time zone.</p>
           </details>
           <details class="faq-acc"><summary>Can kids in Toronto and Vancouver use the same service?<span>+</span></summary>
             <p>Yes. Matching uses level, local time zone and preferences. Share ET vs PT clearly so the recurring slot is not ambiguous.</p>
@@ -130,7 +130,7 @@ export const geoCommercialBlogContent: Record<string, { style: string; content: 
           <p>Adult women can request a female tutor. Preference is confirmed at matching. Details: <a href="/female-quran-teacher-online">female Quran teacher online</a>.</p>
 
           <h2 id="pricing">USD → SGD budgeting</h2>
-          <p>Plans are charged in USD (from $${startPrice}/month for the Starter plan). Convert to SGD with your bank rate. Compare session length on <a href="/pricing">pricing</a> — NoorPath does not publish a fixed SGD list.</p>
+          <p>Plans are billed in US dollars, so check the SGD amount with your bank. Compare plans on the <a href="/pricing">pricing page</a>.</p>
 
           <h2 id="start">Start this week</h2>
           <ol>
@@ -147,7 +147,7 @@ export const geoCommercialBlogContent: Record<string, { style: string; content: 
             <p>Usually no — skills and pacing differ. Book separate assessments so one learner is not coasting while the other is overwhelmed.</p>
           </details>
           <details class="faq-acc"><summary>How is this different from the Malaysia/Singapore family blog?<span>+</span></summary>
-            <p>That article covers household/CCA planning for kids. This page owns adult privacy, overtime SGT windows and beginner honesty for working adults.</p>
+            <p>That article covers household/CCA planning for kids. This page is for working adults: privacy, late SGT lesson times and starting from zero.</p>
           </details>
           <details class="faq-acc"><summary>Do you guarantee how fast I will read?<span>+</span></summary>
             <p>No. Progress depends on starting point, attendance and practice. The trial shows fit — not a completion promise.</p>
@@ -157,7 +157,7 @@ export const geoCommercialBlogContent: Record<string, { style: string; content: 
 
   "online-quran-classes-new-zealand-for-kids": {
     style: S,
-    content: `<p><strong>Online Quran classes New Zealand for kids</strong> matter most when local options are thin outside Auckland — or when Auckland traffic makes another after-school trip unrealistic. Live one-to-one online lessons arrive at the kitchen table in NZST/NZDT without inventing a New Zealand campus.</p>
+    content: `<p><strong>Online Quran classes New Zealand for kids</strong> matter most when local options are thin outside Auckland — or when Auckland traffic makes another after-school trip unrealistic. Live one-to-one online lessons happen at home, in New Zealand time.</p>
 
           <div class="highlight-box">
             <strong>Answer first:</strong> Protect one recurring NZST/NZDT slot, place by reading level, and request a free ${trialMins}-minute trial (no credit card). Use the <a href="/locations/online-quran-classes-new-zealand">New Zealand online Quran classes</a> hub for clock and school-year context — NoorPath teaches online only.
@@ -190,7 +190,7 @@ export const geoCommercialBlogContent: Record<string, { style: string; content: 
           <p>Request a female tutor when booking; confirmation happens at matching. Prefer flexibility on the hour if the time zone already narrows the pool. <a href="/female-quran-teacher-online">Female Quran teacher online</a>.</p>
 
           <h2 id="pricing">USD → NZD</h2>
-          <p>Plans from $${startPrice}/month (USD Starter). Convert to NZD with your bank rate. Details: <a href="/pricing">pricing</a>.</p>
+          <p>Plans are billed in US dollars, so check the NZD amount with your bank. See the <a href="/pricing">pricing page</a>.</p>
 
           <h2 id="start">Start this week</h2>
           <ol>
@@ -220,13 +220,13 @@ export const geoCommercialBlogContent: Record<string, { style: string; content: 
     content: `<p><strong>After-school Quran classes Australia for kids</strong> succeed when the slot survives real AEST/AEDT (or ACST/AWST) evenings — sport, homework and daylight-saving borders — not when a parent books the earliest open time on a tired school night. Live online 1-to-1 can remove another suburban drive without claiming an Australian campus.</p>
 
           <div class="highlight-box">
-            <strong>Answer first:</strong> Choose a repeatable after-school window in the learner’s state time zone, place by skill, and book a free ${trialMins}-minute trial. Hub: <a href="/locations/online-quran-classes-australia">Australia online Quran classes</a>. Indexable city depth: <a href="/online-quran-classes/sydney">Sydney</a> and <a href="/online-quran-classes/melbourne">Melbourne</a> — online only.
+            <strong>Answer first:</strong> Choose a repeatable after-school window in the learner’s state time zone, place by skill, and book a free ${trialMins}-minute trial. Hub: <a href="/locations/online-quran-classes-australia">Australia online Quran classes</a>. City guides for lesson times: <a href="/online-quran-classes/sydney">Sydney</a> and <a href="/online-quran-classes/melbourne">Melbourne</a>. All lessons are online.
           </div>
 
           <h2 id="why-au">Allow for the school run and time changes</h2>
           <p>Write down the time your child actually arrives home, including sports days. Leave time for a snack. When requesting a trial, name your city and ask whether the lesson will stay at the same local time when clocks change.</p>
 
-          <h2 id="time">State time zones (do not say “Australia time”)</h2>
+          <h2 id="time">Australian time zones</h2>
           <table class="np-table">
             <tr><th>Label</th><th>Practical meaning</th></tr>
             <tr><td><strong>AEST / AEDT</strong></td><td>Eastern states — check daylight saving on the date</td></tr>
@@ -246,7 +246,7 @@ export const geoCommercialBlogContent: Record<string, { style: string; content: 
           <p>Between lessons, soft practice on the <a href="/noorani-qaida">Interactive Noorani Qaida</a> hub helps recognition; live teachers remain the correction path.</p>
 
           <h2 id="courses">Course routing</h2>
-          <p>Qaida → reading → Tajweed → Hifz only when foundations hold. Avoid cousin comparisons. Published plans from $${startPrice}/month USD — see <a href="/pricing">pricing</a> and convert to AUD with your bank.</p>
+          <p>Qaida → reading → Tajweed → Hifz only when foundations hold. Avoid cousin comparisons. Plans are billed in US dollars. See the <a href="/pricing">pricing page</a>, and check the AUD amount with your bank.</p>
 
           <h2 id="female">Female tutors</h2>
           <p>Request female matching when booking. <a href="/female-quran-teacher-online">Female Quran teacher online</a>.</p>
@@ -265,8 +265,8 @@ export const geoCommercialBlogContent: Record<string, { style: string; content: 
           <details class="faq-acc"><summary>Can Brisbane use the same “Sydney time” slot all year?<span>+</span></summary>
             <p>Not safely. Queensland generally does not observe daylight saving; Sydney does. Confirm the learner’s state label on every seasonal change.</p>
           </details>
-          <details class="faq-acc"><summary>Is this the same as the USA or Canada kids blogs?<span>+</span></summary>
-            <p>No — Australian state zones and daylight-saving borders are the unique risk. Canada families should use <a href="/blog/online-quran-classes-canada-for-kids">online Quran classes Canada for kids</a>.</p>
+          <details class="faq-acc"><summary><span>+</span></summary>
+            
           </details>
           <details class="faq-acc"><summary>What does the free trial include?<span>+</span></summary>
             <p>A live ${trialMins}-minute one-to-one session for level check and fit — not an unlimited free course. No credit card.</p>
@@ -296,11 +296,11 @@ export const geoCommercialBlogContent: Record<string, { style: string; content: 
             <li>NoorPath confirms a proposed match — preference is a request until confirmed</li>
             <li>Use the free trial to assess pace, audio and rapport before paying for a plan</li>
           </ol>
-          <p>${TRIAL.availabilityNote} Plans start from $${startPrice}/month USD — see <a href="/pricing">pricing</a>.</p>
+          <p>${TRIAL.availabilityNote} See current plans on the <a href="/pricing">pricing page</a>.</p>
 
           <h2 id="timezone">Why Canadian time zones matter for female tutors</h2>
           <p>Female-tutor preference narrows the pool at the same moment multi-zone Canada does. Offering a second window (for example weekend morning as well as after school) usually speeds matching. Toronto ET after-school demand is high; a Calgary MT or Vancouver PT household should not assume the same open hours.</p>
-          <p>City context for Greater Toronto: <a href="/online-quran-classes/toronto">Toronto online Quran classes</a>. Country hub: <a href="/locations/online-quran-classes-canada">Canada hub</a>.</p>
+          <p>City context for Greater Toronto: <a href="/online-quran-classes/toronto">Toronto online Quran classes</a>. See all Canada lesson times: <a href="/locations/online-quran-classes-canada">online Quran classes in Canada</a>.</p>
 
           <h2 id="courses">Subjects you can request</h2>
           <table class="np-table">
@@ -323,7 +323,7 @@ export const geoCommercialBlogContent: Record<string, { style: string; content: 
 
           <h2 id="faq">FAQ</h2>
           <details class="faq-acc"><summary>Can I get a female Quran teacher in Toronto online?<span>+</span></summary>
-            <p>You can request one with Eastern Time preferences. The tutor may teach remotely from elsewhere — city pages are not proof of a local teacher living in Toronto.</p>
+            <p>You can request one with Eastern Time preferences. The tutor teaches online and may not live in Toronto.</p>
           </details>
           <details class="faq-acc"><summary>Are female tutors guaranteed at a specific hour?<span>+</span></summary>
             <p>No. Preferences are confirmed after matching. Offering two windows improves odds.</p>

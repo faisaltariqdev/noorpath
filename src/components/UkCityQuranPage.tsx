@@ -171,7 +171,7 @@ function buildFaqs(config: UkCityPageConfig) {
     },
     {
       question: `How much do online Quran lessons cost in ${config.city}?`,
-      answer: `Plans are monthly and depend on how many lessons you take each week. Fees are on the pricing page in US dollars, so UK families should confirm payment details before enrolling. The ${TRIAL.classes} ${TRIAL.durationMinutes}-minute trial sessions are free and require no credit card.`,
+      answer: `Plans are monthly and depend on how many lessons you take each week. Fees are on the pricing page in US dollars, so UK families should confirm payment details before enrolling. Your three 30-minute trial sessions are free and require no credit card.`,
     },
     {
       question: `Can I request after-school or weekend Quran lessons in ${config.city}?`,
@@ -428,7 +428,7 @@ export default function UkCityQuranPage({
                   "Live one-to-one lessons with real-time recitation feedback",
                   "Kids, adults and complete beginners can request a suitable route",
                   "Female tutor requests considered during matching",
-                  `${TRIAL.durationMinutes}-minute free trial with no credit card`,
+                  `3 free 30-minute trials, no credit card`,
                 ].map((item) => (
                   <div key={item} style={{ display: "flex", gap: 9, alignItems: "flex-start" }}>
                     <CheckCircle
@@ -488,7 +488,7 @@ export default function UkCityQuranPage({
                     marginBottom: 9,
                   }}
                 >
-                  Free {TRIAL.durationMinutes}-minute trial · No card
+                  3 free 30-minute trials · No card
                 </span>
                 <h2 style={{ color: "#fff", fontSize: "1.4rem", marginBottom: 5 }}>
                   Request a {config.city} Trial
@@ -731,7 +731,7 @@ export default function UkCityQuranPage({
         <div className="max-w-[1100px] mx-auto px-4">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
             <div>
-              <span className="section-eyebrow">UK internal links</span>
+              <span className="section-eyebrow">Related pages</span>
               <h2 className="section-title">
                 Related online Quran class pages
               </h2>

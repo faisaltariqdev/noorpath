@@ -55,7 +55,7 @@ export const familyOpsBlogContent: Record<string, { style: string; content: stri
             <tr><th>Household</th><th>Published discount</th></tr>
             ${siblingDiscountRows}
           </table>
-          <p>Plans themselves remain the published USD options (for example Starter $${PRICING_PLANS[0].monthlyPriceUsd}/mo, Standard $${PRICING_PLANS[1].monthlyPriceUsd}/mo, Intensive $${PRICING_PLANS[2].monthlyPriceUsd}/mo). Full detail: <a href="/blog/online-quran-classes-cost-pricing-guide">online Quran classes cost guide</a>.</p>
+          <p>The plans are the same for every child. See the pricing page for plans and family discounts. Full detail: <a href="/blog/online-quran-classes-cost-pricing-guide">online Quran classes cost guide</a>.</p>
 
           <h2 id="same-tutor">Same tutor or different tutors?</h2>
           <ul>
@@ -128,7 +128,7 @@ export const familyOpsBlogContent: Record<string, { style: string; content: stri
             <li><strong>2× per week</strong> beats a heroic 4× plan that dies after exams start</li>
             <li>Protect one non-negotiable slot; add intensity only after four stable weeks</li>
           </ul>
-          <p>Published plans include Standard ($${PRICING_PLANS[1].monthlyPriceUsd}/mo, ${PRICING_PLANS[1].sessionsPerWeek}×/week) and Intensive options — see <a href="/pricing">pricing</a>. Length guide: <a href="/blog/how-long-should-online-quran-lessons-be">how long should online Quran lessons be</a>.</p>
+          <p>Plans include two or four lessons a week — see <a href="/pricing">pricing</a>. Length guide: <a href="/blog/how-long-should-online-quran-lessons-be">how long should online Quran lessons be</a>.</p>
 
           <h2 id="dignity">How to start without embarrassing a teen</h2>
           <ol>
@@ -182,7 +182,7 @@ export const familyOpsBlogContent: Record<string, { style: string; content: stri
 
   "keeping-quran-classes-during-exams-and-holidays": {
     style: S,
-    content: `<p>Parents often ask whether they should pause <strong>Quran classes during exams and school holidays</strong>. The enterprise answer is rarely “stop everything” or “keep the intensive plan no matter what.” Protect a lighter continuity habit so restarting later does not feel like beginning again from zero.</p>
+    content: `<p>Parents often ask whether they should pause <strong>Quran classes during exams and school holidays</strong>. The answer is rarely “stop everything” or “keep the intensive plan no matter what.” Protect a lighter continuity habit so restarting later does not feel like beginning again from zero.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> In exam weeks, reduce frequency or length rather than cancelling the habit entirely. In holidays, choose either gentle maintenance or a planned intensive — not accidental drift. Confirm make-up and pause rules in writing before you need them, and use a free <a href="/free-quran-classes-online">${TRIAL.durationMinutes}-minute trial</a> when restarting after a long gap.
@@ -229,9 +229,9 @@ export const familyOpsBlogContent: Record<string, { style: string; content: stri
           <h2 id="plans">Which published plan fits which season?</h2>
           <table class="np-table">
             <tr><th>Season</th><th>Often fits</th></tr>
-            <tr><td>Exam / illness</td><td>Starter-style maintenance ($${PRICING_PLANS[0].monthlyPriceUsd}/mo class of rhythm) or temporary pause</td></tr>
-            <tr><td>Normal term</td><td>Standard ($${PRICING_PLANS[1].monthlyPriceUsd}/mo) for steady progress</td></tr>
-            <tr><td>Planned holiday push</td><td>Short Intensive window ($${PRICING_PLANS[2].monthlyPriceUsd}/mo) with an end date</td></tr>
+            <tr><td>Exam / illness</td><td>One lesson a week, or a short pause</td></tr>
+            <tr><td>Normal term</td><td>Two lessons a week for steady progress</td></tr>
+            <tr><td>Planned holiday push</td><td>Four lessons a week for a short time, with an end date</td></tr>
           </table>
           <p>Always verify current USD details on <a href="/pricing">pricing</a>. Sibling households: <a href="/blog/sibling-online-quran-classes-scheduling">sibling scheduling</a>.</p>
 

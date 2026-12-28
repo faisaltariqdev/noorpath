@@ -64,7 +64,7 @@ export const commercialDemandBlogContent: Record<string, { style: string; conten
           <p>Juz Amma starters: <a href="/blog/how-to-memorize-juz-amma">how to memorize Juz Amma</a>. Longer timelines context: <a href="/blog/how-long-to-memorize-quran">how long to memorize Quran</a>.</p>
 
           <h2 id="frequency">How many classes per week to start?</h2>
-          <p>Many families begin with <strong>2–3 live sessions</strong> plus short daily home revision. Jumping to Intensive ($${PRICING_PLANS[2].monthlyPriceUsd}/mo class of rhythm) before habits exist often creates burnout. Published plans: <a href="/pricing">pricing</a>. Frequency help: <a href="/blog/how-many-quran-classes-per-week">classes per week</a>.</p>
+          <p>Many families begin with <strong>2–3 live sessions</strong> plus short daily home revision. Jumping to four lessons a week before habits exist often leads to burnout. See the <a href="/pricing">pricing</a> page for plans. Frequency help: <a href="/blog/how-many-quran-classes-per-week">classes per week</a>.</p>
 
           <h2 id="home">Parent role at home (15 minutes or less)</h2>
           <ul>
@@ -123,7 +123,7 @@ export const commercialDemandBlogContent: Record<string, { style: string; conten
           <ul>
             <li>Ages ~5–8: shorter sessions, high warmth, few rules per week</li>
             <li>Ages ~9–12: 30–45 minutes can fit rule + application</li>
-            <li>Common start: Standard-style rhythm ($${PRICING_PLANS[1].monthlyPriceUsd}/mo published class) rather than Intensive on day one</li>
+            <li>Common start: two lessons a week rather than four on day one</li>
           </ul>
           <p>See <a href="/pricing">pricing</a> · <a href="/blog/how-long-should-online-quran-lessons-be">lesson length</a>.</p>
 

@@ -124,9 +124,7 @@ export default function UkQuranClassesGuide() {
         <h2>Which Online Quran Learning Route Should You Choose?</h2>
         <p>
           Country does not determine the correct course; starting ability and learning goal do.
-          The UK page therefore summarises the available routes and sends full service questions
-          to one global course owner. This prevents several regional pages from giving competing
-          answers about the same programme.
+          Choose a course by what your child can read today, not by where you live.
         </p>
         <h3>Noorani Qaida for a complete beginner</h3>
         <p>
@@ -172,8 +170,7 @@ export default function UkQuranClassesGuide() {
       <section id="uk-tutor-checks">
         <h2>How Should a UK Family Check an Online Quran Tutor?</h2>
         <p>
-          Do not rely on a blanket statement that every tutor is “certified”. Qualifications can
-          differ by person and subject. Ask for the relevant details of the tutor proposed for
+          NoorPath tutors are certified, but not every tutor holds an Ijazah. Qualifications differ by person and subject. Ask for the relevant details of the tutor proposed for
           your learner. An Ijazah may be important for a particular recitation or advanced Hifz
           route, while teaching a young beginner also requires clear communication, patience and
           experience with children.
@@ -194,8 +191,7 @@ export default function UkQuranClassesGuide() {
         </ul>
         <p>
           NoorPath&apos;s{" "}
-          <Link href="/our-tutors" style={linkStyle}>tutor information page</Link> explains the
-          matching categories without publishing invented tutor profiles. The details of the
+<Link href="/our-tutors" style={linkStyle}>tutor information page</Link> explains how we match you with a tutor. The details of the
           actual proposed tutor are confirmed during the enquiry and enrolment process.
         </p>
       </section>
@@ -419,11 +415,8 @@ export default function UkQuranClassesGuide() {
       <section aria-labelledby="uk-guide-review">
         <h2 id="uk-guide-review">Editorial Review and Corrections</h2>
         <p>
-          This UK guide is maintained as country-level service information. Full course answers
-          remain on the relevant global service pages, while city pages are limited to practical
-          local context. The page follows NoorPath&apos;s{" "}
-          <Link href="/editorial-policy" style={linkStyle}>editorial policy</Link> and was reviewed
-          on 12 August 2026.
+          Last reviewed on 12 August 2026 under our{" "}
+<Link href="/editorial-policy" style={linkStyle}>editorial policy</Link>.
         </p>
         <p>
           To report an inaccurate service, schedule, pricing or location statement, use the{" "}

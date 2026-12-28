@@ -467,7 +467,7 @@ export const wazaifDemandBlogContent: Record<string, { style: string; content: s
     content: `<p><em>Hajat</em> means a need. It might be work, relief from debt or a family difficulty that you find hard to put into words. You can ask Allah for that specific need in your own words. No fixed repetition count can promise a deadline for an answer.</p>
 
           <div class="highlight-box">
-            <strong>Quick answer:</strong> Ask Allah with humility any time — in sujood, after adhan, in the last third of the night. Use Quranic duas like <strong>Rabbana atina…</strong> (2:201) and prophetic asks for ease. Some schools teach a voluntary prayer for need (Salat al-Hajah); follow a reliable local scholar for the exact method. Soft bridge: <a href="/free-quran-classes-online">free trial</a> to learn Arabic dua correctly.
+            <strong>Quick answer:</strong> Ask Allah with humility any time — in sujood, after adhan, in the last third of the night. Use Quranic duas like <strong>Rabbana atina…</strong> (2:201) and prophetic asks for ease. Some schools teach a voluntary prayer for need (Salat al-Hajah); follow a reliable local scholar for the exact method. If you would like help reading the Arabic, you can book a <a href="/free-quran-classes-online">free trial</a>.
           </div>
 
           <div class="toc">
@@ -535,7 +535,7 @@ export const wazaifDemandBlogContent: Record<string, { style: string; content: s
             <strong>Educational, not a personal fatwa:</strong> Salat al-Hajah refers to voluntary prayer offered when one has a need. Details of method and the strength of specific narrations vary by school. Ask a qualified local scholar for the practice you follow. Do not buy a “guaranteed Hajah package” online.
           </div>
 
-          <h2 id="by-need">By common need (internal map)</h2>
+          <h2 id="by-need">Duas for specific needs</h2>
           <table class="np-table">
             <tr><th>Need</th><th>Helpful authentic pages</th></tr>
             <tr><td>Rizq / provision</td><td><a href="/blog/dua-for-rizq-arabic-english">Dua for rizq</a></td></tr>

@@ -245,7 +245,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
           
           <h2 id="confidence-for-parents">Confidence for parents who feel “unqualified”</h2>
           <p>Feeling unqualified is common and does not disqualify you from raising a Quran-loving child. Your consistency, respect for the tutor’s corrections, and protection of your child’s dignity are already major Islamic parenting skills. Arabic fluency can come later for you personally if you want it — it is not the entry ticket to supporting your child this month.</p>
-          <p>If anxiety about mistakes is your child’s main barrier, also read confidence-focused guides in this cluster and keep practice joyful. Book matching through <a href="/online-quran-classes-for-kids">online Quran classes for kids</a> when you want a live plan without needing to teach Arabic yourself.</p>
+          <p>If anxiety about mistakes is your child’s main barrier, read our guide for shy or anxious children and keep practice joyful. Book matching through <a href="/online-quran-classes-for-kids">online Quran classes for kids</a> when you want a live plan without needing to teach Arabic yourself.</p>
 
 
           <p>Start small this week: one voice note, one calm echo session, one honest message to the tutor about what felt hard at home this week.</p>
@@ -469,7 +469,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
           </table>
           <p>A child can “finish” a booklet while still failing the new-line test. Finishing the pages is not the same as finishing the skill.</p>
 
-          <h2 id="common-mistakes">Mistakes that hurt CTR… and children</h2>
+          <h2 id="common-mistakes">Mistakes that push children into the mushaf too early</h2>
           <p>Marketing pages sometimes imply that mushaf reading starts on a fixed calendar date. Parents then push. The child looks busy on camera but is guessing. Common traps:</p>
           <ul>
             <li><strong>Relative pressure</strong> — “Your cousin already started Quran”</li>
@@ -525,7 +525,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
           <p>Clear briefs get clearer placement. Book via <a href="/free-quran-classes-online">free trial</a> when you are ready.</p>
 
           <h2 id="closing">Closing</h2>
-          <p>The highest-CTR question in early Quran learning is not “How fast can we finish?” It is “Are we ready for the next page?” Use the new-line test, trust tutor evidence, bridge gently into Juz Amma, and protect your child’s love of reading. The mushaf will still be there when the foundation is honest.</p>
+          <p>The most useful question in early Quran learning is not “How fast can we finish?” It is “Are we ready for the next page?” Use the new-line test, trust tutor evidence, bridge gently into Juz Amma, and protect your child’s love of reading. The mushaf will still be there when the foundation is honest.</p>
 
           <h2 id="faq">FAQ</h2>
           <details class="faq-acc"><summary>Does finishing the Noorani Qaida book mean my child should start the mushaf immediately?<span>+</span></summary><p>Not always. Finishing pages is different from reading unfamiliar lines accurately. Ask the tutor for a readiness check before switching books.</p></details>
@@ -695,7 +695,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
           <p>Explore NoorPath’s interactive curriculum hub at <a href="/noorani-qaida">Noorani Qaida</a>, free playable practice at <a href="/noorani-qaida/games">Noorani Qaida games</a> (letter matching, harakat quiz, progress checklist), and live classes under <a href="/online-quran-classes-for-kids">online Quran classes for kids</a>.</p>
 
           <h2 id="pace-without-skipping">How to go faster without skipping foundations</h2>
-          <p>“Fast” should mean <em>efficient</em>, not careless. Enterprise-quality teaching still refuses to skip makharij of hard letters (ع، ح، ق، ص، ض) just to finish a booklet. What can move faster:</p>
+          <p>“Fast” should mean <em>efficient</em>, not careless. Good teaching never skips makharij of hard letters (ع، ح، ق، ص، ض) just to finish a booklet. What can move faster:</p>
           <ul>
             <li>Skip re-teaching letters the child already owns — test first, then advance</li>
             <li>Use 10–12 minute deep focus blocks instead of 40 minutes of drift</li>
@@ -998,7 +998,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
           <h2 id="school-overlap">Coordinating Quran with school, therapy, and energy budgets</h2>
           <p>Autistic children often have full weeks: school, occupational therapy, speech therapy, and family logistics. Quran should be scheduled into the energy budget, not stacked onto the hardest afternoon by default. Many families succeed with a weekend morning lesson plus a mid-week micro review rather than five ambitious evenings.</p>
           <p>Ask therapists (with your consent and their scope) whether any classroom strategies transfer — visual schedules, first-then boards, or countdown timers. You are not asking the Quran tutor to become a clinician; you are asking both adults to avoid contradicting each other’s regulation tools.</p>
-          <p>If your child is also anxious about mistakes, keep corrections private and specific. Public comparison with siblings or classmates is a fast route to refusal. Pair autism pacing with confidence supports from related guides when needed, and keep commercial next steps simple: a trial that tests comfort before any long package.</p>
+          <p>If your child is also anxious about mistakes, keep corrections private and specific. Public comparison with siblings or classmates is a fast route to refusal. Use the free trial to check that your child is comfortable before you choose a plan.</p>
 
 
           
@@ -2253,7 +2253,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
             <li>Ask the tutor for one measurable home target after trial</li>
           </ul>
           <p>These steps keep Quran learning concrete when emotions are high. They also help the academy match a tutor to your actual household rather than a generic “kids Quran” label.</p>
-          <p>If retention, speech, autism, ADHD, or summer gaps are also part of your story, use the other parent-concern guides in this cluster so you are not inventing a whole strategy alone. Small linked systems beat heroic one-week intensives.</p>
+          <p>If retention, speech, autism, ADHD, or summer gaps are also part of your story, tell your child's tutor before the first lesson and read our guides on those topics.</p>
 
           <p>For shy learners specifically, add this line to your booking note: “Please prioritise psychological safety over syllabus speed in the first month.” That single sentence prevents many mismatched starts.</p>
 
@@ -2391,7 +2391,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
             <li>Ask the tutor for one measurable home target after trial</li>
           </ul>
           <p>These steps keep Quran learning concrete when emotions are high. They also help the academy match a tutor to your actual household rather than a generic “kids Quran” label.</p>
-          <p>If retention, speech, autism, ADHD, or summer gaps are also part of your story, use the other parent-concern guides in this cluster so you are not inventing a whole strategy alone. Small linked systems beat heroic one-week intensives.</p>
+          <p>If retention, speech, autism, ADHD, or summer gaps are also part of your story, tell your child's tutor before the first lesson and read our guides on those topics.</p>
 
           <p>For bilingual homes, add: “English-first household — please send voice notes and limit transliteration dependence.” Clear constraints produce better tutoring than polite silence.</p>
 
@@ -2475,7 +2475,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
           <p>Stagger lessons rather than stacking back-to-back meltdowns. If budget is tight, prioritise the child who is mid-foundation (Qaida/joining) over the child who only needs light review for a season. Family discounts may apply when multiple siblings enrol — ask after the trial rather than guessing.</p>
 
           <h2 id="cluster">When flexibility meets special learning needs</h2>
-          <p>If your child is also anxious, autistic, or dealing with speech delay, flexibility must include shorter sessions and gentler goals — not only calendar movement. See <a href="/blog/quran-classes-for-shy-or-anxious-kids">shy or anxious kids</a> and related cluster guides.</p>
+          <p>If your child is also anxious, autistic, or dealing with speech delay, flexibility must include shorter sessions and gentler goals — not only calendar movement. See <a href="/blog/quran-classes-for-shy-or-anxious-kids">shy or anxious kids</a> and our other guides for parents.</p>
 
           <h2 id="closing">Closing</h2>
           <p>Flexible Quran classes for single parents are about sustainable love of the Quran inside a real calendar. Ask for timezone matching, start lighter than your ambition, keep a chaos-week minimum, and protect your child’s dignity while you protect your own energy.</p>
@@ -2520,7 +2520,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
             <li>Ask the tutor for one measurable home target after trial</li>
           </ul>
           <p>These steps keep Quran learning concrete when emotions are high. They also help the academy match a tutor to your actual household rather than a generic “kids Quran” label.</p>
-          <p>If retention, speech, autism, ADHD, or summer gaps are also part of your story, use the other parent-concern guides in this cluster so you are not inventing a whole strategy alone. Small linked systems beat heroic one-week intensives.</p>
+          <p>If retention, speech, autism, ADHD, or summer gaps are also part of your story, tell your child's tutor before the first lesson and read our guides on those topics.</p>
 
           <p>For single parents, add: “I need a sustainable frequency and clear home tasks under ten minutes.” Protecting your capacity is part of protecting your child’s long-term Quran relationship.</p>
 
@@ -2768,7 +2768,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
             <p>Use known platforms, keep devices in a family space, observe early lessons, and confirm the tutor before ongoing payment.</p>
           </details>
           <p>Week-to-week steadiness without a nearby mosque matters more than waiting for a perfect local timetable that may never appear. Protect short practice, seek live listening when sounds are stuck, and keep occasional community contact when travel allows.</p>
-          <p>If you need a commercial next step this week, open the free trial request, name your timezone, and keep one home target running until the first lesson. That combination is how distance stops being a full stop.</p>
+          <p>Ready to start? Request a free trial, tell us your time zone, and keep one home target going until the first lesson.</p>
 `,
   },
   "raising-muslim-child-in-non-muslim-country": {
@@ -2788,7 +2788,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
           <p>Online Quran learning can support literacy and adult coaching, but it should not become the child’s only Muslim face on a screen. Prefer live tutors who speak respectfully, and keep devices in family spaces. For practical no-mosque logistics, read <a href="/blog/how-to-teach-quran-when-theres-no-mosque-nearby">how to teach Quran when there's no mosque nearby</a>.</p>
 
           <h2 id="language">Home language and Islamic vocabulary</h2>
-          <p>Many diaspora children speak the school language fluently and hear Arabic mainly in salah. That is workable if parents still plant words: Bismillah before food, Alhamdulillah after, short duas at bedtime. Do not shame accent. Model gently. If you want structured Quran lessons later, language of instruction preferences can be recorded where available when you request a tutor — without inventing a guarantee of every language on earth.</p>
+          <p>Many diaspora children speak the school language fluently and hear Arabic mainly in salah. That is workable if parents still plant words: Bismillah before food, Alhamdulillah after, short duas at bedtime. Do not shame accent. Model gently. If you want structured Quran lessons later, language of instruction preferences can be recorded where available when you request a tutor. We will confirm which languages are available.</p>
 
           <h2 id="habits">Faith habits that fit school weeks</h2>
           <ul>
@@ -2833,7 +2833,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
   },
   "online-quran-classes-for-muslim-families-abroad": {
     style: S,
-    content: `<p><strong>Online Quran classes for Muslim families abroad</strong> are often the most practical way to keep live listening and correction when local programmes are thin, travel is long, or the family moves between countries. This guide is more commercial and scheduling-focused than the identity article on <a href="/blog/raising-muslim-child-in-non-muslim-country">raising a Muslim child in a non-Muslim country</a>, and it differs from Gulf-centred expat logistics in <a href="/blog/quran-classes-for-expat-families">Quran classes for expat families</a> by speaking to diaspora households whose “abroad” is their permanent home — including New Zealand, Ireland, and similar minority settings.</p>
+    content: `<p><strong>Online Quran classes for Muslim families abroad</strong> are often the most practical way to keep live listening and correction when local programmes are thin, travel is long, or the family moves between countries. This guide is for families who live abroad permanently, including in New Zealand and Ireland. If your family moves often for work, read <a href="/blog/quran-classes-for-expat-families">Quran classes for expat families</a>. For faith and identity at home, read <a href="/blog/raising-muslim-child-in-non-muslim-country">raising a Muslim child in a non-Muslim country</a>.</p>
 
           <div class="highlight-box">
             <strong>What works:</strong> Live one-to-one lessons, timezone-aware matching, honest language-of-instruction preferences (recorded where available), short home practice, and confirmation of tutor availability after your request — not guaranteed slots advertised for every minute of every city.
@@ -2869,7 +2869,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
           <p>Choose the lightest plan you can keep for months. Sibling discounts may apply when published — ask after the trial. Paying in USD while living in another currency is normal for online academies; use your bank’s rate for household planning rather than expecting a fixed local price list for every country.</p>
 
           <h2 id="differentiate">How this differs from related guides</h2>
-          <p>Trust and teacher-vetting questions overlap with guides on choosing a trustworthy online Quran teacher while living abroad. Those articles emphasise verification. This one emphasises the class product itself: timezone matching, language preference honesty, NZ/Ireland hubs, pricing, and trial. Read both if you are new to online academies.</p>
+          <p>For checking a teacher's background, read our guide to choosing a trustworthy online Quran teacher while living abroad.</p>
 
           
           <h2 id="siblings-abroad">Siblings on different levels abroad</h2>

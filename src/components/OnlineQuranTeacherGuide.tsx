@@ -72,8 +72,7 @@ export default function OnlineQuranTeacherGuide() {
           <strong>online Quran tutor</strong> overlap. “Teacher” may suggest responsibility for a
           curriculum, while “tutor” may suggest individual support. In one-to-one online Quran
           learning, one person commonly does both: assesses the student, teaches new material,
-          listens to recitation, corrects mistakes and sets practice. There is no reason to create
-          two separate searches or learning plans solely because providers use different words.
+          listens to recitation, corrects mistakes and sets practice. 
         </p>
         <p>
           A live teacher is different from a recorded course, recitation app or video library.
@@ -176,7 +175,7 @@ export default function OnlineQuranTeacherGuide() {
       <section id="evaluation" style={sectionStyle}>
         <h2>Detailed Online Quran Teacher Evaluation Checklist</h2>
         <p>
-          Use this featured-snippet checklist before enrolment. No single row proves quality, but
+          Use this checklist before you enrol. No single row proves quality, but
           clear evidence across the areas below reduces avoidable uncertainty.
         </p>
         <div style={{ overflowX: "auto" }}>
@@ -249,8 +248,7 @@ export default function OnlineQuranTeacherGuide() {
           does not by itself demonstrate child teaching, communication or safeguarding skill.
         </p>
         <p>
-          Do not assume that every online Quran tutor holds a certificate, teaching degree or
-          Ijazah, and do not assume that all credentials mean the same thing. Providers should
+          NoorPath tutors are certified, but not every tutor holds an Ijazah, so ask which certificate your proposed tutor holds. Providers should
           describe tutor backgrounds accurately and answer reasonable verification questions
           without turning a title into a blanket promise. The credential should be connected to
           the subject being taught.
@@ -487,9 +485,7 @@ export default function OnlineQuranTeacherGuide() {
           </table>
         </div>
         <p>
-          This single matching framework applies across all {PRIORITY_MARKETS.length} priority
-          markets. Language preference, learner level and family routine matter more than
-          producing country-specific copies of the same teacher advice.
+          We match tutors the same way in every country: by level, language and family routine.
         </p>
       </section>
 

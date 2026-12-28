@@ -76,7 +76,7 @@ export const asiaParentBlogContent: Record<string, { style: string; content: str
             <li>Comparing your child’s pace to cousins with daily madrasah</li>
             <li>Late-night slots when the child is already exhausted</li>
             <li>Changing tutors every week before giving a match a fair trial period</li>
-            <li>Treating a country page as proof of a physical academy in your city</li>
+            
           </ul>
 
           <h2 id="start">Start this week</h2>
@@ -227,7 +227,7 @@ export const asiaParentBlogContent: Record<string, { style: string; content: str
             <tr><td><strong>Local time label</strong></td><td>Confirm MYT on the invite</td><td>Confirm SGT on the invite</td></tr>
             <tr><td><strong>Busy conflict</strong></td><td>Tuition / school co-curriculars</td><td>CCA / tuition / exam blocks</td></tr>
             <tr><td><strong>Budget note</strong></td><td>USD → MYR via bank rate</td><td>USD → SGD via bank rate</td></tr>
-            <tr><td><strong>Hub page</strong></td><td><a href="/locations/online-quran-classes-malaysia">Malaysia hub</a></td><td><a href="/locations/online-quran-classes-singapore">Singapore hub</a></td></tr>
+            <tr><td><strong>Country page</strong></td><td><a href="/locations/online-quran-classes-malaysia">Malaysia hub</a></td><td><a href="/locations/online-quran-classes-singapore">Singapore hub</a></td></tr>
           </table>
 
           <h2 id="female">Female tutor requests</h2>

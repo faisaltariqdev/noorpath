@@ -151,7 +151,7 @@ export default async function BlogPostPage({ params }: Props) {
 
   const richContent = backlinkAssetContent[slug] ?? blogContent[slug];
   if (!richContent?.content.trim()) notFound();
-  const headline = post.title.replace(/\s*[|–—-]\s*NoorPath( Academy)?\s*$/i, "");
+  const headline = post.h1 ?? post.title.replace(/\s*[|–—-]\s*NoorPath( Academy)?\s*$/i, "");
   const articleImage = post.coverImage
     ? `https://www.noorpath.online${post.coverImage}`
     : "https://www.noorpath.online/og-image.png";

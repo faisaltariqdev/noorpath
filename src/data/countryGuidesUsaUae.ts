@@ -180,7 +180,7 @@ export const countryGuidesUsaUae: Record<string, CountryGuideContent> = {
         paragraphs: [
           'Begin by comparing like with like. NoorPath’s offer is remote, one-to-one instruction, so a local mosque class, self-paced application, group video course, and in-home tutor solve different problems. A mosque may provide community and peer contact; an app may provide flexible drills; a group course may have a lower per-learner cost; an in-home tutor removes screen use but adds location and travel considerations. No format is universally best.',
           'Build a shortlist around the family’s nonnegotiables: online-only acceptability, child supervision, suitable time zone availability, course level, tutor preferences, budget in USD, and communication expectations. Then compare the actual current offer rather than general marketing language. Confirm lesson duration, frequency, one-to-one status, tutor matching, trial arrangements, technology, and policies for absence or change.',
-          'Quality claims deserve the same caution across every provider. Look for teachable evidence during a trial, clear boundaries, realistic explanations of progression, and written commercial terms. Do not treat unverified reviews, large student numbers, claimed local presence, or unspecified qualifications as decisive. If credentials matter to the family, ask what documentation or detail is available and evaluate only what can be substantiated.',
+          'Quality claims deserve the same caution across every provider. Look for teachable evidence during a trial, clear boundaries, realistic explanations of progression, and written commercial terms. Use the free trial to judge the teaching for yourself, and ask about your tutor\'s training. If credentials matter to the family, ask what documentation or detail is available and evaluate only what can be substantiated.',
         ],
         bullets: [
           'Compare format and instructional attention.',
@@ -279,7 +279,7 @@ export const countryGuidesUsaUae: Record<string, CountryGuideContent> = {
         paragraphs: [
           'NoorPath publishes its prices in US dollars, not as fixed AED prices. A UAE family may naturally budget in dirhams, but any AED figure calculated from a displayed USD amount is a planning estimate rather than NoorPath’s published price. The amount ultimately shown by a bank or card provider can reflect its conversion method, timing, and any applicable charges. Confirm the current USD total at checkout or in the written offer.',
           'To compare options fairly, identify what each amount buys. Record the lesson length, number of lessons, billing cadence, one-to-one or group format, and any stated inclusions. Then estimate the AED impact using the family’s own payment information. Avoid comparing a monthly package with a per-lesson figure without converting both to a common basis, and do not assume that two providers use the same definition of a lesson.',
-          'Commercial terms are part of value. Review current rules for missed sessions, advance notice, rescheduling, tutor changes, pauses, cancellation, and refunds before paying. Families who travel frequently should pay particular attention to whether their expected holiday pattern fits those rules. Save the confirmed details, because a verbal impression is harder to resolve later than a clear record.',
+          'Before you pay, read the rules for missed lessons, rescheduling, tutor changes, pauses, cancellation and refunds. Families who travel frequently should pay particular attention to whether their expected holiday pattern fits those rules. Save the confirmed details, because a verbal impression is harder to resolve later than a clear record.',
         ],
         table: {
           headers: ['Cost item', 'How to assess it'],
@@ -328,7 +328,7 @@ export const countryGuidesUsaUae: Record<string, CountryGuideContent> = {
             ['Delivery', 'Remote or in-person, individual or group, and required supervision'],
             ['Tutor fit', 'Observed explanation, correction, language, pacing, and boundaries'],
             ['Practicality', 'GST schedule, school commute, travel, device, and connection'],
-            ['Commercial fit', 'Published currency, equivalent lesson basis, and current terms'],
+            ['Plans and terms', 'Published currency, equivalent lesson basis, and current terms'],
             ['Learning fit', 'Starting level, course objective, practice, and review method'],
           ],
         },

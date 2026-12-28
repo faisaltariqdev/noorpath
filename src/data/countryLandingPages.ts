@@ -131,7 +131,7 @@ export const countryLandingPages: Record<RebuiltCountrySlug, CountryLandingPageD
       },
     ],
     pricingNote:
-      "Public pricing converted from standard USD fees ($29, $49, $79/mo). Sibling discounts apply: 15% for 2 siblings, 20% for 3 siblings, and 25% for 4+ siblings. Includes 3 free 30-minute trial sessions.",
+      "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts apply: 15% for 2 siblings, 20% for 3 siblings, and 25% for 4+ siblings. Includes 3 free 30-minute trial sessions.",
     testimonials: [
       {
         name: "Hamza Iqbal",
@@ -255,7 +255,7 @@ export const countryLandingPages: Record<RebuiltCountrySlug, CountryLandingPageD
       },
     ],
     pricingNote:
-      "Converted from public USD pricing ($29, $49, $79/mo). Sibling discounts: 15% for 2 siblings, 20% for 3, 25% for 4+. 3 free 30-minute trial sessions with no credit card required.",
+      "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2 siblings, 20% for 3, 25% for 4+. 3 free 30-minute trial sessions with no credit card required.",
     testimonials: [
       {
         name: "Ahmed",
@@ -327,7 +327,7 @@ export const countryLandingPages: Record<RebuiltCountrySlug, CountryLandingPageD
     h1: "Online Quran Classes in United States — 1-on-1 Noorani Qaida, Hifz & Tajweed",
     metaTitle: "Online Quran Classes in United States | 1-on-1 Noorani Qaida & Hifz — NoorPath",
     metaDescription:
-      "Live 1-on-1 online Quran classes in the USA across ET/CT/PT timezones. From $29/mo. Noorani Qaida, Tajweed & free trial.",
+      "Live 1-on-1 online Quran classes in the USA across ET/CT/PT timezones. Noorani Qaida, Tajweed & free trial.",
     answerBox:
       "NoorPath delivers live 1-on-1 online Quran classes for Muslim children, adults, and reverts throughout the United States. Spanning Noorani Qaida, Tajweed, and Hifz memorization, sessions are matched to your local timezone across ET, CT, MT, and PT. Start with 3 free 30-minute trial sessions without entering credit card details.",
     timingsSlots: [
@@ -357,21 +357,21 @@ export const countryLandingPages: Record<RebuiltCountrySlug, CountryLandingPageD
     pricingTiers: [
       {
         planName: "Starter Plan",
-        monthlyPrice: "$29 / month",
+        monthlyPrice: "1 lesson a week",
         perClassPrice: "$7.25 / class",
         sessions: "4 sessions / month (1x per week)",
         duration: "30 minutes per class",
       },
       {
         planName: "Standard Plan",
-        monthlyPrice: "$49 / month",
+        monthlyPrice: "2 lessons a week",
         perClassPrice: "$6.13 / class",
         sessions: "8 sessions / month (2x per week)",
         duration: "45 minutes per class",
       },
       {
         planName: "Intensive Plan",
-        monthlyPrice: "$79 / month",
+        monthlyPrice: "4 lessons a week",
         perClassPrice: "$4.94 / class",
         sessions: "16 sessions / month (4x per week)",
         duration: "60 minutes per class",
@@ -414,7 +414,7 @@ export const countryLandingPages: Record<RebuiltCountrySlug, CountryLandingPageD
       },
       {
         q: "How much do online Quran classes cost in the USA?",
-        a: "Plans start at $29/month for 4 weekly sessions ($7.25 per class). Our most popular plan is $49/month for 8 sessions ($6.13 per class), and our intensive plan is $79/month for 16 sessions ($4.94 per class).",
+        a: "There are three monthly plans: 4, 8 or 16 lessons a month. Current fees are on the pricing page.",
       },
       {
         q: "Do you follow a US curriculum and schedule?",
@@ -495,7 +495,7 @@ export const countryLandingPages: Record<RebuiltCountrySlug, CountryLandingPageD
       },
     ],
     pricingNote:
-      "Converted from public USD pricing ($29, $49, $79/mo). Sibling discounts: 15% for 2 siblings, 20% for 3, 25% for 4+. 3 free 30-minute trial sessions with no credit card required.",
+      "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2 siblings, 20% for 3, 25% for 4+. 3 free 30-minute trial sessions with no credit card required.",
     testimonials: [
       {
         name: "Mohammed Omer Al Amoodi",
@@ -626,7 +626,7 @@ export const countryLandingPages: Record<RebuiltCountrySlug, CountryLandingPageD
       },
     ],
     pricingNote:
-      "Converted from public USD pricing ($29, $49, $79/mo). Sibling discounts: 15% for 2 siblings, 20% for 3, 25% for 4+. 3 free 30-minute trial sessions with no credit card required.",
+      "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2 siblings, 20% for 3, 25% for 4+. 3 free 30-minute trial sessions with no credit card required.",
     testimonials: [],
     hasRealTestimonials: false,
     whyChooseBullets: [
@@ -740,7 +740,7 @@ export const countryLandingPages: Record<RebuiltCountrySlug, CountryLandingPageD
       },
     ],
     pricingNote:
-      "Converted from public USD pricing ($29, $49, $79/mo). Sibling discounts: 15% for 2 siblings, 20% for 3, 25% for 4+. 3 free 30-minute trial sessions with no credit card required.",
+      "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2 siblings, 20% for 3, 25% for 4+. 3 free 30-minute trial sessions with no credit card required.",
     testimonials: [],
     hasRealTestimonials: false,
     whyChooseBullets: [
@@ -854,7 +854,7 @@ export const countryLandingPages: Record<RebuiltCountrySlug, CountryLandingPageD
       },
     ],
     pricingNote:
-      "Converted from public USD pricing ($29, $49, $79/mo). Sibling discounts: 15% for 2 siblings, 20% for 3, 25% for 4+. 3 free 30-minute trial sessions with no credit card required.",
+      "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2 siblings, 20% for 3, 25% for 4+. 3 free 30-minute trial sessions with no credit card required.",
     testimonials: [],
     hasRealTestimonials: false,
     whyChooseBullets: [
@@ -968,7 +968,7 @@ export const countryLandingPages: Record<RebuiltCountrySlug, CountryLandingPageD
       },
     ],
     pricingNote:
-      "Converted from public USD pricing ($29, $49, $79/mo). Sibling discounts: 15% for 2 siblings, 20% for 3, 25% for 4+. 3 free 30-minute trial sessions with no credit card required.",
+      "Plans are billed in US dollars. See the pricing page for current fees. Sibling discounts: 15% for 2 siblings, 20% for 3, 25% for 4+. 3 free 30-minute trial sessions with no credit card required.",
     testimonials: [],
     hasRealTestimonials: false,
     whyChooseBullets: [

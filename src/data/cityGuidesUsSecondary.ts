@@ -155,7 +155,7 @@ export const cityGuidesUsSecondary: Record<string, CityGuideContent> = {
         id: "chicago-next-steps",
         heading: "What should a Chicago family do next?",
         directAnswer:
-          "Request 3 free 30-minute trial sessions with no credit card, state preferred Central Time windows, and use the country hub for market-level scheduling context. This city page is online-only guidance — not a local campus.",
+          "Request 3 free 30-minute trial sessions with no credit card, state preferred Central Time windows, and tell us your city. All lessons are online.",
         paragraphs: [
           "Bring a short learner brief: current reading level, course goal and any female-tutor preference. Confirm the recurring wall-clock time in writing around seasonal clock changes. Review published USD pricing only after tutor matching.",
         ],
@@ -181,7 +181,7 @@ export const cityGuidesUsSecondary: Record<string, CityGuideContent> = {
         id: 'los-angeles-online-scope',
         heading: 'What service is actually offered to learners in Los Angeles?',
         directAnswer:
-          'NoorPath offers remote, one-to-one Quran instruction that learners access online. It does not claim a Los Angeles teaching branch, local classroom, neighborhood office, or tutor home visits. A city-specific guide helps households plan the remote service in local time; it does not establish local staff, customers, facilities, or in-person availability.',
+          'NoorPath offers remote, one-to-one Quran instruction that learners access online. Lessons happen from your home, in Pacific Time. There is no local classroom.',
         paragraphs: [
           'Families should begin with delivery method because it affects nearly every later decision. The tutor and learner meet through an online platform, so there is no separate journey to a NoorPath venue. That can be useful when a household wants to avoid adding another cross-metro trip, but it also means the learner studies through a screen and the family manages the immediate learning environment. A local mosque class, traveling tutor, and online provider should not be treated as interchangeable products.',
           'The Los Angeles label describes the learner’s planning context, not the organization’s physical footprint. It should never be read as evidence of a branch, locally resident tutor, local registration, neighborhood service area, or history with nearby families. If tutor location matters, ask what information can be provided about the specific proposed match. If face-to-face learning is essential, research local options independently rather than expecting an online tutor to convert to home visits.',
@@ -237,7 +237,7 @@ export const cityGuidesUsSecondary: Record<string, CityGuideContent> = {
         paragraphs: [
           'Ask for specific, supportable information about the proposed tutor when it affects the purchase decision. If the family values a qualification, teaching background, language ability, or experience with a particular age, ask what can be documented or clearly explained. This guide does not represent that any tutor has a named credential, local residence, or specialized experience. Marketing adjectives should not replace evidence.',
           'Teaching can be examined during real interaction. A useful tutor listens to the learner’s attempt, identifies the relevant issue, demonstrates a correction, gives the learner space to repeat it, and checks understanding. Notice whether explanations suit the learner, lesson time is purposeful, and feedback remains respectful. For younger students, clear transitions and manageable instructions may matter; for adults, technical precision and alignment with the stated objective may carry more weight.',
-          'Matching depends on actual availability and the priorities provided. Rank requirements when several are important, then ask NoorPath what can be accommodated. Confirm the procedure for reviewing a mismatch or requesting a change, including any applicable commercial terms. A different tutor may have different hours or characteristics, so a change should not be treated as guaranteed or identical. Do not rely on invented local reviews or assumed Los Angeles customer experience.',
+          'Matching depends on actual availability and the priorities provided. Rank requirements when several are important, then ask NoorPath what can be accommodated. Confirm the procedure for reviewing a mismatch or requesting a change, including any applicable commercial terms. A different tutor may have different hours or characteristics, so a change should not be treated as guaranteed or identical. ',
         ],
       },
       {
@@ -247,7 +247,7 @@ export const cityGuidesUsSecondary: Record<string, CityGuideContent> = {
           'Treat the trial as evidence about assessment, communication, technology, and tutor-learner fit, not as proof of future attainment. Confirm the current USD charge and exactly what it buys: lesson length, lesson count, frequency, billing schedule, and included support. Read current cancellation, absence, rescheduling, refund, pause, and tutor-change terms before purchasing.',
         paragraphs: [
           'Send an accurate learner summary before the trial so limited time is not spent correcting basic assumptions. Include prior study, independent reading ability, memorized material, goals, teaching-language preference, and realistic PT availability. Have the learner use the device and location expected for ordinary lessons. A technically perfect call from a different setup will not reveal whether the regular arrangement is workable.',
-          'For price comparison, normalize competing offers. Record the USD total, number of live lessons, minutes per lesson, billing cadence, individual or group format, and any stated inclusions. A low monthly amount may represent fewer or shorter sessions; a high amount does not itself verify better instruction. Use current official pricing or a written quotation, because this guide intentionally gives no fixed figure and should not become stale when packages change.',
+          'For price comparison, normalize competing offers. Record the USD total, number of live lessons, minutes per lesson, billing cadence, individual or group format, and any stated inclusions. A low monthly amount may represent fewer or shorter sessions; a high amount does not itself verify better instruction. NoorPath\'s current monthly plans are on the pricing page.',
           'Confirm whether billing renews automatically, when a cancellation becomes effective, and how missed or rescheduled lessons are treated. The household’s bank or payment provider may impose its own conditions even for a USD transaction. Preserve the confirmation and receipt. The sound commercial choice combines demonstrated teaching fit, sustainable scheduling, clear terms, and affordable total cost rather than optimizing only one factor.',
         ],
         table: {
@@ -298,7 +298,7 @@ export const cityGuidesUsSecondary: Record<string, CityGuideContent> = {
         id: 'los-angeles-parent-trial-checklist',
         heading: 'What should parents record when reviewing the trial and decision?',
         paragraphs: [
-          'A useful Los Angeles trial record separates observations from sales language. Note the task attempted, the learner’s starting behavior, the correction or explanation given, the learner’s response, and the recommended next step. Add PT scheduling, audio quality, comfort with the home setup, and whether the pace suited the learner after school or activities. Do not assign a score that the session was not designed to produce or infer a long-term outcome from a short interaction.',
+          'A useful Los Angeles trial record is short and practical. Note the task attempted, the learner’s starting behavior, the correction or explanation given, the learner’s response, and the recommended next step. Add PT scheduling, audio quality, comfort with the home setup, and whether the pace suited the learner after school or activities. Do not assign a score that the session was not designed to produce or infer a long-term outcome from a short interaction.',
           'The parent decision checklist should identify the confirmed course, tutor match, lesson duration, proposed frequency, USD total, billing cadence, materials, communication route, safeguarding plan, and accessibility response. Test the schedule against an ordinary metro travel day, not only the trial appointment. Rank any unresolved issue by importance. A teaching match can appear promising while the commercial arrangement remains unsuitable, and convenient terms cannot make an unclear placement educationally sound.',
           'Before proceeding, ask who handles schedule questions, fit concerns, technical failures, and account changes. Confirm what evidence or notice the relevant policy requires. Keep the written offer and trial notes together so later review uses the arrangement actually accepted. Enrollment should follow a considered comparison; a trial invitation or positive first impression does not create an obligation to purchase.',
         ],
@@ -318,14 +318,14 @@ export const cityGuidesUsSecondary: Record<string, CityGuideContent> = {
         paragraphs: [
           'Start by naming the formats accurately. NoorPath is remote and one-to-one. A local mosque or center may offer face-to-face group learning and community participation. An independent home-visit tutor may provide in-person individual attention while requiring household access and travel coordination. A recorded course or app can support flexible practice but may not hear and correct recitation live. Each option offers a different combination of attention, convenience, social context, and oversight.',
           'For a broad Los Angeles metro routine, include the full practical burden in a comparison. Local tuition may involve travel time, pickup coordination, transportation cost, and resilience when another activity runs late. Online tuition removes the journey to that lesson but requires a screen, adequate internet, a suitable home setting, and adult support for children. Self-directed tools require motivation and a way to validate errors. Do not presume which burden is smaller for another household.',
-          'Use one checklist across providers: course starting point, tutor evidence, instructional format, schedule in PT, trial purpose, safeguarding process, communication, lesson duration, USD total, and written change terms. For local services, verify the actual address and in-person arrangement. For online services, verify that city wording does not imply a physical branch or home visits. Proximity and broad reach are both operational facts, not proof of teaching quality.',
+          'Use one checklist across providers: course starting point, tutor evidence, instructional format, schedule in PT, trial purpose, safeguarding process, communication, lesson duration, USD total, and written change terms. For local services, verify the actual address and in-person arrangement.  Proximity and broad reach are both operational facts, not proof of teaching quality.',
         ],
       },
       {
         id: "los-angeles-next-steps",
         heading: "What should a Los Angeles family do next?",
         directAnswer:
-          "Request 3 free 30-minute trial sessions with no credit card, state preferred Pacific Time windows, and use the country hub for market-level scheduling context. This city page is online-only guidance — not a local campus.",
+          "Request 3 free 30-minute trial sessions with no credit card, state preferred Pacific Time windows, and tell us your city. All lessons are online.",
         paragraphs: [
           "Bring a short learner brief: current reading level, course goal and any female-tutor preference. Confirm the recurring wall-clock time in writing around seasonal clock changes. Review published USD pricing only after tutor matching.",
         ],

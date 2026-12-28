@@ -244,7 +244,7 @@ export const searchDemandBlogContent: Record<string, { style: string; content: s
             <tr><td><strong>Arabic familiarity</strong></td><td>Daily exposure supports letter and word recognition over time</td></tr>
           </table>
           <div class="gold-box">
-            <strong>Honest note:</strong> Do not invent medical cures or guaranteed worldly outcomes. The Quran’s primary gift is guidance and mercy for believers. Seek medical care when needed, and keep dua and recitation as worship.
+            <strong>Honest note:</strong> The Quran’s primary gift is guidance and mercy for believers. Seek medical care when needed, and keep dua and recitation as worship.
           </div>
 
           <h2 id="how">How to start a daily Quran habit</h2>
@@ -448,7 +448,7 @@ export const searchDemandBlogContent: Record<string, { style: string; content: s
 
   "barakallah-meaning": {
     style: S,
-    content: `<p class="answer-box"><strong>Barakallahu feek</strong> means “May Allah bless you.” If a friend says it to you, you can return the blessing with <em>wa fīka bārakallāh</em> or <em>wa fīki bārakallāh</em>, depending on whom you are addressing.</p>
+    content: `<p class="answer-box">Barakallah means “may Allah bless,” and people usually say it in full as <strong>Barakallahu feek</strong>, “May Allah bless you.” If a friend says it to you, you can return the blessing with <em>wa fīka bārakallāh</em> or <em>wa fīki bārakallāh</em>, depending on whom you are addressing.</p>
           <h2 id="arabic">How do I write it?</h2>
           <p class="arabic" dir="rtl" lang="ar">بَارَكَ اللَّهُ فِيكَ</p>
           <p>The opening, <em>bāraka Allāhu</em>, asks Allah to grant blessing. The last word tells you who the prayer is for. English spellings such as <em>feek</em> and <em>fik</em> represent the same long vowel.</p>

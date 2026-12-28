@@ -73,7 +73,7 @@ export const gulfParentBlogContent: Record<string, { style: string; content: str
           <p>Continuity playbook: <a href="/blog/keeping-quran-classes-during-exams-and-holidays">exams and holidays</a>.</p>
 
           <h2 id="usd">Budgeting published USD plans from the Gulf</h2>
-          <p>NoorPath publishes tuition in US dollars (for example Starter $${PRICING_PLANS[0].monthlyPriceUsd}/mo, Standard $${PRICING_PLANS[1].monthlyPriceUsd}/mo, Intensive $${PRICING_PLANS[2].monthlyPriceUsd}/mo). Gulf households usually convert to AED or QAR at their card/bank rate. Verify the checkout total and any FX fee — do not treat a social-media “AED price” as official unless it matches <a href="/pricing">pricing</a>.</p>
+          <p>NoorPath bills in US dollars. Current plans are on the pricing page. Gulf households usually convert to AED or QAR at their card/bank rate. Verify the checkout total and any FX fee — do not treat a social-media “AED price” as official unless it matches <a href="/pricing">pricing</a>.</p>
           <p>Multi-child homes: <a href="/blog/sibling-online-quran-classes-scheduling">sibling scheduling and discounts</a>.</p>
 
           <h2 id="path">Typical after-school learning path</h2>

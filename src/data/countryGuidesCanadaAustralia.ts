@@ -165,13 +165,13 @@ export const countryGuidesCanadaAustralia: Record<string, CountryGuideContent> =
         directAnswer:
           "Request 3 free 30-minute trial sessions with no credit card, state your province or territory so the booking uses the correct ET/CT/MT/PT/AT/NT conversion, then review published USD pricing after tutor matching.",
         paragraphs: [
-          "Use this country hub as the main enquiry page for Canada. Mention Toronto, Vancouver, Calgary, Ottawa, Montreal or another locality only so matching understands your clock and school routine — not because NoorPath has a Canadian campus. Bring a short learner brief to the trial and confirm the wall-clock time in writing around daylight-saving boundaries, especially where provincial rules differ.",
+          "Tell us your city and province when you book so we use the right time zone. NoorPath teaches online only. Bring a short note about the learner to the trial, and confirm the lesson time again when the clocks change.",
           "If a female tutor is preferred, state that when booking. Preferences narrow availability across Canadian zones and are confirmed at matching rather than promised in advance.",
         ],
         bullets: [
           "Published plans are priced in USD; check the CAD debit your bank shows at payment.",
           "Family discounts for siblings are listed on the pricing page.",
-          "Indexable city guidance (for example Toronto) supplements this hub — it is not a local office.",
+          "See our Toronto guide for local lesson times.",
         ],
         relatedLinks: [
           { href: "/free-quran-classes-online", label: "Free trial" },

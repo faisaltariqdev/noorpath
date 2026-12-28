@@ -19,7 +19,7 @@ export const countryGuidesFranceNetherlandsSweden: Record<string, CountryGuideCo
           "Yes for households that want live remote Quran tuition from home, can join in English or Arabic as matched, and prefer a recurring evening CET/CEST slot. NoorPath is an online academy — not a French mosque branch — so suitability depends on the learner’s level, language comfort, and confirmed tutor availability.",
         paragraphs: [
           "France has Western Europe’s largest Muslim population, with deep community roots in Paris, Marseille, Lyon, Toulouse and Lille. Many parents already balance French schooling, extracurriculars and Islamic learning. Live one-to-one online classes remove travel time while keeping a fixed weekly appointment that children can treat as seriously as any other lesson.",
-          "Legitimacy comes from transparent pricing, a free trial before payment, clear safeguarding expectations, and tutors matched to age and goal — not from claiming a physical French campus. Families should treat a country page as an invitation to enquire, then verify the proposed tutor, schedule and course during the trial.",
+          "NoorPath teaches online only. Try 3 free sessions to check the tutor, the time and the course before you pay.",
         ],
         bullets: [
           "Remote-only service — no claim of a NoorPath campus or in-person tutor in France.",
@@ -53,7 +53,7 @@ export const countryGuidesFranceNetherlandsSweden: Record<string, CountryGuideCo
         directAnswer:
           "Beginners usually start with Noorani Qaida; children who already read may continue Quran reading, Tajweed refinement or Hifz. Course choice should follow an honest assessment of current skills, not a course label alone.",
         paragraphs: [
-          "Parents can explore structured paths such as Noorani Qaida online, kids’ online Quran classes, and published pricing before requesting a tutor. Internal links on this site show what each track covers; enrolment still depends on matching.",
+          "Parents can explore structured paths such as Noorani Qaida online, kids’ online Quran classes, and published pricing before requesting a tutor. ",
           "Adults and teens in France often want discreet, respectful one-to-one lessons that do not require joining a large weekend group. Live correction of Arabic letters and Tajweed remains more effective than self-paced video alone when pronunciation accuracy matters.",
         ],
         bullets: [
@@ -100,11 +100,10 @@ export const countryGuidesFranceNetherlandsSweden: Record<string, CountryGuideCo
       },
       {
         id: "france-faq-block",
-        heading: "France FAQ — scheduling, legitimacy and family life",
+        heading: "France: common questions",
         directAnswer:
           "Short answers to the questions French Muslim families ask most often before starting online Quran classes.",
         paragraphs: [
-          "These FAQs complement the site-wide FAQ block on this location page. They focus on France-specific legitimacy, school-week fit, and evening CET planning.",
         ],
         table: {
           headers: ["Question", "Short answer"],
@@ -180,7 +179,7 @@ export const countryGuidesFranceNetherlandsSweden: Record<string, CountryGuideCo
         directAnswer:
           "It means the lesson arrives by video in your home. NoorPath has no classroom in Amsterdam, Rotterdam or anywhere else in the Netherlands. A local mosque or weekend school is the right choice if you want a teacher in the room.",
         paragraphs: [
-          "Search results for Quran classes near you mix drive-to programmes with remote academies. Read the page carefully so you know which one you opened. This hub is for families who need a recurring one-to-one slot when local group classes are full, far, or a poor fit for a shy beginner.",
+          "Search results for Quran classes near you mix drive-to programmes with remote academies. Read the page carefully so you know which one you opened. NoorPath suits families who need a regular one-to-one lesson when local group classes are full, far, or a poor fit for a shy beginner.",
           "Where a strong local class exists, many Dutch families keep it for community and add a midweek online correction slot — especially for Tajweed sounds a large group cannot fix one child at a time.",
         ],
       },
@@ -190,7 +189,7 @@ export const countryGuidesFranceNetherlandsSweden: Record<string, CountryGuideCo
         directAnswer:
           "Most beginners begin with Noorani Qaida; kids’ programmes combine reading foundations with age-appropriate pacing; pricing pages show current USD plans so parents can budget before requesting a tutor.",
         paragraphs: [
-          "Link your decision to demonstrated skill: letter recognition, joining, fluency on unfamiliar lines, or memorisation capacity. Internal course pages for Noorani Qaida and kids’ classes explain curricula; they do not guarantee a specific tutor until matching is complete.",
+          "Link your decision to demonstrated skill: letter recognition, joining, fluency on unfamiliar lines, or memorisation capacity. Our Noorani Qaida and kids’ class pages explain what is taught. We confirm your tutor after matching.",
           "Parents who want bilingual home support can encourage practice in Dutch or a heritage language while leaving precise makharij correction to the tutor.",
         ],
         bullets: [
@@ -250,7 +249,6 @@ export const countryGuidesFranceNetherlandsSweden: Record<string, CountryGuideCo
         directAnswer:
           "Key questions Dutch Muslim families ask before starting online Quran tuition.",
         paragraphs: [
-          "Use these answers with the location FAQ list on this page for a complete picture of scheduling, cost orientation and legitimacy.",
         ],
         table: {
           headers: ["Question", "Short answer"],
@@ -330,7 +328,7 @@ export const countryGuidesFranceNetherlandsSweden: Record<string, CountryGuideCo
           "Match the course to reading ability. Use Noorani Qaida for foundations, kids’ online Quran classes for age-appropriate live lessons, and the pricing page to understand USD monthly plans before you enquire.",
         paragraphs: [
           "Swedish Muslim parents often want clear milestones: letters, joining, short surahs, then optional Hifz. Avoid rushing a child into mushaf pages before letters are stable. Ask the tutor for a short readiness checklist after the trial.",
-          "Internal links to Noorani Qaida, kids’ classes and pricing help families prepare questions. Enrolment still requires matching and schedule confirmation.",
+          "See our Noorani Qaida, kids’ classes and pricing pages before your trial.",
         ],
         bullets: [
           "Foundations first when letter sounds are insecure.",
@@ -380,7 +378,6 @@ export const countryGuidesFranceNetherlandsSweden: Record<string, CountryGuideCo
         directAnswer:
           "Frequent questions from Muslim families in Sweden considering online Quran classes.",
         paragraphs: [
-          "Pair this block with the standard location FAQs for a full picture of scheduling and enrolment.",
         ],
         table: {
           headers: ["Question", "Short answer"],

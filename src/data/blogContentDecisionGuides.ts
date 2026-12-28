@@ -48,7 +48,7 @@ export const decisionGuideBlogContent: Record<string, { style: string; content: 
             <li>Can you confirm teaching experience with this age/level?</li>
             <li>What happens if the tutor match is not right after two weeks?</li>
           </ul>
-          <p>Blanket “all teachers certified” claims are a red flag. Ask for the person you will meet. Background: <a href="/blog/what-is-ijazah-in-quran-teaching">what is Ijazah in Quran teaching</a> and <a href="/our-tutors">tutor matching</a>.</p>
+          <p>Do not stop at a general “certified tutors” line. Ask what certificate the tutor you will meet holds. Background: <a href="/blog/what-is-ijazah-in-quran-teaching">what is Ijazah in Quran teaching</a> and <a href="/our-tutors">tutor matching</a>.</p>
 
           <h2 id="schedule">3) Schedule and attendance reality</h2>
           <ul>

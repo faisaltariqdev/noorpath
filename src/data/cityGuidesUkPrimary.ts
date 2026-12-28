@@ -6,7 +6,7 @@ export const cityGuidesUkPrimary: Record<string, CityGuideContent> = {
     country: "United Kingdom",
     title: "Online Quran Classes in London: A Practical Family Guide",
     description:
-      "Commercial guidance for London families comparing remote Quran tuition, choosing a course and tutor, planning a trial, and understanding scheduling, safeguarding, progress and US-dollar pricing.",
+      "A short guide for London families: courses, tutors, free trials, lesson times, safeguarding and US-dollar billing.",
     reviewedDate: "15 July 2026",
     sections: [
       {
@@ -15,7 +15,7 @@ export const cityGuidesUkPrimary: Record<string, CityGuideContent> = {
         directAnswer:
           "NoorPath provides remote-only teaching, so lessons take place by live video rather than at a London classroom. Families can enquire from London, compare suitable course options and discuss lesson times, but should not expect a local branch, walk-in office or in-person teaching service.",
         paragraphs: [
-          "The remote model matters at the start of a commercial comparison. A parent is buying access to online teaching, not reserving a place at a neighbourhood centre. That removes the need to travel across boroughs for every lesson, yet it also means the family must provide the device, connection and supervised study space. Any references to London in this guide describe planning considerations for a household based in the city; they do not imply that NoorPath has premises, locally based tutors or an established body of London learners.",
+          "NoorPath teaches online only. There is no London classroom. That removes the need to travel across boroughs for every lesson, yet it also means the family must provide the device, connection and supervised study space. ",
           "Before asking about a timetable, write down who will learn, their current reading position and what the family wants to improve. A child beginning Arabic letters needs a different lesson structure from a teenager refining tajweed or an adult seeking recitation practice. Share practical constraints as well: school finishing times, office days, caring responsibilities and the earliest realistic start after everyone has arrived home. This lets the enquiry focus on a workable remote arrangement instead of an attractive time that repeatedly becomes difficult.",
         ],
         bullets: [
@@ -51,7 +51,7 @@ export const cityGuidesUkPrimary: Record<string, CityGuideContent> = {
           "Choose by present ability and a defined next objective, not by city, age label alone or the most advanced-sounding course name. An initial discussion or assessment should distinguish letter recognition, reading fluency, tajweed application, memorisation and broader Islamic learning before a family commits.",
         paragraphs: [
           "For a true beginner, foundational reading may be the sensible route even when peers appear further ahead. A learner who can decode Arabic but pauses frequently may need fluency work rather than restarting every basic topic. Someone who reads smoothly but applies rules inconsistently may need focused tajweed correction. Hifz is a separate commitment involving new memorisation, accurate recitation and revision of previous material. Families should ask what the proposed course includes, what it does not include and how the tutor will establish a suitable starting point.",
-          "Commercial course names can look similar while lesson priorities differ. Explain whether the immediate goal is independent reading, careful recitation, retention, confidence or structured knowledge. If several children will study, avoid assuming one course or pace suits all siblings. Their starting points, attention spans and revision habits may differ even when their home routine is shared. Separate recommendations can still be coordinated into a manageable family timetable.",
+          "Course names can look similar while lessons differ. Explain whether the immediate goal is independent reading, careful recitation, retention, confidence or structured knowledge. If several children will study, avoid assuming one course or pace suits all siblings. Their starting points, attention spans and revision habits may differ even when their home routine is shared. Separate recommendations can still be coordinated into a manageable family timetable.",
         ],
         bullets: [
           "Foundational reading: Arabic letters, joining and accurate decoding.",
@@ -65,7 +65,7 @@ export const cityGuidesUkPrimary: Record<string, CityGuideContent> = {
         id: "london-how-can-we-evaluate-a-tutor-match",
         heading: "How can parents evaluate tutor evidence and matching?",
         directAnswer:
-          "Ask NoorPath what tutor information it can substantiate, how matching decisions are made and which teaching needs informed the recommendation. Evaluate communication, correction style and rapport during direct experience. Do not infer that a tutor lives in London, holds unspecified credentials or guarantees a result.",
+          "Ask NoorPath what tutor information it can substantiate, how matching decisions are made and which teaching needs informed the recommendation. Evaluate communication, correction style and rapport during direct experience. Tutors teach online and may not live in London.",
         paragraphs: [
           "A useful tutor enquiry is specific. Ask about relevant teaching experience, the form of any qualification or recitation evidence being represented, the age groups taught and the tutor's approach to the learner's stated level. If a particular credential matters to the family, request its precise description rather than relying on broad labels. Evidence should come from NoorPath's own confirmed information; this guide does not certify an individual tutor, location, background or availability.",
           "Matching is more than selecting a preferred tutor profile. A young beginner may benefit from short instructions, visual prompting and frequent checks for understanding. A confident adult may prefer detailed explanation and direct technical correction. A hifz learner needs disciplined listening and revision planning. Tell the service about learning needs, communication preferences and any requested tutor preference, while recognising that a request is not confirmation. The best commercial decision depends on the actual proposed arrangement.",
@@ -81,7 +81,7 @@ export const cityGuidesUkPrimary: Record<string, CityGuideContent> = {
         id: "london-what-should-we-test-in-a-trial",
         heading: "What should a London family test in the trial sessions?",
         directAnswer:
-          "Use a trial to test the real learning arrangement: punctual joining, audio quality, learner-tutor communication, level judgement, correction and next-step clarity. Confirm beforehand whether the trial is free or paid, its length, who will teach it and whether that tutor would continue.",
+          "Use a trial to test the real learning arrangement: punctual joining, audio quality, learner-tutor communication, level judgement, correction and next-step clarity. Your 3 trial lessons are free and 30 minutes each. Before the first one, ask who will teach and whether that tutor can continue with you.",
         paragraphs: [
           "Prepare for the trial as though it were a normal lesson. Join from the intended room on the intended device, ideally at a time resembling the proposed weekly slot. This exposes practical issues that an unusually quiet weekend demonstration might hide. For a child, the supervising adult should be present and able to see both the learner's response and the platform setup. Have the usual reading material available, but wait for instructions rather than rehearsing a performance designed to appear more advanced.",
           "The most valuable outcome is not simply whether the learner enjoyed the call. Look for evidence that the tutor identified an appropriate starting point, corrected mistakes intelligibly and adapted explanations when something was unclear. Ask what the tutor noticed, what the first phase of study would prioritise and what practice is expected between lessons. The answer can be provisional; it should not become a guaranteed timetable, outcome or completion promise.",
@@ -92,7 +92,7 @@ export const cityGuidesUkPrimary: Record<string, CityGuideContent> = {
             ["Teaching", "Was the correction accurate, clear and suited to the learner?"],
             ["Level", "Did the proposed starting point reflect observed reading?"],
             ["Technology", "Could both sides hear recitation without repeated interruption?"],
-            ["Commercial terms", "What exactly continues after the trial, at what price and with whom?"],
+            ["Plans and terms", "What exactly continues after the trial, at what price and with whom?"],
           ],
         },
       },
@@ -103,7 +103,7 @@ export const cityGuidesUkPrimary: Record<string, CityGuideContent> = {
           "Parents should remain responsible for the child's home environment, account access and age-appropriate supervision. Ask NoorPath for its current safeguarding, communication and concern-reporting procedures before enrolment. Keep lessons in an observable shared space and route administrative contact through the designated adult.",
         paragraphs: [
           "Remote tuition changes where supervision happens; it does not remove the parent's role. Set up the device where an adult can readily observe or hear the lesson, particularly for a younger child. Use an adult-controlled account and contact details, keep passwords private and avoid giving a child unrestricted access to messages or meeting links. Decide which adult will be available if the learner cannot connect, becomes distressed or needs help with materials.",
-          "Ask practical questions before purchase: which platform is used, how invitations are sent, whether sessions are recorded, who can access any recording, how long information is retained and how a concern is escalated. Do not assume a policy detail or legal conclusion from this guide; obtain the service's current answer and read the applicable terms and privacy information. Families can also define their own stricter household rules where appropriate.",
+          "Ask practical questions before purchase: which platform is used, how invitations are sent, whether sessions are recorded, who can access any recording, how long information is retained and how a concern is escalated. NoorPath lessons are not recorded or shared without the permission of the participants and the parent. Families can also define their own stricter household rules where appropriate.",
         ],
         bullets: [
           "Use a shared, observable room and an adult-managed account.",
@@ -190,7 +190,7 @@ export const cityGuidesUkPrimary: Record<string, CityGuideContent> = {
         id: "london-next-steps",
         heading: "What should a London family do next?",
         directAnswer:
-          "Request 3 free 30-minute trial sessions with no credit card, state preferred GMT/BST windows, and use the country hub for market-level scheduling context. This city page is online-only guidance — not a local campus.",
+          "Request 3 free 30-minute trial sessions with no credit card, state preferred GMT/BST windows, and tell us your city. All lessons are online.",
         paragraphs: [
           "Bring a short learner brief: current reading level, course goal and any female-tutor preference. Confirm the recurring wall-clock time in writing around seasonal clock changes. Review published USD pricing only after tutor matching.",
         ],
@@ -209,14 +209,14 @@ export const cityGuidesUkPrimary: Record<string, CityGuideContent> = {
     country: "United Kingdom",
     title: "Online Quran Classes in Birmingham: A Practical Family Guide",
     description:
-      "Commercial guidance for Birmingham households assessing remote Quran classes, fitting lessons around family commitments, checking tutors and trials, and comparing progress support and US-dollar costs.",
+      "A parent guide to online Quran lessons for Birmingham families: courses, tutors, free trials, lesson times and US-dollar billing.",
     reviewedDate: "15 July 2026",
     sections: [
       {
         id: "birmingham-what-is-the-remote-service",
         heading: "What is the remote Quran teaching service for Birmingham families?",
         directAnswer:
-          "NoorPath offers lessons online, not through a Birmingham branch, classroom or home-visit service. A Birmingham household can discuss remote course and timetable needs, but city wording is contextual guidance only and does not represent local premises, local tutors, existing learners or community partnerships.",
+          "NoorPath offers lessons online, not through a Birmingham branch, classroom or home-visit service. We teach families in Birmingham online, at times that suit UK evenings and weekends.",
         paragraphs: [
           "Lessons require the learner and tutor to meet through a live online platform. The household supplies the study space, device and connection, and a parent remains responsible for a child's immediate environment. There is no Birmingham venue under the service described here. Families seeking face-to-face teaching should compare local providers rather than assume an online enquiry can become an in-person arrangement.",
           "Start by describing the learner rather than the postcode. State whether they are new to Arabic letters, reading connected Quranic text, developing tajweed, memorising or seeking an age-appropriate Islamic studies route. Add previous learning and any barriers: confidence, retention, attention, pronunciation or inconsistent practice. This gives the service a basis for discussing a course while avoiding unsupported assumptions based on age or city.",
@@ -254,7 +254,7 @@ export const cityGuidesUkPrimary: Record<string, CityGuideContent> = {
           "Select a course from evidence of the learner's current reading and the next skill they need. Separate foundation reading, fluency, tajweed, hifz and Islamic studies objectives. Convenience matters, but a convenient slot for the wrong level is not a sound learning purchase.",
         paragraphs: [
           "A beginner who cannot yet recognise and join letters needs systematic foundations and repeated decoding practice. A reader who manages familiar surahs but struggles with unfamiliar text may need fluency and correction. Tajweed study should connect rules to actual recitation rather than rely on terminology alone. Hifz requires a balance of new material and revision, while Islamic studies requires clarification of the offered syllabus, teaching approach and suitability. Ask what category the observed level supports.",
-          "Where siblings learn, one shared family schedule does not establish one shared level. Each child may need a separate starting point, lesson length or home task. Combining learners may sometimes appear efficient, but families should ask how individual recitation time and correction would work before requesting it. This guide does not state that a particular group or individual format is available; the point is to understand the proposed teaching structure and what the quoted fee covers.",
+          "Where siblings learn, one shared family schedule does not establish one shared level. Each child may need a separate starting point, lesson length or home task. Combining learners may sometimes appear efficient, but families should ask how individual recitation time and correction would work before requesting it. At NoorPath every lesson is one-to-one, so each child works at their own level.",
         ],
         bullets: [
           "Ask how the starting level will be assessed or observed.",
@@ -270,11 +270,11 @@ export const cityGuidesUkPrimary: Record<string, CityGuideContent> = {
         directAnswer:
           "Request precise information relevant to the proposed tutor: teaching experience, represented qualifications or recitation evidence, learner-age experience and teaching method. Ask how NoorPath made the match. Never infer Birmingham residence, local community knowledge, credentials, availability or likely outcomes from marketing wording.",
         paragraphs: [
-          "Evidence should be specific enough to evaluate. If the service refers to a qualification, ask what it is and how it relates to the course. If experience is important, ask whether it concerns beginners, children, adults, tajweed or memorisation rather than treating all teaching experience as interchangeable. This file does not verify any individual claim, so the current service response is the relevant source for a purchasing decision.",
+          "Evidence should be specific enough to evaluate. If the service refers to a qualification, ask what it is and how it relates to the course. If experience is important, ask whether it concerns beginners, children, adults, tajweed or memorisation rather than treating all teaching experience as interchangeable. Ask us about the training and experience of the tutor proposed for your child.",
           "A helpful match considers the learner's stage and interaction needs. Some beginners need patient repetition and concrete prompts; some teenagers respond better when the purpose of each correction is explained; an adult may want technical detail and a clear practice plan. Tell NoorPath about attention, confidence, language of explanation and any tutor preference. Preferences can shape a request, but families should wait for explicit confirmation of the actual tutor and time.",
         ],
         table: {
-          headers: ["Evidence area", "Commercial question"],
+          headers: ["Evidence area", "Your question"],
           rows: [
             ["Teaching experience", "How does it relate to this learner's age, level and course?"],
             ["Qualification or recitation evidence", "What exactly is represented and can it be explained precisely?"],
@@ -306,7 +306,7 @@ export const cityGuidesUkPrimary: Record<string, CityGuideContent> = {
           "Use an adult-controlled account, an observable shared room and age-appropriate supervision throughout the child's session. Before enrolment, ask for NoorPath's current safeguarding, communication, recording and reporting arrangements. Parents remain responsible for the home setting and should raise concerns through an adult channel.",
         paragraphs: [
           "Place the device where the responsible adult can readily monitor the interaction without obstructing teaching. For younger children, the adult should remain close enough to solve connection problems and respond if the child is uncomfortable. Meeting links and passwords should stay with the parent, and tutor communication about scheduling or performance should use the nominated adult contact rather than a private child-managed channel.",
-          "Ask how tutors are selected and overseen, what communication boundaries apply, whether lessons may be recorded, who can access recordings and how a concern is reported. Seek the current policy and terms directly; this guidance does not make a legal claim or certify a safeguarding system. If the family's own rules prohibit recording or require another adult to remain visible, discuss that before purchase so expectations are not discovered during a lesson.",
+          "Ask how tutors are selected and overseen, what communication boundaries apply, whether lessons may be recorded, who can access recordings and how a concern is reported. NoorPath lessons are not recorded or shared without the permission of the participants and the parent. Read our safeguarding page for details. If the family's own rules prohibit recording or require another adult to remain visible, discuss that before purchase so expectations are not discovered during a lesson.",
           "Supervision also includes protecting attention and dignity. Siblings should not interrupt or tease a learner, and household members should know when a camera is active. A parent can listen without supplying every answer, allowing the tutor to assess independent performance. If an interaction appears inappropriate, stop or leave the session if necessary, note facts and times, preserve relevant communications and contact the stated service channel. Use suitable external safeguarding or emergency routes if the facts warrant them.",
         ],
         bullets: [
@@ -395,7 +395,7 @@ export const cityGuidesUkPrimary: Record<string, CityGuideContent> = {
         id: "birmingham-next-steps",
         heading: "What should a Birmingham family do next?",
         directAnswer:
-          "Request 3 free 30-minute trial sessions with no credit card, state preferred GMT/BST windows, and use the country hub for market-level scheduling context. This city page is online-only guidance — not a local campus.",
+          "Request 3 free 30-minute trial sessions with no credit card, state preferred GMT/BST windows, and tell us your city. All lessons are online.",
         paragraphs: [
           "Bring a short learner brief: current reading level, course goal and any female-tutor preference. Confirm the recurring wall-clock time in writing around seasonal clock changes. Review published USD pricing only after tutor matching.",
         ],
@@ -601,7 +601,7 @@ export const cityGuidesUkPrimary: Record<string, CityGuideContent> = {
         id: "manchester-next-steps",
         heading: "What should a Manchester family do next?",
         directAnswer:
-          "Request 3 free 30-minute trial sessions with no credit card, state preferred GMT/BST windows, and use the country hub for market-level scheduling context. This city page is online-only guidance — not a local campus.",
+          "Request 3 free 30-minute trial sessions with no credit card, state preferred GMT/BST windows, and tell us your city. All lessons are online.",
         paragraphs: [
           "Bring a short learner brief: current reading level, course goal and any female-tutor preference. Confirm the recurring wall-clock time in writing around seasonal clock changes. Review published USD pricing only after tutor matching.",
         ],

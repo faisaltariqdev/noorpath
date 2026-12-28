@@ -85,7 +85,7 @@ export const minorityMarketsBlogContent: Record<string, { style: string; content
           <p>Beginners: Noorani Qaida. Readers: Quran reading and Tajweed. Memorisation: Hifz only when reading is stable. Faith basics: Islamic studies as a separate or combined request. See <a href="/online-quran-classes-for-kids">kids classes</a> and <a href="/courses">courses</a> for scope — enrolment still depends on matching.</p>
 
           <h2 id="minority">Homeschooling in minority countries</h2>
-          <p>Families in Dublin, Auckland, Oslo, Helsinki or Copenhagen may combine home education with thin mosque programmes. Use country hubs such as <a href="/locations/online-quran-classes-ireland">Ireland</a> and <a href="/locations/online-quran-classes-new-zealand">New Zealand</a> for timezone context, then request a trial with your city named clearly.</p>
+          <p>Families in Dublin, Auckland, Oslo, Helsinki or Copenhagen may combine home education with thin mosque programmes. See the <a href="/locations/online-quran-classes-ireland">Ireland</a> and <a href="/locations/online-quran-classes-new-zealand">New Zealand</a> pages for lesson times, then request a trial and tell us your city.</p>
 
           <h2 id="safeguarding">Safeguarding at home</h2>
           <p>Homeschool does not mean unsupervised video. Keep lessons in a family space, arrange communication through the academy, and confirm tutor credentials before ongoing payment.</p>
@@ -115,7 +115,7 @@ export const minorityMarketsBlogContent: Record<string, { style: string; content
           <p>After-school weekday slots often compete with extracurricular activities such as football training, swimming, and homework. In winter, late afternoons get dark early across Scandinavia and Finland. A weekend morning lesson (09:00–12:00 CET/EET) feels calmer and more focused for children. Pair it with two or three 10-minute weekday echoes on the interactive portal so the gap between live sessions stays short.</p>
 
           <h2 id="cities">Nordic country & city starting points</h2>
-          <p>Explore dedicated country hubs and scheduling guides: <a href="/locations/online-quran-classes-denmark">Online Quran Classes Denmark</a>, <a href="/locations/online-quran-classes-finland">Online Quran Classes Finland</a>, <a href="/locations/online-quran-classes-denmark">Copenhagen</a>, <a href="/online-quran-classes/oslo">Oslo</a>, and <a href="/online-quran-classes/helsinki">Helsinki</a>. These pages describe remote 1-on-1 online scheduling context — not physical local branches.</p>
+          <p>See lesson times for your country or city: <a href="/locations/online-quran-classes-denmark">Online Quran Classes Denmark</a>, <a href="/locations/online-quran-classes-finland">Online Quran Classes Finland</a>, <a href="/locations/online-quran-classes-denmark">Copenhagen</a>, <a href="/online-quran-classes/oslo">Oslo</a>, and <a href="/online-quran-classes/helsinki">Helsinki</a>. All lessons are online.</p>
 
           <h2 id="female">Female tutor requests</h2>
           <p>Parents can state a female tutor preference when booking — particularly popular for daughters, young children, and adult sisters across Denmark and Finland. For how matching works, see <a href="/female-quran-teacher-online">female Quran teacher online</a>.</p>

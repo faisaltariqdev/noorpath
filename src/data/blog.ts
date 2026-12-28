@@ -3,6 +3,8 @@ import { backlinkAssets } from "@/data/backlinkAssets";
 export interface BlogPost {
   slug: string;
   title: string;
+  /** Page heading when it should differ from the title tag. */
+  h1?: string;
   description: string;
   category: string;
   date: string;
@@ -684,7 +686,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "darood-sharif",
-    title: "Darood Ibrahim in Arabic and English | NoorPath",
+    title: "Darood Sharif (Darood Ibrahim) in Arabic and English",
     description: "Learn the words of Darood Ibrahim, understand the two halves of the prayer and practise the change from salli to barik without losing your place.",
     category: "Dhikr & Duas",
     date: "2026-07-07",
@@ -794,8 +796,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "islamic-phrases-meaning",
-    title: "30 Islamic Phrases & Meanings — Arabic, English & When to Say",
-    description: "30 common Islamic phrases Muslims use daily — Alhamdulillah, Subhanallah, Mashallah, Inshallah, JazakAllah and more — with Arabic, meaning and when to say them.",
+    title: "14 Islamic Phrases: Arabic, Meaning & When to Say Them",
+    description: "14 common Islamic phrases Muslims use daily — Alhamdulillah, Subhanallah, Mashallah, Inshallah, JazakAllah and more — with Arabic, meaning and when to say them.",
     category: "Islamic Knowledge",
     date: "2026-07-03",
     updatedAt: "2026-07-03",
@@ -931,7 +933,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "benefits-of-online-quran-classes",
-    title: "15 Benefits of Online Quran Classes for Kids & Adults",
+    title: "Benefits of Online Quran Classes for Kids & Adults",
     description: "Compare online Quran classes with local classes by lesson format, tutor evidence, scheduling, safeguarding, travel and one-to-one attention.",
     category: "Online Learning",
     date: "2025-08-15",
@@ -966,7 +968,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "duas-for-kids-to-memorize",
-    title: "20 Essential Duas for Kids to Memorize — With Arabic & English",
+    title: "14 Daily Duas for Kids to Memorize: Arabic & English",
     description: "The most important daily duas every Muslim child should memorize — with Arabic text, English translation, and tips to teach them effectively.",
     category: "Kids & Parenting",
     date: "2025-09-20",
@@ -1010,7 +1012,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "islamic-baby-names-2026",
-    title: "200+ Islamic Baby Names 2026 with Arabic Meanings",
+    title: "Islamic Baby Names for Boys and Girls in Arabic",
     description: "The ultimate list of Islamic baby names for 2026 — unique, modern, and traditional Arabic names for boys and girls with meanings and origin.",
     category: "Islamic Culture",
     date: "2025-11-15",
@@ -1123,8 +1125,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "surah-al-kahf-arabic-english-friday",
-    title: "Surah Al-Kahf: Arabic, English Translation & Friday Reading",
-    description: "Complete Surah Al-Kahf guide: full Arabic text, English translation, word-by-word meaning, and the powerful Hadith about reading it every Friday.",
+    title: "Surah Al-Kahf: Four Stories and Friday Reading",
+    description: "Surah Al-Kahf guide: its four stories, the hadiths about reading it on Friday, and the opening verses in Arabic.",
     category: "Quran",
     date: "2026-06-01",
     readTime: "18 min",
@@ -1163,7 +1165,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "bismillah-meaning-in-english",
-    title: "Bismillah Meaning in English and Arabic | NoorPath",
+    title: "Bismillah Meaning: Bismillahir Rahmanir Rahim in English",
+    h1: "Bismillah Meaning in English and Arabic",
     description: "Compare Bismillah with the full Basmala in Arabic and English. Learn when to use each form and try a simple mealtime exercise with your child.",
     category: "Dhikr & Duas",
     date: "2026-06-24",
@@ -1181,7 +1184,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "learn-quran-online-adult-beginner-guide",
     title: "Learn Quran Online as an Adult Beginner — Complete Guide",
-    description: "Learn Quran online as an adult beginner: a Noorani Qaida roadmap, 12-week plan, Tajweed tips, a tutor checklist and costs from $29/month. Never too late.",
+    description: "Learn Quran online as an adult beginner: a Noorani Qaida roadmap, 12-week plan, Tajweed tips, a tutor checklist and what affects cost. Never too late.",
     category: "Online Learning",
     date: "2026-06-24",
     readTime: "22 min",
@@ -1235,7 +1238,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "islamic-quotes-in-english-arabic",
-    title: "150+ Best Islamic Quotes in English & Arabic — Quran & Hadith",
+    title: "Islamic Quotes in English and Arabic: Quran and Hadith",
     description: "The most inspiring Islamic quotes from the Quran and Hadith — in English and Arabic — for motivation, hope, gratitude, patience, and daily reflection.",
     category: "Islamic Knowledge",
     date: "2026-06-15",
@@ -1249,7 +1252,7 @@ export const blogPosts: BlogPost[] = [
     slug: "online-quran-classes-cost-pricing-guide",
     title: "Online Quran Classes Cost: What Affects the Price",
     description:
-      "Online Quran classes typically cost $4–$25 per class. 2026 breakdown per hour and per month, kids vs adults, Hifz vs Tajweed, sibling discounts and free trials.",
+      "What changes the cost of online Quran classes: lesson length, frequency, course and tutor. How to compare quotes, plus sibling discounts and free trials.",
     category: "Quran Learning",
     date: "2026-07-14",
     updatedAt: "2026-12-09",
@@ -1361,7 +1364,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "attahiyat-full-arabic-english-tashahhud",
-    title: "Attahiyat in Arabic with English Meaning | NoorPath",
+    title: "Attahiyat Lillahi Wa Salawatu: Full Arabic & English",
+    h1: "Attahiyat (Tashahhud) in Arabic with English Meaning",
     description: "Read the full Tashahhud with transliteration. Learn what each greeting means, when to say it and how to help a child who mixes up the two salams.",
     category: "Prayer & Worship",
     date: "2026-07-14",
@@ -1982,7 +1986,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dua-e-masura-arabic-english",
-    title: "Dua Masura in Arabic with English Meaning | NoorPath",
+    title: "Dua e Masura in Arabic with English & Transliteration",
+    h1: "Dua e Masura in Arabic with English Meaning",
     description: "Learn Allahumma inni zalamtu nafsi with the Arabic text, transliteration, a phrase-by-phrase explanation and a practice routine for the final sitting.",
     category: "Dhikr & Duas",
     date: "2026-07-27",
@@ -2708,7 +2713,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "barakallah-meaning",
-    title: "Barakallahu Feek Meaning and Replies | NoorPath",
+    title: "Barakallah Meaning and Reply: Barakallahu Feek",
     description: "Learn how to say “May Allah bless you” in Arabic, reply to a friend or a group, and choose between Barakallahu feek and Jazakallah khair.",
     category: "Dhikr & Duas",
     date: "2026-08-03",
@@ -3077,7 +3082,7 @@ export const blogPosts: BlogPost[] = [
       "female quran teacher new zealand",
     ],
     excerpt:
-      "Practical NZ guide for kids’ live online Quran — clock changes, Auckland vs smaller towns, and a free trial path without inventing a campus.",
+      "Practical NZ guide for kids’ live online Quran — clock changes, Auckland vs smaller towns, and how the free trials work.",
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {
