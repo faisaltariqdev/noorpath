@@ -249,8 +249,7 @@ export default function NooraniQaidaGamesHubPage() {
             <span className="qaida-eyebrow">Related practice paths</span>
             <h2 id="keywords-cluster-heading">From games to full Noorani Qaida learning</h2>
             <p>
-              Families searching for <strong>Noorani Qaida games</strong>, <strong>Arabic alphabet games for kids</strong>,
-              or a <strong>Noorani Qaida practice quiz</strong> usually need both play and structure. Continue with:
+              After one round, ask your child to point to the same letter in a book. If they recognise it without the picture or colour cue, try it in a word.
             </p>
             <div className="qaida-grid qaida-grid-topics" style={{ marginTop: "1.25rem" }}>
               <Link href={QAIDA_BASE_PATH} className="qaida-card">

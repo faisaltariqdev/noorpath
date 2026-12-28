@@ -33,10 +33,10 @@ export const revalidate = false;
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Interactive Noorani Qaida for Kids — Letters & Games | NoorPath",
+    absolute: "Noorani Qaida for Kids | Free Lessons and Games | NoorPath",
   },
   description:
-    "Free interactive Noorani Qaida for kids aged 3–12: 11 modules of Arabic letters, Harakaat, pronunciation, tracing and games, with tips for parents.",
+    "Free interactive Noorani Qaida for kids with 11 modules of Arabic letters, Harakaat, pronunciation, tracing and games, with tips for parents.",
   keywords: [
     "interactive Noorani Qaida",
     "Interactive Noorani Qaida online",
@@ -171,12 +171,11 @@ export default function NooraniQaidaHubPage() {
         <div className="qaida-container qaida-hero-grid">
           <div>
             <QaidaBreadcrumbs inverse items={[{ label: "Home", href: "/" }, { label: "Noorani Qaida" }]} />
-            <span className="qaida-eyebrow">Interactive Quran reading foundations · Ages 3–12</span>
+            <span className="qaida-eyebrow">Interactive Quran reading foundations · Free home practice</span>
             <h1>Interactive Noorani Qaida for Kids</h1>
             <p>
-              Use Interactive Noorani Qaida online as a complete 11-module path from the Arabic alphabet to guided Quranic practice.
-              Children can meet, listen, trace, repeat, play and review, while parents and teachers
-              receive practical guidance for the same learning goal.
+              Can your child spot a letter when it moves to a new place? Try a short game,
+              then read the same letter with a vowel. Start at the first step that needs help.
             </p>
             <p>
               These lessons and games are free. For pronunciation checked by a live teacher, see the{" "}
@@ -204,18 +203,19 @@ export default function NooraniQaidaHubPage() {
       <div className="qaida-main">
         <div className="qaida-container">
           <section className="qaida-section" aria-labelledby="difference-heading">
-            <span className="qaida-eyebrow">What makes this learning path different</span>
-            <h2 id="difference-heading">A connected learning journey—not a folder of worksheets</h2>
-            <p>
-              Many search results offer a static PDF, isolated audio clips, or a class enquiry.
-              NoorPath’s educational hub explains what children learn at each stage and how
-              recognition, pronunciation guidance, tracing, games, revision, rewards, parent
-              support and teacher feedback fit together.
-            </p>
+            <span className="qaida-eyebrow">A five-minute check at home</span>
+            <h2 id="difference-heading">Which exercise should we try first?</h2>
+            <p>Point to <span lang="ar" dir="rtl">بَ</span> and ask for the sound. If you hear the letter name,
+              go to <Link href="/noorani-qaida/lessons/fatha">short vowels</Link>. If you hear “ba”, try
+              {" "}<Link href="/noorani-qaida/lessons/madd-alif">ba and bā side by side</Link>.
+              If both are clear, try <Link href="/noorani-qaida/lessons/word-reading">an unfamiliar word</Link>.</p>
+            <p>For tomorrow, pick one activity from the <Link href="/noorani-qaida/guides/noorani-qaida-lesson-plan">lesson plan</Link>.
+              Use the <Link href="/noorani-qaida/worksheets/madd-worksheet">Madd worksheet</Link> for long vowels
+              or the <Link href="/noorani-qaida/worksheets/tanween-worksheet">Tanween worksheet</Link> for double marks.</p>
             <div className="qaida-grid qaida-grid-topics" style={{ marginTop: "1.5rem" }}>
               {[
                 { icon: <Headphones aria-hidden="true" />, title: "Listen and notice", text: "Letter names, sound cues, mouth-position guidance, and explicit reminders to seek correction when uncertain." },
-                { icon: <Gamepad2 aria-hidden="true" />, title: "Practise through retrieval", text: "Games target recognition, sound-symbol matching, memory, sequencing, and fluent recall rather than random tapping." },
+                { icon: <Gamepad2 aria-hidden="true" />, title: "Try it from memory", text: "Games target recognition, sound-symbol matching, memory, sequencing, and fluent recall rather than random tapping." },
                 { icon: <Users aria-hidden="true" />, title: "Adults see the learning goal", text: "Parent and teacher notes explain what to model, what to praise, and which errors should be saved for guided correction." },
               ].map((item) => (
                 <article key={item.title} className="qaida-card">

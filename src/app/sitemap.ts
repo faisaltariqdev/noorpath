@@ -32,41 +32,6 @@ const TOOLS_LAUNCH_STAMP = new Date("2026-09-02");
  * no-masjid pillar, female tutor page and locations index.
  */
 const NEAR_ME_CLUSTER_STAMP = new Date("2026-09-14");
-/**
- * Honest stamp for country hubs materially updated in the GSC-driven location
- * refresh (titles, descriptions, country FAQs, local context) on 2026-09-02.
- */
-const LOCATION_REFRESH_STAMP = new Date("2026-09-28");
-const LOCATION_REFRESH_SLUGS = new Set([
-  "online-quran-classes-uk",
-  "online-quran-classes-usa",
-  "online-quran-classes-canada",
-  "online-quran-classes-australia",
-  "online-quran-classes-netherlands",
-  "online-quran-classes-kuwait",
-  "online-quran-classes-qatar",
-  "online-quran-classes-sweden",
-  "online-quran-classes-denmark",
-  "online-quran-classes-finland",
-  "online-quran-classes-spain",
-  "online-quran-classes-hong-kong",
-  "online-quran-classes-italy",
-  "online-quran-classes-belgium",
-  "online-quran-classes-switzerland",
-  "online-quran-classes-oman",
-]);
-/** Japan, Russia and China hubs added and the Australia hub rewritten from GSC query data. */
-const COUNTRY_EXPANSION_STAMP = new Date("2026-11-06");
-const COUNTRY_EXPANSION_SLUGS = new Set([
-  "online-quran-classes-australia",
-  "online-quran-classes-japan",
-  "online-quran-classes-russia",
-  "online-quran-classes-china",
-]);
-/** Malaysia hub (English-medium, mualaf, KL expats) and the revert page rewritten for new-Muslim searches. */
-const NEW_MUSLIM_MALAYSIA_STAMP = new Date("2026-11-07");
-
-
 /** High-traffic Islamic reference blogs — priority indexing for organic search */
 const HIGH_TRAFFIC_BLOG_SLUGS = new Set([
   "dua-for-success-exams",
@@ -197,14 +162,16 @@ const BACKLINK_ASSET_SLUGS = new Set(
 );
 
 /** Root-level keyword landing pages (commercial URL variants; excludes 301-redirected legacy paths in src/proxy.ts) */
+// Dates reflect changes to the learning material, not when a build ran.
+const LEARNING_UPDATE = new Date("2026-12-28");
 const KEYWORD_LANDING_PAGES: MetadataRoute.Sitemap = [
-  { url: `${BASE}/learn-quran-online`,     priority: 0.97, changeFrequency: "weekly", lastModified: SITE_CONTENT_STAMP },
-  { url: `${BASE}/learn-tajweed-online`,    priority: 0.94, changeFrequency: "weekly", lastModified: SITE_CONTENT_STAMP },
-  { url: `${BASE}/hifz-quran-online`,       priority: 0.94, changeFrequency: "weekly", lastModified: SITE_CONTENT_STAMP },
-  { url: `${BASE}/online-quran-classes-no-masjid-nearby`, priority: 0.9, changeFrequency: "weekly", lastModified: NEAR_ME_CLUSTER_STAMP },
-  { url: `${BASE}/quran-classes-near-me`,   priority: 0.92, changeFrequency: "weekly", lastModified: NEAR_ME_CLUSTER_STAMP },
-  { url: `${BASE}/learn-quran-as-a-revert`, priority: 0.9,  changeFrequency: "weekly", lastModified: NEW_MUSLIM_MALAYSIA_STAMP },
-  { url: `${BASE}/special-needs-quran-classes`, priority: 0.9, changeFrequency: "weekly", lastModified: new Date("2026-11-06") },
+  { url: `${BASE}/learn-quran-online`,     priority: 0.97, changeFrequency: "weekly", lastModified: LEARNING_UPDATE },
+  { url: `${BASE}/learn-tajweed-online`,    priority: 0.94, changeFrequency: "weekly", lastModified: LEARNING_UPDATE },
+  { url: `${BASE}/hifz-quran-online`,       priority: 0.94, changeFrequency: "weekly", lastModified: LEARNING_UPDATE },
+  { url: `${BASE}/online-quran-classes-no-masjid-nearby`, priority: 0.9, changeFrequency: "weekly", lastModified: LEARNING_UPDATE },
+  { url: `${BASE}/quran-classes-near-me`,   priority: 0.92, changeFrequency: "weekly", lastModified: LEARNING_UPDATE },
+  { url: `${BASE}/learn-quran-as-a-revert`, priority: 0.9,  changeFrequency: "weekly", lastModified: LEARNING_UPDATE },
+  { url: `${BASE}/special-needs-quran-classes`, priority: 0.9, changeFrequency: "weekly", lastModified: LEARNING_UPDATE },
   { url: `${BASE}/online-madrasah`, priority: 0.9, changeFrequency: "weekly", lastModified: new Date("2026-11-10") },
   { url: `${BASE}/nazra-quran-online`, priority: 0.9, changeFrequency: "weekly", lastModified: new Date("2026-11-10") },
   { url: `${BASE}/online-quran-classes-in-urdu`, priority: 0.9, changeFrequency: "weekly", lastModified: new Date("2026-11-10") },
@@ -213,28 +180,29 @@ const KEYWORD_LANDING_PAGES: MetadataRoute.Sitemap = [
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
     // ── Tier 1: highest priority commercial pages ───────────────────────────────
-    { url: BASE,                                               priority: 1.0,  changeFrequency: "weekly",  lastModified: SITE_CONTENT_STAMP },
-    { url: `${BASE}/online-quran-classes`,                    priority: 0.95, changeFrequency: "weekly",  lastModified: SITE_CONTENT_STAMP },
-    { url: `${BASE}/online-quran-classes-for-kids`,          priority: 0.96, changeFrequency: "weekly",  lastModified: NEAR_ME_CLUSTER_STAMP },
+    { url: BASE,                                               priority: 1.0,  changeFrequency: "weekly",  lastModified: LEARNING_UPDATE },
+    { url: `${BASE}/online-quran-classes`,                    priority: 0.95, changeFrequency: "weekly",  lastModified: LEARNING_UPDATE },
+    { url: `${BASE}/online-quran-classes-for-kids`,          priority: 0.96, changeFrequency: "weekly",  lastModified: LEARNING_UPDATE },
     // ── Tier 2: main conversion + high-traffic pages ────────────────────────────
-    { url: `${BASE}/courses`,                                  priority: 0.9,  changeFrequency: "monthly", lastModified: CONTENT_UPDATE },
-    { url: `${BASE}/quran-teacher-online`,                     priority: 0.9,  changeFrequency: "monthly", lastModified: SITE_CONTENT_STAMP },
+    { url: `${BASE}/courses`,                                  priority: 0.9,  changeFrequency: "monthly", lastModified: LEARNING_UPDATE },
+    { url: `${BASE}/quran-teacher-online`,                     priority: 0.9,  changeFrequency: "monthly", lastModified: LEARNING_UPDATE },
     { url: `${BASE}/free-quran-classes-online`,                priority: 0.9,  changeFrequency: "monthly", lastModified: NEAR_ME_CLUSTER_STAMP },
-    { url: `${BASE}/online-quran-for-beginners`,               priority: 0.9,  changeFrequency: "monthly", lastModified: SITE_CONTENT_STAMP },
-    { url: `${BASE}/blog`,                                     priority: 0.85, changeFrequency: "daily",   lastModified: SITE_CONTENT_STAMP },
-    { url: `${BASE}/pricing`,                                  priority: 0.85, changeFrequency: "monthly", lastModified: NEAR_ME_CLUSTER_STAMP },
+    { url: `${BASE}/online-quran-for-beginners`,               priority: 0.9,  changeFrequency: "monthly", lastModified: LEARNING_UPDATE },
+    { url: `${BASE}/blog`,                                     priority: 0.85, changeFrequency: "daily",   lastModified: LEARNING_UPDATE },
+    { url: `${BASE}/pricing`,                                  priority: 0.85, changeFrequency: "monthly", lastModified: LEARNING_UPDATE },
     { url: `${BASE}/online-quran-classes-for-4-year-olds`,     priority: 0.85, changeFrequency: "monthly", lastModified: NEAR_ME_CLUSTER_STAMP },
     // ── Tier 3: supporting pages ────────────────────────────────────────────────
     { url: `${BASE}/female-quran-teacher-online`,              priority: 0.9,  changeFrequency: "weekly",  lastModified: NEAR_ME_CLUSTER_STAMP },
     { url: `${BASE}/one-on-one-quran-classes`,                 priority: 0.94, changeFrequency: "weekly",  lastModified: SITE_CONTENT_STAMP },
     { url: `${BASE}/quran-classes-for-sisters`,                priority: 0.93, changeFrequency: "weekly",  lastModified: SITE_CONTENT_STAMP },
     { url: `${BASE}/quran-classes-for-working-professionals`,  priority: 0.93, changeFrequency: "weekly",  lastModified: SITE_CONTENT_STAMP },
-    { url: `${BASE}/online-quran-classes-for-adults`,          priority: 0.9,  changeFrequency: "weekly",  lastModified: NEAR_ME_CLUSTER_STAMP },
+    { url: `${BASE}/online-quran-classes-for-adults`,          priority: 0.9,  changeFrequency: "weekly",  lastModified: LEARNING_UPDATE },
     { url: `${BASE}/locations`,                                priority: 0.8,  changeFrequency: "monthly", lastModified: NEAR_ME_CLUSTER_STAMP },
     { url: `${BASE}/about`,                                    priority: 0.9,  changeFrequency: "monthly", lastModified: BRAND_ENTITY_UPDATE },
     { url: `${BASE}/contact`,                                  priority: 0.85, changeFrequency: "yearly",  lastModified: BRAND_ENTITY_UPDATE },
-    { url: `${BASE}/founder`,                                  priority: 0.85, changeFrequency: "monthly", lastModified: BRAND_ENTITY_UPDATE },
-    { url: `${BASE}/author/faisal-tariq`,                      priority: 0.85, changeFrequency: "monthly", lastModified: BRAND_ENTITY_UPDATE },
+    { url: `${BASE}/founder`,                                  priority: 0.85, changeFrequency: "monthly", lastModified: LEARNING_UPDATE },
+    { url: `${BASE}/author`, priority: 0.6, changeFrequency: "monthly", lastModified: LEARNING_UPDATE },
+    { url: `${BASE}/author/faisal-tariq`,                      priority: 0.85, changeFrequency: "monthly", lastModified: LEARNING_UPDATE },
     { url: `${BASE}/our-tutors`,                               priority: 0.88, changeFrequency: "monthly", lastModified: SITE_CONTENT_STAMP },
     { url: `${BASE}/islamic-resources`,                        priority: 0.87, changeFrequency: "weekly",  lastModified: TOOLS_LAUNCH_STAMP },
     { url: `${BASE}/free-quran-teaching-resources`,            priority: 0.85, changeFrequency: "monthly", lastModified: TEACHING_RESOURCES_LAUNCH },
@@ -250,7 +218,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Auto-generate from shared data (courses + country locations + cities + blogs)
   const coursePages: MetadataRoute.Sitemap = courses.map((c) => ({
     url: `${BASE}/courses/${c.slug}`,
-    lastModified: CONTENT_UPDATE,
+    lastModified: LEARNING_UPDATE,
     priority: 0.85,
     changeFrequency: "monthly" as const,
   }));
@@ -259,13 +227,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .filter((l) => !NOINDEX_LOCATION_SLUGS.has(l.slug))
     .map((l) => ({
     url: `${BASE}/locations/${l.slug}`,
-    lastModified: l.slug === "online-quran-classes-malaysia"
-      ? NEW_MUSLIM_MALAYSIA_STAMP
-      : COUNTRY_EXPANSION_SLUGS.has(l.slug)
-      ? COUNTRY_EXPANSION_STAMP
-      : LOCATION_REFRESH_SLUGS.has(l.slug)
-        ? LOCATION_REFRESH_STAMP
-        : SITE_CONTENT_STAMP,
+    lastModified: LEARNING_UPDATE,
     priority: 0.88,
     changeFrequency: "weekly" as const,
   }));
@@ -297,7 +259,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const qaidaPages: MetadataRoute.Sitemap = QAIDA_INDEXABLE_PATHS.map((path) => ({
     url: `${BASE}${path}`,
-    lastModified: new Date(QAIDA_CONTENT_VERSION),
+    lastModified: path === QAIDA_BASE_PATH || /\/(games|tajweed|guides\/(pdf-vs-interactive|with-animation|with-audio|digital-quran-learning-platform))$/.test(path) || /\/(lessons|tajweed)\//.test(path)
+      ? LEARNING_UPDATE
+      : new Date(QAIDA_CONTENT_VERSION),
     priority: path === QAIDA_BASE_PATH ? 0.92 : path.includes("/arabic-letters/") ? 0.78 : 0.8,
     changeFrequency: "monthly" as const,
   }));
