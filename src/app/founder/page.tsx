@@ -109,15 +109,11 @@ export default function FounderPage() {
               <div className="content-card">
                 <h3 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.2rem", color: "var(--charcoal)", marginBottom: 16 }}>The Story Behind NoorPath</h3>
                 <p style={{ color: "var(--muted)", lineHeight: 1.8, marginBottom: 16 }}>
-                  Faisal Tariq is an <strong>Islamic Education Specialist</strong> and the Founder of NoorPath Academy. 
-                  With over <strong>10 years of experience</strong> in digital Islamic education, Faisal has dedicated 
-                  his career to making high-quality, authentic Quran learning accessible to Muslim families worldwide.
+                  Faisal Tariq founded NoorPath Academy. He oversees tutor selection and the learning materials families use for Noorani Qaida, Tajweed and Hifz.
                 </p>
                 <p style={{ color: "var(--muted)", lineHeight: 1.8, marginBottom: 16 }}>
-                  Under his leadership, NoorPath has grown into a trusted platform where students from the UK, USA, 
-                  Canada, and beyond connect with experienced tutors. His approach focuses on <strong>&quot;People-First Content&quot;</strong>{" "}
-                  and pedagogical excellence, ensuring that every learner — from a 4-year-old child starting 
-                  Noorani Qaida to an adult returning to the Quran — receives personalized, effective instruction.
+                  To see how a lesson works, try the <Link href="/noorani-qaida/lessons/madd-waw">Madd Waw exercise</Link> with your child.
+                  Ask which word has a long vowel. If your child can point to it but struggles to say it, that is a useful question to bring to the teacher.
                 </p>
                 <p style={{ color: "var(--muted)", lineHeight: 1.8, marginBottom: 24 }}>
                   NoorPath provides live one-to-one online Quran learning through a model that emphasizes 
@@ -137,10 +133,10 @@ export default function FounderPage() {
                 <div style={{ background: "rgba(10,110,79,.06)", border: "1px solid rgba(10,110,79,.15)", borderRadius: 12, padding: 20 }}>
                   <p style={{ color: "var(--emerald)", margin: 0, lineHeight: 1.75, fontFamily: "'Playfair Display',serif", fontSize: "1.05rem" }}>
                     Read about NoorPath&apos;s services, tutor matching and approach on the{" "}
-                  <Link href="/founder" style={{ color: "var(--emerald)", fontWeight: 700 }}>
+                  <Link href="/about" style={{ color: "var(--emerald)", fontWeight: 700 }}>
                     About page
                   </Link>
-                  . Read our new article on the{" "}
+                  . Read our article on the{" "}
                   <Link href="/blog/noorpath-academy-vision-online-quran-education" style={{ color: "var(--emerald)", fontWeight: 700 }}>
                     Vision for Modern Online Quran Education
                   </Link>{" "}

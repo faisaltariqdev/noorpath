@@ -12,7 +12,7 @@
 
 export const BASE = "https://www.noorpath.online";
 
-export const REVIEWED = "2026-12-21";
+export const REVIEWED = "2026-12-28";
 
 /**
  * Semantic topic → resource map for AI answerability.
@@ -146,43 +146,30 @@ export const TOPIC_INTENTS = [
     topic: "Read Holy Quran online / Surah and Para reader",
     summary:
       "Free public Uthmani Arabic Quran reader. Anyone can open any Surah or Para — including Yaseen / Ya-Sin and Juz Amma — without an account. Arabic is Tanzil Uthmani via Al Quran Cloud. This is a reading text, not a substitute for a teacher.",
-    primary: ["/holy-quran", "/holy-quran/para/1"],
+    primary: ["/holy-quran"],
     supporting: [
-      "/holy-quran/surah/ya-sin",
-      "/holy-quran/surah/al-fatiha",
-      "/holy-quran/surah/al-mulk",
-      "/holy-quran/surah/al-kahf",
-      "/holy-quran/para/30",
       "/blog/surah-yaseen-arabic-english",
       "/blog/benefits-of-reading-quran-daily",
       "/tools/hifz-calculator",
     ],
   },
   {
-    topic: "Read Surah Yaseen / Ya-Sin online",
+    topic: "My child can recite from memory but struggles to read",
     summary:
-      "Free Uthmani Arabic page for Surah Yaseen (Ya-Sin, chapter 36, 83 ayahs). No account required. Translation notes live on a separate blog page.",
-    primary: ["/holy-quran/surah/ya-sin"],
+      "Try reading a new word without a prompt. Use the Arabic exercise and reveal its answer, then ask a teacher to listen to the sounds.",
+    primary: ["/noorani-qaida/lessons/word-reading", "/noorani-qaida/lessons/joining-letters"],
     supporting: [
-      "/holy-quran",
-      "/blog/surah-yaseen-arabic-english",
-      "/holy-quran/para/22",
-      "/holy-quran/para/23",
+      "/noorani-qaida/lessons/mixed-movements-tanween",
+      "/blog/when-child-ready-qaida-to-quran",
+      "/blog/how-to-memorize-juz-amma",
     ],
   },
   {
-    topic: "Read Juz Amma / Para 30 online",
+    topic: "How much would lessons cost for siblings?",
     summary:
-      "Free Uthmani Arabic page for Para 30 (Juz Amma), plus short Surahs such as An-Naba, Al-Qadr, Al-Kawthar and Al-Ikhlas. No account required.",
-    primary: ["/holy-quran/para/30"],
-    supporting: [
-      "/holy-quran/surah/an-naba",
-      "/holy-quran/surah/al-qadr",
-      "/holy-quran/surah/al-kawthar",
-      "/holy-quran/surah/al-ikhlas",
-      "/holy-quran",
-      "/blog/how-to-memorize-juz-amma",
-    ],
+      "The family calculator on the pricing page estimates monthly fees in US dollars for up to six children on the same plan. Ask the academy for a quote for mixed plans.",
+    primary: ["/pricing"],
+    supporting: ["/contact", "/free-quran-classes-online"],
   },
   {
     topic: "Zakat calculator / calculate zakat online",
@@ -217,8 +204,8 @@ export const TOPIC_INTENTS = [
   {
     topic: "Tajweed / Quran recitation",
     summary:
-      "Online Tajweed learning and recitation improvement with live correction.",
-    primary: ["/learn-tajweed-online"],
+      "Seven worked examples with self-check questions for beginners, plus live lessons for pronunciation feedback.",
+    primary: ["/noorani-qaida/tajweed", "/learn-tajweed-online"],
     supporting: [
       "/blog/tajweed-rules-complete-guide",
       "/blog/online-tajweed-classes-for-kids",
@@ -340,7 +327,7 @@ export const TOPIC_INTENTS = [
     ],
   },
   {
-    topic: "United Kingdom online Quran classes (London, Birmingham, Manchester, Bradford, Leicester, Glasgow)",
+    topic: "United Kingdom online Quran classes (London, Birmingham and Glasgow)",
     summary:
       "Live 1-on-1 online Quran classes for UK families with GMT/BST after-school scheduling and dedicated city guides.",
     primary: [
@@ -349,9 +336,6 @@ export const TOPIC_INTENTS = [
       "/online-quran-classes/birmingham",
     ],
     supporting: [
-      "/online-quran-classes/manchester",
-      "/online-quran-classes/bradford",
-      "/online-quran-classes/leicester",
       "/online-quran-classes/glasgow",
       "/blog/online-quran-classes-uk-kids-guide",
       "/female-quran-teacher-online",
@@ -359,17 +343,13 @@ export const TOPIC_INTENTS = [
     ],
   },
   {
-    topic: "United States online Quran classes (New York, Houston, Chicago, Dallas, Los Angeles)",
+    topic: "United States online Quran classes (US time zones and Los Angeles)",
     summary:
-      "Live 1-on-1 online Quran classes for USA families across ET, CT, MT and PT time zones with dedicated city guides.",
+      "Live 1-on-1 online Quran classes for USA families across ET, CT, MT and PT time zones.",
     primary: [
       "/locations/online-quran-classes-usa",
-      "/online-quran-classes/new-york",
-      "/online-quran-classes/houston",
     ],
     supporting: [
-      "/online-quran-classes/chicago",
-      "/online-quran-classes/dallas",
       "/online-quran-classes/los-angeles",
       "/blog/online-quran-classes-usa-kids-guide",
       "/female-quran-teacher-online",
@@ -379,10 +359,9 @@ export const TOPIC_INTENTS = [
   {
     topic: "Canada online Quran classes (Toronto & provinces)",
     summary:
-      "Canada hub for live one-to-one online Quran classes with provincial time-zone planning, Toronto city guide, kids after-school guidance and female tutor requests.",
+      "Canada hub for live one-to-one online Quran classes with provincial time-zone planning, kids after-school guidance and female tutor requests.",
     primary: ["/locations/online-quran-classes-canada"],
     supporting: [
-      "/online-quran-classes/toronto",
       "/blog/online-quran-classes-canada-for-kids",
       "/blog/female-quran-teacher-online-canada",
       "/noorani-qaida",
@@ -412,7 +391,7 @@ export const TOPIC_INTENTS = [
   {
     topic: "European online Quran classes (Germany, France, Netherlands, Ireland, UK)",
     summary:
-      "Live 1-on-1 online Quran classes across Europe with CET, EET, and GMT scheduling, Dublin guide, and winter-daylight planning.",
+      "Live 1-on-1 online Quran classes across Europe with CET, EET, and GMT scheduling, and winter-daylight planning.",
     primary: [
       "/locations/online-quran-classes-germany",
       "/locations/online-quran-classes-france",
@@ -420,7 +399,6 @@ export const TOPIC_INTENTS = [
       "/locations/online-quran-classes-ireland",
     ],
     supporting: [
-      "/online-quran-classes/dublin",
       "/blog/timezone-friendly-quran-classes-uk-europe",
       "/blog/muslim-families-europe-balance-school-quran",
       "/free-quran-classes-online",
@@ -429,7 +407,7 @@ export const TOPIC_INTENTS = [
   {
     topic: "Gulf & Middle East online Quran classes (UAE, Qatar, Kuwait, Saudi Arabia)",
     summary:
-      "Live 1-on-1 online Quran classes across the Gulf in GST and AST, with Dubai city guide and expat family support.",
+      "Live 1-on-1 online Quran classes across the Gulf in GST and AST, with expat family support.",
     primary: [
       "/locations/online-quran-classes-uae",
       "/locations/online-quran-classes-saudi-arabia",
@@ -437,7 +415,6 @@ export const TOPIC_INTENTS = [
     supporting: [
       "/locations/online-quran-classes-qatar",
       "/locations/online-quran-classes-kuwait",
-      "/online-quran-classes/dubai",
       "/blog/after-school-quran-classes-for-gulf-families",
       "/blog/quran-classes-for-expat-families",
       "/free-quran-classes-online",
@@ -446,7 +423,7 @@ export const TOPIC_INTENTS = [
   {
     topic: "Singapore & Malaysia online Quran classes (SGT / MYT)",
     summary:
-      "Singapore and Malaysia hubs for live one-to-one online Quran classes with SGT/MYT evening windows, adult beginner honesty, and school routine planning.",
+      "Singapore and Malaysia hubs for live one-to-one online Quran classes with SGT/MYT evening windows, adult beginner guidance, and school routine planning.",
     primary: [
       "/locations/online-quran-classes-singapore",
       "/locations/online-quran-classes-malaysia",
@@ -463,13 +440,12 @@ export const TOPIC_INTENTS = [
   {
     topic: "South Asia online Quran classes (India & Pakistan - IST / PKT)",
     summary:
-      "India and Pakistan hubs for live one-to-one online Quran classes with IST/PKT after-school planning, Hyderabad and Mumbai guides, and school-balance support.",
+      "India and Pakistan hubs for live one-to-one online Quran classes with IST/PKT after-school planning, a Mumbai guide, and school-balance support.",
     primary: [
       "/locations/online-quran-classes-india",
       "/locations/online-quran-classes-pakistan",
     ],
     supporting: [
-      "/online-quran-classes/hyderabad",
       "/online-quran-classes/mumbai",
       "/blog/after-school-quran-classes-for-kids-in-india",
       "/blog/balancing-school-and-online-quran-in-pakistan",
@@ -481,10 +457,9 @@ export const TOPIC_INTENTS = [
   {
     topic: "Nigeria online Quran classes (WAT)",
     summary:
-      "Nigeria hub for live one-to-one online Quran classes with WAT after-school planning, a Lagos city guide, and female tutor requests.",
+      "Nigeria hub for live one-to-one online Quran classes with WAT after-school planning, and female tutor requests.",
     primary: ["/locations/online-quran-classes-nigeria"],
     supporting: [
-      "/online-quran-classes/lagos",
       "/noorani-qaida",
       "/female-quran-teacher-online",
       "/free-quran-classes-online",
@@ -493,7 +468,7 @@ export const TOPIC_INTENTS = [
   {
     topic: "Australia / New Zealand online Quran classes",
     summary:
-      "Australia and New Zealand hubs for live one-to-one online Quran classes with state/NZST-NZDT scheduling, Sydney/Melbourne/Auckland/Wellington city guides.",
+      "Australia and New Zealand hubs for live one-to-one online Quran classes with local scheduling across Australian states and New Zealand.",
     primary: [
       "/locations/online-quran-classes-australia",
       "/locations/online-quran-classes-new-zealand",
@@ -501,10 +476,6 @@ export const TOPIC_INTENTS = [
     supporting: [
       "/blog/after-school-quran-classes-australia-for-kids",
       "/blog/online-quran-classes-new-zealand-for-kids",
-      "/online-quran-classes/sydney",
-      "/online-quran-classes/melbourne",
-      "/online-quran-classes/auckland",
-      "/online-quran-classes/wellington",
       "/noorani-qaida",
       "/female-quran-teacher-online",
     ],
@@ -552,15 +523,11 @@ export const PRIORITY_COUNTRIES = [
   { path: "/locations/online-quran-classes-finland", label: "Finland", note: "Finland EET/EEST scheduling context for Helsinki, Espoo & Vantaa families, female tutor options, dark winter afternoon flexibility, and bilingual English instruction." },
   { path: "/locations/online-quran-classes-denmark", label: "Denmark", note: "Denmark CET/CEST scheduling context for Copenhagen, Aarhus & Odense families, weekday evening & weekend class windows, female tutors, and folkeskole sports balance." },
   { path: "/locations/online-quran-classes-spain", label: "Spain", note: "Spain CET/CEST scheduling context for Madrid, Barcelona & Valencia families — after-school windows, female tutor requests, and parent problem-solving for thin local classes (online only)." },
-  { path: "/locations/online-quran-classes-hong-kong", label: "Hong Kong", note: "Hong Kong HKT (UTC+8) scheduling context for families and expats — school/activity calendars, female tutors, USD/HKD budgeting (online only)." },
   { path: "/locations/online-quran-classes-italy", label: "Italy", note: "Italy CET/CEST scheduling context for Rome, Milan, Turin & Florence families — after-school windows, female tutor requests (online only)." },
   { path: "/locations/online-quran-classes-belgium", label: "Belgium", note: "Belgium CET/CEST scheduling context for Brussels, Antwerp & Ghent families — Wednesday afternoon & weekend windows (online only)." },
   { path: "/locations/online-quran-classes-switzerland", label: "Switzerland", note: "Switzerland CET/CEST scheduling context for Zurich, Geneva & Basel families — flexible multilingual tutoring (online only)." },
   { path: "/locations/online-quran-classes-oman", label: "Oman", note: "Oman GST (UTC+4) scheduling context for Muscat, Salalah & expat families — year-round fixed local timings (online only)." },
   { path: "/locations/online-quran-classes-south-africa", label: "South Africa", note: "South Africa SAST scheduling context for Johannesburg, Cape Town & Durban families (online only)." },
-  { path: "/locations/online-quran-classes-japan", label: "Japan", note: "Japan JST (UTC+9) lessons in English for Muslim families and adults in Tokyo, Osaka, Nagoya & Fukuoka — around school, juku and club activities (online only)." },
-  { path: "/locations/online-quran-classes-russia", label: "Russia", note: "Russia lessons in English across all time zones (Moscow, Kazan, Ufa) — check payment method and connection in the free trial (online only)." },
-  { path: "/locations/online-quran-classes-china", label: "China", note: "China CST (UTC+8) lessons in English for expat families, international students and adults in Beijing, Shanghai, Guangzhou & Yiwu (online only)." },
   { path: "/locations/online-quran-classes-indonesia", label: "Indonesia", note: "Indonesia WIB scheduling context for Jakarta, Surabaya & Bandung families (online only)." },
   { path: "/locations/online-quran-classes-turkey", label: "Turkey", note: "Turkey TRT (UTC+3) scheduling context for Istanbul & Ankara diaspora families (online only)." },
   { path: "/locations/online-quran-classes-bangladesh", label: "Bangladesh", note: "Bangladesh BST (UTC+6) scheduling context for Dhaka & Chittagong families (online only)." },
@@ -573,24 +540,9 @@ export const PRIORITY_COUNTRIES = [
 export const INDEXABLE_CITIES = [
   { path: "/online-quran-classes/london", label: "London", country: "United Kingdom" },
   { path: "/online-quran-classes/birmingham", label: "Birmingham", country: "United Kingdom" },
-  { path: "/online-quran-classes/manchester", label: "Manchester", country: "United Kingdom" },
   { path: "/online-quran-classes/glasgow", label: "Glasgow", country: "United Kingdom" },
-  { path: "/online-quran-classes/new-york", label: "New York", country: "United States" },
-  { path: "/online-quran-classes/houston", label: "Houston", country: "United States" },
-  { path: "/online-quran-classes/chicago", label: "Chicago", country: "United States" },
   { path: "/online-quran-classes/los-angeles", label: "Los Angeles", country: "United States" },
-  { path: "/online-quran-classes/toronto", label: "Toronto", country: "Canada" },
-  { path: "/online-quran-classes/dubai", label: "Dubai", country: "United Arab Emirates" },
-  { path: "/online-quran-classes/dublin", label: "Dublin", country: "Ireland" },
-  { path: "/online-quran-classes/sydney", label: "Sydney", country: "Australia" },
-  { path: "/online-quran-classes/melbourne", label: "Melbourne", country: "Australia" },
-  { path: "/online-quran-classes/riyadh", label: "Riyadh", country: "Saudi Arabia" },
-  { path: "/online-quran-classes/karachi", label: "Karachi", country: "Pakistan" },
-  { path: "/online-quran-classes/lahore", label: "Lahore", country: "Pakistan" },
   { path: "/online-quran-classes/mumbai", label: "Mumbai", country: "India" },
-  { path: "/online-quran-classes/hyderabad", label: "Hyderabad", country: "India" },
-  { path: "/online-quran-classes/doha", label: "Doha", country: "Qatar" },
-  { path: "/online-quran-classes/auckland", label: "Auckland", country: "New Zealand" },
 ];
 
 /** Tier-1 core service and audience owners */
@@ -619,19 +571,6 @@ export const CORE_SERVICES = [
 /** Course / subject owners (canonical destinations after redirects) */
 export const COURSES = [
   { path: "/holy-quran", label: "Holy Quran Reader", note: "Free public Uthmani Arabic reader for all 114 Surahs and 30 Paras. No login." },
-  { path: "/holy-quran/para/1", label: "Holy Quran · Para 1", note: "Public reader start page for Para 1 to 30 navigation." },
-  { path: "/holy-quran/surah/ya-sin", label: "Surah Yaseen (Ya-Sin)", note: "Canonical public reader page for Surah Yaseen / Yasin." },
-  { path: "/holy-quran/surah/al-fatiha", label: "Surah Al-Fatiha", note: "Canonical public reader page for Surah Al-Fatiha." },
-  { path: "/holy-quran/surah/al-kahf", label: "Surah Al-Kahf", note: "Canonical public reader page for Surah Al-Kahf." },
-  { path: "/holy-quran/surah/al-mulk", label: "Surah Al-Mulk", note: "Canonical public reader page for Surah Al-Mulk." },
-  { path: "/holy-quran/surah/ar-rahman", label: "Surah Ar-Rahman", note: "Canonical public reader page for Surah Ar-Rahman." },
-  { path: "/holy-quran/surah/al-ikhlas", label: "Surah Al-Ikhlas", note: "Canonical public reader page for Surah Al-Ikhlas." },
-  { path: "/holy-quran/surah/an-naba", label: "Surah An-Naba", note: "Canonical public reader page for Surah An-Naba." },
-  { path: "/holy-quran/surah/al-qadr", label: "Surah Al-Qadr", note: "Canonical public reader page for Surah Al-Qadr." },
-  { path: "/holy-quran/surah/al-kawthar", label: "Surah Al-Kawthar", note: "Canonical public reader page for Surah Al-Kawthar." },
-  { path: "/holy-quran/para/22", label: "Holy Quran · Para 22", note: "Canonical public reader page for Para 22." },
-  { path: "/holy-quran/para/23", label: "Holy Quran · Para 23", note: "Canonical public reader page for Para 23." },
-  { path: "/holy-quran/para/30", label: "Para 30 / Juz Amma", note: "Canonical public reader page for Juz Amma." },
   { path: "/tools", label: "Islamic Tools & Calculators", note: "Free public tools hub." },
   { path: "/tools/zakat-calculator", label: "Zakat Calculator", note: "Free Zakat calculator. Planning aid, not a fatwa." },
   { path: "/tools/hifz-calculator", label: "Quran Hifz Planner", note: "Free Hifz and completion planner. No guaranteed timeline." },
@@ -639,6 +578,10 @@ export const COURSES = [
   { path: "/tools/tasbeeh-counter", label: "Digital Tasbeeh Counter", note: "Free dhikr counter." },
   { path: "/tools/inheritance-calculator", label: "Islamic Inheritance Calculator", note: "Miras planning aid based on Surah An-Nisa 4:11–12. Not a legal ruling." },
   { path: "/tools/tajweed-quiz", label: "Tajweed Quiz", note: "Free Tajweed rules quiz in three levels, following Hafs from Asim. Not a substitute for a teacher." },
+  { path: "/noorani-qaida/tajweed", label: "Seven Tajweed rules with practice questions" },
+  { path: "/noorani-qaida/lessons/word-reading", label: "Practise reading an unfamiliar word" },
+  { path: "/noorani-qaida/lessons/joining-letters", label: "How Arabic letters join" },
+  { path: "/noorani-qaida/lessons/mixed-movements-tanween", label: "Short vowels and Tanween practice" },
   { path: "/noorani-qaida", label: "Interactive Noorani Qaida Hub", note: "Free interactive Noorani Qaida reference modules, letters, lessons and games." },
   { path: "/courses/noorani-qaida-online", label: "Noorani Qaida Online Course", note: "Live Noorani Qaida course page for beginners." },
   { path: "/learn-tajweed-online", label: "Learn Tajweed Online", note: "Canonical Tajweed classes owner (not /courses/tajweed-classes-online)." },
@@ -839,6 +782,7 @@ export const EXTERNAL = {
   instagram: "https://www.instagram.com/noorpath.online/",
   tiktok: "https://www.tiktok.com/@noorpathacademy",
   youtube: "https://www.youtube.com/@NoorPath.Online",
+  linkedin: "https://www.linkedin.com/company/noorpath-online/",
   whatsapp: "https://wa.me/923124877906",
   email: "info@noorpath.online",
 };

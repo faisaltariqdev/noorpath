@@ -226,14 +226,13 @@ export default function OnlineQuranClassesForKidsPage() {
           </nav>
 
           <h1 id="kids-hero-title">
-            Online Quran Classes for Kids – Learn the Quran with Confidence
+            Online Quran Classes for Kids
           </h1>
 
           <p style={{ maxWidth: 720, fontSize: "1.05rem", lineHeight: 1.8, marginBottom: 20 }}>
-            Children can learn the Quran comfortably from home through personalized one-to-one online Quran lessons.
-            With undivided individual attention, patient beginner-friendly guidance, flexible after-school and weekend
-            timings, and regular parent progress updates, your child develops accurate Arabic pronunciation and genuine love
-            for the Book of Allah. Book{" "}
+            Does your child read along with you, then go quiet when you stop?
+            Bring a familiar page to a private lesson. A tutor can check which words your child reads independently
+            and where a small prompt helps. Parents can stay for all{" "}
             <strong style={{ color: "var(--gold-lt)" }}>{TRIAL_OFFER}</strong> — no credit card required.
           </p>
 
@@ -320,14 +319,15 @@ export default function OnlineQuranClassesForKidsPage() {
               />
             </div>
             <div>
-              <span className="section-eyebrow">Personalized Quran Education</span>
+              <span className="section-eyebrow">An example for a beginner</span>
               <h2 style={{ fontFamily: "var(--font-playfair), serif", fontSize: "1.65rem", color: "var(--charcoal)", margin: "8px 0 14px" }}>
-                What a One-to-One Kids Lesson Looks Like
+                What happens when my child guesses a letter?
               </h2>
               <p style={{ color: "var(--muted)", lineHeight: 1.75, marginBottom: 18 }}>
-                Your child logs in from home, opens their Noorani Qaida or Mushaf, and interacts directly with an attentive,
-                patient teacher. Unlike crowded weekend madrasas or pre-recorded video apps, the tutor listens to every word,
-                gently correcting tongue placement and vowel lengths while encouraging positive Quranic connection.
+                Imagine your child mixes up <span lang="ar" dir="rtl">ب</span> and <span lang="ar" dir="rtl">ت</span>.
+                A tutor might cover the rest of the line and ask, “Where are the dots?” Then they can
+                put both letters in a different order. If your child can pick out the letters without
+                copying, you have a specific skill to practise tomorrow.
               </p>
               <div className="grid grid-cols-2 gap-3 mb-6">
                 {[

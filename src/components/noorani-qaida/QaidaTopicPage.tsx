@@ -1,3 +1,4 @@
+import ReadingPractice from "@/components/noorani-qaida/ReadingPractice";
 import Link from "next/link";
 import { AlertCircle, ArrowLeft, ArrowRight } from "lucide-react";
 import {
@@ -81,7 +82,7 @@ export default function QaidaTopicPage({ topic }: { topic: QaidaTopic }) {
             />
             <span className="qaida-eyebrow">{topic.module} · Beginner guide</span>
             <h1>{topic.title}: A Beginner&apos;s Guide</h1>
-            <p>{topic.summary} This page explains what to notice, how to practise, common mistakes, and when teacher correction matters.</p>
+            <p>{topic.summary}</p>
             <div className="qaida-actions">
               {previous && (
                 <Link href={`${QAIDA_BASE_PATH}/${segment}/${previous.slug}`} className="btn-outline-np" style={{ color: "#fff", borderColor: "rgba(255,255,255,.55)" }}>
@@ -135,6 +136,7 @@ export default function QaidaTopicPage({ topic }: { topic: QaidaTopic }) {
             <span className="qaida-eyebrow">Short, focused practice</span>
             <h2 id="practice-heading">How to practise {topic.title}</h2>
             <QaidaPracticeSteps steps={topic.practiceSteps} />
+            <ReadingPractice slug={topic.slug} />
           </section>
 
           <QaidaCallout title="Common mistake to watch" tone="gold">

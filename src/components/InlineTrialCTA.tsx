@@ -3,7 +3,7 @@
 import CTAForm from "@/components/CTAForm";
 import WhatsAppLink from "@/components/WhatsAppLink";
 import Link from "next/link";
-import { CONTACT, ENROLLED_STUDENTS_DISPLAY, TRIAL, TRUSTPILOT, WHATSAPP_TRIAL_MESSAGE } from "@/lib/academyFacts";
+import { CONTACT, TRIAL, WHATSAPP_TRIAL_MESSAGE } from "@/lib/academyFacts";
 import { useVisitorCountry } from "@/lib/visitorCountry";
 
 type Props = {
@@ -14,10 +14,9 @@ type Props = {
 };
 
 const trustItems = [
-  { icon: "👨‍👩‍👧", label: `${ENROLLED_STUDENTS_DISPLAY} students` },
-  { icon: "✓", label: "No credit card" },
-  { icon: "★", label: `${TRUSTPILOT.score}/5 Trustpilot (${TRUSTPILOT.reviewCount} reviews)` },
-  { icon: "⏱", label: `${TRIAL.classes} free classes` },
+  { icon: "✓", label: "No card required" },
+  { icon: "✓", label: "One learner per lesson" },
+  { icon: "✓", label: "Parents can stay nearby" },
 ];
 
 export default function InlineTrialCTA({

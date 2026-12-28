@@ -168,11 +168,9 @@ export const earningPillarBlogContent: Record<string, { style: string; content: 
 
   "ayat-al-shifa-quranic-verses-of-healing": {
     style: STYLE,
-    content: `<p><strong>Ayat al-Shifa</strong> (آيات الشفاء) are the "verses of healing" — six verses of the Quran in which Allah mentions <em>shifa</em> (healing and cure). Muslims have long recited these verses seeking spiritual and physical wellbeing, always trusting that the true Healer is Allah, Ash-Shafi.</p>
+    content: `<p class="answer-box"><strong>Ayat al-Shifa</strong> (آيات الشفاء) means “verses of healing”. The name is given to six verses of the Quran that mention <em>shifa</em>: At-Tawbah 9:14, Yunus 10:57, An-Nahl 16:69, Al-Isra 17:82, Ash-Shuʿara 26:80 and Fussilat 41:44.</p>
 
-    <p>These verses are a beautiful reminder that the Quran itself is described by Allah as "a healing and a mercy for the believers." Reciting them with understanding brings comfort to the heart, and many recite them over the sick as a form of ruqyah.</p>
-
-    <p>Below are all six verses with Arabic, transliteration, and clear English meaning, followed by guidance on how to recite them and the correct belief to hold while doing so.</p>
+    <p>Scholars grouped these six verses together because of their shared theme. The Prophet ﷺ did not teach them as a fixed set with a fixed count, so read them as Quran and as a reminder that Allah is the One who heals.</p>
 
     <h2 id="the-six-verses">The Six Verses of Healing</h2>
 
@@ -218,36 +216,34 @@ export const earningPillarBlogContent: Record<string, { style: string; content: 
       <p class="trans-en"><strong>Meaning:</strong> "Say, it is, for those who believe, a guidance and a healing."</p>
     </div>
 
-    <h2 id="how-to-use">How to Recite Ayat al-Shifa</h2>
+    <h2 id="how-to-use">How do people recite them?</h2>
     <ul>
-      <li>Begin with sincerity, facing Allah as the only true Healer (Ash-Shafi).</li>
-      <li>Recite the verses over yourself or a sick person, then gently blow over them — as the Prophet ﷺ used to do with recitation.</li>
-      <li>Some recite the six verses several times, along with Al-Fatiha, which is itself called <em>Ash-Shifa</em> in the Sunnah.</li>
-      <li>Combine recitation with lawful medical treatment; the Quran and medicine are not in conflict.</li>
+      <li>Recite the verses for yourself or over a sick person, asking Allah for healing.</li>
+      <li>ʿAʾishah reported that the Prophet ﷺ would recite the last three surahs, blow into his hands and wipe over his body when he was ill (<a href="https://sunnah.com/bukhari:5016">Sahih al-Bukhari 5016</a>). Many people follow the same manner with these verses.</li>
+      <li>No authentic narration fixes a number of repetitions for the six verses.</li>
+      <li>Keep taking the treatment your doctor advises.</li>
     </ul>
     <div class="highlight-box">
-      The Prophet ﷺ taught that Allah has not sent down a disease except that He has also sent down its cure. Seeking treatment and seeking healing through Quran are both part of the Sunnah.
+      The Prophet ﷺ said that Allah has not sent down a disease without sending down a cure for it (<a href="https://sunnah.com/bukhari:5678">Sahih al-Bukhari 5678</a>).
     </div>
 
-    <h2 id="fatiha-healing">Al-Fatiha: The Greatest Ruqyah</h2>
-    <p>Alongside these six verses, Surah Al-Fatiha holds a special place in healing. In an authentic narration, the Companions recited Al-Fatiha over a man who had been stung, and he recovered by Allah's permission. Learn more in our guide to <a href="/blog/surah-al-fatiha-arabic-english">Surah Al-Fatiha</a>.</p>
+    <h2 id="fatiha-healing">Is Surah Al-Fatiha recited for healing?</h2>
+    <p>Yes. A Companion recited Al-Fatiha over a man who had been stung, and the man recovered. When the Prophet ﷺ was told, he approved of it (<a href="https://sunnah.com/bukhari:2276">Sahih al-Bukhari 2276</a>). Read the surah in our guide to <a href="/blog/surah-al-fatiha-arabic-english">Surah Al-Fatiha</a>.</p>
 
-    <h2 id="belief">The Right Belief While Seeking Healing</h2>
-    <p>Reciting Ayat al-Shifa is a means, not magic. A believer holds firmly that:</p>
+    <h2 id="belief">What should I believe when I recite them?</h2>
     <ul>
-      <li>Cure and recovery come only from <strong>Allah</strong>.</li>
-      <li>The verses are a blessed means (sabab), and results rest with Allah.</li>
-      <li>It is encouraged to also seek qualified medical care.</li>
-      <li>Patience and reliance on Allah (tawakkul) are themselves a source of reward.</li>
+      <li>Healing comes from Allah alone. The verses are a means, and the result rests with Him.</li>
+      <li>Reciting them does not replace medical care.</li>
+      <li>Avoid anyone who sells these verses as a guaranteed cure or asks for payment for a set number of recitations.</li>
     </ul>
-    <p>If you would like to recite these verses with correct pronunciation, a live tutor can help — see <a href="/learn-quran-online">learn Quran online</a> or <a href="/learn-tajweed-online">Tajweed classes online</a>.</p>
+    <p>To read the verses with correct pronunciation, see <a href="/learn-tajweed-online">Tajweed classes online</a>.</p>
 
-    <h2 id="faqs">Frequently Asked Questions</h2>
+    <h2 id="faqs">Questions about Ayat al-Shifa</h2>
     <details class="faq-acc"><summary>What are Ayat al-Shifa? <span>+</span></summary><p>Ayat al-Shifa are six verses of the Quran that mention healing (shifa). They are found in Surah At-Tawbah (9:14), Yunus (10:57), An-Nahl (16:69), Al-Isra (17:82), Ash-Shu‘ara (26:80), and Fussilat (41:44).</p></details>
-    <details class="faq-acc"><summary>How do you recite Ayat al-Shifa for healing? <span>+</span></summary><p>Recite the six verses sincerely over yourself or a sick person and gently blow over them, as the Prophet ﷺ did with recitation. Many also add Surah Al-Fatiha. This should accompany, not replace, lawful medical treatment.</p></details>
-    <details class="faq-acc"><summary>Does reciting Ayat al-Shifa guarantee a cure? <span>+</span></summary><p>No. Healing comes only from Allah, Ash-Shafi. The verses are a blessed means (sabab) taught in the Sunnah, but the outcome is always in Allah's hands. It is encouraged to combine recitation with qualified medical care.</p></details>
-    <details class="faq-acc"><summary>Can I recite Ayat al-Shifa for someone else? <span>+</span></summary><p>Yes. You may recite the verses over a sick family member or friend and blow gently over them. This form of ruqyah with the Quran is established in the Sunnah of the Prophet ﷺ.</p></details>
-    <details class="faq-acc"><summary>Is Surah Al-Fatiha connected to healing? <span>+</span></summary><p>Yes. Al-Fatiha is referred to as Ash-Shifa (the cure) in the Sunnah. In an authentic narration, Companions recited it over a man who had been stung and he recovered by Allah's permission.</p></details>
+    <details class="faq-acc"><summary>How do you recite Ayat al-Shifa for healing? <span>+</span></summary><p>Recite the six verses over yourself or a sick person and ask Allah for healing. Many people also recite Surah Al-Fatiha. Recitation goes alongside medical treatment and does not replace it.</p></details>
+    <details class="faq-acc"><summary>Does reciting Ayat al-Shifa guarantee a cure? <span>+</span></summary><p>No. Healing comes only from Allah. Reciting Quran is a means, and the outcome is in His hands. Keep following qualified medical advice.</p></details>
+    <details class="faq-acc"><summary>Can I recite Ayat al-Shifa for someone else? <span>+</span></summary><p>Yes. You may recite Quran over a sick family member or friend. Reciting Quran as ruqyah is established in the Sunnah.</p></details>
+    <details class="faq-acc"><summary>Is Surah Al-Fatiha connected to healing? <span>+</span></summary><p>Yes. A Companion recited it over a man who had been stung and he recovered, and the Prophet ﷺ approved (Sahih al-Bukhari 2276).</p></details>
 
     ${ctaButton}`,
   },

@@ -169,11 +169,8 @@ export default function OnlineQuranTeacherGuide() {
           </li>
         </ol>
         <p>
-          If you are searching by voice, a useful request is: “Find an online Quran tutor who can
-          assess an adult beginner in my timezone,” or “How do I choose a Quran teacher online for
-          a child starting Qaida?” Specific needs produce a more meaningful conversation than
-          asking for a universally top-ranked tutor.
-        </p>
+          Try a message like this when you contact a teacher. “My daughter recognises letters on their own but gets stuck when they join. Could you show us how you would practise two joined letters in the trial?”
+            </p>
       </section>
 
       <section id="evaluation" style={sectionStyle}>

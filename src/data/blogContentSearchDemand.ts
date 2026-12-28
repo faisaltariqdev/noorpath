@@ -32,7 +32,7 @@ const S = `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151
 export const searchDemandBlogContent: Record<string, { style: string; content: string }> = {
   "dua-for-rizq-arabic-english": {
     style: S,
-    content: `<p>A <strong>dua for rizq</strong> is one of the most searched Islamic duas online — people ask Allah for lawful provision, barakah in income, and relief from financial anxiety. Islam pairs dua with lawful effort, gratitude, and trust — not superstition or “guaranteed money” claims.</p>
+    content: `<p>A dua for <em>rizq</em> is a prayer for provision. You can ask Allah for lawful earnings, enough to meet your needs and blessing in what you already have. Choose a prayer below whose meaning fits your circumstances.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> A powerful prophetic morning dua is <strong>Allahumma inni as’aluka ‘ilman nafi‘an, wa rizqan tayyiban, wa ‘amalan mutaqabbalan</strong> (Ibn Majah). From the Quran, recite <strong>Rabbana atina fid-dunya hasanatan…</strong> (2:201) and the rizq verse of Surah At-Talaq (65:2–3). Teach children short duas correctly with a <a href="/online-quran-classes-for-kids">kids free trial</a>.
@@ -100,7 +100,7 @@ export const searchDemandBlogContent: Record<string, { style: string; content: s
           <h2 id="kids">Teach kids a short rizq dua</h2>
           <p>Children can learn the morning dua in small pieces with correct Arabic sounds. Parents who do not speak Arabic can still protect a routine — see <a href="/blog/parents-dont-speak-arabic-child-learn-quran">parents don’t speak Arabic</a> and <a href="/blog/duas-for-kids-to-memorize">duas for kids to memorize</a>.</p>
 
-          <h2 id="urdu-search">Why people search “rizq ki dua”</h2>
+          <h2 id="urdu-search">What does “rizq ki dua” mean?</h2>
           <p><em>Rizq ki dua</em> is simply Urdu for “dua for provision.” The need is the same whether someone types English or mixed Urdu-English. Stick to Quranic and prophetic wordings rather than viral “guaranteed money” posts that invent rewards.</p>
 
           <h2 id="barakah">Rizq is not only a salary</h2>
@@ -124,7 +124,7 @@ export const searchDemandBlogContent: Record<string, { style: string; content: s
 
   "how-to-memorize-juz-amma": {
     style: S,
-    content: `<p><strong>How to memorize Juz Amma</strong> is a top search for parents and new learners — the 30th juz holds short surahs used in salah. The winning method is accurate reading first, then small daily new work plus revision — not racing the whole juz by ear in a weekend.</p>
+    content: `<p>Pick a short surah your child already recognises. Before adding a verse, see what they can recall the next day without hearing the opening words. Use that result to decide how much new material to introduce.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Confirm the learner can read (or follow with teacher support), then memorize <strong>one short surah or a few lines at a time</strong> with daily revision of older surahs. Use live correction for Tajweed. Start with a <a href="/free-quran-classes-online">free trial</a> · see <a href="/blog/online-hifz-classes-for-kids">online Hifz for kids</a>.
@@ -209,7 +209,7 @@ export const searchDemandBlogContent: Record<string, { style: string; content: s
 
   "benefits-of-reading-quran-daily": {
     style: S,
-    content: `<p><strong>Benefits of reading Quran daily</strong> is a high-volume search because Muslims want both spiritual meaning and a practical habit. The Quran itself describes healing, guidance, and mercy for believers — and the Sunnah encourages consistent recitation, even if the portion is small.</p>
+    content: `<p>If you struggle to read the Quran every day, put a bookmark at the next verse before you close the book. Return to it after a prayer you usually offer at home. Read a few lines slowly and take one meaning with you into the day.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Daily Quran reading brings reward for every letter, softens the heart, guides choices, and builds a lifelong bond with Allah’s words. Start small (even a page or a few ayahs), recite with presence, and improve accuracy with a live teacher. <a href="/learn-quran-online">Learn Quran online</a> · <a href="/free-quran-classes-online">free trial</a>.
@@ -379,17 +379,7 @@ export const searchDemandBlogContent: Record<string, { style: string; content: s
   <strong>Quick Answer:</strong> The primary prophetic <strong>dua for a sick person</strong> seeking healing is: <em>اللَّهُمَّ رَبَّ النَّاسِ، أَذْهِبِ الْبَأْسَ، وَاشْفِ أَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا</em> (Allaahumma Rabban-naas, adhhibil-ba's, washfi antash-Shaafi...). Recite it while placing the right hand on the area of pain, supplicating for recovery alongside medical treatment.
 </div>
 
-<div class="key-takeaways">
-  <h2>Key Takeaways</h2>
-  <ul>
-    <li>Authentic supplication from Sahih al-Bukhari and Muslim for illness and pain.</li>
-    <li>Proclaims Allah alone as Ash-Shafi (The Ultimate Healer).</li>
-    <li>Sunnah practice pairs prayer with proper medical treatment and rest.</li>
-    <li>Taught in NoorPath Academy's daily supplication curriculum for young learners.</li>
-  </ul>
-</div>
-
-<p>A <strong>dua for a sick person</strong> (dua for shifa) is among the most searched Islamic duas worldwide — families want prophetic wording they can recite at a bedside, in a hospital corridor, or over themselves. At <a href="/courses/noorani-qaida-online">NoorPath Academy</a>, we teach children and adults authentic Prophetic supplications with proper Tajweed. Islam pairs dua with taking means: medicine, rest, and trust in Allah as Ash-Shafi (the Healer).</p>
+<p>If you are sitting beside someone who is ill, first ask whether they would like you to recite a short dua for them. You can ask Allah for healing in your own words or use the prayers below. If they need quiet, you can make dua silently and ask what practical help they need.</p>
 
 <h2 id="main-dua">What is the main prophetic dua for a sick person?</h2>
           <div class="verse-card">
@@ -440,11 +430,6 @@ export const searchDemandBlogContent: Record<string, { style: string; content: s
           <h2 id="kids">Teach kids a short shifa dua</h2>
           <p>Children can learn “Allahumma Rabban-naas…” in pieces. Correct Arabic sounds matter — parents who want help can book a gentle class: <a href="/free-quran-classes-online">free trial</a> · <a href="/blog/duas-for-kids-to-memorize">duas for kids</a>.</p>
 
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>The authentic dua for a sick person is 'Allahumma Rabban-naas, adhhibil-ba's, washfi antash-Shaafi...' from Sahih al-Bukhari. Islam pairs sincere supplication with professional medical care, encouraging believers to seek healing from Allah.</p>
-          </div>
-
           <h2 id="faq">Frequently asked questions about dua for the sick</h2>
           <details class="faq-acc"><summary>What is the best dua for a sick person in Islam?<span>+</span></summary>
             <p>Allahumma Rabban-naas, adhhibil-ba’s, washfi antash-Shaafi… is the primary prophetic healing dua reported from Aisha (RA) in Bukhari and Muslim.</p>
@@ -463,124 +448,21 @@ export const searchDemandBlogContent: Record<string, { style: string; content: s
 
   "barakallah-meaning": {
     style: S,
-    content: `<div class="answer-box">
-  <strong>Quick Answer:</strong> The <strong>Barakallah meaning</strong> in English is "May Allah bless you" or "May Allah grant barakah" (Arabic: <em>بَارَكَ ٱللَّٰهُ فِيكَ</em>, transliteration: <em>Bārakallāhu Fīk</em>). Muslims say it to express gratitude and invoke blessings upon others. <strong>How to reply:</strong> Respond with <em>Wa feeka barakallah</em> (to male) or <em>Wa feeki barakallah</em> (to female).
-</div>
-
-<div class="key-takeaways">
-  <h2>Key Takeaways</h2>
-  <ul>
-    <li>Means "May Allah bless you" — asking Allah to place divine barakah in someone's life.</li>
-    <li>Common forms include <em>Barakallahu feek</em> (singular) and <em>Barakallahu feekum</em> (plural).</li>
-    <li>Replied to with <em>Wa feek barakallah</em> ("and may Allah bless you too").</li>
-    <li>Taught in NoorPath Academy's Islamic etiquette and Tajweed courses for correct pronunciation.</li>
-  </ul>
-</div>
-
-<div class="verse-card">
-  <span class="vnum">PHRASE · BLESSING</span>
-  <div class="arabic">بَارَكَ اللَّهُ</div>
-  <p class="translit">Baarakallaah.</p>
-  <p class="trans-en"><strong>English:</strong> May Allah bless. / May Allah grant barakah.</p>
-</div>
-
-<h2 id="variants">What are the common spelling variants of Barakallah?</h2>
-          <p>You may encounter this Islamic blessing written across texts and online discussions as: <strong>Barakallah</strong>, <strong>BarakAllah</strong>, <strong>Barak Allah</strong>, <strong>Barakallahu Feek</strong>, <strong>Barakallahu Feekum</strong>, and <strong>Allahumma Barik</strong>. They all ask Allah to bestow His divine barakah (blessings, increase, and protection).</p>
-
-          <p><strong>Barakallah meaning</strong> is searched when people hear the phrase in messages, weddings, and comments and want the exact blessing it carries. Like <a href="/blog/mashallah-meaning">Mashallah</a>, it is short, powerful, and easy to misuse if the meaning is unclear.</p>
-
-          <h2 id="arabic">Barakallah — Arabic, transliteration, English</h2>
-          <p>The everyday short form is written above. Longer spoken forms add the person or matter you are praying for:</p>
-
-          <h2 id="forms">What common forms of Barakallah will you hear daily?</h2>
-          <table class="np-table">
-            <tr><th>Phrase</th><th>Arabic</th><th>Approx. meaning</th><th>Typical use</th></tr>
-            <tr><td>Barakallahu feek (to a male)</td><td class="arabic" dir="rtl" lang="ar" style="font-size:1.15rem;">بَارَكَ اللَّهُ فِيكَ</td><td>May Allah bless you</td><td>Thanks, well-wishing to a person</td></tr>
-            <tr><td>Barakallahu feeki (to a female)</td><td class="arabic" dir="rtl" lang="ar" style="font-size:1.15rem;">بَارَكَ اللَّهُ فِيكِ</td><td>May Allah bless you</td><td>Thanks, well-wishing to a person</td></tr>
-            <tr><td>Barakallahu feekum (to a group)</td><td class="arabic" dir="rtl" lang="ar" style="font-size:1.15rem;">بَارَكَ اللَّهُ فِيكُمْ</td><td>May Allah bless you all</td><td>Thanking a family, class or group</td></tr>
-            <tr><td>Barakallahu laka / laki</td><td class="arabic" dir="rtl" lang="ar" style="font-size:1.15rem;">بَارَكَ اللَّهُ لَكَ / لَكِ</td><td>May Allah bless you (for you)</td><td>Congratulating on a gift, marriage, or news</td></tr>
-            <tr><td>Allahumma barik</td><td class="arabic" dir="rtl" lang="ar" style="font-size:1.15rem;">اللَّهُمَّ بَارِكْ</td><td>O Allah, bless</td><td>When seeing something admirable (often with Mashallah)</td></tr>
-            <tr><td>Barakallah</td><td class="arabic" dir="rtl" lang="ar" style="font-size:1.15rem;">بَارَكَ اللَّهُ</td><td>May Allah bless</td><td>Short form in texts and speech</td></tr>
-          </table>
-
-          <h2 id="vs">What is the difference between Barakallah, Mashallah, and Jazakallah?</h2>
+    content: `<p class="answer-box"><strong>Barakallahu feek</strong> means “May Allah bless you.” If a friend says it to you, you can return the blessing with <em>wa fīka bārakallāh</em> or <em>wa fīki bārakallāh</em>, depending on whom you are addressing.</p>
+          <h2 id="arabic">How do I write it?</h2>
+          <p class="arabic" dir="rtl" lang="ar">بَارَكَ اللَّهُ فِيكَ</p>
+          <p>The opening, <em>bāraka Allāhu</em>, asks Allah to grant blessing. The last word tells you who the prayer is for. English spellings such as <em>feek</em> and <em>fik</em> represent the same long vowel.</p>
+          <h2 id="forms">Choose the ending for the person you are speaking to</h2>
           <ul>
-            <li><strong>Mashallah</strong> — acknowledges Allah’s will when praising; helps guard against envy language</li>
-            <li><strong>Barakallah / Allahumma barik</strong> — asks Allah to place blessing in what you see or in the person</li>
-            <li><strong>Jazakallah khair</strong> — “May Allah reward you with good” — classic thanks</li>
+          <li><strong>One man:</strong> <span dir="rtl" lang="ar">بَارَكَ اللَّهُ فِيكَ</span> · Bārakallāhu fīka.</li>
+          <li><strong>One woman:</strong> <span dir="rtl" lang="ar">بَارَكَ اللَّهُ فِيكِ</span> · Bārakallāhu fīki.</li>
+          <li><strong>A mixed group:</strong> <span dir="rtl" lang="ar">بَارَكَ اللَّهُ فِيكُمْ</span> · Bārakallāhu fīkum.</li>
           </ul>
-          <p>Phrase hub: <a href="/blog/islamic-phrases-meaning">Islamic phrases meaning</a>.</p>
-
-          <h2 id="when">When should you say Barakallah in daily life?</h2>
-          <ul>
-            <li>After someone helps you</li>
-            <li>When congratulating a marriage, newborn, new home, or exam result</li>
-            <li>When you see a blessing in someone’s life and want good for them</li>
-            <li>In messages as a warm close — still better with sincerity than as empty slang</li>
-          </ul>
-          <div class="gold-box">
-            <strong>Etiquette:</strong> Saying Barakallah does not replace practical thanks or fairness in money matters. Barakah is asked from Allah; it is not a magic caption that fixes injustice.
-          </div>
-
-          <h2 id="reply">How do you reply to Barakallah correctly?</h2>
-          <p>Return the blessing to the person who said it. The ending changes with who you are replying to:</p>
-          <table class="np-table">
-            <tr><th>Replying to</th><th>Arabic</th><th>Transliteration</th></tr>
-            <tr><td>A male</td><td class="arabic" dir="rtl" lang="ar" style="font-size:1.15rem;">وَفِيكَ بَارَكَ اللَّهُ</td><td>Wa feek, Barakallah</td></tr>
-            <tr><td>A female</td><td class="arabic" dir="rtl" lang="ar" style="font-size:1.15rem;">وَفِيكِ بَارَكَ اللَّهُ</td><td>Wa feeki, Barakallah</td></tr>
-            <tr><td>A group</td><td class="arabic" dir="rtl" lang="ar" style="font-size:1.15rem;">وَفِيكُمْ بَارَكَ اللَّهُ</td><td>Wa feekum, Barakallah</td></tr>
-          </table>
-          <ul>
-            <li><strong>Ameen</strong> — accepting the dua</li>
-            <li><strong>Jazakallah khair</strong> — if they helped you</li>
-          </ul>
-
-          <h2 id="kids">How can you teach children the meaning of Barakallah?</h2>
-          <p>Children should know they are making a dua, not copying a social-media sticker. Practise Arabic sounds kindly at NoorPath Academy — <a href="/blog/arabic-alphabet-for-kids">Arabic alphabet for kids</a> · <a href="/free-quran-classes-online">free Quran trial</a>.</p>
-
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Barakallah (بَارَكَ ٱللَّٰهُ) means 'May Allah bless you' and is used to invoke divine abundance, protection, and gratitude. Reply with 'Wa feek barakallah' to reciprocate the supplication warmly.</p>
-          </div>
-
-          <p><strong>Learning these phrases as an adult or a new Muslim?</strong> A patient teacher makes the Arabic sounds far easier than videos alone. See <a href="/learn-quran-as-a-revert">private Quran lessons for reverts and new Muslims</a>, or <a href="/female-quran-teacher-online">request a female Quran teacher</a> for yourself or your daughter.</p>
-          <h2 id="faq">Frequently asked questions about Barakallah</h2>
-          <details class="faq-acc"><summary>What does Barakallah mean in English?<span>+</span></summary>
-            <p>It means “May Allah bless” or “May Allah place barakah.” Longer forms specify blessing upon a person or in a matter.</p>
-          </details>
-          <details class="faq-acc"><summary>What is the difference between Barakallah and Mashallah?<span>+</span></summary>
-            <p>Mashallah acknowledges Allah’s will when admiring something; Barakallah asks Allah to bless. They are often used together in good manners.</p>
-          </details>
-          <details class="faq-acc"><summary>How do you reply to Barakallahu feek?<span>+</span></summary>
-            <p>Common replies include Ameen, Wa feek Barakallah, or Jazakallah khair — depending on context.</p>
-          </details>
-          <details class="faq-acc"><summary>Is Barakallah in the Quran?<span>+</span></summary>
-            <p>The root of barakah and related blessing language appears throughout Quran and Sunnah. The everyday phrase forms are widely used Islamic speech taught from prophetic manners and Arabic usage.</p>
-          </details>
-          <div style="background:linear-gradient(135deg,#072b1d,#0a6e4f);border-radius:16px;padding:32px 24px;color:#fff;margin:36px 0;box-shadow:0 8px 24px rgba(10,110,79,.18);">
-            <div style="display:inline-block;background:var(--gold);color:var(--charcoal);font-size:.75rem;font-weight:800;padding:4px 12px;border-radius:20px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:12px;">Live 1-on-1 Quran Classes</div>
-            <h3 style="font-family:var(--font-playfair),serif;color:#fff;font-size:1.55rem;margin:0 0 10px;">Master Daily Duas, Tajweed &amp; Quran Fluency from Home</h3>
-            <p style="color:rgba(255,255,255,.9);font-size:.95rem;line-height:1.7;max-width:640px;margin:0 0 20px;">NoorPath Academy matches children and adults with experienced Quran tutors. Learn correct pronunciation, Noorani Qaida, and everyday Islamic etiquette. Request 3 free 30-minute trial sessions.</p>
-            <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:16px;">
-              <a href="/free-quran-classes-online" style="background:var(--gold);color:var(--charcoal);font-weight:800;padding:12px 24px;border-radius:8px;text-decoration:none;font-size:.92rem;display:inline-block;">Book 3 Free Classes →</a>
-              <span style="font-size:.85rem;color:rgba(255,255,255,.8);">· No card required · Male &amp; female tutors</span>
-            </div>
-            <div style="border-top:1px solid rgba(255,255,255,.15);padding-top:14px;font-size:.82rem;color:rgba(255,255,255,.8);display:flex;flex-wrap:wrap;gap:16px;">
-              <span>Explore local country hubs:</span>
-              <a href="/locations/online-quran-classes-usa" style="color:var(--gold);text-decoration:underline;font-weight:600;">USA Classes</a>
-              <a href="/locations/online-quran-classes-uk" style="color:var(--gold);text-decoration:underline;font-weight:600;">UK Classes</a>
-              <a href="/locations/online-quran-classes-canada" style="color:var(--gold);text-decoration:underline;font-weight:600;">Canada Classes</a>
-              <a href="/locations/online-quran-classes-australia" style="color:var(--gold);text-decoration:underline;font-weight:600;">Australia Classes</a>
-            </div>
-          </div>
-          <p>Barakallah is a small sentence with a large heart: asking Allah to put growth, good, and permanence in what we love for others — and for ourselves.</p>
-          <h2 id="related">Related phrases</h2>
-          <ul>
-            <li><a href="/blog/mashallah-meaning">Mashallah meaning</a> — acknowledging Allah’s will when praising</li>
-            <li><a href="/blog/jazakallah-khair-meaning">Jazakallah khair meaning</a> — asking Allah to reward someone with good</li>
-            <li><a href="/blog/islamic-phrases-meaning">Islamic phrases meaning</a> — phrase hub</li>
-            <li><a href="/female-quran-teacher-online">Female Quran teacher online</a> — tutor preference requests</li>
-          </ul>`,
+          <h2 id="reply">A conversation after a lesson</h2>
+          <p>A mother says to her son, “Bārakallāhu fīka for reading with your sister.” He answers his mother, “Wa fīki bārakallāh” (<span dir="rtl" lang="ar">وَفِيكِ بَارَكَ اللَّهُ</span>). The last vowel in <em>fīki</em> changes because he is now addressing his mother. These are examples of everyday speech. There is no need to turn the exchange into a memory test.</p>
+          <h2 id="vs">Should I say Jazakallah khair instead?</h2>
+          <p>For a specific favour, <a href="/blog/jazakallah-khair-meaning">Jazakallah khair</a> asks Allah to reward someone with good. Barakallahu feek asks for blessing. If a friend shares good news, you can offer a blessing even when they have done nothing for you.</p>
+          <details class="faq-acc" id="kids"><summary>How can a beginner hear the difference between fīka and fīki?</summary><p>Keep the long ī sound in both. Read the final letter by itself with a short a, then a short i. Join it back to fī. Try the <a href="/noorani-qaida/lessons/madd-ya">long ī lesson</a> if the first vowel keeps getting shorter.</p></details>`,
   },
 };
 

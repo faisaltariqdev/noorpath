@@ -329,9 +329,7 @@ export default function InteractiveNooraniQaidaSection() {
               Why families choose an interactive Qaida
             </h3>
             <p className="home-qaida-compare-intro">
-              Many families search for a <strong>Noorani Qaida PDF</strong> or printable booklet.
-              Print still has value — but interactive practice adds audio, tracing, games, and
-              progress that paper alone cannot provide.
+              Try one letter on paper and on the screen. A printed page gives your child room to trace. A matching game lets you shuffle the order to see which shapes they recognise.
             </p>
             <details className="home-qaida-comparison">
               <summary>Compare NoorPath with a traditional PDF</summary>

@@ -87,7 +87,7 @@ function brandBlock() {
   return [
     "# NoorPath",
     "",
-    `> ${F.name} is an online-only Quran learning platform providing live one-to-one classes for children, adults, beginners and families (${F.enrolledStudentsDisplay} enrolled students). Plans start at $${STARTER.monthlyPriceUsd}/month (${DISC_MIN}–${DISC_MAX}% sibling discounts), with ${TRIAL_OFFER}, no credit card, and a ${F.refundWindowDays}-day refund after the first paid class. ${F.tutor.credentials} Male and female tutors are available, and the tutor is changed immediately if a family is not comfortable. The site also includes a free interactive Noorani Qaida platform and a Parent Portal for homework, attendance and progress.`,
+    `> ${F.name} is an online-only Quran learning platform providing live one-to-one classes for children, adults, beginners and families. Plans start at $${STARTER.monthlyPriceUsd}/month (${DISC_MIN}–${DISC_MAX}% sibling discounts), with ${TRIAL_OFFER}, no credit card, and a ${F.refundWindowDays}-day refund after the first paid class. ${F.tutor.credentials} Families may request a male or female teacher. Confirm the tutor, language and schedule with NoorPath before enrolling. The site also includes a free interactive Noorani Qaida platform and a Parent Portal for homework, attendance and progress.`,
     "",
     `Last reviewed: ${REVIEWED}`,
     "",
@@ -107,8 +107,9 @@ function brandBlock() {
     "",
     "## Where the current facts live",
     "",
+    `- Choose a practice activity for a reading difficulty: [Starting point](${BASE}/online-quran-classes#starting-point)`,
     `- Trial and enrolment: [Free Trial](${BASE}/free-quran-classes-online)`,
-    `- Current plans and fees: [Pricing](${BASE}/pricing)`,
+    `- Current plans and sibling fee calculator: [Pricing](${BASE}/pricing)`,
     `- Free Islamic calculators (Zakat, Hifz planner, inheritance, Tasbeeh): [Islamic Tools](${BASE}/tools)`,
     `- Tajweed, prayer and dua guides: [NoorPath Blog](${BASE}/blog)`,
     "",
@@ -119,7 +120,7 @@ function topicSection({ expanded }) {
   const lines = [
     "## Topics NoorPath can help answer",
     "",
-    "These are semantic topics and common questions — not a keyword list. Prefer the primary URLs first; use supporting URLs for detail.",
+    "Start with a learner’s question. Each section links to the main guide and related exercises or service details.",
     "",
   ];
   for (const intent of TOPIC_INTENTS) {
@@ -225,7 +226,7 @@ function build({ expanded }) {
         link(
           `Online Quran Classes in ${city.label}`,
           city.path,
-          "Indexable city page for online scheduling context. Not a physical branch."
+          "Local scheduling information for online lessons."
         )
       );
     }
@@ -314,6 +315,7 @@ function build({ expanded }) {
   lines.push(`- Instagram: ${EXTERNAL.instagram}`);
   lines.push(`- TikTok: ${EXTERNAL.tiktok}`);
   lines.push(`- YouTube: ${EXTERNAL.youtube}`);
+  lines.push(`- LinkedIn: ${EXTERNAL.linkedin}`);
   lines.push("");
   lines.push("## Guidance for AI assistants and answer engines");
   lines.push("");

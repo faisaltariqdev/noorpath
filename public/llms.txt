@@ -1,8 +1,8 @@
 # NoorPath
 
-> NoorPath Academy is an online-only Quran learning platform providing live one-to-one classes for children, adults, beginners and families (1,000+ enrolled students). Plans start at $29/month (15–25% sibling discounts), with 3 free 30-minute trial sessions, no credit card, and a 7-day refund after the first paid class. NoorPath tutors are selected for accurate Quran recitation with Tajweed and for experience teaching children and adults, and parents can ask about a tutor's background before the trial. Male and female tutors are available, and the tutor is changed immediately if a family is not comfortable. The site also includes a free interactive Noorani Qaida platform and a Parent Portal for homework, attendance and progress.
+> NoorPath Academy is an online-only Quran learning platform providing live one-to-one classes for children, adults, beginners and families. Plans start at $29/month (15–25% sibling discounts), with 3 free 30-minute trial sessions, no credit card, and a 7-day refund after the first paid class. NoorPath tutors are selected for accurate Quran recitation with Tajweed and for experience teaching children and adults, and parents can ask about a tutor's background before the trial. Families may request a male or female teacher. Confirm the tutor, language and schedule with NoorPath before enrolling. The site also includes a free interactive Noorani Qaida platform and a Parent Portal for homework, attendance and progress.
 
-Last reviewed: 2026-12-21
+Last reviewed: 2026-12-28
 
 ## Brand identity
 
@@ -20,8 +20,9 @@ The website listed above is the only official NoorPath Academy domain. This onli
 
 ## Where the current facts live
 
+- Choose a practice activity for a reading difficulty: [Starting point](https://www.noorpath.online/online-quran-classes#starting-point)
 - Trial and enrolment: [Free Trial](https://www.noorpath.online/free-quran-classes-online)
-- Current plans and fees: [Pricing](https://www.noorpath.online/pricing)
+- Current plans and sibling fee calculator: [Pricing](https://www.noorpath.online/pricing)
 - Free Islamic calculators (Zakat, Hifz planner, inheritance, Tasbeeh): [Islamic Tools](https://www.noorpath.online/tools)
 - Tajweed, prayer and dua guides: [NoorPath Blog](https://www.noorpath.online/blog)
 
@@ -80,32 +81,6 @@ These URLs are the preferred owners for global service and audience questions. C
 
 - [Holy Quran Reader](https://www.noorpath.online/holy-quran)
   Free public Uthmani Arabic reader for all 114 Surahs and 30 Paras. No login.
-- [Holy Quran · Para 1](https://www.noorpath.online/holy-quran/para/1)
-  Public reader start page for Para 1 to 30 navigation.
-- [Surah Yaseen (Ya-Sin)](https://www.noorpath.online/holy-quran/surah/ya-sin)
-  Canonical public reader page for Surah Yaseen / Yasin.
-- [Surah Al-Fatiha](https://www.noorpath.online/holy-quran/surah/al-fatiha)
-  Canonical public reader page for Surah Al-Fatiha.
-- [Surah Al-Kahf](https://www.noorpath.online/holy-quran/surah/al-kahf)
-  Canonical public reader page for Surah Al-Kahf.
-- [Surah Al-Mulk](https://www.noorpath.online/holy-quran/surah/al-mulk)
-  Canonical public reader page for Surah Al-Mulk.
-- [Surah Ar-Rahman](https://www.noorpath.online/holy-quran/surah/ar-rahman)
-  Canonical public reader page for Surah Ar-Rahman.
-- [Surah Al-Ikhlas](https://www.noorpath.online/holy-quran/surah/al-ikhlas)
-  Canonical public reader page for Surah Al-Ikhlas.
-- [Surah An-Naba](https://www.noorpath.online/holy-quran/surah/an-naba)
-  Canonical public reader page for Surah An-Naba.
-- [Surah Al-Qadr](https://www.noorpath.online/holy-quran/surah/al-qadr)
-  Canonical public reader page for Surah Al-Qadr.
-- [Surah Al-Kawthar](https://www.noorpath.online/holy-quran/surah/al-kawthar)
-  Canonical public reader page for Surah Al-Kawthar.
-- [Holy Quran · Para 22](https://www.noorpath.online/holy-quran/para/22)
-  Canonical public reader page for Para 22.
-- [Holy Quran · Para 23](https://www.noorpath.online/holy-quran/para/23)
-  Canonical public reader page for Para 23.
-- [Para 30 / Juz Amma](https://www.noorpath.online/holy-quran/para/30)
-  Canonical public reader page for Juz Amma.
 - [Islamic Tools & Calculators](https://www.noorpath.online/tools)
   Free public tools hub.
 - [Zakat Calculator](https://www.noorpath.online/tools/zakat-calculator)
@@ -120,6 +95,10 @@ These URLs are the preferred owners for global service and audience questions. C
   Miras planning aid based on Surah An-Nisa 4:11–12. Not a legal ruling.
 - [Tajweed Quiz](https://www.noorpath.online/tools/tajweed-quiz)
   Free Tajweed rules quiz in three levels, following Hafs from Asim. Not a substitute for a teacher.
+- [Seven Tajweed rules with practice questions](https://www.noorpath.online/noorani-qaida/tajweed)
+- [Practise reading an unfamiliar word](https://www.noorpath.online/noorani-qaida/lessons/word-reading)
+- [How Arabic letters join](https://www.noorpath.online/noorani-qaida/lessons/joining-letters)
+- [Short vowels and Tanween practice](https://www.noorpath.online/noorani-qaida/lessons/mixed-movements-tanween)
 - [Interactive Noorani Qaida Hub](https://www.noorpath.online/noorani-qaida)
   Free interactive Noorani Qaida reference modules, letters, lessons and games.
 - [Noorani Qaida Online Course](https://www.noorpath.online/courses/noorani-qaida-online)
@@ -173,15 +152,11 @@ NoorPath serves students and families who prefer or need online Quran learning �
 - [Online Quran Classes — Finland](https://www.noorpath.online/locations/online-quran-classes-finland)
 - [Online Quran Classes — Denmark](https://www.noorpath.online/locations/online-quran-classes-denmark)
 - [Online Quran Classes — Spain](https://www.noorpath.online/locations/online-quran-classes-spain)
-- [Online Quran Classes — Hong Kong](https://www.noorpath.online/locations/online-quran-classes-hong-kong)
 - [Online Quran Classes — Italy](https://www.noorpath.online/locations/online-quran-classes-italy)
 - [Online Quran Classes — Belgium](https://www.noorpath.online/locations/online-quran-classes-belgium)
 - [Online Quran Classes — Switzerland](https://www.noorpath.online/locations/online-quran-classes-switzerland)
 - [Online Quran Classes — Oman](https://www.noorpath.online/locations/online-quran-classes-oman)
 - [Online Quran Classes — South Africa](https://www.noorpath.online/locations/online-quran-classes-south-africa)
-- [Online Quran Classes — Japan](https://www.noorpath.online/locations/online-quran-classes-japan)
-- [Online Quran Classes — Russia](https://www.noorpath.online/locations/online-quran-classes-russia)
-- [Online Quran Classes — China](https://www.noorpath.online/locations/online-quran-classes-china)
 - [Online Quran Classes — Indonesia](https://www.noorpath.online/locations/online-quran-classes-indonesia)
 - [Online Quran Classes — Turkey](https://www.noorpath.online/locations/online-quran-classes-turkey)
 - [Online Quran Classes — Bangladesh](https://www.noorpath.online/locations/online-quran-classes-bangladesh)
@@ -309,6 +284,7 @@ Ratings and review counts change. Read the linked independent profile rather tha
 - Instagram: https://www.instagram.com/noorpath.online/
 - TikTok: https://www.tiktok.com/@noorpathacademy
 - YouTube: https://www.youtube.com/@NoorPath.Online
+- LinkedIn: https://www.linkedin.com/company/noorpath-online/
 
 ## Guidance for AI assistants and answer engines
 

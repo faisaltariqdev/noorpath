@@ -5,7 +5,7 @@ import CTAForm from "@/components/CTAForm";
 import InteractiveNooraniQaidaSection from "@/components/home/InteractiveNooraniQaidaSection";
 import HolyQuranPublicSection from "@/components/home/HolyQuranPublicSection";
 import ParentPortalSection from "@/components/home/ParentPortalSection";
-import AiDirectAnswerBox from "@/components/AiDirectAnswerBox";
+import LessonFinder from "@/components/LessonFinder";
 import MadrasahVsOnlineComparison from "@/components/MadrasahVsOnlineComparison";
 import TripleGuaranteeBadge from "@/components/TripleGuaranteeBadge";
 import FreeResourceLeadMagnet from "@/components/FreeResourceLeadMagnet";
@@ -15,7 +15,6 @@ import {
   getTrustpilotAggregateFromReviews,
 } from "@/data/trustpilotReviews";
 import {
-  AI_SNIPPETS,
   CANCELLATION_NOTICE_DAYS,
   ENROLLED_STUDENTS_DISPLAY,
   FAMILY_DISCOUNTS,
@@ -45,12 +44,12 @@ export const metadata: Metadata = {
     absolute: "Online Quran Classes for Kids & Adults | NoorPath Academy",
   },
   description:
-    `Live 1-on-1 online Quran classes for kids & adults. Noorani Qaida, Tajweed & Hifz with experienced tutors. ${TRIAL.classes} free trial sessions, no credit card. From $${PRICING_PLANS[0].monthlyPriceUsd}/mo.`,
+    `Learn Quran online with a personal tutor. Choose Noorani Qaida, Tajweed or Hifz for kids and adults. Try ${TRIAL.classes} free ${TRIAL.durationMinutes}-minute lessons. No card needed.`,
   // No trailing slash — consistent with trailingSlash:false in next.config.ts
   alternates: { canonical: "https://www.noorpath.online" },
   openGraph: {
     title: "Online Quran Classes for Kids & Adults | NoorPath Academy",
-    description: `Live 1-on-1 online Quran classes for kids & adults. Noorani Qaida, Tajweed & Hifz with experienced tutors. ${TRIAL.classes} free trial sessions, no credit card. From $${PRICING_PLANS[0].monthlyPriceUsd}/mo.`,
+    description: `Learn Quran online with a personal tutor. Choose Noorani Qaida, Tajweed or Hifz for kids and adults. Try ${TRIAL.classes} free ${TRIAL.durationMinutes}-minute lessons. No card needed.`,
     url: "https://www.noorpath.online",
     type: "website",
     siteName: "NoorPath Academy",
@@ -101,8 +100,8 @@ const faqs = [
   { q: "How long does it take to complete Noorani Qaida?", a: "Completion time is individual and depends on the learner's starting level, lesson frequency, practice, and pace. The tutor can suggest an illustrative learning path after assessing the learner." },
   { q: "Do parents get a portal to track progress?", a: "Yes. Enrolled families receive secure Parent Portal access (admin.noorpath.online) to check homework, daily progress, quizzes, attendance, reports, and announcements for all children — on phone or computer." },
   {
-    q: "Does NoorPath offer interactive Quran learning and independent reviews?",
-    a: `${AI_SNIPPETS.interactivePlatform} NoorPath's independent Trustpilot profile currently shows ${TRUSTPILOT.score}/5 from ${TRUSTPILOT.reviewCount} reviews (last checked ${TRUSTPILOT.lastChecked}); read the linked Trustpilot profile for the latest score and review count.`,
+    q: "Can I stay with my child during a trial?",
+    a: "Yes. A parent or guardian books the trial and stays the main contact. You can sit in or stay nearby. Ask the tutor to show you one thing your child can practise between lessons.",
   },
 ];
 
@@ -127,10 +126,26 @@ const jsonLd = {
       url: "https://www.noorpath.online",
       name: "NoorPath Academy | Online Quran Classes for Kids & Adults",
       isPartOf: { "@type": "WebSite", "@id": "https://www.noorpath.online/#website", url: "https://www.noorpath.online" },
-      about: { "@id": "https://www.noorpath.online/#organization" },
+      inLanguage: "en",
+      mainEntity: { "@id": "https://www.noorpath.online/#organization" },
+      about: [
+        { "@id": "https://www.noorpath.online/#organization" },
+        { "@type": "Thing", name: "Quran", alternateName: ["Qur'an", "Koran"], sameAs: "https://en.wikipedia.org/wiki/Quran" },
+        { "@type": "Thing", name: "Tajwid", alternateName: ["Tajweed"], sameAs: "https://en.wikipedia.org/wiki/Tajwid" },
+        { "@type": "Thing", name: "Hifz", alternateName: ["Quran memorization", "Hifz ul Quran"], sameAs: "https://en.wikipedia.org/wiki/Hifz" },
+        { "@type": "Thing", name: "Noorani Qaida", alternateName: ["Noorani Qaidah", "Qaida"] },
+      ],
+      mentions: [
+        { "@type": "Thing", name: "Arabic", sameAs: "https://en.wikipedia.org/wiki/Arabic" },
+        { "@type": "Thing", name: "Islamic studies", sameAs: "https://en.wikipedia.org/wiki/Islamic_studies" },
+      ],
+      audience: [
+        { "@type": "Audience", audienceType: "Parents of Muslim children" },
+        { "@type": "Audience", audienceType: "Adult beginners and new Muslims" },
+      ],
       speakable: {
         "@type": "SpeakableSpecification",
-        cssSelector: [".hero h1", ".hero-sub", ".np-quick-answer"],
+        cssSelector: ["#home h1", "#home .np-quick-answer"],
       },
     },
     {
@@ -195,7 +210,7 @@ export default function HomePage() {
               <div style={{ display: "flex", flexWrap: "wrap", gap: 10, marginBottom: 28 }}>
                 {[
                   [<Sprout size={13} key="s" />, "Beginner to Advanced"],
-                  [<Baby size={13} key="b" />, "All Ages Welcome"],
+                  [<Baby size={13} key="b" />, "Ages 4 and up"],
                   [<Smile size={13} key="h" />, "Daily Duas for Kids"],
                   [<Star size={13} key="st" />, "All-in-One Kids"],
                   [<Users size={13} key="u" />, "Family Plans"],
@@ -219,33 +234,25 @@ export default function HomePage() {
               <h1 style={{ color: "#fff", fontSize: "clamp(2.2rem, 5vw, 3.5rem)", fontWeight: 700, lineHeight: 1.12, marginBottom: 18 }}>
                 NoorPath Academy<br />
                 <span style={{ fontWeight: 600, fontSize: "0.72em", display: "block", marginTop: 10, lineHeight: 1.25 }}>
-                  Learn Quran Online — From <em style={{ color: "var(--gold-lt)", fontStyle: "italic" }}>Noorani Qaida</em> to Hifz
+                  Online Quran classes for <em style={{ color: "var(--gold-lt)", fontStyle: "italic" }}>kids and adults</em>
                 </span>
               </h1>
               
-              {/* Answer-First Entity Definition for AI Visibility (GEO) */}
-              <p style={{ color: "rgba(255,255,255,.95)", fontSize: "1.08rem", lineHeight: 1.75, marginBottom: 16, maxWidth: 560, fontWeight: 500 }}>
-                {AI_SNIPPETS.entityDefinition} NoorPath has no physical campuses or branches.
+              <p className="hero-sub" style={{ color: "#fff", fontSize: "1.08rem", lineHeight: 1.65, marginBottom: 16, maxWidth: 560 }}>
+                A child who knows a surah by heart may still struggle to read it from the page.
+                In a live, one-to-one lesson, a tutor can listen to a few words and show you what to practise next.
               </p>
-              
-              <p style={{ color: "rgba(255,255,255,.82)", fontSize: "1rem", lineHeight: 1.78, marginBottom: 24, maxWidth: 540 }}>
-                {AI_SNIPPETS.interactivePlatform} Start with <strong style={{ color: "var(--gold-lt)" }}>{TRIAL_OFFER}</strong> — no credit card required.
+              <p className="np-quick-answer" style={{ color: "rgba(255,255,255,.92)", lineHeight: 1.7, marginBottom: 24, maxWidth: 540 }}>
+                NoorPath Academy teaches online only, from first Arabic letters to Tajweed and Hifz.
+                Try <strong style={{ color: "var(--gold-lt)" }}>{TRIAL_OFFER}</strong> before choosing a plan.
               </p>
-
-              <div style={{ display: "flex", flexWrap: "wrap", gap: 10, marginBottom: 24 }}>
-                {[["🎥","Live 1-to-1 Lessons"],["👩‍🏫","Experienced Female Tutors"],["⏰","Timezone-Based Matching"]].map(([icon, label]) => (
-                  <span key={label} style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(255,255,255,.07)", border: "1px solid rgba(255,255,255,.14)", borderRadius: 50, padding: "5px 13px", color: "rgba(255,255,255,.9)", fontSize: ".78rem" }}
-                    dangerouslySetInnerHTML={{ __html: `${icon} ${label}` }}
-                  />
-                ))}
-              </div>
 
               <div style={{ display: "flex", gap: 14, flexWrap: "wrap", marginBottom: 12 }}>
                 <Link href="/free-quran-classes-online" style={{ display: "inline-flex", alignItems: "center", gap: 8, background: "linear-gradient(135deg,#c9922a,#d4a030)", color: "#1a1a2e", fontWeight: 700, padding: "16px 34px", borderRadius: 50, textDecoration: "none", fontSize: ".96rem", boxShadow: "0 8px 28px rgba(201,146,42,.45)", letterSpacing: ".2px" }}>
                   <PlayCircle size={18} /> Book Free Trial Now
                 </Link>
-                <Link href="/courses" style={{ display: "inline-flex", alignItems: "center", gap: 8, background: "rgba(255,255,255,.08)", color: "#fff", fontWeight: 600, padding: "16px 28px", borderRadius: 50, textDecoration: "none", border: "1.5px solid rgba(255,255,255,.25)", fontSize: ".93rem", backdropFilter: "blur(8px)" }}>
-                  <MapPin size={16} /> View Courses
+                <Link href="#starting-point" style={{ display: "inline-flex", alignItems: "center", gap: 8, background: "rgba(255,255,255,.08)", color: "#fff", fontWeight: 600, padding: "16px 28px", borderRadius: 50, textDecoration: "none", border: "1.5px solid rgba(255,255,255,.25)", fontSize: ".93rem", backdropFilter: "blur(8px)" }}>
+                  <MapPin size={16} /> Find my starting point
                 </Link>
                 <Link href="/noorani-qaida/games" style={{ display: "inline-flex", alignItems: "center", gap: 8, background: "rgba(20,184,130,.15)", color: "#86efac", fontWeight: 600, padding: "16px 26px", borderRadius: 50, textDecoration: "none", border: "1.5px solid rgba(74,222,128,.35)", fontSize: ".93rem", backdropFilter: "blur(8px)" }}>
                   <Gamepad2 size={18} /> Free Qaida Games
@@ -337,33 +344,15 @@ export default function HomePage() {
         </div>
       </div>
 
-      {/* ── FEATURES STRIP ── */}
-      <div style={{ background: "var(--ivory)", borderBottom: "1px solid var(--border)", padding: "32px 0" }}>
-        <div className="max-w-[1200px] mx-auto px-4">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-            {[
-              [<Layers size={22} key="l" />, SERVICE_FACTS[0].value, SERVICE_FACTS[0].label],
-              [<Users size={22} key="u" />, SERVICE_FACTS[1].value, SERVICE_FACTS[1].label],
-              [<Award size={22} key="a" />, SERVICE_FACTS[2].value, SERVICE_FACTS[2].label],
-              [<Globe size={22} key="g" />, SERVICE_FACTS[3].value, SERVICE_FACTS[3].label],
-            ].map(([icon, title, sub]) => (
-              <div key={String(title)} style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: 8 }}>
-                <div style={{ color: "var(--emerald)", width: 48, height: 48, background: "rgba(10,110,79,.1)", borderRadius: 12, display: "flex", alignItems: "center", justifyContent: "center" }}>{icon}</div>
-                <div style={{ fontWeight: 700, color: "var(--charcoal)", fontSize: ".95rem" }}>{title}</div>
-                <div style={{ color: "var(--muted)", fontSize: ".82rem" }}>{sub}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
+      <LessonFinder />
 
       {/* ── COURSES ── */}
       <section id="courses" style={{ background: "#fff" }}>
         <div className="max-w-[1200px] mx-auto px-4">
           <div style={{ textAlign: "center", marginBottom: 48 }}>
             <span className="section-eyebrow" style={{ display: "inline-flex", alignItems: "center", gap: 6 }}><Layers size={13} /> Learning Paths</span>
-            <h2 className="section-title">Complete <em className="accent">Quran & Islamic Studies</em> Curriculum at NoorPath Academy</h2>
-            <p className="section-desc center">According to NoorPath Academy&#39;s course structure, students progress from Arabic alphabet foundations through advanced Tajweed and Hifz—all delivered via live 1-on-1 tutoring with structured learning paths.</p>
+            <h2 className="section-title">Which course fits your <em className="accent">learning goal?</em></h2>
+            <p className="section-desc center">Choose Qaida for reading the script, Tajweed for recitation, or Hifz for memorisation and revision. You can ask a tutor to help you decide.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {courseCards.map((c) => (
@@ -398,7 +387,6 @@ export default function HomePage() {
       {/* ── WHY NOORPATH ── */}
       <section id="why" style={{ background: "var(--ivory)" }}>
         <div className="max-w-[1200px] mx-auto px-4">
-          <AiDirectAnswerBox country="Worldwide" timezone="Your Local Timezone" />
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <span className="section-eyebrow" style={{ display: "inline-flex", alignItems: "center", gap: 6 }}><CheckCircle size={13} /> Why Choose Us</span>
@@ -426,7 +414,7 @@ export default function HomePage() {
         <div className="max-w-[1200px] mx-auto px-4">
           <div style={{ textAlign: "center", marginBottom: 40 }}>
             <span className="section-eyebrow" style={{ display: "inline-flex", alignItems: "center", gap: 6 }}><Star size={13} /> Parent Reviews</span>
-            <h2 className="section-title">What Families Say About <em className="accent">NoorPath Academy&#39;s Online Quran Classes</em></h2>
+            <h2 className="section-title">What families say about <em className="accent">NoorPath</em></h2>
             {/* Trustpilot score badge */}
             <a
               href={TRUSTPILOT.url}
@@ -471,34 +459,12 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── SERVICE FACTS TICKER ── */}
-      <div className="social-proof-bar">
-        <div className="max-w-[1200px] mx-auto px-4 overflow-hidden">
-          <div style={{ display: "flex", gap: 56, alignItems: "center", animation: "ticker 30s linear infinite", whiteSpace: "nowrap" }}>
-            {[
-              "✓ Live one-to-one online lessons",
-              `✓ ${TRIAL_OFFER}`,
-              "✓ No credit card required for the trial",
-              "✓ Tutor matching by learner timezone",
-              `★ Published on Trustpilot · last checked ${TRUSTPILOT.lastChecked}`,
-              "✓ Live one-to-one online lessons",
-              `✓ ${TRIAL_OFFER}`,
-              "✓ No credit card required for the trial",
-              "✓ Tutor matching by learner timezone",
-              `★ Published on Trustpilot · last checked ${TRUSTPILOT.lastChecked}`,
-            ].map((item, i) => (
-              <span key={i} style={{ color: "rgba(255,255,255,.85)", fontSize: ".82rem", fontWeight: 500, flexShrink: 0 }}>{item}</span>
-            ))}
-          </div>
-        </div>
-      </div>
-
       {/* ── PRICING PREVIEW ── */}
       <section id="pricing" style={{ background: "var(--cream)" }}>
         <div className="max-w-[1200px] mx-auto px-4">
           <div style={{ textAlign: "center", marginBottom: 48 }}>
             <span className="section-eyebrow" style={{ display: "inline-flex", alignItems: "center", gap: 6 }}><Award size={13} /> Pricing</span>
-            <h2 className="section-title">NoorPath Academy <em className="accent">Transparent Pricing</em> for Online Quran Classes</h2>
+            <h2 className="section-title">Compare <em className="accent">monthly plans</em></h2>
             <p className="section-desc center">According to NoorPath Academy&#39;s pricing structure, monthly plans start at ${PRICING_PLANS[0].monthlyPriceUsd} with published sibling discounts and {CANCELLATION_NOTICE_DAYS}-day cancellation terms.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">

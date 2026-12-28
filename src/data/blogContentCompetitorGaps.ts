@@ -23,7 +23,7 @@ export const competitorGapBlogContent: Record<string, { style: string; content: 
             <strong>Quick answer:</strong> An <strong>Ijazah</strong> in Quran teaching is a formal authorisation — often with a chain of transmission (sanad) — that a teacher may recite and/or teach a specific Quran reading (riwayah) after being examined by a qualified sheikh. It is <em>not</em> the same as a university diploma, and not every good online tutor holds one. Always ask what an academy has verified for <em>your</em> proposed tutor.
           </div>
 
-          <p><strong>What is Ijazah in Quran teaching?</strong> Families searching for an “Al-Azhar certified Quran teacher online” or “Ijazah certified teacher” are usually trying to answer one practical question: <em>Is this person qualified to correct my recitation?</em> This guide explains Ijazah clearly, how it differs from other credentials, and what to ask before you enrol.</p>
+          <p>An Ijazah is a teacher’s authorisation in a particular area of study. Ask what the tutor was authorised to teach or transmit and who issued it. If you are choosing a teacher for a beginner, also ask to see how they introduce a new sound.</p>
 
           <h2>Ijazah meaning in simple terms</h2>
           <p>In classical Islamic education, an Ijazah is permission to transmit knowledge. For Quran, that often means the student has recited a portion (or the whole Quran) to a teacher with a continuous chain back through earlier teachers, and has been authorised to teach that reading.</p>
@@ -46,8 +46,8 @@ export const competitorGapBlogContent: Record<string, { style: string; content: 
           </table>
           <p>NoorPath does <strong>not</strong> claim that every tutor is Al-Azhar certified. Families may ask for the <strong>proposed tutor’s</strong> relevant credentials before enrolment — see <a href="/our-tutors">our tutors matching page</a>.</p>
 
-          <h2>Why parents search “Ijazah certified teacher”</h2>
-          <p>Competitors often repeat “Al-Azhar / Ijazah certified” on every page. That keyword demand is real — but blanket claims without per-tutor evidence are a red flag. A better process:</p>
+          <h2>What does a tutor’s certificate cover?</h2>
+          <p>Ask which text the tutor studied, who evaluated their recitation and which reading the authorisation covers. Then ask how they would help a child who confuses two similar sounds. Those questions tell you different things about a teacher.</p>
           <ol>
             <li>Book a trial and hear the teaching style</li>
             <li>Ask which credentials apply to <em>this</em> tutor</li>
@@ -145,7 +145,7 @@ export const competitorGapBlogContent: Record<string, { style: string; content: 
             <strong>Quick answer:</strong> <strong>Tajweed classes</strong> focus on correct pronunciation and rules of recitation. <strong>Hifz classes</strong> focus on memorising the Quran with a new-lesson + revision structure. Many learners need Tajweed foundations before intensive Hifz. They are different goals — not interchangeable course names.
           </div>
 
-          <p>Searching <strong>difference between Hifz and Tajweed classes</strong> usually means you are choosing a pathway for a child or yourself. This guide separates the two clearly and links to the right NoorPath pages.</p>
+          <p>If your child can remember a passage but repeats the same pronunciation mistake, start with a Tajweed assessment. If they read accurately and need help retaining what they learn, ask about a Hifz programme with time set aside for revision.</p>
 
           <h2>Tajweed classes — what you practise</h2>
           <ul>

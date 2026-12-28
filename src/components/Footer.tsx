@@ -2,7 +2,7 @@ import Link from "next/link";
 import CookieSettingsLink from "@/components/CookieSettingsLink";
 import { MessageCircle, Mail, Globe, Star, Phone } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
-import { FaInstagram, FaTiktok, FaFacebookF, FaYoutube } from "react-icons/fa6";
+import { FaInstagram, FaTiktok, FaFacebookF, FaYoutube, FaLinkedinIn } from "react-icons/fa6";
 import { CONTACT, GOOGLE_BUSINESS_URL, SOCIAL_PROFILES, TRIAL, TRUSTPILOT } from "@/lib/academyFacts";
 import { PRIORITY_MARKETS } from "@/lib/geoSeo";
 import { getBuildLabel } from "@/lib/siteVersion";
@@ -214,6 +214,15 @@ export default function Footer() {
                 >
                   <FaYoutube size={15} />
                 </Link>
+                <Link
+                  href={SOCIAL_PROFILES.linkedin}
+                  className="social-btn"
+                  aria-label="NoorPath on LinkedIn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <FaLinkedinIn size={15} />
+                </Link>
               </div>
               {/* Email + website + Trustpilot on one row */}
               <div
@@ -385,6 +394,16 @@ export default function Footer() {
                     rel="noopener noreferrer"
                   >
                     @NoorPath.Online
+                  </Link>
+                </li>
+                <li style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                  <FaLinkedinIn size={14} style={{ flexShrink: 0, opacity: 0.7 }} />
+                  <Link
+                    href={SOCIAL_PROFILES.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    NoorPath on LinkedIn
                   </Link>
                 </li>
                 <li style={{ display: "flex", alignItems: "center", gap: 8 }}>

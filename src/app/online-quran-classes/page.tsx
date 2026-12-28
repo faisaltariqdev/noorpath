@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import CTAForm from "@/components/CTAForm";
 import OnlineQuranClassesGuide from "@/components/OnlineQuranClassesGuide";
-import AiDirectAnswerBox from "@/components/AiDirectAnswerBox";
+import LessonFinder from "@/components/LessonFinder";
 import MadrasahVsOnlineComparison from "@/components/MadrasahVsOnlineComparison";
 import TripleGuaranteeBadge from "@/components/TripleGuaranteeBadge";
 import FreeResourceLeadMagnet from "@/components/FreeResourceLeadMagnet";
@@ -21,15 +21,6 @@ export const metadata: Metadata = {
   },
   description:
     "Live 1-on-1 online Quran classes for kids and adults: Noorani Qaida, Tajweed, Hifz and Arabic in your time zone. 3 free trial sessions, no card.",
-  keywords: [
-    "online quran classes", "learn quran online", "quran classes online", "online quran academy",
-    "quran tutor online", "live quran classes", "quran classes for kids", "online quran teacher",
-    "best online quran classes", "quran learning online", "1 on 1 quran classes", "free quran trial",
-    "tajweed classes online", "noorani qaida online", "hifz program online", "islamic classes online",
-    "one-to-one quran classes", "one to one quran classes",
-    "online quran classes after school", "after school quran classes online",
-    "quran lessons for busy families",
-  ],
   alternates: {
     canonical: "https://www.noorpath.online/online-quran-classes",
     languages: getCountryHubHreflang(),
@@ -131,14 +122,14 @@ const pageJsonLd = {
     {
       "@type": "Article",
       "@id": `${pageUrl}#guide`,
-      headline: "Online Quran Classes: Global Guide for Kids and Adults",
+      headline: "How to choose a Quran tutor and plan a trial",
       description: "A practical guide to choosing live online Quran classes, tutors, courses, safeguarding, progress measures and a suitable learning pathway.",
       mainEntityOfPage: { "@id": pageUrl },
       author: { "@type": "Person", name: "Faisal Tariq", url: `${BASE_URL}/founder` },
       publisher: ORGANIZATION_REF,
       image: `${BASE_URL}/og-image.png`,
       datePublished: "2026-07-14",
-      dateModified: "2026-07-15",
+      dateModified: "2026-12-28",
       inLanguage: "en",
     },
     {
@@ -165,8 +156,9 @@ export default function OnlineQuranClassesPage() {
           </nav>
           <h1>Online Quran Classes — Live One-to-One Lessons</h1>
           <p>
-            Personalised one-to-one Quran classes for kids and adults — from Noorani Qaida and Quran reading to Tajweed, Hifz and Islamic studies.
-            Request online Quran classes after school or at another window that fits busy families, with tutor matching across timezones.
+            Tell us what happens when you open the Quran. Do you pause at joined letters,
+            lose your place, or struggle to recall yesterday’s verse? A NoorPath tutor can
+            listen one-to-one and help you choose a starting point.
           </p>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 24 }}>
             <Link href="/free-quran-classes-online" className="btn-primary-np">Book Free Trial →</Link>
@@ -180,39 +172,7 @@ export default function OnlineQuranClassesPage() {
         </div>
       </div>
 
-      {/* AI Search / GEO Direct Answer Box */}
-      <section style={{ maxWidth: 1200, margin: "32px auto 0", padding: "0 16px" }}>
-        <AiDirectAnswerBox country="Worldwide" timezone="Your Local Time" />
-      </section>
-
-      {/* Find your path */}
-      <section style={{ maxWidth: 1200, margin: "32px auto 0", padding: "0 16px" }}>
-        <div style={{ background: "var(--ivory)", border: "1px solid var(--border)", borderRadius: 16, padding: "22px 26px" }}>
-          <h2 style={{ fontFamily: "var(--font-playfair), serif", fontSize: "1.25rem", color: "var(--charcoal)", marginBottom: 14 }}>Find Your Path</h2>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">
-            {[
-              ["/online-quran-classes-for-kids", "Classes for kids"],
-              ["/online-quran-classes-for-adults", "Classes for adults"],
-              ["/female-quran-teacher-online", "Female teacher"],
-              ["/one-on-one-quran-classes", "Private Quran tutor"],
-              ["/courses/noorani-qaida-online", "Noorani Qaida"],
-              ["/learn-tajweed-online", "Tajweed"],
-            ].map(([href, label]) => (
-              <Link key={href} href={href} style={{ display: "block", background: "#fff", border: "1px solid var(--border)", borderRadius: 10, padding: "10px 12px", color: "var(--emerald)", fontWeight: 600, fontSize: ".88rem", textDecoration: "none" }}>
-                {label} →
-              </Link>
-            ))}
-          </div>
-          <p style={{ marginTop: 14, fontSize: ".88rem", color: "var(--muted)" }}>
-            More about learning online:{" "}
-            <Link href="/learn-quran-online" style={{ color: "var(--emerald)", fontWeight: 600 }}>learn Quran online</Link>
-            {" · "}
-            <Link href="/quran-teacher-online" style={{ color: "var(--emerald)", fontWeight: 600 }}>choosing a Quran teacher online</Link>
-            {" · "}
-            <Link href="/one-on-one-quran-classes" style={{ color: "var(--emerald)", fontWeight: 600 }}>one-on-one Quran classes</Link>
-          </p>
-        </div>
-      </section>
+      <LessonFinder />
 
       {/* Features */}
       <section>
@@ -238,18 +198,17 @@ export default function OnlineQuranClassesPage() {
       <section className="oqc-guide-section">
         <div className="max-w-[980px] mx-auto px-4">
           <header style={{ textAlign: "center", marginBottom: 32 }}>
-            <span className="section-eyebrow">Complete 2026 Global Guide</span>
+            <span className="section-eyebrow">Before you enrol</span>
             <h2 className="section-title">
-              How to Choose the Right <em className="accent">Online Quran Classes</em>
+              How to choose a <em className="accent">Quran tutor</em> and plan a trial
             </h2>
             <p style={{ color: "var(--muted)", maxWidth: 760, margin: "0 auto", lineHeight: 1.8 }}>
-              A practical global guide for Muslim parents and adult learners comparing tutors,
-              courses, safeguarding, schedules and progress.
+              Take these questions to a trial. Compare what the learner can do at the beginning and end of the lesson.
             </p>
             <p style={{ color: "var(--muted)", fontSize: ".8rem", marginTop: 12 }}>
               Written by <Link href="/founder" style={{ color: "var(--emerald)", fontWeight: 700 }}>Faisal Tariq, Founder of NoorPath</Link>
-              {" "}· Editorially reviewed under the <Link href="/editorial-policy" style={{ color: "var(--emerald)", fontWeight: 700 }}>NoorPath editorial policy</Link>
-              {" "}· Updated 15 July 2026
+              {" "}· See the <Link href="/editorial-policy" style={{ color: "var(--emerald)", fontWeight: 700 }}>NoorPath editorial policy</Link>
+              {" "}· Updated 28 December 2026
             </p>
           </header>
           <OnlineQuranClassesGuide />

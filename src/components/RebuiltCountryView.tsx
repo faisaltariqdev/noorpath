@@ -1,3 +1,4 @@
+import LocalTrialPlanner from "@/components/LocalTrialPlanner";
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
@@ -188,7 +189,7 @@ export default function RebuiltCountryView({ data, pageUrl }: Props) {
                 </h2>
               </div>
               <p style={{ color: "var(--muted, #64748b)", fontSize: ".95rem", lineHeight: 1.7, marginBottom: 20 }}>
-                All class times are converted to your local <strong>{data.timezone}</strong> timezone. Lessons are arranged 7 days a week, allowing you to establish a regular morning, after-school, or evening routine that suits your family&apos;s schedule.
+                Use the examples below to plan around school, work and family commitments. Check the agreed start time in your own city.
               </p>
 
               <div style={{ overflowX: "auto", background: "#fff", borderRadius: 14, border: "1px solid var(--border, #e2e8f0)", boxShadow: "0 4px 16px rgba(0,0,0,.04)" }}>
@@ -214,6 +215,7 @@ export default function RebuiltCountryView({ data, pageUrl }: Props) {
             </section>
 
             {/* ── REQUIRED SECTION 4: Weekend & Holiday Schedule ── */}
+            <LocalTrialPlanner country={data.countryName} timezone={data.timezone} />
             <section id="weekend-holiday-schedule" style={{ marginBottom: 44, scrollMarginTop: 80 }}>
               <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 12 }}>
                 <Calendar size={22} style={{ color: "var(--emerald, #0a6e4f)" }} />
@@ -347,7 +349,7 @@ export default function RebuiltCountryView({ data, pageUrl }: Props) {
                 <div style={{ background: "#fff", borderRadius: 14, padding: "26px", border: "1px dashed var(--border, #e2e8f0)", textAlign: "center" }}>
                   {/* <!-- ADD REAL TESTIMONIAL --> */}
                   <p style={{ margin: 0, color: "var(--muted, #64748b)", fontSize: ".92rem", lineHeight: 1.7 }}>
-                    We collect verified feedback from our students and parents in {data.countryName}. To maintain authentic integrity, we never publish unverified or simulated reviews.
+                    For feedback from families across different countries, visit our public review profile.
                   </p>
                   <div style={{ marginTop: 12 }}>
                     <a
@@ -410,7 +412,7 @@ export default function RebuiltCountryView({ data, pageUrl }: Props) {
                 </h2>
               </div>
               <p style={{ color: "var(--muted, #64748b)", fontSize: ".95rem", lineHeight: 1.7, marginBottom: 20 }}>
-                Everything parents in {data.countryName} ask about online lessons, tutor credentials, scheduling, and billing:
+                Here is how to check a tutor’s background, arrange a lesson and understand billing.
               </p>
 
               <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>

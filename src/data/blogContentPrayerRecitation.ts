@@ -31,166 +31,35 @@ const S = `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151
 export const prayerRecitationBlogContent: Record<string, { style: string; content: string }> = {
   "dua-e-masura-arabic-english": {
     style: S,
-    content: `<div class="answer-box">
-  <strong>Quick Answer:</strong> The <strong>Dua-e-Masura</strong> in Salah is: <em>اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ وَارْحَمْنِي إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ</em> (Allāhumma innī ẓalamtu nafsī ẓulman kathīrā...). Recite it in the final sitting of Salah after Tashahhud (Attahiyat) and Durood Ibrahim immediately before making the final Tasleem (Salam).
-</div>
-
-<div class="key-takeaways">
-  <h2>Key Takeaways</h2>
-  <ul>
-    <li>Recited in the final sitting of Salah after Tashahhud and Durood Ibrahim.</li>
-    <li>Authentic supplication taught by Prophet Muhammad ﷺ to Abu Bakr As-Siddiq (Bukhari).</li>
-    <li>Expresses sincere acknowledgment of human wrongdoing and pleads for divine forgiveness.</li>
-    <li>Taught in NoorPath Academy's Tajweed and prayer courses for correct pronunciation.</li>
-  </ul>
-</div>
-
-<h2>What are the common spelling variants of Dua-e-Masura?</h2>
-<p>You may find this prayer written in various English spellings across books and Islamic resources:</p>
-<ul>
-  <li><strong>Dua-e-Masura</strong> — Most widely recognized South Asian spelling (Urdu: دعائے ماثورہ).</li>
-  <li><strong>Dua Masura</strong> — Simplified English search term.</li>
-  <li><strong>Dua-e-Mathura</strong> — Transliteration reflecting the Arabic thāʾ (دعاء مأثورة — supplication transmitted from the Prophet ﷺ).</li>
-  <li><strong>Dua e Mashoora</strong> — Common phonetic variation.</li>
-  <li><strong>Allahumma Inni Zalamtu Nafsi</strong> — Named after its opening Arabic phrase.</li>
-</ul>
-
-<h2>When should you recite Dua-e-Masura in Salah?</h2>
-          <table class="np-table">
-            <thead>
-              <tr>
-                <th>When to Recite Dua-e-Masura</th>
-                <th>When NOT to Recite</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Final Sitting of Salah (Qa'dah Akhirah):</strong> Recited immediately after Tashahhud (Attahiyat) and Durood Ibrahim, right before making Tasleem (Salam).</td>
-                <td><strong>In First Sitting of 3 or 4 Rakah Prayer (Qa'dah Ula):</strong> Do NOT recite Dua-e-Masura in the middle sitting; stand up immediately after Attahiyat.</td>
-              </tr>
-              <tr>
-                <td><strong>During Sujood (Optional Duas):</strong> Permissible in optional (Nafl / Tahajjud) prostrations when asking Allah for comprehensive forgiveness.</td>
-                <td><strong>During Ruku or Standing (Qiyam):</strong> Not permissible to recite post-Tashahhud duas during standing or bowing positions.</td>
-              </tr>
-              <tr>
-                <td><strong>Personal Supplication:</strong> Any time outside prayer when seeking sincere tawbah and forgiveness from sins.</td>
-                <td><strong>Rushing Before Tasleem:</strong> Avoid mumbling quickly; it is Sunnah to recite clearly with presence of heart.</td>
-              </tr>
-            </tbody>
-          </table>
-
-          <p><strong>Dua-e-Masura</strong> is the familiar name many families use for a short dua often taught after the Tashahhud (Attahiyat) in Salah — especially in South Asian teaching traditions. Whether you call it Dua Masura or simply “the dua after Attahiyat,” Muslims need the Arabic text word-for-word, with clear transliteration and meaning, so they can recite calmly in the final sitting before salam.</p>
-
-          <p>This guide gives the full Arabic, transliteration, English meaning, a simple word-by-word breakdown, when it is typically recited, and how to memorise it without rushing. For the Tashahhud text that comes before it, see <a href="/blog/attahiyat-full-arabic-english-tashahhud">Attahiyat full Arabic &amp; English</a>.</p>
-
-          <h2 id="full-text">Dua-e-Masura — Arabic, transliteration &amp; English</h2>
+    content: `<p class="answer-box">In many South Asian prayer books, <strong>Dua Masura</strong> refers to the supplication beginning <em>Allāhumma innī ẓalamtu nafsī</em>. Abu Bakr asked the Prophet ﷺ to teach him a dua for his prayer. You can read the narration in <a href="https://sunnah.com/bukhari:834">Sahih al-Bukhari 834</a>.</p>
+          <h2 id="full-text">Arabic text, transliteration and meaning</h2>
           <div class="verse-card">
-            <span class="vnum">DUA AFTER TASHAHHUD · COMMON TEXT</span>
-            <div class="arabic">اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ</div>
-            <p class="translit">Allāhumma innī ẓalamtu nafsī ẓulman kathīrā, wa lā yaghfiru dh-dhunūba illā anta, faghfir lī maghfiratan min ʿindak, warḥamnī, innaka anta l-ghafūru r-raḥīm.</p>
-            <p class="trans-en"><strong>English:</strong> O Allah, I have wronged myself with much wrong, and none forgives sins except You, so forgive me with forgiveness from You, and have mercy on me. Indeed, You are the Oft-Forgiving, the Most Merciful.</p>
-          </div>
-
-          <div class="gold-box">
-            <p style="margin-bottom:0;"><strong>Note:</strong> Authentic collections preserve more than one beautiful dua for the final sitting of prayer. Local teachers may teach a slightly different wording. If your mosque uses another established text, keep your teacher’s version consistent — do not mix fragments from two duas mid-prayer.</p>
-          </div>
-
-          <h2 id="word-by-word">Word-by-word meaning (key phrases)</h2>
+                      <span class="vnum">DUA AFTER TASHAHHUD · COMMON TEXT</span>
+                      <div class="arabic" lang="ar" dir="rtl">اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ</div>
+                      <p class="translit">Allāhumma innī ẓalamtu nafsī ẓulman kathīrā, wa lā yaghfiru dh-dhunūba illā anta, faghfir lī maghfiratan min ʿindak, warḥamnī, innaka anta l-ghafūru r-raḥīm.</p>
+                      <p class="trans-en"><strong>English:</strong> O Allah, I have wronged myself with much wrong, and none forgives sins except You, so forgive me with forgiveness from You, and have mercy on me. Indeed, You are the Oft-Forgiving, the Most Merciful.</p>
+                    </div>
+          <h2 id="word-by-word">What am I asking Allah for?</h2>
           <table class="np-table">
-            <tr><th>Arabic</th><th>Transliteration</th><th>Meaning</th></tr>
-            <tr><td>اللَّهُمَّ</td><td>Allāhumma</td><td>O Allah</td></tr>
-            <tr><td>إِنِّي ظَلَمْتُ نَفْسِي</td><td>innī ẓalamtu nafsī</td><td>I have wronged myself</td></tr>
-            <tr><td>ظُلْمًا كَثِيرًا</td><td>ẓulman kathīrā</td><td>with much wrong / many wrongs</td></tr>
-            <tr><td>وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ</td><td>wa lā yaghfiru dh-dhunūba illā anta</td><td>and none forgives sins except You</td></tr>
-            <tr><td>فَاغْفِرْ لِي</td><td>faghfir lī</td><td>so forgive me</td></tr>
-            <tr><td>مَغْفِرَةً مِنْ عِنْدِكَ</td><td>maghfiratan min ʿindak</td><td>with forgiveness from You</td></tr>
-            <tr><td>وَارْحَمْنِي</td><td>warḥamnī</td><td>and have mercy on me</td></tr>
-            <tr><td>الْغَفُورُ الرَّحِيمُ</td><td>al-ghafūru r-raḥīm</td><td>the Oft-Forgiving, the Most Merciful</td></tr>
-          </table>
-
-          <h2 id="when">When is Dua-e-Masura recited in Salah?</h2>
-          <p>In many teaching sequences, the final sitting of Salah follows this order:</p>
-          <ol>
-            <li><strong>Attahiyat (Tashahhud)</strong> — see the <a href="/blog/attahiyat-full-arabic-english-tashahhud">Attahiyat guide</a></li>
-            <li><strong>Salawat / Darood</strong> upon the Prophet ﷺ</li>
-            <li><strong>A dua</strong> such as this one (Dua-e-Masura in many curricula)</li>
-            <li><strong>Salam</strong> to the right and left</li>
-          </ol>
-          <p>Exact obligations and recommended extras can vary by school of jurisprudence. This article teaches a commonly memorised text; for a personal ruling about what is required versus recommended in your prayer, ask a qualified local teacher.</p>
-
-          <h2 id="memorise">How to memorise it (kids and adults)</h2>
-          <ol>
-            <li>Listen to a clear audio model three times before speaking</li>
-            <li>Echo half the dua, then the second half</li>
-            <li>Join both halves slowly</li>
-            <li>Practise inside a full mock prayer sitting, not only as a flashcard</li>
-            <li>Review for seven days at the same prayer time</li>
-          </ol>
-          <p>If hard letters (ظ، غ، خ…) slip, get live correction early — habits stick. Tajweed-aware help: <a href="/learn-tajweed-online">learn Tajweed online</a> or <a href="/online-quran-classes">online Quran classes</a>.</p>
-
-          <h2 id="common-mistakes">Common mistakes</h2>
-          <ul>
-            <li>Rushing so that words blur together</li>
-            <li>Mixing two different post-Tashahhud duas into one hybrid</li>
-            <li>Skipping meaning entirely, then losing focus in prayer</li>
-            <li>Only practising outside Salah posture — memory fails in the real sitting</li>
-          </ul>
-
-          <h2 id="closing">Closing</h2>
-          <p>Dua-e-Masura is a humble conversation after witnessing faith in the Tashahhud: admitting our wrongs and asking the One who alone forgives. Learn it accurately, recite it calmly, and let its meaning soften the end of your prayer.</p>
-
-          
-          <h2 id="sequence-practice">Practice the full final-sitting sequence</h2>
-          <p>Memory sticks when the dua lives inside its real neighbourhood. Practise this short sequence daily for a week:</p>
-          <ol>
-            <li>Attahiyat (full)</li>
-            <li>Short salawat</li>
-            <li>Dua-e-Masura</li>
-            <li>Salam</li>
-          </ol>
-          <p>Do it once after Fajr practice and once before sleep. Two calm reps beat ten rushed ones. If you are teaching a child, celebrate finishing the sequence more than finishing at high speed.</p>
-          <h2 id="meaning-reflection">A one-minute meaning reflection</h2>
-          <p>Before you memorise another line, sit with the meaning: “I have wronged myself… none forgives except You.” This dua trains humility at the end of Salah. Adults returning to prayer after years away often find this line emotionally heavy — that is not a problem; recite slowly and honestly.</p>
-          <h2 id="teacher-differences">Why your uncle’s wording may differ</h2>
-          <p>Islamic teaching travelled through many regions. South Asian madrasah booklets popularised the label “Dua-e-Masura” for a specific text; other regions emphasise different authentic duas for the same slot in prayer. Both can be valid teaching choices. The practical rule is consistency: one complete dua, reviewed with a teacher, not a collage of internet screenshots.</p>
-
-
-          
-          <h2 id="chunking">Chunking script for the first three days</h2>
-          <table class="np-table">
-            <tr><th>Day</th><th>Chunk</th><th>Goal</th></tr>
-            <tr><td>1</td><td>Allāhumma innī ẓalamtu nafsī ẓulman kathīrā</td><td>Smooth, no rush</td></tr>
-            <tr><td>2</td><td>wa lā yaghfiru dh-dhunūba illā anta, faghfir lī…</td><td>Connect to day-1 chunk</td></tr>
-            <tr><td>3</td><td>Full dua + salam practice in sitting posture</td><td>Use inside mock prayer</td></tr>
-          </table>
-          <p>Parents can tap a table lightly for each phrase so children feel rhythm without racing. Adults should record themselves once and compare to a reliable audio model — not to chase studio perfection, but to catch missing words.</p>
-          <h2 id="salah-literacy">Build Salah literacy as a stack</h2>
-          <p>Think of prayer texts as a stack: opening takbir habits, Al-Fatiha, short surah, Attahiyat, salawat, then this dua. Skipping the middle layers makes the top layer unstable. If your Fatiha is shaky, repair that before obsessing over speed in Dua-e-Masura. A tutor can sequence this kindly in live lessons.</p>
-
-
-          <p>When you can, ask a qualified tutor to listen once — a two-minute correction early prevents years of mumbled habit.</p>
-          <p><strong>Reciting the duas of salah correctly starts with reading Arabic properly.</strong> Children can learn with <a href="/online-quran-classes-for-kids">online Quran classes for kids</a>, and adults who never learned can begin with <a href="/online-quran-for-beginners">Quran lessons for beginners</a>.</p>
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Dua-e-Masura is the Sunnah supplication recited in the final sitting of Salah immediately after Tashahhud and Durood Ibrahim before making salam. Taught by the Prophet ﷺ to Abu Bakr (ra), it asks Allah for comprehensive forgiveness and mercy.</p>
-          </div>
-
-          <h2 id="faq">Frequently asked questions about Dua-e-Masura</h2>
-          <details class="faq-acc"><summary>Is Dua-e-Masura the only dua after Attahiyat?<span>+</span></summary>
-            <p>No. Several authentic duas are taught for the final sitting. Stick to one complete version your teacher prefers.</p>
-          </details>
-          <details class="faq-acc"><summary>Do I recite it in every prayer?<span>+</span></summary>
-            <p>Many Muslims recite a dua after Tashahhud in the final sitting of each obligatory prayer. Follow your school’s guidance on what is required versus recommended.</p>
-          </details>
-          <details class="faq-acc"><summary>Can children learn this before perfect Tajweed?<span>+</span></summary>
-            <p>Yes — start with listening and clear chunks, then refine sounds with a NoorPath Academy tutor over time.</p>
-          </details>
-          <details class="faq-acc"><summary>Should I learn Attahiyat first?<span>+</span></summary>
-            <p>Yes. Learn Tashahhud first, then Salawat, then this dua, so the sitting sequence feels natural.</p>
-          </details>
-          <details class="faq-acc"><summary>Where can I get live pronunciation help?<span>+</span></summary>
-            <p>Book a free trial for live 1-to-1 correction via online Quran classes at NoorPath Academy — mention you want Salah duas checked.</p>
-          </details>`,
+                      <tr><th>Arabic</th><th>Transliteration</th><th>Meaning</th></tr>
+                      <tr><td>اللَّهُمَّ</td><td>Allāhumma</td><td>O Allah</td></tr>
+                      <tr><td>إِنِّي ظَلَمْتُ نَفْسِي</td><td>innī ẓalamtu nafsī</td><td>I have wronged myself</td></tr>
+                      <tr><td>ظُلْمًا كَثِيرًا</td><td>ẓulman kathīrā</td><td>with much wrong / many wrongs</td></tr>
+                      <tr><td>وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ</td><td>wa lā yaghfiru dh-dhunūba illā anta</td><td>and none forgives sins except You</td></tr>
+                      <tr><td>فَاغْفِرْ لِي</td><td>faghfir lī</td><td>so forgive me</td></tr>
+                      <tr><td>مَغْفِرَةً مِنْ عِنْدِكَ</td><td>maghfiratan min ʿindak</td><td>with forgiveness from You</td></tr>
+                      <tr><td>وَارْحَمْنِي</td><td>warḥamnī</td><td>and have mercy on me</td></tr>
+                      <tr><td>الْغَفُورُ الرَّحِيمُ</td><td>al-ghafūru r-raḥīm</td><td>the Oft-Forgiving, the Most Merciful</td></tr>
+                    </table>
+          <h2 id="when">Where does this fit in Salah?</h2>
+          <p>Many learners practise this dua in the final sitting, after <a href="/blog/attahiyat-full-arabic-english-tashahhud">Tashahhud</a> and <a href="/blog/darood-sharif">Darood Ibrahim</a>, before ending the prayer with salam. The expression <em>maʾthūrah</em> refers to a transmitted supplication. A teacher may use that label for another narrated dua. Compare opening words before assuming you learned the wrong passage.</p>
+          <h2 id="memorise">What if I forget the middle?</h2>
+          <p>Use the meaning to find your place. First comes an admission of wrongdoing, then the acknowledgement that Allah alone forgives. Next come two requests, for forgiveness and mercy. The ending names the One you are asking.</p>
+          <ol id="chunking"><li>Read up to <em>illā anta</em>. Cover the text. What are you about to ask for?</li>
+          <li>Start with <em>faghfir lī</em>. Once that feels familiar, join it to the previous words.</li>
+          <li>At the next practice, start with <em>warḥamnī</em> and finish the dua. Now try it from the beginning.</li></ol>
+          <p id="common-mistakes">If a child skips the second request, ask “What comes after forgiveness?” Give them time to answer “mercy” before you model the Arabic. This separates a memory slip from a sound they need help pronouncing.</p>
+          <details class="faq-acc"><summary>Can I use the English spelling to check my pronunciation?</summary><p>It helps you remember the sequence. It cannot show you exactly where to place your tongue for ẓ or how to form the ḥ in warḥamnī. Read those words to a teacher and ask for one correction at a time.</p></details>`,
   },
 
   "salatul-janazah-funeral-prayer-guide": {
@@ -297,16 +166,6 @@ export const prayerRecitationBlogContent: Record<string, { style: string; conten
   <strong>Quick Answer:</strong> The authentic <strong>sajdah tilawat dua</strong> recited upon performing the prostration of recitation is: <em>سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ بِحَوْلِهِ وَقُوَّتِهِ</em> (Sajada wajhiya lilladhī khalaqahu...). Recite it when reading or hearing any of the specific sajdah verses marked across the Quran, followed by takbir upon rising.
 </div>
 
-<div class="key-takeaways">
-  <h2>Key Takeaways</h2>
-  <ul>
-    <li>Triggered when reciting or hearing any of the 14–15 marked sajdah verses.</li>
-    <li>Main Sunnah dua proclaims devotion to the Creator who formed sight and hearing.</li>
-    <li>Requires single prostration with takbir going down and rising up.</li>
-    <li>Standard sajdah dhikr (Subhana Rabbiyal A'la) is also valid if learning.</li>
-  </ul>
-</div>
-
 <p><strong>Sajdah al-Tilawah</strong> is the prostration of recitation — a sajdah performed when certain verses of the Quran are recited or heard. Muslims often search for the <strong>sajdah tilawat dua</strong> in Arabic with transliteration and English meaning so they know what to say in that prostration.</p>
 
 <p>This guide covers a commonly taught dua for sajdah tilawah, when the prostration is made, and simple steps. Details of obligation versus recommendation can differ by school of jurisprudence; follow a trusted teacher at <a href="/courses/noorani-qaida-online">NoorPath Academy</a> for your personal practice.</p>
@@ -385,11 +244,6 @@ export const prayerRecitationBlogContent: Record<string, { style: string; conten
 
 
           <p>When you can, ask a qualified tutor to listen once — a two-minute correction early prevents years of mumbled habit.</p>
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Sajdah Tilawat is the prostration of recitation performed upon reading or hearing marked sajdah verses in the Quran. Recite 'Sajada wajhiya lilladhi khalaqahu...' or the familiar sajdah tasbeeh, expressing physical humility before Allah.</p>
-          </div>
-
           <h2 id="faq">Frequently asked questions about Sajdah Tilawat</h2>
           <details class="faq-acc"><summary>Is sajdah tilawah the same as sajdah in normal Salah?<span>+</span></summary>
             <p>It is also a prostration, but it is tied to specific Quran verses of tilawah. The dua commonly taught for it can differ from the usual “Subhana rabbiyal-a’la” alone.</p>

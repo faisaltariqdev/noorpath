@@ -25,10 +25,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!topic || topic.category !== "lesson") return {};
   const url = `${QAIDA_BASE_URL}/lessons/${topic.slug}`;
   const title = fitTitle([
-    `${topic.title} in Noorani Qaida: Examples & Practice | NoorPath`,
-    `${topic.title} in Noorani Qaida: Examples & Practice`,
-    `${topic.title} in Noorani Qaida | NoorPath`,
-  ]);
+    `${topic.title} Practice | Noorani Qaida | NoorPath`,
+    `${topic.title} Practice | NoorPath`,
+  ], 60);
   const description = withTail(topic.summary, [
     "Arabic examples, common mistakes and practice steps for kids and beginners.",
     "With Arabic examples, common mistakes and practice steps.",

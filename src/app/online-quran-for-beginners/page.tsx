@@ -66,7 +66,7 @@ const jsonLd = {
 };
 
 const steps = [
-  { num: "01", title: "Arabic Letters (Huroof)", desc: "Learn all 29 Arabic letters — their shapes, names, and pronunciation points (Makharij). This is the foundation of everything.", duration: "Learner-paced" },
+  { num: "01", title: "Arabic Letters (Huroof)", desc: "Learn to recognise a letter on its own, find it inside a word and practise where its sound is made (makhraj).", duration: "Learner-paced" },
   { num: "02", title: "Vowel Signs (Harakat)", desc: "Learn Fathah, Kasrah, Dammah and how they change the sound of letters. Start joining letters into syllables.", duration: "Learner-paced" },
   { num: "03", title: "Noorani Qaida Completion", desc: "Work through the full Noorani Qaida — Tanwin, Sukoon, Shaddah, Madd, and all foundational rules for Quran reading.", duration: "Learner-paced" },
   { num: "04", title: "Quran Recitation Begins", desc: "Start reading from Surah Al-Fatiha and short surahs of Juz Amma. Apply pronunciation skills to real Quran verses.", duration: "Ongoing" },
@@ -92,7 +92,7 @@ export default function OnlineQuranBeginnersPage() {
           </span>
           <h1>Online Quran for Beginners<br /><em style={{ color: "var(--gold-lt)" }}>From First Letter to Full Recitation</em></h1>
           <p style={{ maxWidth: 600 }}>
-            Learn to read the Holy Quran from scratch — Arabic letters, Noorani Qaida, and Tajweed — in 1-on-1 live classes for children and adults. Schedule matching depends on tutor availability.
+            If you know Al-Fatiha by heart but cannot read it from the page, tell your tutor. You can start with letters and vowel marks in a private lesson and use the words you already know to practise.
           </p>
           <div style={{ display: "flex", gap: 12, marginTop: 28, flexWrap: "wrap" }}>
             <Link href="/free-quran-classes-online" style={{ background: "var(--gold)", color: "var(--charcoal)", padding: "14px 28px", borderRadius: 12, fontWeight: 700, textDecoration: "none", fontSize: "1rem" }}>
@@ -159,14 +159,14 @@ export default function OnlineQuranBeginnersPage() {
             <div>
               <span style={{ color: "var(--emerald)", fontWeight: 700, fontSize: ".82rem", letterSpacing: "1px", textTransform: "uppercase" }}>Start Today</span>
               <h2 style={{ fontFamily: "'Playfair Display',serif", fontSize: "clamp(1.8rem,3vw,2.2rem)", color: "var(--charcoal)", marginTop: 8, marginBottom: 20 }}>
-                Why Start Learning Quran Online Now?
+                What can you recognise already?
               </h2>
               <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
                 {[
-                  { icon: "🕌", title: "Fardh (Obligation)", desc: "Every Muslim is required to read the Quran. The Prophet ﷺ said: 'The best of you are those who learn the Quran and teach it.' — Sahih Bukhari." },
-                  { icon: "⏰", title: "Build a Consistent Routine", desc: "A regular lesson and practice routine can help a beginner build reading confidence over time." },
-                  { icon: "🌍", title: "Learn from Anywhere", desc: "Online 1-on-1 classes mean you can learn from the comfort of your home, regardless of where you live in the world." },
-                  { icon: "👨‍👩‍👧‍👦", title: "Learn as a Family", desc: "Family plans allow children and adults to follow lessons suited to their own levels." },
+                  { icon: "١", title: "Spot the dots", desc: "Compare ب and ت. Which has a dot underneath? Point to it again when someone swaps their order." },
+                  { icon: "٢", title: "Listen for the vowel", desc: "Try بَ then بِ. The first sounds like a short ba and the second like a short bi. Notice which mark moved." },
+                  { icon: "٣", title: "Find the letter in a word", desc: "Look at بَاب. Can you find both letters with a dot underneath? Ask a tutor to show you why the shapes differ." },
+                  { icon: "٤", title: "Tell the teacher where to begin", desc: "If the shapes look familiar but the sounds feel uncertain, bring that example to the first lesson." },
                 ].map((item) => (
                   <div key={item.title} style={{ display: "flex", gap: 14, alignItems: "flex-start" }}>
                     <span style={{ fontSize: "1.6rem", flexShrink: 0 }}>{item.icon}</span>

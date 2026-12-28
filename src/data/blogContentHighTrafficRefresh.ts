@@ -39,7 +39,7 @@ const S = `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151
 export const highTrafficRefreshBlogContent: Record<string, { style: string; content: string }> = {
   "dua-for-success-exams": {
     style: S,
-    content: `<p>A <strong>dua for success</strong> is one of the most searched Islamic duas worldwide — especially before exams, job interviews, and life goals. Islam does not separate effort from tawakkul: you study hard, then ask Allah to open what you cannot open alone. This expanded guide gathers the most authentic Quranic and prophetic duas for students, with practical routines, common mistakes, and how parents can teach children without turning exams into anxiety. Parents who want their children to memorise these duas correctly can explore <a href="/online-quran-classes-for-kids">online Quran classes for kids</a>.</p>
+    content: `<p>Before an exam, ask Allah for help with the part that worries you. If your mind goes blank when you speak, the prayer of Musa for ease and clarity is a good place to begin. Then practise answering one question aloud. A parent can help by listening patiently and letting a child finish the answer in their own time.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> The best short dua for success and ease is <strong>Allahumma la sahla illa ma ja'altahu sahla</strong>. For knowledge, recite <strong>Rabbi zidni 'ilma</strong> (Quran 20:114). Combine both before exams with <a href="/blog/bismillah-meaning-in-english">Bismillah</a> and sincere effort. Want your child to memorise these correctly? <a href="/online-quran-classes-for-kids">Book a free trial</a>.
@@ -162,7 +162,7 @@ export const highTrafficRefreshBlogContent: Record<string, { style: string; cont
 
   "dua-for-marriage": {
     style: S,
-    content: `<p>A <strong>dua for marriage</strong> is among the most emotional searches Muslims make — asking Allah for a righteous spouse, a blessed nikah, and a peaceful home. The Quran and Sunnah give clear duas; what matters most is sincerity, lawful means, and trust in Allah's timing. This guide expands the core duas with Istikhara guidance, practical steps, etiquettes, and honest warnings about unverified wazifas.</p>
+    content: `<p>You can ask Allah for a good spouse in your own words. If you are weighing a proposal, keep a separate list of questions about character, family expectations and daily life that you need to discuss.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> A powerful Quranic dua for a righteous spouse is from Surah Al-Furqan (25:74): <strong>Rabbana hablana min azwajina…</strong> When a proposal arrives, pray <a href="/blog/dua-e-istikhara">Salat al-Istikhara</a>. Combine dua with practical effort (family, matchmaking, character checks). Want your children raised with Quranic values for marriage later? Start early — <a href="/online-quran-classes-for-kids">free trial</a>.
@@ -271,15 +271,6 @@ export const highTrafficRefreshBlogContent: Record<string, { style: string; cont
             <strong>Quick Answer:</strong> Rabbana atina fid dunya is the Quranic supplication from Surah Al-Baqarah (2:201): <em>رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</em> (<em>Rabbana atina fid-dunya hasanatan wa fil-akhirati hasanatan wa qina 'adhaban-nar</em>). It asks Allah for complete good in this life, eternal goodness in the Hereafter, and divine protection from Hellfire.
           </div>
 
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>Rabbana atina fid-dunya from Surah Al-Baqarah (2:201) was the most frequent supplication of the Prophet Muhammad ﷺ.</li>
-              <li>"Hasanah" in this life encompasses health, lawful provision, righteous companions, beneficial knowledge, and spiritual contentment.</li>
-              <li>It uniquely harmonizes worldly aspirations with salvation in the Hereafter and safety from Hellfire.</li>
-            </ul>
-          </div>
-
           <p><strong>Rabbana atina fid-dunya</strong> is the opening of Quran 2:201 — one of the most complete duas a Muslim can make. It asks for good in this world, good in the Hereafter, and protection from Hellfire in a single breath. This expanded guide covers the full Arabic text, word-by-word meaning, Quranic context, daily routines, and how families can memorise it with correct Tajweed.</p>
 
           <h2 id="full">What is the full Arabic text and meaning of Rabbana atina fid dunya?</h2>
@@ -364,11 +355,6 @@ export const highTrafficRefreshBlogContent: Record<string, { style: string; cont
             <p>No fixed count is required. Once with khushu' after salah is better than fifty rushed repetitions. Add more in Tahajjud or sujood when your heart is present.</p>
           </details>
 
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Rabbana atina fid dunya (Quran 2:201) is Islam's most comprehensive supplication, asking Allah for holistic goodness in this life, eternal Paradise in the Hereafter, and rescue from Hellfire. Recited frequently by the Prophet ﷺ, it balances worldly needs with ultimate spiritual success. NoorPath Academy provides dedicated Tajweed and Quran memorization classes to help students master Quranic prayers with authentic pronunciation.</p>
-          </div>
-
           <div class="highlight-box">
             <strong>Memorise this dua with correct Tajweed.</strong> NoorPath tutors teach Quranic duas and Surah Al-Baqarah passages live 1-on-1. <a href="/online-quran-classes-for-kids">Book a free Quran trial for your child</a> or <a href="/online-quran-classes-for-adults">start an adult Quran course</a> · <a href="/courses/tajweed-classes-online">learn Tajweed pronunciation online</a>.
           </div>`,
@@ -378,15 +364,6 @@ export const highTrafficRefreshBlogContent: Record<string, { style: string; cont
     style: S,
     content: `<div class="answer-box">
             <strong>Quick Answer:</strong> The master dua for forgiveness is <strong>Sayyid al-Istighfar</strong>: <em>اللَّهُمَّ أَنْتَ رَبِّي لَا إِلٰهَ إِلَّا أَنْتَ خَلَقْتَنِي وَأَنَا عَبْدُكَ...</em> (<em>Allahumma anta rabbi la ilaha illa anta, khalaqtani wa ana 'abduka...</em>). The Prophet ﷺ taught that reciting it with certainty in morning or evening brings entry into Paradise (Sahih al-Bukhari 6306).
-          </div>
-
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>Sayyid al-Istighfar is the supreme prophetic supplication combining monotheism, gratitude, humility, and seeking forgiveness.</li>
-              <li>Sincere Tawbah requires four core pillars: stopping the sin, feeling remorse, resolving not to repeat, and restoring rights.</li>
-              <li>Consistent daily repentance brings divine mercy, spiritual relief, expanded provision, and inner peace.</li>
-            </ul>
           </div>
 
           <p>A <strong>dua for forgiveness</strong> (Istighfar) is the door that never closes. Allah says He forgives all sins for those who turn to Him (Quran 39:53). The Prophet ﷺ — who was already forgiven — sought forgiveness more than seventy times a day (Bukhari 6307). This guide expands the core duas with daily routines, Tawbah conditions, and honest guidance on major sins — without invented promises.</p>
@@ -463,11 +440,6 @@ export const highTrafficRefreshBlogContent: Record<string, { style: string; cont
             <p>Start with short Astaghfirullah, then build up. A soft heart that knows how to return to Allah is a lifelong gift. NoorPath Academy classes include duas with Tajweed — <a href="/online-quran-classes-for-kids">book a free trial</a>.</p>
           </details>
 
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Seeking forgiveness through Istighfar and Sayyid al-Istighfar purifies the believer's heart and opens the doors of Allah's boundless mercy. Authentic repentance requires stopping the wrongdoing, genuine remorse, and firm resolve never to return to the sin. NoorPath Academy provides comprehensive Quran classes with Tajweed and Islamic studies for students worldwide.</p>
-          </div>
-
           <div class="highlight-box">
             <strong>Teach Istighfar to children early</strong> — a soft heart that knows how to return to Allah is a lifelong gift. NoorPath classes include duas with Tajweed. <a href="/online-quran-classes-for-kids">Book a free trial for online Quran classes for kids</a> · <a href="/courses/tajweed-classes-online">or start our online Tajweed course</a> for correct Arabic pronunciation.
           </div>`,
@@ -477,15 +449,6 @@ export const highTrafficRefreshBlogContent: Record<string, { style: string; cont
     style: S,
     content: `<div class="answer-box">
             <strong>Quick Answer:</strong> How to do ghusl step by step involves making sincere intention (niyyah), washing hands and private parts, performing complete wudu, pouring water over the head three times to the roots, and washing the entire body thoroughly without leaving any dry spots. It removes major ritual impurity (janabah) so Muslims can pray Salah.
-          </div>
-
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>Ghusl is mandatory after marital intimacy, ejaculation, menstruation (hayd), and postnatal bleeding (nifas).</li>
-              <li>Core obligations require sincere intention and ensuring clean water covers every inch of skin and hair.</li>
-              <li>Following the Sunnah order with wudu allows you to pray immediately without repeating ablution.</li>
-            </ul>
           </div>
 
           <p><strong>Ghusl</strong> is the full-body ritual wash that removes major impurity (janabah) and is also recommended for Friday prayer, Eid, and before entering ihram. This guide follows the prophetic method in clear steps for men and women, with fard elements, madhhab notes, and common mistakes — so you can pray with confidence afterward.</p>
@@ -571,11 +534,6 @@ export const highTrafficRefreshBlogContent: Record<string, { style: string; cont
             <p>Emission of fluid from janabah requires ghusl according to mainstream teaching. If you are uncertain whether ghusl is required in a specific situation, ask a qualified local scholar — do not rely on anonymous forum guesses.</p>
           </details>
 
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Ghusl is the Islamic full-body ritual purification required after major impurity such as janabah or the completion of menses before prayer is valid. Its core requirements are sincere intention and ensuring clean water reaches all parts of the body and hair roots. NoorPath Academy provides interactive Quran courses, Tajweed training, and essential Islamic fiqh guidance for learners worldwide.</p>
-          </div>
-
           <div class="highlight-box">
             <strong>Next step after purity: Salah with confidence.</strong> Learn prayer step by step in our <a href="/blog/how-to-pray-salah-step-by-step">Salah guide</a>, or book a <a href="/online-quran-classes-for-adults">free adult trial</a> at NoorPath Academy for live correction.
           </div>`,
@@ -585,15 +543,6 @@ export const highTrafficRefreshBlogContent: Record<string, { style: string; cont
     style: S,
     content: `<div class="answer-box">
             <strong>Quick Answer:</strong> Labbaik Allahumma labbaik is the opening of the sacred <strong>Talbiyah</strong>: <em>لَبَّيْكَ اللّٰهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ</em> (<em>Labbayk Allaahumma labbayk, labbayka laa shareeka laka labbayk</em>). Meaning "Here I am, O Allah, at Your service," pilgrims chant it upon entering Ihram during Hajj and Umrah to proclaim strict monotheism.
-          </div>
-
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>The Talbiyah is the defining anthem of Hajj and Umrah, recited continuously once entering the sacred Ihram.</li>
-              <li>"Labbaik" translates to "Here I am at Your service," directly answering the ancient call of Prophet Ibrahim (AS).</li>
-              <li>It proclaims absolute Tawheed, dedicating all praise, sovereign dominion, and divine blessings solely to Allah without partner.</li>
-            </ul>
           </div>
 
           <p><strong>Labbaik Allahumma labbaik</strong> is the Talbiyah — the pilgrim's response to Allah's call for Hajj and Umrah. Millions recite it from the moment they enter ihram until they stone the Jamaraat (Hajj) or begin tawaf (Umrah practices vary by rite). This guide explains the full Arabic, spiritual meaning, when to recite, and how families can teach children the words before they ever travel. Families preparing children for pilgrimage can build Arabic confidence through <a href="/online-quran-classes-for-kids">online Quran classes for kids</a>.</p>
@@ -676,11 +625,6 @@ export const highTrafficRefreshBlogContent: Record<string, { style: string; cont
           <details class="faq-acc"><summary>What does Labbaik Allahumma Labbaik mean?<span>+</span></summary>
             <p>It means "Here I am, O Allah, here I am" — answering Allah's call with the full Talbiyah affirming Tawheed, praise, favour and dominion belong to Him alone with no partner.</p>
           </details>
-
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Labbaik Allahumma labbaik is the pilgrim's devotional cry of total submission and monotheism during Hajj and Umrah. Uttered while in the state of Ihram, it responds to Allah's divine invitation and affirms that all praise, blessing, and sovereignty belong to Him alone. NoorPath Academy provides interactive online Quran classes, Noorani Qaida, and Tajweed tutoring for families preparing for pilgrimage.</p>
-          </div>
 
           <div class="highlight-box">
             <strong>Prepare hearts for Hajj with Quran.</strong> Families who recite and understand the Book feel the Talbiyah more deeply. <a href="/online-quran-classes-for-kids">Book a free kids trial</a> or <a href="/online-quran-classes-for-adults">adult class</a> at NoorPath Academy.

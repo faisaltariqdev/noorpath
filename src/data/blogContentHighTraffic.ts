@@ -42,7 +42,7 @@ const S = `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151
 export const highTrafficBlogContent: Record<string, { style: string; content: string }> = {
   "female-quran-teacher-for-kids": {
     style: S,
-    content: `<p>Parents searching for a <strong>female Quran teacher for kids</strong> want three things: a safe learning space for daughters, a patient Hafiza who understands children, and correct Tajweed from day one. Online 1-on-1 classes make that combination available in every timezone — including UK after-school hours.</p>
+    content: `<p>If your daughter would feel more comfortable with a female Quran teacher, ask who will lead the trial and whether that teacher has a regular slot. Join the first lesson and watch how she responds when your child hesitates. A patient pause can tell you more than a list of qualifications.</p>
 
           <figure class="article-figure">
             <img src="/marketing/female-hafiza-tutor.webp" srcset="/marketing/female-hafiza-tutor-640.webp 640w, /marketing/female-hafiza-tutor-960.webp 960w, /marketing/female-hafiza-tutor.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" alt="Experienced female Hafiza tutor teaching a girl Quran online via Zoom" width="1200" height="800" loading="eager" />
@@ -285,7 +285,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
   },
   "dua-for-success-exams": {
     style: S,
-    content: `<p>A <strong>dua for success</strong> is one of the most searched Islamic duas worldwide — especially before exams, job interviews, and life goals. Islam does not separate effort from tawakkul: you study hard, then ask Allah to open what you cannot open alone.</p>
+    content: `<p>Before an exam, ask Allah for help with the part that worries you. If your mind goes blank when you speak, the prayer of Musa for ease and clarity is a good place to begin. Then practise answering one question aloud.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> The best short dua for success and ease is <strong>Allahumma la sahla illa ma ja'altahu sahla</strong>. For knowledge, recite <strong>Rabbi zidni 'ilma</strong> (Quran 20:114). Combine both before exams with <a href="/blog/bismillah-meaning-in-english">Bismillah</a> and sincere effort. Want your child to memorise these correctly? <a href="/online-quran-classes-for-kids">Book a free trial</a>.
@@ -346,7 +346,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
 
   "dua-for-marriage": {
     style: S,
-    content: `<p>A <strong>dua for marriage</strong> is among the most emotional searches Muslims make — asking Allah for a righteous spouse, a blessed nikah, and a peaceful home. The Quran and Sunnah give clear duas; what matters most is sincerity, lawful means, and trust in Allah's timing.</p>
+    content: `<p>You can ask Allah for a good spouse in your own words. If you are weighing a proposal, keep a separate list of questions about character, family expectations and daily life that you need to discuss.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> A powerful Quranic dua for a righteous spouse is from Surah Al-Furqan (25:74): <strong>Rabbana hablana min azwajina…</strong> When a proposal arrives, pray <a href="/blog/dua-e-istikhara">Salat al-Istikhara</a>. Combine dua with practical effort (family, matchmaking, character checks). Want your children raised with Quranic values for marriage later? Start early — <a href="/online-quran-classes-for-kids">free trial</a>.
@@ -561,7 +561,7 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
 
   "labbaik-allahumma-labbaik": {
     style: S,
-    content: `<p><strong>Labbaik Allahumma labbaik</strong> (also searched as labbayk, labaik, or labaik allahuma labaik) is the Talbiyah — the pilgrim's spoken answer to Allah's call for Hajj and Umrah. It is recited from the moment of entering ihram and continues through the journey until the rites reach their prescribed stopping point.</p>
+    content: `<p><strong>Labbaik Allahumma labbaik</strong> means “Here I am, O Allah, here I am.” These are the opening words of the Talbiyah recited by pilgrims during Hajj and Umrah. Learn the response a phrase at a time, then join the phrases and listen for the repeated words.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> <em>Labbaik</em> means "I am here / at Your service." The full Talbiyah affirms that praise, favour and dominion belong to Allah alone, with no partner. Full Arabic, transliteration and English follow. Teaching children the meaning builds love for Hajj long before they travel.
@@ -726,15 +726,6 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
             <strong>Quick Answer:</strong> Online Quran class prices vary widely between academies, depending on tutor credentials, the course (such as Hifz or Tajweed), lesson length and how many lessons you take each week. As a reference point, NoorPath's published plans cost ${NOORPATH_MONTHLY} a month — about ${NOORPATH_PER_LESSON} per one-to-one lesson. Compare per-lesson cost, lesson length and what's included, and use a free trial before paying.
           </div>
 
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>Prices vary widely between academies; compare the cost per lesson and the lesson length, not just the monthly fee.</li>
-              <li>Specialized tracks like Hifz and advanced Tajweed cost more due to tutor qualifications and intensive schedules.</li>
-              <li>Reputable academies offer month-to-month billing, sibling discounts, and free 30-minute trial classes without credit cards.</li>
-            </ul>
-          </div>
-
           ${NOORPATH_PRICES_BOX}
 
           <p>Before booking any academy, every parent asks the same question: <strong>how much do online Quran classes cost?</strong> The honest answer: <strong>it varies a lot between academies</strong> — and the difference is rarely explained. This guide breaks down real per-hour and per-month prices, what actually changes the price, and the red flags that mean you are overpaying.</p>
@@ -810,11 +801,6 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
             <summary>Does NoorPath Academy offer a free trial?<span>+</span></summary>
             <p>Yes, NoorPath Academy provides 3 free 30-minute trial sessions with an experienced tutor without requiring any credit card details.</p>
           </details>
-
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Online Quran class prices vary widely between academies. NoorPath's published plans are ${NOORPATH_MONTHLY} a month — about ${NOORPATH_PER_LESSON} per one-to-one lesson. Costs depend on instructor certification, frequency, and whether you enroll in Noorani Qaida, Tajweed, or intensive Hifz. NoorPath Academy provides transparent monthly plans and 3 free 30-minute trial sessions.</p>
-          </div>
 
           <div class="gold-box">
             <strong>Test the proposed match before enrolling.</strong> Request <a href="/free-quran-classes-online">3 free 30-minute trial sessions (no credit card)</a>, ask about the tutor&apos;s relevant credentials, and assess the lesson fit. See current <a href="/pricing">NoorPath pricing plans</a>.
@@ -1133,293 +1119,77 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
   },
   "attahiyat-full-arabic-english-tashahhud": {
     style: S,
-    content: `<div class="answer-box">
-            <strong>Quick Answer:</strong> Attahiyat (Tashahhud) is the obligatory prayer recited during the sitting posture of Salah: <em>التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ</em> (<em>At-tahiyyatu lillahi wa-s-salawatu wa-t-tayyibat</em>). It praises Allah, sends peace upon the Prophet Muhammad ﷺ and righteous servants, and affirms the Shahada in every two-rakat and final sitting.
-          </div>
-
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>Attahiyat is recited during the middle and final sitting postures of every obligatory and voluntary Salah.</li>
-              <li>The text originates from the sacred Mi'raj dialogue between Allah, the Prophet ﷺ, and the angels.</li>
-              <li>Pronouncing letters like heavy Taa (ط) and Saad (ص) accurately preserves the prayer's valid meaning.</li>
-            </ul>
-          </div>
-
+    content: `<p class="answer-box"><strong>Attahiyat</strong> is the opening word of the Tashahhud, recited while sitting in prayer. If you lose your place halfway through, listen for the change from <em>ʿalayka</em> (upon you) to <em>ʿalaynā</em> (upon us).</p>
+          <h2 id="full">Full Tashahhud in Arabic and English</h2>
           <div class="verse-card">
-            <span class="vnum">Full Attahiyat · Arabic + English</span>
-            <p class="arabic" style="font-size:1.65rem;line-height:2.1;">التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَىٰ عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ</p>
-            <p class="translit">At-tahiyyatu lillahi wa-s-salawatu wa-t-tayyibat. As-salamu 'alayka ayyuha-n-nabiyyu wa rahmatullahi wa barakatuh. As-salamu 'alayna wa 'ala 'ibadillahi-s-salihin. Ash-hadu an la ilaha illallah, wa ash-hadu anna Muhammadan 'abduhu wa rasuluh.</p>
-            <p class="trans-en">"All greetings, prayers and pure words are for Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that none has the right to be worshipped except Allah, and I bear witness that Muhammad is His servant and Messenger."</p>
-          </div>
-
-          <h2 id="variants">What are the common spelling variants of Attahiyat?</h2>
-          <p>You may encounter this essential prayer invocation written under several spelling variants in books and searches: <strong>Attahiyat</strong>, <strong>At-Tahiyyat</strong>, <strong>At-Tahiyyaatu</strong>, <strong>Tashahhud</strong>, <strong>Tashahud</strong>, and <strong>Attahiyatu Lillahi</strong>. They all refer to the same identical Sunnah recitation recorded in Sahih al-Bukhari (831) and Sahih Muslim (402).</p>
-
-          <h2 id="rules-when">When should you recite Attahiyat in Salah?</h2>
-          <table class="np-table">
-            <thead>
-              <tr><th>When to Recite Attahiyat</th><th>When NOT to Recite Attahiyat</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>Middle sitting after 2 rakats in 3 &amp; 4 rakat prayers</td><td>While standing upright in Qiyam (recite Al-Fatiha &amp; Quran)</td></tr>
-              <tr><td>Final sitting of every Salah before Durood Ibrahim</td><td>During Ruku (bowing) or Sujood (prostration)</td></tr>
-              <tr><td>All 2-rakat prayers (Fajr, Jumu'ah, Eid, Taraweeh, Sunnah)</td><td>After saying Salam (recite post-salah Sunnah adhkar instead)</td></tr>
-            </tbody>
-          </table>
-
-          <p>You recite <strong>Attahiyat</strong> in every sitting of every salah. Many Muslims were never taught its origin: these are the words exchanged between the Prophet ﷺ and Allah on the night of <strong>Mi'raj</strong>, with the angels' reply joined at the end.</p>
-
-          <h2 id="full">How do you recite Attahiyat line by line?</h2>
-          <p>Read the Arabic above slowly, then match each line to the transliteration. Practise one line per day before joining lines in a full sitting.</p>
-
-          <h2 id="story">What is the historical meaning and story of Attahiyat?</h2>
-          <p>Many scholars relate that these words echo the exchange of the Mi'raj: the Prophet ﷺ greeted Allah with <em>"At-tahiyyatu lillahi…"</em>, Allah replied with <em>"As-salamu 'alayka ayyuha-n-nabiyyu…"</em>, and the Prophet ﷺ — refusing to keep the greeting for himself alone — responded <em>"As-salamu 'alayna wa 'ala 'ibadillahi-s-salihin"</em>, including every righteous servant until the Day of Judgment. When you sit in Tashahhud, you join that conversation.</p>
-
-          <h2 id="when">In which prayer sittings do you recite Attahiyat?</h2>
-          <table class="np-table">
-            <tr><th>Prayer</th><th>Sittings with Attahiyat</th></tr>
-            <tr><td>Fajr (2 rakats)</td><td>1 — final sitting (+ Durood and dua)</td></tr>
-            <tr><td>Dhuhr, Asr, Isha (4 rakats)</td><td>2 — after 2nd rakat (Attahiyat only) and final sitting</td></tr>
-            <tr><td>Maghrib (3 rakats)</td><td>2 — after 2nd rakat and final sitting</td></tr>
-          </table>
-          <p>In the final sitting, follow Attahiyat with <a href="/blog/darood-sharif">Durood Ibrahim</a> and a closing dua before salam. Full prayer walkthrough: <a href="/blog/how-to-pray-salah-step-by-step">how to pray salah step by step</a>.</p>
-
-          <h2 id="mistakes">What common mistakes happen when reciting Attahiyat?</h2>
-          <ul>
-            <li><strong>Rushing the words</strong> — Tashahhud has no time pressure; recite each phrase clearly.</li>
-            <li><strong>Merging words</strong> like <em>"wasalawatu-wattayyibatu"</em> into a blur — learn word-by-word once with a teacher and it stays correct for life.</li>
-            <li><strong>Skipping the finger movement</strong> — raise the index finger at <em>ash-hadu an la ilaha illallah</em> (methods vary by madhab; follow your teacher).</li>
-            <li><strong>Wrong pronunciation of ط and ص</strong> — heavy letters in <em>tayyibat</em> and <em>salawat</em> change meaning if softened. A quick <a href="/courses/tajweed-classes-online">Tajweed class</a> fixes this permanently.</li>
-          </ul>
-
-          <h2 id="memorize">How can kids and beginners memorize Attahiyat easily?</h2>
+                      <span class="vnum">Full Attahiyat · Arabic + English</span>
+                      <p class="arabic" lang="ar" dir="rtl" style="font-size:1.65rem;line-height:2.1;">التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَىٰ عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ</p>
+                      <p class="translit">At-tahiyyatu lillahi wa-s-salawatu wa-t-tayyibat. As-salamu 'alayka ayyuha-n-nabiyyu wa rahmatullahi wa barakatuh. As-salamu 'alayna wa 'ala 'ibadillahi-s-salihin. Ash-hadu an la ilaha illallah, wa ash-hadu anna Muhammadan 'abduhu wa rasuluh.</p>
+                      <p class="trans-en">"All greetings, prayers and pure words are for Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that none has the right to be worshipped except Allah, and I bear witness that Muhammad is His servant and Messenger."</p>
+                    </div>
+          <p>This wording comes from the teaching of the Prophet ﷺ reported by Ibn Masʿud in <a href="https://sunnah.com/bukhari:831">Sahih al-Bukhari 831</a> and <a href="https://sunnah.com/muslim:402a">Sahih Muslim 402a</a>. The English gives the sense of the words. Use the Arabic with a teacher for pronunciation.</p>
+          <h2 id="story">Who is being greeted?</h2>
           <ol>
-            <li>Split it into 4 lines (greeting → salam to Prophet → salam to believers → Shahada).</li>
-            <li>Learn one line per day with audio repetition — 10 minutes daily.</li>
-            <li>Recite it aloud in every practice salah for a week.</li>
-            <li>Have a teacher listen once for pronunciation before it becomes habit — <a href="/online-quran-classes-for-kids">kids classes</a> and <a href="/online-quran-classes-for-adults">adult classes</a> both cover salah recitation with live correction.</li>
+          <li><strong>At-taḥiyyātu lillāh.</strong> The opening directs greetings, prayers and good words to Allah.</li>
+          <li><strong>As-salāmu ʿalayka.</strong> Here you address the Prophet ﷺ and ask for peace, mercy and blessings upon him.</li>
+          <li><strong>As-salāmu ʿalaynā.</strong> The greeting now includes us and the righteous servants of Allah.</li>
+          <li><strong>Ashhadu.</strong> You bear witness to the oneness of Allah and to Muhammad ﷺ as His servant and messenger.</li>
           </ol>
-
-          <div style="background:linear-gradient(135deg,#072b1d,#0a6e4f);border-radius:16px;padding:32px 24px;color:#fff;margin:36px 0;box-shadow:0 8px 24px rgba(10,110,79,.18);">
-            <div style="display:inline-block;background:var(--gold);color:var(--charcoal);font-size:.75rem;font-weight:800;padding:4px 12px;border-radius:20px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:12px;">Live 1-on-1 Salah &amp; Quran Tutoring</div>
-            <h3 style="font-family:var(--font-playfair),serif;color:#fff;font-size:1.55rem;margin:0 0 10px;">Build Salah Fluency &amp; Quran Pronunciation for Your Family</h3>
-            <p style="color:rgba(255,255,255,.9);font-size:.95rem;line-height:1.7;max-width:640px;margin:0 0 20px;">Reciting Attahiyat, Tashahhud, and Surahs correctly is a lifelong foundation. NoorPath Academy provides experienced native tutors for kids and adults with live pronunciation correction. Book 3 free 30-minute trial sessions.</p>
-            <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:16px;">
-              <a href="/free-quran-classes-online" style="background:var(--gold);color:var(--charcoal);font-weight:800;padding:12px 24px;border-radius:8px;text-decoration:none;font-size:.92rem;display:inline-block;">Book 3 Free Classes →</a>
-              <span style="font-size:.85rem;color:rgba(255,255,255,.8);">· No card required · Flexible timezone slots</span>
-            </div>
-            <div style="border-top:1px solid rgba(255,255,255,.15);padding-top:14px;font-size:.82rem;color:rgba(255,255,255,.8);display:flex;flex-wrap:wrap;gap:16px;">
-              <span>Explore local country hubs:</span>
-              <a href="/locations/online-quran-classes-usa" style="color:var(--gold);text-decoration:underline;font-weight:600;">USA Classes</a>
-              <a href="/locations/online-quran-classes-uk" style="color:var(--gold);text-decoration:underline;font-weight:600;">UK Classes</a>
-              <a href="/locations/online-quran-classes-canada" style="color:var(--gold);text-decoration:underline;font-weight:600;">Canada Classes</a>
-              <a href="/locations/online-quran-classes-australia" style="color:var(--gold);text-decoration:underline;font-weight:600;">Australia Classes</a>
-            </div>
-          </div>
-
-          <h2 id="faq">Frequently asked questions about Attahiyat</h2>
-          <details class="faq-acc"><summary>What is Attahiyat and when is it recited?<span>+</span></summary>
-            <p>Attahiyat (Tashahhud) is the dua recited while sitting in salah — after every two rakats and in the final sitting of every prayer. It begins with At-tahiyyatu lillahi… and includes the Shahada.</p>
-          </details>
-          <details class="faq-acc"><summary>Where can I find the full Arabic and English text?<span>+</span></summary>
-            <p>The full Arabic, transliteration and English meaning are at the top of this page under “Full Attahiyat · Arabic + English.”</p>
-          </details>
-          <details class="faq-acc"><summary>Is Attahiyat obligatory in salah?<span>+</span></summary>
-            <p>The final Tashahhud sitting is essential in every prayer. Follow your madhab and teacher for rulings on the first sitting in longer prayers.</p>
-          </details>
-          <details class="faq-acc"><summary>How can beginners learn proper Tashahhud pronunciation?<span>+</span></summary>
-            <p>Beginners can learn proper pronunciation through experienced Tajweed teachers at NoorPath Academy who provide one-on-one live feedback.</p>
-          </details>
-
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Attahiyat, or Tashahhud, is the sacred recitation uttered while sitting in Salah that glorifies Allah and proclaims the Shahada. Originating from the Prophet's ﷺ heavenly journey, it must be recited in every two-rakat and final prayer sitting. NoorPath Academy provides experienced Tajweed tutors to help students master its proper Arabic pronunciation.</p>
-          </div>
-
-          <p>Related: <a href="/blog/darood-sharif">Durood Ibrahim</a> · <a href="/blog/how-to-pray-salah-step-by-step">How to pray salah</a> · <a href="/female-quran-teacher-online">Female Quran teacher online</a></p>`,
+          <h2 id="when">When do I say it?</h2>
+          <p>In a two-rakʿah prayer, such as Fajr, you sit for Tashahhud after the second rakʿah. In Maghrib you sit after the second and third. In a four-rakʿah obligatory prayer you sit after the second and fourth. In the final sitting, continue with <a href="/blog/darood-sharif">blessings on the Prophet ﷺ</a> and a supplication such as <a href="/blog/dua-e-masura-arabic-english">the dua Abu Bakr learned</a> before salam.</p>
+          <h2 id="memorize">A two-minute practice for the two salams</h2>
+          <p>Outside prayer, write “the Prophet” and “us” on two slips of paper. Read the first greeting together. Point to “us” and let your child start the second greeting. Now swap roles and ask your child to point while you recite. A child who can choose the right card but struggles to say the line needs help joining the sounds.</p>
+          <p id="mistakes">If you keep starting the second greeting with <em>ʿalayka</em>, practise just the transition from <em>wa barakātuh</em> to <em>as-salāmu ʿalaynā</em>. Try the full passage again the next day without the cards.</p>
+          <h2 id="faq">Questions about the wording</h2>
+          <details class="faq-acc" id="variants"><summary>Are Attahiyat and Tashahhud different?</summary><p>Attahiyat names the passage by its opening words. Tashahhud refers to the testimony of faith within it. Both names are commonly used for this part of Salah.</p></details>
+          <details class="faq-acc" id="rules-when"><summary>My family taught me slightly different words. Should I change them?</summary><p>Ask your teacher to compare the Arabic you learned with the narration they teach. A difference in English spelling alone does not establish a difference in recitation. For a question about a missed sitting, ask a scholar and describe which prayer and which sitting you missed.</p></details>`,
   },
   "safar-ki-dua-travel-dua-arabic-english": {
     style: S,
-    content: `<div class="answer-box">
-            <strong>Quick Answer:</strong> Safar ki dua is the Sunnah travel prayer from Surah Az-Zukhruf (43:13–14): <em>سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ</em> (<em>Subhanalladhi sakhkhara lana hadha wa ma kunna lahu muqrinin, wa inna ila rabbina la-munqalibun</em>). Recited upon boarding vehicles, it praises Allah for facilitating journeys and seeks safe divine passage.
-          </div>
-
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>Recite Safar ki dua after settling into your vehicle seat, preceded by Bismillah and threefold Takbir.</li>
-              <li>The Quranic verse reminds travelers that human mobility relies entirely on Allah's divine facilitation.</li>
-              <li>One authentic supplication applies equally to cars, airplanes, trains, and maritime travel.</li>
-            </ul>
-          </div>
-
-          <h2>What are the common spelling variants of Safar ki dua?</h2>
-          <p>Muslims search for and write this travel supplication under several English and transliterated names:</p>
-          <ul>
-            <li><strong>Safar Ki Dua</strong> — Most popular Urdu/Hindi/English query (سفر کی دعا).</li>
-            <li><strong>Travel Dua</strong> — Standard English name for the journey supplication.</li>
-            <li><strong>Musafir Ki Dua</strong> — Supplication of the traveler.</li>
-            <li><strong>Subhanallazi Sakhara Lana Haza</strong> — Common phonetic spelling of the Quranic ayah.</li>
-            <li><strong>Dua e Safar</strong> — Classical Arabic-Urdu compound phrasing.</li>
-          </ul>
-
-          <h2>When should you recite Safar ki dua?</h2>
+    content: `<p class="answer-box">The travel dua often taught as <strong>Safar ki dua</strong> begins with words from <a href="https://quran.com/43/13-14">Surah Az-Zukhruf 43:13–14</a>. In <a href="https://sunnah.com/muslim:1342">Sahih Muslim 1342</a>, Ibn Umar describes the Prophet ﷺ saying <em>Allāhu akbar</em> three times as he set out, then reciting these words and asking Allah to make the journey easier.</p>
+          <h2 id="dua">The Quranic words for setting out</h2>
+          <div class="verse-card">
+                      <span class="vnum">Quran 43:13–14</span>
+                      <p class="arabic" lang="ar" dir="rtl">سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ</p>
+                      <p class="translit">Subhanalladhi sakhkhara lana hadha wa ma kunna lahu muqrinin, wa inna ila rabbina la-munqalibun.</p>
+                      <p class="trans-en">"Glory be to Him who has subjected this to us, and we could never have accomplished it ourselves. And indeed, to our Lord we will surely return."</p>
+                    </div>
+          <h2 id="longer">The rest of the travel prayer</h2>
+          <div class="verse-card">
+                      <span class="vnum">Sahih Muslim</span>
+                      <p class="arabic" lang="ar" dir="rtl">اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى، اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ، اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ وَالْخَلِيفَةُ فِي الْأَهْلِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ وَكَآبَةِ الْمَنْظَرِ وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالْأَهْلِ</p>
+                      <p class="translit">Allahumma inna nas'aluka fi safarina hadha al-birra wat-taqwa, wa minal-'amali ma tarda. Allahumma hawwin 'alayna safarana hadha watwi 'anna bu'dah. Allahumma antas-sahibu fis-safar, wal-khalifatu fil-ahl. Allahumma inni a'udhu bika min wa'tha'is-safar, wa ka'abatil-manzar, wa su'il-munqalabi fil-mali wal-ahl.</p>
+                      <p class="trans-en">"O Allah, we ask You on this journey of ours for righteousness and piety, and for deeds that please You. O Allah, make this journey easy for us and fold up its distance for us. O Allah, You are the Companion on the journey and the Guardian over the family. O Allah, I seek refuge in You from the hardship of the journey, from a sight that brings grief, and from an evil return regarding wealth and family."</p>
+                    </div>
+          <h2 id="return">What changes on the way home?</h2>
+          <p>The same report gives a short addition for the return journey. The traveller returns in repentance, worship and praise.</p>
+          <div class="verse-card">
+                      <span class="vnum">Sahih Muslim</span>
+                      <p class="arabic" lang="ar" dir="rtl">آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ</p>
+                      <p class="translit">Ayibuna, ta'ibuna, 'abiduna, li-rabbina hamidun.</p>
+                      <p class="trans-en">"We return, repenting, worshipping, and praising our Lord."</p>
+                    </div>
+          <h2 id="breakdown">Follow the meaning one phrase at a time</h2>
           <table class="np-table">
-            <thead>
-              <tr>
-                <th>Recommended Times to Recite</th>
-                <th>When NOT to Say / Common Mistakes</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Vehicle Departure:</strong> Recite once seated in a car, bus, train, or plane as movement begins.</td>
-                <td><strong>Before Proper Safety Steps:</strong> Do not recite as an excuse to skip wearing seatbelts or vehicle safety checks.</td>
-              </tr>
-              <tr>
-                <td><strong>Ascending &amp; Descending:</strong> Sunnah practice: recite <em>Allahu Akbar</em> when driving up hills or taking off, and <em>SubhanAllah</em> when descending.</td>
-                <td><strong>While Recklessly Driving:</strong> Do not distract your driving focus or look away from the road while reading text cards.</td>
-              </tr>
-              <tr>
-                <td><strong>Return from Journey:</strong> Add the Sunnah return words: <em>Ayibuna, ta'ibuna, 'abiduna, li-rabbina hamidun</em>.</td>
-                <td><strong>Impure Locations:</strong> Never recite sacred Quranic verses inside filthy or inappropriate environments.</td>
-              </tr>
-            </tbody>
-          </table>
-
-          <p>Whether it is the school run, a business flight or Umrah travel, the Sunnah gives us a beautiful <strong>safar ki dua (travel dua)</strong> to begin every journey — the same words the Prophet ﷺ said when he settled onto his mount. <em>Safar</em> is simply the Arabic and Urdu word for travel, which is why the same supplication is searched for as "dua safar", "safar ki dua" and "the travel dua" alike. Here is the full Arabic, a word-by-word breakdown, the longer prophetic version, the return-journey addition, the pronunciation slips to avoid, and how to teach it to children.</p>
-
-          <h2 id="dua">What is the full Arabic text and translation of Safar ki dua?</h2>
-          <div class="verse-card">
-            <span class="vnum">Quran 43:13–14</span>
-            <p class="arabic">سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ</p>
-            <p class="translit">Subhanalladhi sakhkhara lana hadha wa ma kunna lahu muqrinin, wa inna ila rabbina la-munqalibun.</p>
-            <p class="trans-en">"Glory be to Him who has subjected this to us, and we could never have accomplished it ourselves. And indeed, to our Lord we will surely return."</p>
-          </div>
-          <p>Before it, the Sunnah is to say <strong>Bismillah</strong> when boarding, and <strong>Allahu Akbar</strong> three times once seated (Sahih Muslim).</p>
-
-          <h2 id="breakdown">What is the word-by-word meaning of Safar ki dua?</h2>
-          <p>Most people learn safar ki dua by sound and never find out what they are actually saying:</p>
-          <table class="np-table">
-            <tr><th>Arabic</th><th>Transliteration</th><th>Meaning</th></tr>
-            <tr><td>سُبْحَانَ</td><td>Subhana</td><td>Perfect and far above any flaw is…</td></tr>
-            <tr><td>الَّذِي</td><td>alladhi</td><td>the One who</td></tr>
-            <tr><td>سَخَّرَ لَنَا هَٰذَا</td><td>sakhkhara lana hadha</td><td>harnessed <em>this</em> for us — the mount, car, train, ship or aircraft you are sitting in</td></tr>
-            <tr><td>وَمَا كُنَّا لَهُ مُقْرِنِينَ</td><td>wa ma kunna lahu muqrinin</td><td>and we were never capable of mastering it on our own</td></tr>
-            <tr><td>وَإِنَّا إِلَىٰ رَبِّنَا</td><td>wa inna ila rabbina</td><td>and indeed, to our Lord</td></tr>
-            <tr><td>لَمُنقَلِبُونَ</td><td>la-munqalibun</td><td>we are surely returning</td></tr>
-          </table>
-          <p>The last line is the heart of it. Every journey has a destination you booked, and one you did not: <em>munqalibun</em> is the same word used for returning home, and the dua quietly reminds you that the final return is to Allah.</p>
-
-          <h2 id="source">Why are these exact Quranic words recited for travel?</h2>
-          <p>This is not a phrase later scholars composed — it is the Quran telling you what to say. In Surah Az-Zukhruf, Allah mentions the ships and riding animals He created, "so that you may settle yourselves upon their backs, and then remember the favour of your Lord when you have settled upon them, and say: <em>Subhanalladhi sakhkhara lana hadha…</em>" (43:12–14). So the dua belongs to the moment you are <strong>settled in your seat</strong>, not the moment you pick up your keys — and its purpose is stated in the verse itself: remembering a favour you did not earn.</p>
-
-          <h2 id="order">What is the step-by-step Sunnah order when starting a journey?</h2>
-          <ol>
-            <li><strong>Bismillah</strong> — while stepping into the car/plane.</li>
-            <li><strong>Alhamdulillah</strong> — once seated.</li>
-            <li><strong>Allahu Akbar × 3</strong>.</li>
-            <li>The travel dua above.</li>
-            <li>The Prophet's ﷺ longer travel dua below, for journeys beyond the daily commute.</li>
-          </ol>
-
-          <h2 id="longer">What is the longer prophetic travel dua from Sahih Muslim?</h2>
-          <p>For a real journey — a flight, a long drive, Umrah travel — the Prophet ﷺ continued after the verse with a longer supplication covering the journey itself, the distance, and the family left at home.</p>
-          <div class="verse-card">
-            <span class="vnum">Sahih Muslim</span>
-            <p class="arabic">اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى، اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ، اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ وَالْخَلِيفَةُ فِي الْأَهْلِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ وَكَآبَةِ الْمَنْظَرِ وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالْأَهْلِ</p>
-            <p class="translit">Allahumma inna nas'aluka fi safarina hadha al-birra wat-taqwa, wa minal-'amali ma tarda. Allahumma hawwin 'alayna safarana hadha watwi 'anna bu'dah. Allahumma antas-sahibu fis-safar, wal-khalifatu fil-ahl. Allahumma inni a'udhu bika min wa'tha'is-safar, wa ka'abatil-manzar, wa su'il-munqalabi fil-mali wal-ahl.</p>
-            <p class="trans-en">"O Allah, we ask You on this journey of ours for righteousness and piety, and for deeds that please You. O Allah, make this journey easy for us and fold up its distance for us. O Allah, You are the Companion on the journey and the Guardian over the family. O Allah, I seek refuge in You from the hardship of the journey, from a sight that brings grief, and from an evil return regarding wealth and family."</p>
-          </div>
-          <p>Notice what it asks for: not simply a safe arrival, but that the journey itself does not damage your religion, that Allah be your companion while you are away and your guardian over the people you left behind, and that you do not come home to bad news. Memorise one line per trip.</p>
-
-          <h2 id="return">What dua should you recite when returning from a journey?</h2>
-          <div class="verse-card">
-            <span class="vnum">Sahih Muslim</span>
-            <p class="arabic">آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ</p>
-            <p class="translit">Ayibuna, ta'ibuna, 'abiduna, li-rabbina hamidun.</p>
-            <p class="trans-en">"We return, repenting, worshipping, and praising our Lord."</p>
-          </div>
-          <p>On the way back the Prophet ﷺ repeated the same travel dua and added these words — a reminder that every safe return is a gift, and that you should arrive home a slightly better version of the person who left.</p>
-
-          <h2 id="more">What other supplications should a traveller recite?</h2>
-          <p>Safar ki dua opens the journey; a few short adhkar cover the rest. When you break the journey anywhere — a service station, a hotel room, a transit stop — say:</p>
-          <div class="verse-card">
-            <span class="vnum">When you stop somewhere · Sahih Muslim</span>
-            <p class="arabic">أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ</p>
-            <p class="translit">A'udhu bi kalimatillahit-tammati min sharri ma khalaq.</p>
-            <p class="trans-en">"I seek refuge in the perfect words of Allah from the evil of what He has created."</p>
-          </div>
-          <p>On the road itself, the Companions said <strong>Allahu Akbar</strong> when climbing and <strong>Subhanallah</strong> when descending (Bukhari) — awe going up, humility coming down.</p>
-          <p>And when you are the one staying behind, the Sunnah collections narrate a farewell for the traveller: <em>Astawdi'ullaha dinaka wa amanataka wa khawatima 'amalik</em> — "I entrust to Allah your religion, your trusts, and the ends of your deeds." Note what is entrusted first: not the luggage, the <em>deen</em>.</p>
-
-          <h2 id="plane">Is there a special dua for airplane travel?</h2>
-          <p>No — and this is the single most common question about safar ki dua. There is no separate aircraft version. The same dua covers every mode of transport: camel, car, ship or aircraft. "Subjected this for us" applies even more powerfully at 40,000 feet, where you are relying entirely on something you did not build and cannot control.</p>
-          <p>Practically, say <em>Bismillah</em> as you step onto the aircraft, then the takbir and the dua once you are in your seat — you do not need to wait for take-off, and you have not missed it if the plane is already moving. Many travellers also recite <a href="/blog/ayatul-kursi-arabic-english-benefits">Ayatul Kursi</a> and the <a href="/blog/4-quls">4 Quls</a> for protection during the flight. If turbulence makes you anxious, remember that a traveller is also excused certain concessions in prayer; ask a qualified teacher about how to pray on a long flight before you fly rather than guessing at 35,000 feet.</p>
-
-          <h2 id="kids">How do you teach the travel dua to children?</h2>
-          <ul>
-            <li><strong>Car ritual:</strong> nobody drives off until the family says the dua together — kids memorise it within two weeks of school runs.</li>
-            <li><strong>One line at a time:</strong> start with just <em>Subhanalladhi sakhkhara lana hadha</em>, add the rest after a week.</li>
-            <li><strong>Reward chart:</strong> a star each time a child remembers first — simple and surprisingly effective.</li>
-            <li>More kid-friendly duas: <a href="/blog/duas-for-kids-to-memorize">20 essential duas for kids</a> and the <a href="/courses/daily-duas-for-kids">Daily Duas course</a>.</li>
-          </ul>
-
-          <h2 id="mistakes">What common pronunciation mistakes happen in Safar ki dua?</h2>
-          <p>Two of these are pronunciation errors that genuinely change the Arabic, so they are worth fixing:</p>
-          <ul>
-            <li><strong>سَخَّرَ is <em>sakhkhara</em>, not <em>sakhara</em>.</strong> The doubled <em>kh</em> (shaddah) is not decoration. With it, the word means "He subjected / harnessed". Read with a kasrah and no shaddah, <em>sakhira</em> is a different verb from the same three letters meaning "he mocked". Hold the <em>kh</em>.</li>
-            <li><strong>مُقْرِنِينَ is <em>muq-ri-nin</em>.</strong> Sukoon on the <em>qaf</em>, then a light <em>ri</em>. Many readers flatten it to "muqarinin" or slide the qaf into a k sound.</li>
-            <li><strong>Saying it before you sit down.</strong> The verse ties the words to being settled in the seat. Bismillah as you board; the dua once you are in.</li>
-            <li><strong>Hunting for a different dua per vehicle.</strong> There isn't one — car, train, plane, boat all use these words.</li>
-            <li><strong>Treating it as a charm.</strong> It is remembrance and reliance, not a guarantee against every mishap. You still wear the seatbelt and check the tyres — tying the camel and trusting Allah is the Sunnah, not one or the other.</li>
-            <li><strong>Saving it for big trips only.</strong> The school run counts. That is where children actually learn it.</li>
-          </ul>
-          <p>If you do not yet read Arabic comfortably, reciting from a clear transliteration while you learn is far better than skipping the dua — and you can make the accompanying personal dua in your own language.</p>
-
-          <h2 id="traveller">Why is the traveller's supplication answered?</h2>
-          <p>The Prophet ﷺ said three duas are not rejected — among them <strong>the dua of the traveller</strong> (Tirmidhi). Long journey ahead? That is your window: make dua for family, rizq, and guidance while you travel.</p>
-
-          <p>Families based in the Emirates who want steady Quran lessons around travel and school schedules can explore <a href="/locations/online-quran-classes-uae">online Quran classes in the UAE</a> (GST matching, subject to tutor availability).</p>
-
-          <p><strong>Travelling often?</strong> Quran lessons can travel with you. <a href="/online-quran-classes">One-to-one online Quran classes</a> are scheduled in your own time zone, and children can keep their <a href="/hifz-quran-online">Hifz going online</a> during holidays and trips.</p>
-          <h2 id="faq">Frequently asked questions about Safar ki dua</h2>
-          <details class="faq-acc"><summary>What is safar ki dua (the travel dua)?<span>+</span></summary>
-            <p>The travel dua is 'Subhanalladhi sakhkhara lana hadha wa ma kunna lahu muqrinin, wa inna ila rabbina la-munqalibun' (Quran 43:13-14) — Glory be to the One who subjected this vehicle for us; we could never have done it ourselves, and to our Lord we will return.</p>
-          </details>
-          <details class="faq-acc"><summary>When should I say the travel dua?<span>+</span></summary>
-            <p>Say Bismillah when boarding, Alhamdulillah when seated, Allahu Akbar three times, then the travel dua as the car, plane or train starts moving. The same dua applies to every mode of transport.</p>
-          </details>
-          <details class="faq-acc"><summary>Is there a separate dua for airplane travel?<span>+</span></summary>
-            <p>No separate dua is needed — the same Sunnah travel dua covers aircraft. Many travellers also recite Ayatul Kursi and the 4 Quls for protection during flights.</p>
-          </details>
-          <details class="faq-acc"><summary>Is the dua of a traveller accepted?<span>+</span></summary>
-            <p>Yes — the Prophet ﷺ mentioned the traveller's dua among those not rejected (Tirmidhi). Long journeys are an excellent time to make dua for family, provision and guidance.</p>
-          </details>
-
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Safar ki dua is the prophetic supplication recited when embarking on journeys by car, plane, or train to seek Allah's divine protection. Originating from Surah Az-Zukhruf, it humbles the heart and acknowledges that our safe travel and final return belong solely to Allah. NoorPath Academy helps students master essential daily duas and Tajweed through personalized online lessons.</p>
-          </div>
-
-          <div class="gold-box">
-            <strong>Want your children to learn every daily dua with correct Arabic?</strong> The kids' programme covers travel, eating, sleeping and morning duas with a live tutor. <a href="/online-quran-classes-for-kids">Book a free 30-minute kids trial</a>.
-          </div>`,
+                      <tr><th>Arabic</th><th>Transliteration</th><th>Meaning</th></tr>
+                      <tr><td>سُبْحَانَ</td><td>Subhana</td><td>Perfect and far above any flaw is…</td></tr>
+                      <tr><td>الَّذِي</td><td>alladhi</td><td>the One who</td></tr>
+                      <tr><td>سَخَّرَ لَنَا هَٰذَا</td><td>sakhkhara lana hadha</td><td>harnessed <em>this</em> for us: the mount, car, train, ship or aircraft you are sitting in</td></tr>
+                      <tr><td>وَمَا كُنَّا لَهُ مُقْرِنِينَ</td><td>wa ma kunna lahu muqrinin</td><td>and we were never capable of mastering it on our own</td></tr>
+                      <tr><td>وَإِنَّا إِلَىٰ رَبِّنَا</td><td>wa inna ila rabbina</td><td>and indeed, to our Lord</td></tr>
+                      <tr><td>لَمُنقَلِبُونَ</td><td>la-munqalibun</td><td>we are surely returning</td></tr>
+                    </table>
+          <h2 id="kids">What can I teach my child before we leave?</h2>
+          <p>Try practising at the kitchen table while the bags are still by the door. Read the first line together and ask, “What is helping us travel today?” In the car, the word <em>hādhā</em> (this) now has a concrete meaning. On the way home, ask which part of the prayer mentions returning.</p>
+          <p id="mistakes">If <em>sakhkhara</em> is difficult, listen for the doubled kh sound. Ask your child to find the small <a href="/noorani-qaida/lessons/shaddah">shaddah</a> over the letter before reading the whole phrase again. Leave the longer prayer for a separate practice if needed.</p>
+          <h2 id="faq">Questions before a trip</h2>
+          <details class="faq-acc" id="plane"><summary>Is there a separate version for a flight?</summary><p>The narration above describes setting out on a journey. The prayer asks for ease, good conduct and care for the family left behind. You can use the same words when flying.</p></details>
+          <details class="faq-acc"><summary>What if my children have only learned the first passage?</summary><p>Keep that passage familiar. Read the rest aloud to them and explain one request at a time. When someone else is travelling, see the farewell expression <a href="/blog/fi-amanillah-meaning">Fi Amanillah</a>.</p></details>`,
   },
   "inna-lillahi-wa-inna-ilayhi-rajiun-meaning": {
     style: S,
     content: `<div class="answer-box">
             <strong>Quick Answer:</strong> Inna lillahi wa inna ilayhi rajiun means <strong>"Indeed, we belong to Allah, and indeed, to Him we return"</strong> (<em>إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ</em>). Known as <em>Istirja'</em> from Surah Al-Baqarah (2:156), Muslims recite it upon hearing of a death, tragedy, emotional grief, or any loss to affirm divine ownership and seek patience.
-          </div>
-
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>Istirja' originates from Surah Al-Baqarah (2:156) as the ultimate Islamic expression of patience during grief.</li>
-              <li>Reciting it with sincerity earns three divine promises: blessings, mercy, and true spiritual guidance from Allah.</li>
-              <li>Prophetic Sunnah pairs it with asking Allah to compensate the loss with something even better.</li>
-            </ul>
           </div>
 
           <p><strong>Inna lillahi wa inna ilayhi rajiun</strong> — you hear it at every loss: a death, an accident, bad news. But these words are far more than a condolence formula. They are a direct quote from the Quran (2:156), Allah's own prescription for grief, and the Prophet ﷺ taught that saying them at <em>any</em> loss — even a broken sandal strap — brings reward and replacement.</p>
@@ -1481,11 +1251,6 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
             <summary>Where is Inna lillahi wa inna ilayhi rajiun mentioned in the Quran?<span>+</span></summary>
             <p>It is found in Surah Al-Baqarah (Ayah 156), where Allah promises mercy, blessings, and guidance to those who utter it during tests.</p>
           </details>
-
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Inna lillahi wa inna ilayhi rajiun (Istirja') is the Quranic response to death, bereavement, and hardships, reminding believers that all life belongs to Allah. Uttering it brings divine blessings, mercy, and compensation for lost blessings. NoorPath Academy teaches students Quran recitation, Tajweed, and foundational Islamic knowledge with experienced instructors.</p>
-          </div>
 
           <div class="gold-box">
             <strong>Want your family to understand what they recite?</strong> NoorPath tutors teach Quran with meaning — not just words. <a href="/free-quran-classes-online">Book 3 free 30-minute trial sessions</a> for kids or adults.
@@ -1576,15 +1341,6 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
             <strong>Quick Answer:</strong> The 12 Islamic months names in order are: <strong>Muharram, Safar, Rabi al-Awwal, Rabi al-Thani, Jumada al-Awwal, Jumada al-Thani, Rajab, Sha'ban, Ramadan, Shawwal, Dhul Qa'dah, and Dhul Hijjah</strong>. Based on a lunar calendar of 354 days, four months are designated as sacred in the Quran: Muharram, Rajab, Dhul Qa'dah, and Dhul Hijjah.
           </div>
 
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>The Islamic Hijri calendar consists of 12 lunar months totaling approximately 354 or 355 days annually.</li>
-              <li>Four sacred months (Muharram, Rajab, Dhul Qa'dah, Dhul Hijjah) prohibit warfare and multiply good deeds.</li>
-              <li>Because lunar years are ~11 days shorter than solar years, Islamic dates rotate through all four seasons.</li>
-            </ul>
-          </div>
-
           <p>Can you name all <strong>12 Islamic months in order</strong>? Most Muslims know Ramadan and Muharram — fewer can recite the full Hijri calendar. Yet Allah says in the Quran: <em>"Indeed, the number of months with Allah is twelve months in the register of Allah from the day He created the heavens and the earth; of these, four are sacred."</em> (At-Tawbah 9:36). Here is every month, its meaning, and the key dates inside it.</p>
 
           <h2 id="table">What are the 12 Islamic months in chronological order?</h2>
@@ -1639,11 +1395,6 @@ export const highTrafficBlogContent: Record<string, { style: string; content: st
             <summary>How can students learn Quranic Arabic and Islamic studies online?<span>+</span></summary>
             <p>NoorPath Academy provides comprehensive 1-on-1 online classes in Noorani Qaida, Tajweed, Hifz, and Islamic studies for kids and adults.</p>
           </details>
-
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>The Islamic calendar consists of twelve lunar months beginning with Muharram and ending with Dhul Hijjah. Because it follows the moon, the Hijri year is 11 days shorter than the solar year, causing holy observances like Ramadan and Hajj to shift annually across seasons. NoorPath Academy provides structured Islamic studies and online Quran tutoring to help students of all ages build strong spiritual literacy.</p>
-          </div>
 
           <div class="gold-box">
             <strong>Give your child a complete Islamic foundation</strong> — Quran, duas, and Islamic knowledge with a personal tutor. <a href="/online-quran-classes-for-kids">Book 3 free 30-minute trial sessions</a>.

@@ -36,62 +36,11 @@ const S = `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151
 export const wazaifDemandBlogContent: Record<string, { style: string; content: string }> = {
   "what-is-wazifa-in-islam": {
     style: S,
-    content: `<div class="answer-box">
-            <strong class="lead-in">Quick Answer:</strong>
-            <p><strong>What is Wazifa in Islam?</strong> A wazifa (Arabic: <em>وَظِيفَة</em>) is a structured daily spiritual assignment of authentic Quranic surahs, ayahs, or Prophetic supplications recited consistently for spiritual elevation, seeking forgiveness, or protection. <strong>Rules:</strong> It must strictly align with authentic Sunnah sources rather than superstitious, fabricated guaranteed rituals.</p>
-          </div>
-
-          <h2>Common Spelling Variants</h2>
-          <p>You may encounter this term written in various English spellings across books and websites:</p>
-          <ul>
-            <li><strong>Wazifa</strong> — Most common standard transliteration in English and Urdu.</li>
-            <li><strong>Wazaif</strong> — Plural form in Arabic and Urdu (meaning multiple spiritual litanies).</li>
-            <li><strong>Wazeefa</strong> — Common phonetic English spelling.</li>
-            <li><strong>Wazifah</strong> — Academic transliteration reflecting the Arabic tāʾ marbūṭah (وظيفة).</li>
-            <li><strong>Daily Wazaif</strong> — Reference to regular morning/evening litanies (Awrad).</li>
-          </ul>
-
-          <h2>When to Recite a Wazifa vs. When NOT to Recite</h2>
-          <table class="np-table">
-            <thead>
-              <tr>
-                <th>Recite Authentic Wazifa (Recommended)</th>
-                <th>When NOT to Recite / Inventions to Avoid</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Morning &amp; Evening (Adhkar):</strong> Reciting Ayat al-Kursi, 3 Quls, and authentic protective supplications.</td>
-                <td><strong>In Impure Places:</strong> Never recite Quranic verses or sacred dhikr inside bathrooms or dirty environments.</td>
-              </tr>
-              <tr>
-                <td><strong>After Obligatory Salah:</strong> Standard Sunnah remembrance: 33x SubhanAllah, 33x Alhamdulillah, 34x Allahu Akbar.</td>
-                <td><strong>Invented Formulaic Counts:</strong> Reciting unverified online formulas promising wealth in 3 days with made-up numbers.</td>
-              </tr>
-              <tr>
-                <td><strong>During Trials &amp; Anxiety:</strong> Turning to Istighfar (Sayyid al-Istighfar) and HasbunAllahu wa ni'mal wakeel.</td>
-                <td><strong>As a Substitute for Action:</strong> Reciting without taking lawful practical steps (e.g., job hunting, medical care).</td>
-              </tr>
-            </tbody>
-          </table>
-
-          <p>People searching <strong>what is wazifa in Islam</strong> usually want a daily practice that brings barakah — but the internet mixes authentic dhikr with invented “guaranteed” formulas. In clear language, a sound wazifa is simply consistent remembrance and dua from the Quran and Sunnah, done with sincerity — not a paid charm, not a secret number sheet, and not a replacement for salah or lawful effort.</p>
-
-          <div class="toc">
-            <strong>In this guide</strong>
-            <ol>
-              <li><a href="#meaning">What wazifa means</a></li>
-              <li><a href="#authentic">Authentic sources (safe list)</a></li>
-              <li><a href="#starter">7-day starter routine</a></li>
-              <li><a href="#needs">Wazifa by need (honest map)</a></li>
-              <li><a href="#red-flags">Fake wazifa red flags</a></li>
-              <li><a href="#mistakes">Common mistakes</a></li>
-              <li><a href="#faq">FAQ</a></li>
-            </ol>
-          </div>
+    content: `<p class="answer-box">A <strong>wazifa</strong> is a regular devotional practice, such as setting aside time for Quran recitation or remembrance. If someone sends you a prayer with an exact number of repetitions and a promised result, ask where the words, the count and the promise each come from.</p>
+          <p>For example, you might choose five minutes after breakfast because that is when your home is quiet. That is a personal routine. Claiming that five minutes brings a particular reward needs evidence. Ask a trusted scholar to check the claim before sharing it.</p>
 
           <h2 id="meaning">What does wazifa mean?</h2>
-          <p>In everyday Muslim usage (especially South Asia and the diaspora), “wazifa” means a set practice you recite regularly for a need — rizq, ease, protection, marriage, or closeness to Allah. Classical Islam already has this idea under <strong>adhkar</strong> (remembrances), <strong>awrad</strong> (regular litanies), and <strong>dua</strong> (supplication). The wording that matters is authenticity and sincerity, not the Urdu or English label.</p>
+          <p>In everyday Muslim usage (especially South Asia and the diaspora), “wazifa” means a set practice you recite regularly for a need such as rizq, ease, protection, marriage or closeness to Allah. Classical Islam already has this idea under <strong>adhkar</strong> (remembrances), <strong>awrad</strong> (regular litanies), and <strong>dua</strong> (supplication). The wording that matters is authenticity and sincerity, not the Urdu or English label.</p>
           <p>Scholars historically encouraged fixed daily remembrances because consistency softens the heart. That is very different from modern WhatsApp “formulas” that invent counts, demand payment, or promise a house in seven days.</p>
 
           <h2 id="authentic">Authentic wazifa sources (safe list)</h2>
@@ -110,28 +59,28 @@ export const wazaifDemandBlogContent: Record<string, { style: string; content: s
           <p>If you feel overwhelmed by long lists, begin with one short authentic stack for seven days. Presence beats volume.</p>
           <ol>
             <li><strong>After Fajr:</strong> 3× Astaghfirullah + 10× salawat + Ayatul Kursi (or listen and repeat if still learning)</li>
-            <li><strong>After every salah:</strong> the short after-salah set — <a href="/blog/adhkar-after-salah-arabic-english">guide</a></li>
+            <li><strong>After every salah:</strong> the short set of <a href="/blog/adhkar-after-salah-arabic-english">adhkar after Salah</a></li>
             <li><strong>After Maghrib or before sleep:</strong> one Quranic dua for your need + personal dua in your language</li>
             <li><strong>Daily means:</strong> one lawful action that matches the dua (apply, apologise, budget, study, seek counsel)</li>
           </ol>
           <div class="verse-card">
-            <span class="vnum">QURAN 2:201 · COMPREHENSIVE NEED</span>
+            <span class="vnum">QURAN 2:201 · THIS WORLD AND THE NEXT</span>
             <div class="arabic">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</div>
             <p class="translit">Rabbanaa aatinaa fid-dunyaa hasanatan wa fil-aakhirati hasanatan wa qinaa ‘adhaaban-naar.</p>
             <p class="trans-en"><strong>English:</strong> Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.</p>
           </div>
 
-          <h2 id="needs">Wazifa by need — honest map (not guarantees)</h2>
+          <h2 id="needs">Which wazifa for which need?</h2>
           <table class="np-table">
-            <tr><th>Need people search</th><th>Sound direction</th><th>Avoid</th></tr>
+            <tr><th>Concern</th><th>A possible next step</th><th>Avoid</th></tr>
             <tr><td>Rizq / money</td><td><a href="/blog/dua-for-rizq-arabic-english">Dua for rizq</a> + halal work + gratitude + charity when able</td><td>“11,111 times = salary by Friday”</td></tr>
             <tr><td>Marriage / proposal</td><td><a href="/blog/dua-for-marriage">Dua for marriage</a> + <a href="/blog/istikhara-for-marriage-step-by-step">Istikhara</a> + character checks</td><td>Paid “nikah wazifa activation”</td></tr>
             <tr><td>Any specific need</td><td><a href="/blog/dua-for-hajat-arabic-english">Dua for hajat</a> + lawful means</td><td>Secret sheets with no sanad</td></tr>
             <tr><td>Fear / pressure</td><td>Hasbunallah + La hawla + morning adhkar</td><td>Using dhikr to avoid safety steps</td></tr>
-            <tr><td>Children’s habits</td><td>Short duas + gentle teaching — <a href="/blog/duas-for-kids-to-memorize">duas for kids</a></td><td>Scary “if you miss count, harm comes” stories</td></tr>
+            <tr><td>Children’s habits</td><td>Short duas taught gently: <a href="/blog/duas-for-kids-to-memorize">duas for kids</a></td><td>Scary “if you miss count, harm comes” stories</td></tr>
           </table>
 
-          <h2 id="red-flags">Fake “wazifa” red flags</h2>
+          <h2 id="red-flags">When should I question a forwarded message?</h2>
           <div class="gold-box">
             <strong>Avoid:</strong> “Do this 11,111 times and money arrives,” paid “special number” sheets with no sanad, mixing unclear names with superstition, or skipping salah/halal earnings while waiting for a formula. Dua does not cancel taking means (asbab).
           </div>
@@ -146,22 +95,22 @@ export const wazaifDemandBlogContent: Record<string, { style: string; content: s
           <h2 id="mistakes">Common mistakes that empty a good practice</h2>
           <ul>
             <li><strong>Collecting lists, living none:</strong> five apps of adhkar, zero consistency</li>
-            <li><strong>Arabic without meaning:</strong> tongue moves, heart is absent — learn English sense too</li>
-            <li><strong>Pronunciation neglect:</strong> especially for children — a live tutor helps: <a href="/online-quran-classes-for-kids">kids classes</a></li>
+            <li><strong>Arabic without meaning:</strong> the tongue moves while the heart is absent, so learn the meaning too</li>
+            <li><strong>Pronunciation neglect:</strong> above all for children. A live tutor helps: <a href="/online-quran-classes-for-kids">kids classes</a></li>
             <li><strong>Dua without means:</strong> asking for a job while never applying</li>
-            <li><strong>Despair on day four:</strong> answers come as yes, wait, or something better — not always on your calendar</li>
+            <li><strong>Despair on day four:</strong> the answer may be yes, wait, or something better, and it may not come when you expect</li>
           </ul>
 
           <h2 id="how">How to keep a simple daily wazifa</h2>
           <ol>
             <li>Choose <em>one</em> short authentic set (e.g. after Fajr adhkar)</li>
             <li>Understand the English meaning</li>
-            <li>Keep pronunciation correct — especially for kids</li>
+            <li>Keep pronunciation correct, above all for children</li>
             <li>Pair with lawful effort and good character</li>
             <li>Make personal dua in your language after the Arabic</li>
             <li>Review weekly: what stuck? what was too heavy?</li>
           </ol>
-          <p>Parents: teach children short pieces — <a href="/blog/duas-for-kids-to-memorize">duas for kids</a> · <a href="/online-quran-classes-for-kids">kids classes</a>. Adults returning to practice can start gently with a <a href="/learn-quran-online">learn Quran online</a> trial.</p>
+          <p>Parents: teach children short pieces from <a href="/blog/duas-for-kids-to-memorize">duas for kids</a> · <a href="/online-quran-classes-for-kids">kids classes</a>. Adults returning to practice can start gently with a <a href="/learn-quran-online">learn Quran online</a> trial.</p>
 
           <p><strong>The most reliable daily practice is the Quran itself, recited correctly.</strong> If you want a structured routine rather than a list of wazaif, consider <a href="/learn-tajweed-online">one-to-one Tajweed lessons</a>, or memorising surahs step by step with an <a href="/hifz-quran-online">online Hifz teacher</a>.</p>
           <h2 id="faq">FAQ</h2>
@@ -169,10 +118,10 @@ export const wazaifDemandBlogContent: Record<string, { style: string; content: s
             <p>Consistent dhikr and dua from Quran and Sunnah are encouraged. Invented formulas with guaranteed outcomes are not a substitute for authentic worship.</p>
           </details>
           <details class="faq-acc"><summary>What is the best wazifa for rizq?<span>+</span></summary>
-            <p>Stick to authentic rizq duas, gratitude, charity when able, and lawful work — see <a href="/blog/dua-for-rizq-arabic-english">dua for rizq</a>. There is no secret paid shortcut.</p>
+            <p>Stick to authentic rizq duas, gratitude, charity when able, and lawful work. See <a href="/blog/dua-for-rizq-arabic-english">dua for rizq</a>. No one can sell you a shortcut.</p>
           </details>
           <details class="faq-acc"><summary>Can I make a wazifa in English?<span>+</span></summary>
-            <p>Yes — ask Allah in any language. Learning Arabic prophetic wording is rewarding when taught correctly.</p>
+            <p>Yes. You can ask Allah in any language. Learning Arabic prophetic wording is rewarding when taught correctly.</p>
           </details>
           <details class="faq-acc"><summary>How long should a wazifa be?<span>+</span></summary>
             <p>Consistency beats length. A few authentic lines every day are better than a huge list abandoned after three days.</p>
@@ -183,12 +132,12 @@ export const wazaifDemandBlogContent: Record<string, { style: string; content: s
           <details class="faq-acc"><summary>Does a missed day cancel everything?<span>+</span></summary>
             <p>No. Return without despair. Habit continuity matters more than perfection theatre.</p>
           </details>
-          <p>The best wazifa is one Allah loves: sincere, authentic, and lived — not a viral promise with a price tag.</p>`,
+          <p>Choose words that are authentic, say them sincerely and keep to them. Avoid any wazifa sold with a promise or a price.</p>`,
   },
 
   "adhkar-after-salah-arabic-english": {
     style: S,
-    content: `<p><strong>Adhkar after salah</strong> are among the most searched daily Islamic practices — short remembrances the Prophet ﷺ taught after finishing prayer. They take a few minutes and protect the heart from rushing away empty after salah. This guide gives Arabic, transliteration, English, a practical order, and tips for families who forget under busy schedules.</p>
+    content: `<p>If you often leave the prayer mat in a hurry, choose one remembrance to learn after salah. Read the Arabic with its meaning and practise it after one prayer today. Add another when you can recall the first without looking.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> After salam, a common Sunnah set includes <strong>Astaghfirullah</strong> (3×), <strong>Allahumma anta as-salam…</strong>, then <strong>Subhanallah</strong> 33, <strong>Alhamdulillah</strong> 33, <strong>Allahu Akbar</strong> 33 (or 34 to complete 100), plus Ayatul Kursi and the Mu‘awwidhat. Teach kids the short forms with a <a href="/online-quran-classes-for-kids">kids trial</a>.
@@ -308,17 +257,7 @@ export const wazaifDemandBlogContent: Record<string, { style: string; content: s
   <strong>Quick Answer:</strong> The <strong>Hasbunallahu wa nimal wakeel meaning</strong> in English is "Allah is sufficient for us, and He is the best Disposer of affairs" (Arabic: <em>حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ</em>, transliteration: <em>Ḥasbunallāhu wa niʿmal-wakīl</em>). Recite it from Surah Aal Imran (3:173) during anxiety or hardship, placing full reliance on Allah.
 </div>
 
-<div class="key-takeaways">
-  <h2>Key Takeaways</h2>
-  <ul>
-    <li>Found in Surah Aal Imran (3:173) as the believers' response to intimidating news.</li>
-    <li>Proclaims unwavering tawakkul: that Allah's guardianship is completely sufficient.</li>
-    <li>Coupled with taking lawful practical action, not passivity or superstition.</li>
-    <li>Taught in NoorPath Academy's Quran memorization and Islamic studies programs.</li>
-  </ul>
-</div>
-
-<p><strong>Hasbunallahu wa ni‘mal wakeel</strong> is one of the most searched Islamic phrases in hardship — said when fear, pressure, or injustice rises. It is Quranic trust: Allah is enough, and He is the best Disposer of affairs. At NoorPath Academy, we teach students how to recite Quranic verses with authentic Tajweed through our <a href="/courses/noorani-qaida-online">Noorani Qaida online course</a> and <a href="/courses/tajweed-classes-online">Tajweed classes online</a>.</p>
+<p><strong>Hasbunallahu wa ni‘mal wakeel</strong> expresses trust in Allah when you face something frightening. The opening words mean that Allah is enough for us. Read the phrase in its Quranic context below, then try explaining its meaning in your own words.</p>
 
           <div class="toc">
             <strong>In this guide</strong>
@@ -390,11 +329,6 @@ export const wazaifDemandBlogContent: Record<string, { style: string; content: s
             <li>Expecting instant worldly revenge as proof of acceptance</li>
           </ul>
 
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Hasbunallahu wa ni'mal wakeel (Surah Aal Imran 3:173) means 'Allah is sufficient for us, and He is the best Disposer of affairs.' Recite this powerful declaration during hardship and anxiety, placing complete trust in Allah while taking lawful practical action.</p>
-          </div>
-
           <p><strong>Want to recite this dua — and the Quran — correctly?</strong> Pronunciation is easiest to fix with a live teacher. You can <a href="/learn-tajweed-online">learn Tajweed online one-to-one</a>, or start from the Arabic letters with <a href="/online-quran-classes-for-adults">online Quran classes for adults</a>.</p>
           <h2 id="faq">Frequently asked questions about Hasbunallahu wa nimal wakeel</h2>
           <details class="faq-acc"><summary>What does Hasbunallahu wa nimal wakeel mean?<span>+</span></summary>
@@ -422,7 +356,7 @@ export const wazaifDemandBlogContent: Record<string, { style: string; content: s
 
   "la-hawla-wa-la-quwwata-illallah-meaning": {
     style: S,
-    content: `<p><strong>La hawla wa la quwwata illa billah</strong> is a high-volume Islamic search — a treasure from Paradise in prophetic teaching. It is said when facing difficulty, weakness, or change you cannot force alone. Below: Arabic, meaning, when to say it, longer form, and honest limits versus fake “wazifa counts.”</p>
+    content: `<p><strong>La hawla wa la quwwata illa billah</strong> means there is no power or strength except through Allah. When something feels beyond your control, pause on the last words, <em>illa billah</em>, and remember where help comes from.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> <strong>La hawla wa la quwwata illa billah</strong> means <strong>“There is no might nor power except with Allah.”</strong> It is from the treasures of Paradise (Bukhari &amp; Muslim). Say it in hardship, when leaving home, and when you feel powerless — then keep making effort.
@@ -530,7 +464,7 @@ export const wazaifDemandBlogContent: Record<string, { style: string; content: s
 
   "dua-for-hajat-arabic-english": {
     style: S,
-    content: `<p>A <strong>dua for hajat</strong> (حاجة) is a dua for a need — marriage, job, healing, debt relief, visa, guidance, or a family matter. High search volume often mixes Salat al-Hajah practices with unverified “instant need” wazaif. This guide stays with clear, usable prophetic and Quranic paths, plus adab and honesty about delays.</p>
+    content: `<p><em>Hajat</em> means a need. It might be work, relief from debt or a family difficulty that you find hard to put into words. You can ask Allah for that specific need in your own words. No fixed repetition count can promise a deadline for an answer.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Ask Allah with humility any time — in sujood, after adhan, in the last third of the night. Use Quranic duas like <strong>Rabbana atina…</strong> (2:201) and prophetic asks for ease. Some schools teach a voluntary prayer for need (Salat al-Hajah); follow a reliable local scholar for the exact method. Soft bridge: <a href="/free-quran-classes-online">free trial</a> to learn Arabic dua correctly.
@@ -650,7 +584,7 @@ export const wazaifDemandBlogContent: Record<string, { style: string; content: s
 
   "istikhara-for-marriage-step-by-step": {
     style: S,
-    content: `<p><strong>Istikhara for marriage</strong> is one of the highest-intent spiritual searches for Muslim families. This guide walks the Sunnah method step by step — without dream superstition or paid “istikhara services” that invent answers. Use it when a real proposal or person is before you, after basic information and counsel.</p>
+    content: `<p>If you are considering a proposal, what is still unclear? Ask about the matters you can investigate, seek advice from people you trust and pray Istikhara as you weigh your decision.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Pray two rak‘ahs of voluntary prayer, then recite the authentic Istikhara dua, naming the proposal/person at “hadhal-amr.” Guidance often appears as ease or difficulty — not necessarily a dream. Full dua text also in <a href="/blog/dua-e-istikhara">dua e Istikhara</a>.

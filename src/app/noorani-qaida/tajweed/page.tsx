@@ -1,3 +1,4 @@
+import ReadingPractice from "@/components/noorani-qaida/ReadingPractice";
 import type { Metadata } from "next";
 import { AlertCircle } from "lucide-react";
 import { QAIDA_BASE_PATH, QAIDA_TAJWEED_TOPICS } from "@/data/noorani-qaida";
@@ -49,7 +50,6 @@ const FAQS = [
 export const metadata: Metadata = {
   title: { absolute: `${TITLE} | NoorPath` },
   description: DESCRIPTION,
-  keywords: QAIDA_TAJWEED_TOPICS.flatMap((topic) => topic.keywords.slice(0, 2)),
   alternates: { canonical: URL },
   openGraph: {
     title: TITLE,
@@ -195,6 +195,7 @@ export default function NooraniQaidaTajweedBasicsPage() {
 
               <h3 style={{ marginTop: "1.5rem" }}>How to practise {topic.title}</h3>
               <QaidaPracticeSteps steps={topic.practiceSteps} />
+              <ReadingPractice slug={topic.slug} />
 
               <div className="qaida-note-grid" style={{ marginTop: "1.25rem" }}>
                 <QaidaCallout title="Common mistake" tone="gold">

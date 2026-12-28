@@ -34,6 +34,7 @@ export const courses: Course[] = [
     metaTitle: "Noorani Qaida Online Classes with a Live Teacher | NoorPath",
     metaDescription: "One-to-one Noorani Qaida classes online for children aged 4+ and adult beginners. Follow the 11-module path with a live teacher. 3 free trial sessions.",
     extraSections: [
+      { heading: "Can your child recognise a letter without the chart?", body: "Write three letters on separate cards. Ask your child to find baa, shuffle them and ask again. If they lose it after the shuffle, show them the single dot below and practise the same three tomorrow." },
       {
         heading: "Who This Course Is For",
         body: "Children from age 4 who are starting the Arabic letters, older children who learned some Qaida but need their sounds corrected, and adults who never learned to read the Quran. No Arabic background is needed.",
@@ -66,6 +67,7 @@ export const courses: Course[] = [
   {
     slug: "tajweed-classes-online",
     extraSections: [
+      { heading: "Can I hear the correction on a new line?", body: "If the teacher corrected the length of a vowel, ask them to mark a second example on the page. Read both at your normal pace. At the next lesson, try the second example before the teacher demonstrates it." },
       { heading: "When Is a Learner Ready for Tajweed?", body: "When they can join letters and read a short verse without stopping at every word. If letters or vowel marks still cause guessing, a few weeks back in Noorani Qaida saves time later. The tutor checks this by listening to a short passage in the trial." },
       { heading: "How One Rule Is Taught", body: "The tutor recites a verse, the learner repeats it, and then they name what changed. Take Noon Sakinah: the learner first hears the difference between a clear noon and a hidden one, finds more examples on the same page, and only then learns the name of the rule. The next lesson starts by reading those verses again." },
       { heading: "Practice Between Lessons", body: "Choose three lines, not three pages. Read them slowly once, listen to a reciter you trust, then read them again and mark any place that sounded different. Bring those marks to the next lesson." },
@@ -93,6 +95,7 @@ export const courses: Course[] = [
   {
     slug: "hifz-program-online",
     extraSections: [
+      { heading: "What to write in a revision notebook", body: "Try one entry like this. “Monday, verses 1–4. Needed help to start verse 3. Tuesday, practise the end of verse 2 together with the start of verse 3 before adding new lines.” Bring the entry back to your tutor." },
       { heading: "The Three Parts of a Hifz Lesson", body: "Many teachers use three parts: Sabaq is the new portion, Sabqi is what was memorised recently, and Manzil is older memorisation. A learner who only adds new verses soon loses old ones, so the tutor hears revision before giving anything new." },
       { heading: "How Much to Memorise Each Day", body: "Start with an amount the learner can repeat the next morning without looking. For some children that is one line. The tutor raises it when revision stays strong and lowers it during exams, travel or illness." },
       { heading: "What Parents Do at Home", body: "You do not need to know Arabic to help. Keep the same time each day, use the same printed Mushaf so the page layout stays familiar, and listen while your child recites. If they stop, let them try before you show the page." },
@@ -120,14 +123,15 @@ export const courses: Course[] = [
   {
     slug: "quran-classes-for-kids",
     extraSections: [
+      { heading: "When a child always starts at the top", body: "Cover the first line of a page your child knows well. Let them choose a word further down and read just that word. If they need to recite from the top, tell the tutor so you can practise reading and recall separately." },
       { heading: "Choosing the Right Starting Point", body: "A child who knows no letters starts with Noorani Qaida. A child who reads slowly but correctly can move to short surahs. A child who reads fast with mistakes usually needs to slow down before going further. The trial is used to find out which of these fits." },
       { heading: "What a Lesson Looks Like for a Young Child", body: "It opens with something the child already knows, moves to one new sound or line, and ends with a short reading they can repeat to a parent. For younger children, small changes of activity matter more than a longer lesson." },
       { heading: "When a Child Loses Interest", body: "Tell the tutor early. The usual causes are a lesson at a tired time of day, work that is too hard, or no practice between lessons. Each has a simple fix, and it is better to change one thing than to stop." },
     ],
     icon: "🌙",
-    title: "Quran Classes for Kids",
+    title: "Kids Quran Course with Duas and Islamic Manners",
     shortTitle: "Kids Quran Classes",
-    desc: "Our All-in-One kids programme — Noorani Qaida, daily duas, Hadith, and Islamic values all in one fun weekly session.",
+    desc: "Combine reading practice with a daily dua, a short hadith and a chance to use what your child learned at home.",
     fullDesc: "Designed for children aged 4–12, Kids Quran Classes can blend Noorani Qaida or Quran recitation with daily duas, short Hadith, and Islamic character topics. Lesson content is adjusted to the child's current level and agreed course goals.",
     features: ["Noorani Qaida or Quran recitation", "Selected daily duas", "Short Hadith for character building", "Islamic manners and values", "Parent communication through official channels"],
     level: "Beginner",
@@ -146,6 +150,7 @@ export const courses: Course[] = [
   {
     slug: "arabic-language-online",
     extraSections: [
+      { heading: "A first pattern to try at home", body: "Compare كِتَابِي (my book) and قَلَمِي (my pen). Point to the ending the words share. Ask your tutor to demonstrate the sound, then try saying which item belongs to you while holding it up." },
       { heading: "Quran Reading or Arabic Language?", body: "They are different goals. Quran reading teaches you to recite the text correctly. Arabic language teaches you what words mean and how sentences are built. Many learners can recite well and understand little, and that is when this course helps." },
       { heading: "Where Beginners Start", body: "With the letters if you cannot read yet. Otherwise you start with common words, simple nominal sentences, and the way one root gives several related words. For example, kitab (book), katib (writer) and maktab (office) share the letters k-t-b." },
       { heading: "Choosing Your Focus", body: "Tell the tutor whether you want to understand words in prayer and the Quran, or hold a simple conversation. The vocabulary and exercises are different, so one clear goal for the first few months works better than both at once." },
@@ -171,6 +176,7 @@ export const courses: Course[] = [
   {
     slug: "islamic-studies-online",
     extraSections: [
+      { heading: "What would you do with a borrowed pencil?", body: "Imagine a classmate lends you a pencil and you find it in your bag after school. Ask your child what they could do the next morning. Use their answer to talk about looking after something entrusted to you." },
       { heading: "How Topics Are Matched to Age", body: "Young children learn through stories, daily manners and the steps of wudu and salah. Older children can discuss reasons and ask harder questions. Adults and new Muslims often begin with what they need for daily worship." },
       { heading: "Differences Between Schools of Thought", body: "Families follow different schools, and details of prayer can differ. Tell the tutor which practice your family follows so your child is not confused. For personal rulings, ask a qualified scholar you trust." },
       { heading: "Bringing the Lesson Home", body: "Pick one small action from each lesson, such as saying salam first or preparing for prayer on time. Ask your child to teach it to someone at home. It shows you what they understood." },
@@ -196,6 +202,7 @@ export const courses: Course[] = [
   {
     slug: "daily-duas-for-kids",
     extraSections: [
+      { heading: "A reminder for the dinner table", body: "Draw a small plate on a card and leave it beside a place setting. Before eating, see whether the picture reminds your child to say Bismillah. After a few meals turn the card over and see if the routine is familiar." },
       { heading: "Start with Duas Your Child Will Use Today", body: "Begin with short duas tied to things that already happen: before eating, before sleeping, entering the house and leaving it. A dua said at the right moment each day is remembered without a separate revision session." },
       { heading: "How One Dua Is Taught", body: "The tutor says it in short pieces and the child repeats each one. Pieces are joined only when each is clear. The child then learns the meaning in one simple sentence and when to say it. Arabic comes first, and transliteration is only a support." },
       { heading: "A Simple Home Plan", body: "Work on one new dua at a time. Put a small card where it is used, such as the dining table or the front door. When your child says it without a reminder for several days, add the next one." },

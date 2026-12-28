@@ -28,7 +28,7 @@ const S = `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151
 export const decisionGuideBlogContent: Record<string, { style: string; content: string }> = {
   "questions-to-ask-before-booking-a-quran-tutor": {
     style: S,
-    content: `<p>Parents searching <strong>questions to ask before booking a Quran tutor</strong> are usually one trial away from paying — and one vague sales call away from regret. Use this checklist in the trial and before enrolment. Clear answers beat glossy claims.</p>
+    content: `<p>Ask a prospective tutor, “If my child makes the same mistake three times, what would you try next?” Then listen during the trial. A useful answer is something you can watch the teacher do, such as slowing down a sound and letting your child try it in a new word.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Ask about <em>this</em> tutor’s relevant credentials, placement method, lesson length, make-up rules, safeguarding, language, and exact USD plan inclusions — then test teaching fit in a free <a href="/free-quran-classes-online">${TRIAL.durationMinutes}-minute trial</a>. Also read <a href="/blog/how-to-choose-online-quran-teacher">how to choose an online Quran teacher</a>.

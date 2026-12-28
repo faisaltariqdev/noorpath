@@ -1,3 +1,4 @@
+import FamilyEstimate from "@/components/pricing/FamilyEstimate";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CheckCircle } from "lucide-react";
@@ -27,19 +28,19 @@ export const revalidate = false;
 
 export const metadata: Metadata = {
   title: {
-    absolute: `Online Quran Class Fees & Pricing — From $${PRICING_PLANS[0].monthlyPriceUsd}/Month | NoorPath`,
+    absolute: `Online Quran Class Fees from $${PRICING_PLANS[0].monthlyPriceUsd}/month | NoorPath`,
   },
   description: `Transparent pricing: $${PRICING_PLANS[0].monthlyPriceUsd}, $${PRICING_PLANS[1].monthlyPriceUsd} & $${PRICING_PLANS[2].monthlyPriceUsd} monthly plans. Sibling discounts ${FAMILY_DISCOUNTS[0].discountPercent}%–${FAMILY_DISCOUNTS[FAMILY_DISCOUNTS.length - 1].discountPercent}%, ${REFUND_WINDOW_DAYS}-day refund after first class. ${TRIAL_OFFER}, no credit card.`,
   alternates: { canonical: "https://www.noorpath.online/pricing" },
   openGraph: {
-    title: `Online Quran Class Fees & Pricing — From $${PRICING_PLANS[0].monthlyPriceUsd}/Month | NoorPath`,
+    title: `Online Quran Class Fees from $${PRICING_PLANS[0].monthlyPriceUsd}/month | NoorPath`,
     description: `Transparent pricing: $${PRICING_PLANS[0].monthlyPriceUsd}, $${PRICING_PLANS[1].monthlyPriceUsd} & $${PRICING_PLANS[2].monthlyPriceUsd} monthly plans. Sibling discounts ${FAMILY_DISCOUNTS[0].discountPercent}%–${FAMILY_DISCOUNTS[FAMILY_DISCOUNTS.length - 1].discountPercent}%, ${REFUND_WINDOW_DAYS}-day refund after first class. ${TRIAL_OFFER}, no credit card.`,
     url: "https://www.noorpath.online/pricing",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Online Quran Class Pricing — NoorPath Academy" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: `Online Quran Class Fees & Pricing — From $${PRICING_PLANS[0].monthlyPriceUsd}/Month | NoorPath`,
+    title: `Online Quran Class Fees from $${PRICING_PLANS[0].monthlyPriceUsd}/month | NoorPath`,
     description: `Transparent pricing: $${PRICING_PLANS[0].monthlyPriceUsd}, $${PRICING_PLANS[1].monthlyPriceUsd} & $${PRICING_PLANS[2].monthlyPriceUsd} monthly plans. Sibling discounts ${FAMILY_DISCOUNTS[0].discountPercent}%–${FAMILY_DISCOUNTS[FAMILY_DISCOUNTS.length - 1].discountPercent}%, ${REFUND_WINDOW_DAYS}-day refund after first class. ${TRIAL_OFFER}, no credit card.`,
     images: ["/og-image.png"],
   },
@@ -138,7 +139,7 @@ export default function PricingPage() {
             <span style={{ color: "rgba(255,255,255,.6)", fontSize: ".85rem" }}>Pricing</span>
           </nav>
           <h1>Online Quran Class Fees and Pricing</h1>
-          <p>No hidden fees. No long-term contracts. Family discounts for multiple siblings. Start with {TRIAL_OFFER}.</p>
+          <p>Compare the time and cost of each plan. Use the <a href="#family-price" style={{ color: "var(--gold-lt)", textDecoration: "underline" }}>family calculator</a> to estimate fees for siblings.</p>
         </div>
       </div>
 
@@ -202,7 +203,7 @@ export default function PricingPage() {
           <TripleGuaranteeBadge />
 
           {/* Family discount */}
-          <div className="px-5 py-8 sm:px-9" style={{ background: "var(--ivory)", border: "1px solid var(--border)", borderRadius: 20, textAlign: "center", marginBottom: 48 }}>
+          <div id="family-price" className="px-5 py-8 sm:px-9 scroll-mt-24" style={{ background: "var(--ivory)", border: "1px solid var(--border)", borderRadius: 20, textAlign: "center", marginBottom: 48 }}>
             <h2 style={{ fontFamily: "'Playfair Display',serif", fontSize: "1.5rem", color: "var(--charcoal)", marginBottom: 12 }}>👨‍👩‍👧‍👦 Family Sibling Discount</h2>
             <p style={{ color: "var(--muted)", maxWidth: 560, margin: "0 auto 20px" }}>Enroll multiple children from the same family and save on every sibling.</p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -213,6 +214,7 @@ export default function PricingPage() {
                 </div>
               ))}
             </div>
+            <FamilyEstimate />
           </div>
 
           {/* Madrasah vs Online Comparison */}

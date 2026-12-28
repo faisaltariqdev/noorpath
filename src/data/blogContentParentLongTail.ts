@@ -30,7 +30,7 @@ const S = `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151
 export const parentLongTailBlogContent: Record<string, { style: string; content: string }> = {
   "how-long-does-noorani-qaida-take": {
     style: S,
-    content: `<p>Parents searching <strong>how long does Noorani Qaida take</strong> usually want a realistic timeline — not a sales promise. The honest answer: most children finish a solid Qaida foundation in <strong>about 3–9 months</strong>, depending on age, lesson frequency, and short daily practice at home. Rushing the book to “finish faster” often creates weak letters that take longer to fix later.</p>
+    content: `<p>How long will your child need for Noorani Qaida? A page count can be misleading. A child who recognises the alphabet may spend several lessons learning to join two sounds. Ask the teacher to save a line from this week and compare it with a new line using the same signs in a fortnight.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> With 2–3 live lessons per week and 10–15 minutes of home practice on most days, many children ages 5–8 complete Noorani Qaida in <strong>4–8 months</strong>. Younger learners (4–5) may need 8–12 months. Adults and older kids with strong focus often finish sooner. Mastery of sounds matters more than the calendar date.
@@ -122,7 +122,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
 
   "parents-dont-speak-arabic-child-learn-quran": {
     style: S,
-    content: `<p>Thousands of Muslim parents ask: <strong>can my child learn Quran if I don’t speak Arabic?</strong> Yes. You do not need to be a Qari or Arabic speaker to raise a child who reads the Quran correctly. What you need is a clear role: you manage routine, encouragement, and accountability — a qualified tutor manages pronunciation and correction.</p>
+    content: `<p>You can help your child practise even if you cannot read Arabic. Before the lesson ends, ask the tutor to point to the exact line, read it once and explain what your child should listen for. At home, let your child show you where to start and where to stop. Save any sounds you are unsure about for the teacher.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Non-Arabic-speaking parents succeed every day by booking a live tutor for sounds, keeping a short home practice slot, and tracking progress without pretending to “teach Tajweed.” Your job is consistency; the teacher’s job is accuracy.
@@ -258,7 +258,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
 
   "child-wont-sit-for-quran-class": {
     style: S,
-    content: `<p>If your search history looks like <strong>my child won’t sit for Quran class</strong>, you are not alone — and it does not mean your child “doesn’t like Islam.” It usually means the lesson length, timing, energy level, or teaching style does not match a young brain yet. The fix is almost always structure and kindness, not pressure.</p>
+    content: `<p>When your child leaves the chair, notice what happened just before. Was the tutor still explaining, did the text get smaller, or had your child just made a mistake? Next time, change one thing. For example, ask the tutor to let your child point to a letter before asking them to read aloud.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Shorten the session (often 15–20 minutes for ages 4–6), pick a high-energy time of day, use one clear goal, end before the child melts down, and choose a patient 1-on-1 tutor. Consistency of short wins beats long battles.
@@ -327,7 +327,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
 
   "quran-practice-routine-at-home-kids": {
     style: S,
-    content: `<p>Live class alone is not enough. Parents who build a simple <strong>Quran practice routine at home for kids</strong> see steadier progress, calmer lessons, and fewer “we forgot everything” restarts after school holidays. The routine does not need to be long — it needs to be predictable.</p>
+    content: `<p>Keep the book open at the last line the teacher marked. After a familiar daily activity, have your child read one easy word, try the tricky one and finish with a word they enjoy. On a busy evening, the easy word alone is a way to keep the habit going.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Aim for <strong>10–15 minutes</strong> on most days: 2 minutes warm-up, 6–8 minutes reading/revision the tutor assigned, 2 minutes praise and packing away. Same time, same place, same short checklist.
@@ -386,7 +386,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
 
   "hard-arabic-letters-for-kids-makharij": {
     style: S,
-    content: `<p>Parents often notice their child can “read” a page but still mixes up sounds. Searching <strong>hard Arabic letters for kids</strong> or <strong>makharij for children</strong> usually means: which letters need extra patience, how to hear the difference, and when to get a teacher involved. This guide is a parent map — not a substitute for live correction.</p>
+    content: `<p>If two Arabic letters sound the same when your child reads, ask the teacher to say one while your child points to it. Can they hear the difference? If they can, ask for a close demonstration of how to make the sound. If they cannot, begin with listening.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> The letters that most non-Arabic-speaking children struggle with are often <strong>ع ح خ غ ق ص ض ط ظ</strong> (and sometimes ث ذ ظ). Fix them early with short, repeated drills and a tutor who can hear the difference — do not wait until Hifz.
@@ -447,15 +447,15 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
 
   "when-child-ready-qaida-to-quran": {
     style: S,
-    content: `<p>Parents searching <strong>when is my child ready to move from Noorani Qaida to Quran</strong> usually feel two things at once: pride that the booklet is nearly finished, and fear of opening the mushaf too early. That anxiety is useful. Jumping into full Quran pages before letters and joins are stable is one of the most common reasons children freeze, guess, or quietly dislike reading.</p>
+    content: `<p>Your child has reached the last page of the Qaida. Before putting it away, ask the teacher to open the Quran at a short passage your child has never memorised. Watch what happens when the print changes and the coloured hints disappear.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Move to the mushaf when your child can read an <em>unfamiliar</em> Qaida line slowly and accurately — not only memorised examples — with reliable short vowels, basic joining, and fewer repeated letter mix-ups. The tutor’s readiness check matters more than the last page number in the booklet.
           </div>
 
-          <h2 id="why-this-search-matters">Why this search has high intent</h2>
-          <p>This is a decision moment. Families are not browsing vaguely; they are choosing the next paid stage of learning. Getting the transition right protects months of Qaida work. Getting it wrong creates “we finished the book” status with weak reading that needs repair later.</p>
-          <p>If you are still early in foundations, start with the <a href="/courses/noorani-qaida-online">Noorani Qaida online course overview</a> and the interactive practice hub at <a href="/noorani-qaida">/noorani-qaida</a>. If your child is already near the end, use the checklist below before celebrating a mushaf start date.</p>
+          <h2 id="why-this-search-matters">Can they read a word out of order?</h2>
+          <p>A reader may remember a whole row by its rhythm. Cover the row, uncover one word and give your child time to work it out. If they need to start at the beginning every time, practise picking out words in a different order before moving to a full page.</p>
+          <p>If you are still early in foundations, start with the <a href="/courses/noorani-qaida-online">Noorani Qaida online course overview</a> and the <a href="/noorani-qaida">interactive Qaida exercises</a>. If your child is already near the end, use the checklist below before celebrating a mushaf start date.</p>
 
           <h2 id="readiness-checklist">The readiness checklist (use with a tutor)</h2>
           <table class="np-table">
@@ -536,7 +536,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
 
   "dua-before-school-for-kids": {
     style: S,
-    content: `<p>Parents searching for a <strong>dua before school for kids</strong> usually want something short, authentic, and doable on a busy morning — not a long list that never gets used. School days are noisy: bags, breakfast, shoes, and the clock. A two-minute Sunnah habit before leaving home can still fill the child’s day with protection, trust in Allah, and a calmer heart.</p>
+    content: `<p>Choose one short dua for the trip to school. Talk about its meaning the night before, then let your child lead in the morning if they want to.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Teach your child the Sunnah dua for leaving the house, add <em>Rabbi zidni ilma</em> for knowledge, and keep one short personal dua in their own words. Consistency beats length. Arabic + simple English meaning helps children understand what they are asking Allah for.
@@ -641,7 +641,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
 
   "interactive-noorani-qaida-kids-studio": {
     style: S,
-    content: `<p>Parents searching for <strong>interactive Noorani Qaida for kids</strong> are rarely starting from zero. Many already have a child who knows Arabic letter <em>sounds</em> — Alif, Ba, Ta — and maybe a short surah from memory. What they need next is not another slow, repetitive drill that kills interest. They need a pace that matches the child: playful, fast enough to feel like progress, careful enough that joined letters and vowels are learned correctly.</p>
+    content: `<p>Open one exercise and see what happens when the same letter appears in a different position. A child who remembers the order of a game may still need help recognising the actual letter.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Interactive Noorani Qaida (Kids Studio style) works best when letter sounds are already familiar, attention is short, and the child needs variety — games, short wins, live 1-on-1 correction — before moving into letter joining and words. Foundations stay; boredom goes.
@@ -761,7 +761,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
 
   "islamic-knowledge-for-kids-stories-hadith": {
     style: S,
-    content: `<p>Parents searching for <strong>Islamic knowledge for kids</strong> usually want more than another worksheet. They want their child to love Allah, know who the Prophet ﷺ is, practice manners, and feel Islam as a living story — not a list of rules. Reading skill (Qaida / Quran) matters. So does the heart: aqeedah at a child’s level, prophets’ stories, child-friendly hadith, and character.</p>
+    content: `<p>A useful first lesson can begin with a moment your child remembers. Did someone share a snack today? Ask what they could say to thank that person, tell a short story about kindness, then give them a chance to practise it tomorrow.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Build Islamic knowledge for ages 3–12 with short stories, one hadith habit at a time, daily manners, and interactive lessons — not heavy textbooks. Pair it with Quran reading so skill and iman grow together.
@@ -864,7 +864,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
 
   "quran-classes-for-autistic-kids": {
     style: S,
-    content: `<p>Parents asking <strong>how to teach Quran to an autistic child</strong> — or searching for <strong>Quran classes for autistic kids</strong> — are rarely looking for a louder classroom. They want a calm path: short sessions, predictable routines, a patient tutor, and progress that respects how their child processes sound, language, and social demand. This guide explains what autism-friendly online Quran learning can look like — without medical claims, and without pressure to “keep up” with cousins.</p>
+    content: `<p>Ask your child how they would like to begin. One learner may want to see a picture of each step before class. Another may prefer the tutor to start with a familiar recitation. Tell the teacher how your child usually asks for a break and agree how to respond.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Many autistic children learn Quran best in <strong>1-to-1 online sessions</strong> of about <strong>10–20 minutes</strong>, with a quiet setup, visual structure, and a tutor briefed on sensory needs. Goals should be connection and gentle skill — not speed.
@@ -1041,7 +1041,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
 
   "quran-classes-for-adhd-kids": {
     style: S,
-    content: `<p>Parents asking <strong>how to teach Quran to a child with ADHD</strong> — or searching for <strong>Quran classes for ADHD kids</strong> — usually already know the pattern: the child starts bright, then drifts, fidgets, argues, or shuts down when lessons feel long or repetitive. The fix is rarely “try harder.” It is better lesson design — shorter blocks, clearer targets, movement, and motivation that protects dignity.</p>
+    content: `<p>Try giving one instruction at a time. Instead of asking your child to find the page, read the line and repeat it, open the page together. Ask them to find one letter, then wait. Notice whether a shorter turn or a movement break helps before adding another task.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> ADHD-friendly online Quran classes often work best as <strong>15–20 minute</strong> focused 1-to-1 sessions, 3–4 times a week if possible, with a warm-up, one skill target, a movement reset, and a visible win before goodbye.
@@ -1215,7 +1215,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
 
   "muslim-homeschool-quran-curriculum": {
     style: S,
-    content: `<p>Parents building a <strong>Muslim homeschool Quran curriculum</strong> usually want two things at once: a clear weekly structure, and expert help for Arabic pronunciation they may not feel confident teaching alone. This guide gives age-banded schedules, a subject map (Qaida → reading → Tajweed → light Hifz / Islamic studies), and a practical way to plug in a live online tutor without burning out the family.</p>
+    content: `<p>For a homeschool record, draw three columns in a notebook. Write what your child read with help, what they read independently and what the tutor wants to hear again. After a week, pick one item from the first column to revisit.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Treat Quran as a daily anchor (often <strong>20–40 minutes total</strong> across live lesson + home practice for school-age kids), keep Islamic studies short and story-based, and use a live tutor for correction while parents own the routine and review.
@@ -1319,7 +1319,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
 
   "quran-learning-speech-delay-kids": {
     style: S,
-    content: `<p>Parents searching for <strong>Quran learning with speech delay</strong> usually carry two worries at once: “Will my child fall behind spiritually?” and “Will Arabic sounds frustrate them more?” The calm answer is that many children with speech delay can still build a loving, steady path to Quran — if goals stay realistic, practice stays short, and tutors collaborate with how the child actually communicates.</p>
+    content: `<p>A child can take part in a Quran lesson by listening, pointing or choosing between two cards. Show the tutor how your child usually communicates and decide together what a successful first turn might look like. Bring any questions about speech development to your child’s speech and language professional.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Start with comfort, listening, and a few clear sounds — not full-speed Qaida. Use short 1-to-1 sessions, celebrate effort, and never treat Quran class as speech therapy. Work alongside any speech-language support your child already has.
@@ -1472,7 +1472,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
 
   "online-summer-quran-camp-for-kids": {
     style: S,
-    content: `<p>Parents searching for an <strong>online summer Quran camp for kids</strong> want the holidays to feel useful — without turning July into another school term. A good online camp keeps energy playful, sessions short enough for summer brains, and progress real: letters, joining, short surahs, duas, and Islamic stories that children look forward to.</p>
+    content: `<p>Before signing up for a summer Quran camp, look at an ordinary Tuesday on the timetable. How much time will your child spend reading aloud? Who listens? If your family will be travelling for a week, ask what your child can pick up when they return.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Online summer Quran camps work best as a <strong>3–6 week</strong> intensive with <strong>3–5 short live lessons per week</strong>, a clear weekly theme, and lighter home practice. Book early for UK/US daytime slots while school is off.
@@ -1676,7 +1676,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
 
   "child-forgets-arabic-letters": {
     style: S,
-    content: `<p>Parents typing <strong>my child forgets Arabic letters</strong> are usually not starting from zero — they are stuck in a loop. Monday’s lesson looks fine; by Thursday the same letters have vanished. Panic says “restart the whole alphabet.” Better teaching says: review first, shrink new work, and rebuild memory with short spaced practice.</p>
+    content: `<p>If your child can sing the alphabet but forgets a letter on its own, take three familiar letters out of order. Ask them to find one, shuffle the cards, then ask again. Keep a note of which shapes get mixed up so the tutor can practise that pair.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Forgetting between classes is common. Pause new letters for a few days, run a <strong>7-day review recovery</strong>, use short daily drills (5–10 minutes), and ask the tutor to test recognition — not only memorised page order.
@@ -1914,17 +1914,9 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
   .faq-acc summary span { color: var(--emerald); margin-left: 12px; }
   .faq-acc p { padding: 16px 20px; margin: 0; color: #374151; font-size: .92rem; line-height: 1.75; border-top: 1px solid var(--border); }
   @media (max-width: 576px) { .np-table { font-size: .82rem; } .np-table th, .np-table td { padding: 8px 9px; } .arabic { font-size: 1.55rem; line-height: 2.3; } }`,
-    content: `<p>Surah Al-Fatiha is the first chapter of the Quran — and for most Muslim children, it is also the <strong>first surah they memorise for Salah</strong>. Parents look for a clear way to teach it because every unit of prayer depends on it, and a shaky start often becomes a lifelong habit that is harder to correct later.</p>
+    content: `<p class="answer-box">Teach Surah Al-Fatiha one verse at a time: let your child listen, then echo you, then recite with you. Most children need the most help joining the long seventh verse. All seven verses are below with transliteration, English and a ten-minute practice plan.</p>
 
-          <p>This guide is written for parents and home tutors who want more than a raw Arabic block. You will get the <strong>full Arabic text of Surah Al-Fatiha</strong> with transliteration and English meaning for each verse, a word-by-word breakdown of the opening verses, a practical step-by-step teaching method, and the mistakes families make most often when rushing memorisation.</p>
-
-          <p>If you want a deeper tafsir-focused overview after this teaching plan, see our companion guide to <a href="/blog/surah-al-fatiha-arabic-english">Surah Al-Fatiha in Arabic and English</a>. Here, the focus stays on how a child can learn it calmly, correctly, and with enough meaning to care about what they recite.</p>
-
-          <div class="highlight-box">
-            <strong>What this article covers:</strong> all 7 verses with transliteration and translation · word-by-word meaning for the first verses · why Al-Fatiha is taught first · a parent-ready teaching sequence · common mistakes · FAQs on age, timeline, and understanding vs memorising.
-          </div>
-
-          <h2 id="full-text">Surah Al-Fatiha — Arabic, transliteration &amp; English (verse by verse)</h2>
+          <h2 id="full-text">Surah Al-Fatiha in Arabic, transliteration and English</h2>
           <p>Recite slowly with your child. One verse at a time is enough for young learners. Listen first, then echo, then join.</p>
 
           <div class="verse-card">
@@ -1981,9 +1973,9 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
           </div>
 
           <h2 id="word-by-word">Word-by-word breakdown (first three verses)</h2>
-          <p>Children remember better when a few key words “light up” with meaning. You do not need a full Arabic grammar lesson — just enough vocabulary that the surah feels like a conversation with Allah, not a string of sounds.</p>
+          <p>A child remembers a verse more easily when they know what two or three of its words mean. You do not need to teach grammar. A few words per verse are enough.</p>
 
-          <h3>Verse 1 — Bismillah</h3>
+          <h3>Verse 1: Bismillah</h3>
           <table class="np-table">
             <tr><th>Arabic</th><th>Transliteration</th><th>Meaning</th></tr>
             <tr><td>بِسْمِ</td><td>Bismi</td><td>In the name of</td></tr>
@@ -1993,7 +1985,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
           </table>
           <p>Simple child line: <em>“We begin with Allah’s name because He is kind and merciful.”</em></p>
 
-          <h3>Verse 2 — Alhamdulillah</h3>
+          <h3>Verse 2: Alhamdulillah</h3>
           <table class="np-table">
             <tr><th>Arabic</th><th>Transliteration</th><th>Meaning</th></tr>
             <tr><td>الْحَمْدُ</td><td>Al-ḥamdu</td><td>All praise / thanks</td></tr>
@@ -2003,7 +1995,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
           </table>
           <p>Simple child line: <em>“All praise is for Allah, who looks after everything.”</em></p>
 
-          <h3>Verse 3 — Ar-Rahman Ar-Raheem</h3>
+          <h3>Verse 3: Ar-Rahman Ar-Raheem</h3>
           <table class="np-table">
             <tr><th>Arabic</th><th>Transliteration</th><th>Meaning</th></tr>
             <tr><td>الرَّحْمَٰنِ</td><td>Ar-Raḥmāni</td><td>the Most Gracious</td></tr>
@@ -2015,9 +2007,9 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
           <p>Al-Fatiha is taught first for spiritual and practical reasons that parents feel immediately once Salah begins.</p>
 
           <h3>It is required in daily Salah</h3>
-          <p>In every unit of prayer, Muslims recite Surah Al-Fatiha. Authentic reports describe the prayer as incomplete without it. That is why teachers treat Al-Fatiha as the foundation surah — not an optional “nice to know” chapter. A child who can stand for Salah needs this surah early and accurately.</p>
+          <p>In every unit of prayer, Muslims recite Surah Al-Fatiha. Authentic reports describe the prayer as incomplete without it. For that reason teachers start with Al-Fatiha. A child who can stand for Salah needs this surah early and accurately.</p>
 
-          <h3>It is called Umm al-Kitab — Mother of the Book</h3>
+          <h3>It is called Umm al-Kitab, the Mother of the Book</h3>
           <p>Al-Fatiha is widely known as <strong>Umm al-Kitab</strong> (Mother of the Book) and <strong>Umm al-Quran</strong> (Mother of the Quran). Classical explanations describe it as a summary of the Quran’s core themes: praise of Allah, His mercy, accountability, worship, seeking help, and asking for guidance on the straight path. Teaching it first gives a child a complete “mini map” of faith inside seven verses.</p>
 
           <h3>It is short enough to succeed early</h3>
@@ -2048,7 +2040,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
             </li>
             <li>
               <strong>Use a visual track for progress.</strong>
-              Seven boxes, stickers, or beads — one per verse — help children see progress. Celebrate finishing a verse, not only finishing the whole surah.
+              Seven boxes, stickers or beads, one for each verse, let a child see how far they have come. Celebrate finishing a verse, not only finishing the whole surah.
             </li>
             <li>
               <strong>Practise inside a real prayer context.</strong>
@@ -2067,7 +2059,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
               Ten focused minutes most days usually beats one long weekend drill. End while the child still feels successful.
             </li>
             <li>
-              <strong>Record a calm model — then compare weekly.</strong>
+              <strong>Record your child once a week and compare.</strong>
               A quiet phone recording of a correct recitation (yours or a teacher’s) gives a stable reference. Once a week, listen together and note one improvement target only.
             </li>
           </ol>
@@ -2084,7 +2076,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
             </li>
             <li>
               <strong>Accepting “close enough” pronunciation forever.</strong>
-              Approximate sounds feel fine until a teacher later has to unteach habits. Correct gently early — especially throat and heavy letters.
+              Approximate sounds feel fine until a teacher later has to unteach habits. Correct early and gently, above all the throat letters and heavy letters.
             </li>
             <li>
               <strong>Using only transliteration with no Arabic script exposure.</strong>
@@ -2100,7 +2092,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
             </li>
             <li>
               <strong>No live listening feedback.</strong>
-              Apps and videos help exposure, but they cannot always catch a child’s private mix-ups. If home teaching stalls on the same ayah for weeks, a short live check with a kids tutor can reset direction without turning the home into a battleground — especially when you want Tajweed-aware listening feedback early.
+              Apps and videos help exposure, but they cannot always catch a child’s private mix-ups. If home teaching stalls on the same ayah for weeks, a short live check with a kids tutor can reset direction without turning practice into an argument, especially when you want Tajweed-aware listening feedback early.
             </li>
           </ul>
 
@@ -2112,40 +2104,40 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
             <li><strong>Minute 3–5:</strong> Review yesterday’s verse three times: listen → echo → together.</li>
             <li><strong>Minute 6–8:</strong> Add today’s new phrase only. Stop while it still feels easy.</li>
             <li><strong>Minute 9:</strong> One meaning sentence in English related to today’s verse.</li>
-            <li><strong>Minute 10:</strong> Praise specific effort (“Your ‘ra’ was clearer today”) and end — do not pile on corrections after the timer.</li>
+            <li><strong>Minute 10:</strong> Praise specific effort (“Your ‘ra’ was clearer today”) and stop. Save other corrections for tomorrow.</li>
           </ol>
           <p>If the child is tired or irritable, shorten to five minutes and keep only review. Protecting the emotional tone of Quran time is part of teaching Al-Fatiha well.</p>
 
           <h3>What “done” should look like</h3>
-          <p>A child is ready to use Al-Fatiha in Salah when they can usually: start without heavy prompting, keep verse order, recover after a small stumble, and pronounce the main sounds recognisably. Perfection is not the first goal — stable, calm recitation is. Fine Tajweed polishing can continue with a teacher while the child already prays with what they know.</p>
+          <p>A child is ready to use Al-Fatiha in Salah when they can usually: start without heavy prompting, keep verse order, recover after a small stumble, and pronounce the main sounds recognisably. The first goal is steady, calm recitation. Polish comes later. Fine Tajweed polishing can continue with a teacher while the child already prays with what they know.</p>
 
           <h2 id="closing">Keep Al-Fatiha a calm first victory</h2>
-          <p>Teaching Surah Al-Fatiha to kids works best when you treat it as both worship and skill-building: listen, echo, chunk, review, and attach simple meaning. You do not need perfect Arabic to begin — you need consistency, kindness, and a clear sequence. When your child can recite Al-Fatiha with growing clarity, they are not just “done with a surah”; they are ready to stand in Salah with a foundation that will serve them every day.</p>
+          <p>Teaching Surah Al-Fatiha to kids works best when you treat it as both worship and skill-building: listen, echo, chunk, review, and attach simple meaning. You do not need perfect Arabic to begin. Short daily practice in a fixed order is enough. When your child can recite Al-Fatiha with growing clarity, they are not just “done with a surah”; they are ready to stand in Salah with a foundation that will serve them every day.</p>
           <p>If you want a low-pressure way to check pronunciation with a live teacher, you can also <a href="/free-quran-classes-online">book 3 free trial sessions</a> and ask specifically for Al-Fatiha correction and a home practice plan.</p>
 
           <h2 id="faq">Frequently asked questions</h2>
           <details class="faq-acc"><summary>At what age should a child start learning Surah Al-Fatiha?<span>+</span></summary>
-            <p>Many families begin listening exposure around ages 3–4 and more formal echo practice around ages 4–6, depending on attention and speech readiness. There is no single required age — start when short, happy sessions are possible, and do not force long drills on a tired toddler.</p>
+            <p>Many families begin listening exposure around ages 3–4 and more formal echo practice around ages 4–6, depending on attention and speech readiness. There is no fixed age. Start when your child can enjoy a short session, and do not force long drills on a tired toddler.</p>
           </details>
           <details class="faq-acc"><summary>How long does it typically take a child to memorize Surah Al-Fatiha?<span>+</span></summary>
             <p>With short daily practice, many children lock a stable version in about 2–8 weeks. Younger children or those still settling Arabic sounds may need longer. Consistency and review matter more than a fixed calendar promise.</p>
           </details>
           <details class="faq-acc"><summary>Why is Surah Al-Fatiha called "Umm al-Kitab" (Mother of the Book)?<span>+</span></summary>
-            <p>It is traditionally described as Umm al-Kitab because it gathers central Quranic themes — praise of Allah, mercy, the Last Day, worship, seeking help, and asking for guidance — into seven oft-recited verses that open the Quran and open every Salah.</p>
+            <p>It is traditionally described as Umm al-Kitab because its seven verses gather central themes of the Quran (praise of Allah, mercy, the Last Day, worship, seeking help and asking for guidance) and are the verses that open the Quran and open every Salah.</p>
           </details>
           <details class="faq-acc"><summary>Can I teach my child Al-Fatiha without knowing Arabic myself?<span>+</span></summary>
             <p>Yes, you can begin with listening, echo practice, and transliteration support. Use a reliable audio model, keep sessions short, and get periodic live correction so small pronunciation errors do not harden into habits.</p>
           </details>
           <details class="faq-acc"><summary>What's the difference between memorizing Al-Fatiha and understanding its meaning?<span>+</span></summary>
-            <p>Memorising means the child can recite the Arabic accurately from memory. Understanding means they know the core message — praising Allah, recognising His mercy, asking for help, and seeking the straight path. Both matter; for Salah validity the recitation is essential, while meaning deepens love and focus.</p>
+            <p>Memorising means the child can recite the Arabic accurately from memory. Understanding means they know the main message: praising Allah, recognising His mercy, asking for help and seeking the straight path. Both matter; for Salah validity the recitation is essential, while meaning deepens love and focus.</p>
           </details>
           <details class="faq-acc"><summary>Do I need a tutor to teach my child Surah Al-Fatiha correctly?<span>+</span></summary>
-            <p>Not always — many parents successfully start at home with listening and repetition. A tutor becomes especially helpful when hard letters keep slipping, the child freezes in Salah, or you want Tajweed-aware correction early. If that is your situation, explore <a href="/online-quran-classes-for-kids">online Quran classes for kids</a> and ask for Al-Fatiha pronunciation feedback in the first lessons.</p>
+            <p>Not always. Many parents start at home with listening and repetition. A tutor becomes especially helpful when hard letters keep slipping, the child freezes in Salah, or you want Tajweed-aware correction early. If that is your situation, explore <a href="/online-quran-classes-for-kids">online Quran classes for kids</a> and ask for Al-Fatiha pronunciation feedback in the first lessons.</p>
           </details>`,
   },
   "quran-classes-for-shy-or-anxious-kids": {
     style: S,
-    content: `<p>Some children know letters and still freeze when a teacher says, “Your turn.” Parents searching for <strong>Quran classes for shy or anxious kids</strong> are not looking for a stricter tutor — they need a softer entry ramp where mistakes are survivable and speaking aloud feels safe again.</p>
+    content: `<p>Some children know the letters and still freeze when a teacher says, “Your turn.” Agree on a first turn your child can manage. They could point, read quietly with you, or choose which line the teacher should read first.</p>
 
           <p>This guide explains why anxiety shows up in Quran lessons, how private online 1-to-1 can help, a four-week settling plan, and the words parents should send before a trial so the tutor does not accidentally flood the child with correction in minute one.</p>
 
@@ -2290,7 +2282,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
   },
   "bilingual-kids-learning-quran-arabic": {
     style: S,
-    content: `<p>Millions of Muslim children grow up speaking English, French, Somali, Turkish, or another language at home — not Arabic or Urdu — and still need a clear path to the Quran. Parents searching for help with <strong>bilingual kids learning Quran Arabic</strong> want realistic timelines, pronunciation priorities, and a home system that does not require fluent Arabic caregivers.</p>
+    content: `<p>A child can understand an instruction in one language and explain it better in another. Ask the tutor to use the same short cue each time. At home, let your child explain what to do in the language they find easiest, then try the Arabic sound together.</p>
 
           <p>This guide focuses on English-first and mixed-language households: what to expect in Qaida, which sounds need extra drills, how to avoid transliteration traps, and how to brief a tutor so lessons match a bilingual child’s real life.</p>
 
@@ -2431,7 +2423,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
   },
   "single-parent-flexible-quran-classes-for-kids": {
     style: S,
-    content: `<p>If you are raising children without a co-parent in the home — or you simply carry the schedule alone — you already know that “ideal” Quran routines collapse on the weeks when work, illness, and school runs collide. Parents searching for <strong>single parent flexible Quran classes for kids</strong> need honesty about scheduling, not fantasy timetables.</p>
+    content: `<p>When one parent manages the school run, dinner and homework, a late bus can wipe out a whole lesson. Pick a class time you can keep on a difficult day. Ask how much notice the tutor needs for a change and keep a short practice task for evenings that go wrong.</p>
 
           <p>This guide covers what flexibility can realistically mean in live online 1-to-1 lessons, how to choose a sustainable frequency, scripts for booking, and ways to keep Quran alive during chaotic weeks without guilt.</p>
 
@@ -2556,7 +2548,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
   },
   "dua-for-muslims-living-abroad": {
     style: S,
-    content: `<p>Living outside a Muslim-majority country changes the texture of daily faith. Prayer times may clash with winter darkness or long summer evenings. Fridays can feel quieter. Children may be the only Muslims in their class. Parents searching for a <strong>dua for Muslims living abroad</strong> usually want more than a single Arabic line — they want a practical spiritual toolkit for homesickness, identity, travel between countries, and staying consistent when the adhan is not outside the window.</p>
+    content: `<p>When your child is the only Muslim in the class, a question about prayer may come up on the walk to school. Ask what feels difficult today. Choose a dua you can explain in their own words, then help with the practical step, such as finding a quiet place to pray.</p>
 
           <p>This guide gathers authentic, commonly taught duas and Quranic words that travellers and expatriates use, explains when to recite them, and pairs them with calm routines that work in diaspora life. It is not a substitute for a local scholar; it is a home companion for Muslims balancing faith across borders.</p>
 
@@ -2635,7 +2627,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
   },
   "quran-classes-for-expat-families": {
     style: S,
-    content: `<p>Expat family life is a calendar of school runs, visa appointments, and sudden travel — and Quran learning often becomes the first “flexible” item that quietly disappears. Parents searching for <strong>Quran classes for expat families</strong> want a model that survives timezone changes, nanny/driver handovers, and summers spent between two countries.</p>
+    content: `<p>Before a move, ask your child’s tutor to mark the last passage read independently, one correction and the next exercise. A photo of that page and a note of your new local time can make the first lesson after the move much easier.</p>
 
           <p>This guide explains how live online 1-to-1 Quran classes fit expat realities, what to tell a tutor when you book, how to protect a routine across travel weeks, and where Gulf-based families can start. Claims about scheduling stay within what NoorPath actually offers: live private lessons with tutor matching by subject, age, timezone, and male/female preference; availability confirmed after your request; free trial with no credit card.</p>
 
@@ -2659,7 +2651,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
           <p>Clear notes prevent mismatched expectations. Tutor and schedule availability are confirmed after matching — not as an instant guarantee in the booking form.</p>
 
           <h2 id="gulf">Gulf starting points (UAE &amp; Qatar)</h2>
-          <p>UAE search demand already shows strong interest in travel-related Islamic content. Families in Dubai, Abu Dhabi and Sharjah can begin with <a href="/locations/online-quran-classes-uae">online Quran classes in the UAE</a>. Households in Doha and nearby can use <a href="/locations/online-quran-classes-qatar">online Quran classes in Qatar</a>. Both pages explain local timezone context; the underlying service is live online matching.</p>
+          <p>Check the class time in both cities before you travel. Families in Dubai, Abu Dhabi and Sharjah can begin with <a href="/locations/online-quran-classes-uae">online Quran classes in the UAE</a>. Households in Doha and nearby can use <a href="/locations/online-quran-classes-qatar">online Quran classes in Qatar</a>. Both pages explain local timezone context; the underlying service is live online matching.</p>
 
           <h2 id="travel-weeks">Travel-week protocol (keep the chain)</h2>
           <ol>
@@ -2715,7 +2707,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
   },
   "how-to-teach-quran-when-theres-no-mosque-nearby": {
     style: S,
-    content: `<p>Searching <strong>how to teach Quran when there's no mosque nearby</strong> usually means your family is not rejecting community — the nearest mosque, weekend madrasah, or reliable local teacher is simply too far, too full, or not available for your child’s age. Distance does not cancel the duty to learn. It does require a clearer home plan than families who can drive ten minutes to a weekly class.</p>
+    content: `<p>Without a nearby mosque, it can be hard to find someone who can hear when your child misreads a letter. Start by separating two jobs. You can organise short practice at home, while a teacher listens for sounds and gives you one correction to work on.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Build a short daily home routine (letters or short surah review), use honest free recognition tools such as the <a href="/noorani-qaida">Interactive Noorani Qaida</a> hub, and add <a href="/online-quran-classes-no-masjid-nearby">live online Quran classes for families with no masjid nearby</a> when sounds need correction. Mosque visits remain valuable when possible — online learning fills the week between them, not a permanent substitute for ummah life.
@@ -2906,7 +2898,7 @@ export const parentLongTailBlogContent: Record<string, { style: string; content:
   },
   "quran-for-children-with-dyslexia": {
     style: S,
-    content: `<p>Parents searching for <strong>how to teach Quran to a child with dyslexia</strong> usually see the same pattern: the child memorises a surah by ear quickly, but freezes, guesses or mixes up letters when asked to read from the page. That gap is not laziness and it is not a lack of iman. It is a reading-processing difference, and Quran reading can be taught around it.</p>
+    content: `<p>If your child recites a surah comfortably but loses their place on the page, ask which part feels hard. Try showing one line at a time, leave space for a finger or reading guide and let them choose the print size. Share what helped with their tutor.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Children with dyslexia usually learn to read Quran best in <strong>short 1-to-1 lessons</strong> that teach <strong>one letter shape and sound at a time</strong>, use <strong>multi-sensory practice</strong> (see it, say it, trace it), read <strong>with full harakat</strong>, and give much more review than a standard Noorani Qaida pace. Listening and memorising by ear can continue alongside — they are not cheating.

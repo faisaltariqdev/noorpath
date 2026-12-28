@@ -28,14 +28,14 @@ export const learnQuranOnline: Omit<KeywordLandingPageProps, "canonicalPath"> & 
   audience: "Muslim learners of all ages worldwide",
   h1: "Learn Quran Online",
   heroText:
-    `Start from zero or pick up where you left off. Live <strong style="color:var(--gold-lt)">1-on-1 Quran classes</strong> — Noorani Qaida, Tajweed, Hifz & Arabic. <strong style="color:var(--gold-lt)">Free ${TRIAL.durationMinutes}-minute trial — no credit card.</strong>`,
+    "Bring one line you can read and one you find difficult. If you have never read Arabic, your first lesson can start with a single letter.",
   sectionTitle: <>Learn Quran Online with <em className="accent">Live Tutoring</em></>,
   sectionSubtitle:
     "Learn Quran online from home through live one-to-one lessons, tutor matching by timezone, and a structured curriculum from Qaida to Hifz.",
   quickAnswer:
-    `One way to <strong>learn Quran online</strong> is through live <strong>1-on-1 classes</strong> with a tutor — starting with Noorani Qaida, then Quran reading, then Tajweed. NoorPath offers ${TRIAL_OFFER} with no credit card. <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Book your free class →</a>`,
+    "Start with <a href='/noorani-qaida'>letter and vowel practice</a> if you are new to Arabic. If you can read a line but keep pausing, ask a tutor to listen for where the pause happens. A reader who wants to memorise can begin with a short revision check.",
   seoIntro:
-    'Whether you are a parent searching for your child, an adult returning to Quran, or a complete beginner, <strong>learning Quran online</strong> can provide access to live one-to-one teaching from home. NoorPath Academy matches learners with tutors by needs, timezone, preferences, and availability. Unlike self-directed recordings, a live tutor can listen to Makharij (pronunciation) and provide feedback in real time.',
+    "Try reading from the middle of a familiar passage. If you need to go back to the beginning, cover the surrounding words and try again. During a NoorPath trial you can show the tutor exactly where you got stuck. Ask for one exercise you can repeat on your own the following day.",
   phases: [
     { phase: "Phase 1", title: "Noorani Qaida", duration: "Timing varies by learner", desc: "Arabic alphabet, harakat, letter joining, and basic word reading." },
     { phase: "Phase 2", title: "Quran Reading", duration: "Individual pace", desc: "Build fluency reading short surahs with live teacher feedback." },
@@ -147,11 +147,11 @@ export const learnTajweedOnline: Omit<KeywordLandingPageProps, "canonicalPath"> 
   serviceDescription: "Online Tajweed classes with live one-to-one tutoring and real-time recitation feedback.",
   h1: "Learn Tajweed Online",
   heroText:
-    'Study Quran recitation through live <strong style="color:var(--gold-lt)">Tajweed classes online</strong> with one-to-one tutor feedback. <strong style="color:var(--gold-lt)">3 free trial sessions.</strong>',
+    "Which sound keeps coming back on your correction list? Bring it to a live Tajweed lesson and work through it with a tutor, first on its own and then in a verse.",
   sectionTitle: <>Master Tajweed <em className="accent">Online</em></>,
   sectionSubtitle: "Tajweed covers Quran recitation rules such as Noon Sakinah, Madd, Ghunna, and Qalqalah, practised using Quran verses.",
   quickAnswer:
-    `To <strong>learn Tajweed online</strong>, live video lessons allow a tutor to listen to your recitation and provide feedback. NoorPath offers Tajweed programmes for different levels, with ${TRIAL_OFFER} available. <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Book free Tajweed lesson →</a>`,
+    "Use a quiet microphone and a clear copy of the page. Read one short passage at normal speed. Ask the teacher to model one correction slowly, then try it in a second word. If you cannot join letters yet, start with <a href='/noorani-qaida/lessons/joining-letters'>joining practice</a>.",
   seoIntro:
     '<strong>Learning Tajweed online</strong> gives learners access to live recitation feedback when local lessons are not practical. The programme covers Makharij, Noon Sakinah, Madd, Qalqalah, and Ghunna using Quran verses. It is intended for learners who can already read basic Quran and for advanced students preparing for further study.',
   phases: [
@@ -200,11 +200,11 @@ export const hifzQuranOnline: Omit<KeywordLandingPageProps, "canonicalPath"> & {
   serviceDescription: "Structured online Quran memorization with live one-to-one tutoring and a Sabaq, Sabqi, Manzil revision system.",
   h1: "Online Hifz Program for Kids & Adults",
   heroText:
-    'Study Quran memorization from home through a live <strong style="color:var(--gold-lt)">Hifz programme online</strong>. Structured Juz-by-Juz learning with revision. Kids and adults welcome. <strong style="color:var(--gold-lt)">Free trial.</strong>',
+    "A Hifz plan needs room for yesterday’s lines as well as the surahs you learned months ago. Bring a list of both to your first online lesson.",
   sectionTitle: <>Online Hifz Program with <em className="accent">Live Tutoring</em></>,
   sectionSubtitle: "Our Hifz program uses the Sabaq–Sabqi–Manzil approach — new memorization plus structured revision to support retention.",
   quickAnswer:
-    '<strong>Hifz Quran online</strong> uses live tutor guidance for memorization and revision. NoorPath offers a Sabaq-Sabqi-Manzil-based programme for kids and adults. <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Book free Hifz trial →</a>',
+    "Begin with a passage you last reviewed a week ago. Mark where you needed help, then choose a smaller new portion if revision needs more time. A NoorPath tutor can listen to both and help you <a href='/blog/hifz-revision-schedule'>plan the next week of revision</a>.",
   seoIntro:
     'Studying <strong>Hifz Quran online</strong> involves consistent practice, live tutor guidance, and structured revision. NoorPath\'s online Hifz programme uses Sabaq (new), Sabqi (recent revision), and Manzil (older revision) as a framework for Juz-by-Juz memorization from home.',
   phases: [
@@ -403,12 +403,12 @@ export const noMasjidNearby: Omit<KeywordLandingPageProps, "canonicalPath"> & { 
   h1: "Online Quran Classes When There Is No Masjid Nearby",
   eyebrow: "For families far from a masjid",
   heroText:
-    `If the nearest masjid is an hour away — or there isn't one — your child can still learn to read Quran properly. <strong style="color:var(--gold-lt)">Live 1-on-1 lessons</strong> with tutors who teach in English, at a time that fits your week. <strong style="color:var(--gold-lt)">Free ${TRIAL.durationMinutes}-minute trial — no credit card.</strong>`,
+    "If the drive to the masjid makes weekday lessons difficult, try a reading lesson at home. Bring the same copy of the Quran your child uses at the weekend.",
   sectionTitle: <>When There Is No Masjid, the <em className="accent">Teacher Comes to You</em></>,
   sectionSubtitle:
     "Distance is the single biggest reason children in Muslim-minority areas stop learning Quran. A live online tutor removes the drive without removing the teacher.",
   quickAnswer:
-    `Families with <strong>no masjid or madrasa nearby</strong> can learn Quran through live <strong>one-to-one online lessons</strong>. A tutor listens to the child read and corrects pronunciation in real time, so no parent needs to already know Arabic. NoorPath Academy matches tutors by timezone and language preference, and offers ${TRIAL_OFFER} with no credit card. <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Book a free trial →</a>`,
+    "A tutor can hear your child read by video and mark what to practise between calls. For company and community, ask a local Muslim family or mosque whether there are occasional weekend gatherings you could join.",
   seoIntro:
     'In many towns and rural areas there is no masjid, no madrasa, and no Quran teacher within a reasonable drive. Weekend classes, where they exist at all, can mean an hour in the car each way — and that is the point at which most families quietly give up. <strong>Online Quran classes</strong> change what is being asked of you: instead of moving the child to the teacher, the lesson happens at your kitchen table. NoorPath Academy is an online-only academy, so this is not a fallback version of a local service — it is how every lesson is taught. Tutors are matched by the learner\'s level, timezone, and language of instruction, which matters when a child speaks English or a local language but not Urdu or Arabic.',
   steps: [
@@ -505,7 +505,7 @@ export const quranClassesNearMe: Omit<KeywordLandingPageProps, "canonicalPath"> 
   ],
   serviceName: "Quran Classes Near Me — Live 1-on-1 Online Lessons Anywhere",
   serviceDescription:
-    "For anyone searching “Quran classes near me”: NoorPath Academy is an online-only academy with no premises. Live one-to-one Quran lessons are delivered by video call at a time that fits the learner's own timezone, with English-speaking tutors and female tutors available on request.",
+    "NoorPath Academy teaches by video. Families can request a female teacher or a teacher who speaks English. Confirm the regular class time and tutor before enrolling.",
   audience: "Muslim families and adults whose local “near me” search returned no usable Quran class",
   areaServed: [
     "United Kingdom", "United States", "Canada", "Australia", "New Zealand", "Ireland",
@@ -524,12 +524,12 @@ export const quranClassesNearMe: Omit<KeywordLandingPageProps, "canonicalPath"> 
   h1: "Quran Classes Near Me — When “Near” Means Your Living Room",
   eyebrow: "Online-only · no premises · any timezone",
   heroText:
-    `If your search for a Quran class nearby came back empty, or the only option does not fit your week, a live <strong style="color:var(--gold-lt)">one-to-one online tutor</strong> is the honest alternative. Lessons happen at home, at a time you choose in your own timezone, with <strong style="color:var(--gold-lt)">female tutors available on request</strong>. <strong style="color:var(--gold-lt)">Free ${TRIAL.durationMinutes}-minute trial — no credit card.</strong>`,
+    "NoorPath teaches online. If you want a classroom within walking distance, ask your nearest mosque about its maktab. If getting there is the difficulty, compare that timetable with a lesson at home.",
   sectionTitle: <>What “Quran Classes Near Me” Actually Gets You <em className="accent">Online</em></>,
   sectionSubtitle:
     "NoorPath Academy has no building to drive to, anywhere. Every lesson is a live video call between one learner and one tutor — which is exactly why the class can be “near” a family in a village in Ireland and a flat in Singapore on the same day.",
   quickAnswer:
-    `<strong>“Quran classes near me”</strong> returns two different kinds of result: places you can drive to, and online academies that teach remotely. NoorPath Academy is the second kind — <strong>online-only, no premises</strong>. If there is no usable class within reach, a live <strong>1-on-1 online tutor</strong> teaches your child (or you) at home, at a time that fits your timezone, with <strong>English-speaking and female tutors available</strong>. Start with ${TRIAL_OFFER}, no credit card. <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Book the free trial →</a>`,
+    "Compare the full time from leaving home to returning, who will listen to each child and how corrections reach you. For an online trial, ask for the regular lesson time in your own city before choosing a plan.",
   seoIntro:
     'For a Muslim family in a city with several masjids, “near me” is a useful filter. For a family in a small town in Norway, a suburb in Texas with one masjid forty minutes away, or an expat compound in the Gulf where the only class runs during work hours, the same search mostly produces frustration. This page is written for the second group. It explains plainly what an <strong>online-only Quran academy</strong> can and cannot replace, how <strong>flexible timing</strong> works when the lesson is one-to-one, how to <strong>request a female Quran teacher</strong>, and how to judge a tutor safely when there is no local community to ask. Where a good local class exists within reach, use it — many families sensibly do both: the community class for belonging, and a weekly online slot for the individual correction a group cannot give.',
   steps: [
@@ -706,12 +706,12 @@ export const learnQuranAsRevert: Omit<KeywordLandingPageProps, "canonicalPath"> 
   h1: "Online Quran Classes for Reverts & New Muslims — From the First Letter, Privately",
   eyebrow: "For reverts & new Muslims · start from zero",
   heroText:
-    `You do not need a Muslim family, an Arabic background, or a masjid nearby. A patient tutor teaches you the <strong style="color:var(--gold-lt)">Arabic letters, the sounds, and Surah Al-Fatiha</strong> in private one-to-one lessons, in English, at a time you choose. <strong style="color:var(--gold-lt)">Free ${TRIAL.durationMinutes}-minute trial — no credit card, no judgement.</strong>`,
+    "New to Islam and unsure how to start reading? You can begin privately with the words you hear in prayer, even if you have never studied Arabic.",
   sectionTitle: <>Why Reverts Struggle Alone — and What a <em className="accent">Live Teacher</em> Changes</>,
   sectionSubtitle:
     "The hardest part of learning Quran alone is that you cannot hear your own mistakes. Arabic has sounds that do not exist in English, and a recording cannot tell you that your ‘ح’ is coming from the wrong place. A tutor can, in the first minute.",
   quickAnswer:
-    `A <strong>revert can learn to read Quran</strong> starting from zero with live <strong>one-to-one online lessons</strong>: first the Arabic alphabet and vowel marks (Noorani Qaida), then joining letters, then Surah Al-Fatiha and the short surahs used in prayer. The tutor listens and corrects pronunciation in real time — the part apps and videos cannot do. NoorPath teaches in English, privately, in your timezone, with ${TRIAL_OFFER} and no credit card. <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Book the free trial →</a>`,
+    "Tell your teacher which words in prayer you recognise by ear. Ask to see one of them on the page and learn how its letters fit together. You can build reading skills alongside the short passages you are learning by heart.",
   seoIntro:
     'Most guidance for new Muslims assumes a Muslim household or a nearby community. Many reverts have neither. Some are the only Muslim in their family; some have not yet told anyone; some are university students who cannot recite aloud in a shared flat. What they share is the same honest problem one convert put plainly: <strong>"you don\'t know what you don\'t know."</strong> You cannot check your own Makharij (where each letter is pronounced from) because you have never heard the correct sound from your own mouth. <strong>Live one-to-one lessons</strong> solve exactly that — a teacher hears you, corrects gently, and moves at your pace. NoorPath Academy is online-only, so lessons are private by default: no classroom, no children\'s group, no one watching except the tutor you chose in the free trial.',
   phases: [
@@ -833,12 +833,12 @@ export const specialNeedsQuranClasses: Omit<KeywordLandingPageProps, "canonicalP
   h1: "Quran Classes for Autistic & ADHD Kids — Calm, 1-on-1, at Their Pace",
   eyebrow: "Autism · ADHD · dyslexia · speech delay · anxiety",
   heroText:
-    `Quran time doesn’t have to end in tears. Short private lessons with <strong style="color:var(--gold-lt)">one target at a time</strong>, the same routine every week, movement breaks when they’re needed, and a tutor you brief about what helps your child. No audience, no unexpected touch, no long contract. <strong style="color:var(--gold-lt)">${TRIAL_OFFER} — no credit card.</strong>`,
+    "What helps your child take a turn? Tell us about their preferred way to respond, what can make a lesson difficult and how they ask for a break.",
   sectionTitle: <>Why Standard Quran Classes Often <em className="accent">Don’t Fit</em> — and What Helps</>,
   sectionSubtitle:
     "Group classes ask every child to sit for the same length of time, at the same pace, with the same noise around them. Many children with additional needs can learn Quran well — just not in that format.",
   quickAnswer:
-    `Children with <strong>autism, ADHD, dyslexia or speech delay</strong> usually learn Quran best in <strong>short one-to-one lessons</strong> with focused blocks of about 10–20 minutes, one clear target per session, a predictable routine, multi-sensory practice and plenty of review. NoorPath lessons are private video calls, so the tutor can slow down, repeat and adapt for your child. Our tutors are Quran teachers, not therapists or clinicians — you brief them on what works, and you watch how they teach in the free trial before paying. <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Book the free trial →</a>`,
+    "Ask for a trial with one small goal, such as choosing a letter from two cards. Stay to watch how the teacher adjusts when your child needs more time. A NoorPath tutor teaches Quran reading. For clinical or therapy advice, speak with the professionals who know your child.",
   seoIntro:
     'Parents of children with additional needs often tell the same story: the child loves hearing Quran at home but melts down, drifts off or goes silent in class. That is usually a mismatch of format, not of ability. A one-to-one online lesson removes the noise of a classroom, lets the session stop while your child is still calm, and lets the tutor repeat a letter as many times as needed without a queue of other students waiting. Detailed parent guides: <a href="/blog/quran-classes-for-autistic-kids">how to teach Quran to an autistic child</a>, <a href="/blog/quran-classes-for-adhd-kids">how to teach Quran to a child with ADHD</a>, <a href="/blog/quran-for-children-with-dyslexia">how to teach Quran to a child with dyslexia</a> and <a href="/blog/quran-learning-speech-delay-kids">Quran learning with speech delay</a>.',
   steps: [

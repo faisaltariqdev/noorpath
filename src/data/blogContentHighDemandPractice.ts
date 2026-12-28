@@ -26,7 +26,7 @@ const S = `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151
 export const highDemandPracticeBlogContent: Record<string, { style: string; content: string }> = {
   "what-breaks-wudu": {
     style: S,
-    content: `<p>People search <strong>what breaks wudu</strong> because salah validity depends on it — and because some everyday situations (sleep, bleeding, touching) are answered differently across schools. This guide lists widely agreed nullifiers first, then notes where scholars differ, so you can follow a reliable local teacher without internet myths.</p>
+    content: `<p>If you are unsure whether you need to repeat wudu, start by naming what actually happened. Some situations have different rulings across schools of law. For a personal ruling, take the details to a qualified teacher.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Wudu is commonly broken by anything exiting from the private parts (urine, stool, wind), deep sleep that removes awareness, loss of consciousness, and major impurity requiring ghusl. Details on bleeding, vomiting, and touching differ by madhhab — ask a qualified local scholar for your practice. Refresh with <a href="/blog/how-to-do-wudu-step-by-step">how to do wudu step by step</a>.
@@ -100,7 +100,7 @@ export const highDemandPracticeBlogContent: Record<string, { style: string; cont
 
   "how-to-do-tayammum-step-by-step": {
     style: S,
-    content: `<p><strong>How to do tayammum step by step</strong> is one of the most searched purification questions after wudu and ghusl — especially in travel, illness, or water shortage. Tayammum is a mercy: dry purification with clean earth when water cannot be used.</p>
+    content: `<p>Tayammum is dry purification with clean earth. If you are travelling and cannot find water, begin by checking when tayammum is appropriate. Then follow the steps below. Ask a qualified teacher about your circumstances if you are unsure which ruling applies.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Make intention, say Bismillah, strike clean earth (or a dusty pure surface) once with both palms, shake off excess, wipe the face, then wipe the hands — commonly up to the wrists. Tayammum replaces wudu (and ghusl when needed) until the excuse ends. Pair with <a href="/blog/how-to-do-wudu-step-by-step">wudu</a> and <a href="/blog/what-breaks-wudu">what breaks wudu</a>.

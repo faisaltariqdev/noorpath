@@ -50,7 +50,7 @@ export default function AuthorsIndexPage() {
               </span>
             </div>
             <p className="text-xs font-medium text-[var(--muted)]">
-              Islamic Education Specialist &amp; Quran Learning Expert
+              Founder and education writer
             </p>
             <p className="text-xs sm:text-sm text-[var(--slate)] leading-relaxed">
               Curriculum designer overseeing authentic Noorani Qaida, Tajweed, and Hifz education for students across the globe.

@@ -37,7 +37,7 @@ export const geoCommercialBlogContent: Record<string, { style: string; content: 
             <strong>Answer first:</strong> Request a fixed after-school window in <em>your</em> province’s time zone, place the child by reading level (often <a href="/noorani-qaida">Noorani Qaida</a> first), and test fit with a free ${trialMins}-minute trial (no credit card). Country scheduling lives on the <a href="/locations/online-quran-classes-canada">Canada online Quran classes</a> hub — NoorPath teaches <strong>online only</strong>.
           </div>
 
-          <h2 id="why-canada">Why Canadian families search “online Quran classes Canada”</h2>
+          <h2 id="why-canada">Finding a time that works after school</h2>
           <p>Travel across a large metro after school is expensive in time. Toronto, Mississauga, Vancouver, Calgary, Ottawa and Montreal households often want live correction without another drive. Online one-to-one helps because a tutor hears each letter in real time — apps and recordings cannot catch soft throat letters the same way.</p>
           <p>State your city when you book so matching understands your local clock. A Toronto ET slot is not the same as a Calgary MT slot, and Newfoundland’s half-hour offset surprises families who copy “Eastern Time” blindly.</p>
 
@@ -99,15 +99,15 @@ export const geoCommercialBlogContent: Record<string, { style: string; content: 
 
   "quran-classes-for-adults-in-singapore": {
     style: S,
-    content: `<p><strong>Quran classes for adults in Singapore</strong> are often searched by working professionals and returning beginners who want discreet 1-to-1 correction in SGT evenings — not another crowded weekend group. This guide is adult-focused and complements the family MY/SG article on <a href="/blog/online-quran-for-malaysian-and-singaporean-families">Malaysian and Singaporean families</a>.</p>
+    content: `<p>If you are returning to Quran reading after work in Singapore, choose a time you can keep even on office days. Tell the tutor what you remember from Iqra or Qaida and bring a page you find difficult. For shared family schedules, see the <a href="/blog/online-quran-for-malaysian-and-singaporean-families">guide for Malaysian and Singaporean families</a>.</p>
 
           <div class="highlight-box">
             <strong>Answer first:</strong> Adults in Singapore can request live online one-to-one Quran lessons in SGT, placed by ability (often Qaida honesty if letters were never learned). Book a free ${trialMins}-minute trial with no credit card. Scheduling context: <a href="/locations/online-quran-classes-singapore">Singapore online Quran classes</a> hub — online only, no Singapore campus.
           </div>
 
-          <h2 id="why-adults">Why adults search this in Singapore</h2>
+          <h2 id="why-adults">Is an evening class realistic after work?</h2>
           <p>CCA-heavy children’s calendars are one story. Adult learners face another: late office hours, privacy, and embarrassment about restarting letters. Live one-to-one online classes let you read aloud without a room of peers — and a tutor can correct makharij in real time.</p>
-          <p>Searches such as “quran classes for adults singapore” and “iqra classes singapore” usually describe the same need: structured Arabic reading with a patient teacher after work.</p>
+          <p>If you reach home at 7 pm, try reading aloud for five minutes at 8 pm on two different weekdays. If that feels too late to concentrate, ask for a weekend trial before committing to evening classes.</p>
 
           <h2 id="sgt">SGT evenings that survive overtime</h2>
           <table class="np-table">
@@ -223,8 +223,8 @@ export const geoCommercialBlogContent: Record<string, { style: string; content: 
             <strong>Answer first:</strong> Choose a repeatable after-school window in the learner’s state time zone, place by skill, and book a free ${trialMins}-minute trial. Hub: <a href="/locations/online-quran-classes-australia">Australia online Quran classes</a>. Indexable city depth: <a href="/online-quran-classes/sydney">Sydney</a> and <a href="/online-quran-classes/melbourne">Melbourne</a> — online only.
           </div>
 
-          <h2 id="why-au">Why Australian parents search this</h2>
-          <p>Queries like “best quran classes for kids in australia” and “online tajweed classes australia” usually mean: live correction after school without a long commute. “Best” should mean fit — tutor evidence, schedule reliability and honest placement — not a trophy claim.</p>
+          <h2 id="why-au">Allow for the school run and time changes</h2>
+          <p>Write down the time your child actually arrives home, including sports days. Leave time for a snack. When requesting a trial, name your city and ask whether the lesson will stay at the same local time when clocks change.</p>
 
           <h2 id="time">State time zones (do not say “Australia time”)</h2>
           <table class="np-table">
@@ -276,7 +276,7 @@ export const geoCommercialBlogContent: Record<string, { style: string; content: 
 
   "female-quran-teacher-online-canada": {
     style: S,
-    content: `<p>Parents searching for a <strong>female Quran teacher online Canada</strong> usually want two things at once: a comfortable match for a daughter or adult sister, and a lesson time that respects Canadian provincial clocks. This page owns that Canada-specific request path — complementary to the general <a href="/female-quran-teacher-online">female Quran teacher online</a> page and the UK-leaning <a href="/blog/female-quran-teacher-for-kids">female Quran teacher for kids</a> guide.</p>
+    content: `<p>When you request a female Quran teacher in Canada, mention your city, the learner’s current reading level and two possible times after school. Ask whether the same time is available for regular lessons.</p>
 
           <div class="highlight-box">
             <strong>Answer first:</strong> You can request a female tutor for live 1-to-1 online Quran classes in Canada. Credentials and schedule for the proposed tutor are confirmed before ongoing enrolment. Free trial: ${trialMins} minutes, no credit card. Start via <a href="/free-quran-classes-online">free Quran classes online</a> and state “female tutor” plus your province/time zone.

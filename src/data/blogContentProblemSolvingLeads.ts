@@ -32,7 +32,7 @@ const S = `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151
 export const problemSolvingLeadsBlogContent: Record<string, { style: string; content: string }> = {
   "child-forgets-quran-between-classes": {
     style: S,
-    content: `<p>Parents searching <strong>child forgets Quran between classes</strong> often feel stuck: the lesson went well on Tuesday, but by Wednesday the letters are gone. That is not laziness — it is how memory works when new Arabic decoding has no spaced review. The fix is a small, predictable <strong>Quran retention between lessons</strong> system, not longer shouting sessions.</p>
+    content: `<p>Your child read the line on Tuesday. On Wednesday, they cannot begin without hearing it again. Before replaying the whole lesson, point to the first word and wait. Make a note of the smallest hint that helps them restart.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> If your child forgets Qaida overnight, add a 5–10 minute same-day echo after class, a next-morning micro-review before school, and one fixed mushaf spot. Live tutors should assign tiny homework with a parent echo script. Test a retention-friendly rhythm with a free <a href="/free-quran-classes-online">${TRIAL.durationMinutes}-minute trial</a> on <a href="/online-quran-classes-for-kids">kids classes</a>.
@@ -312,7 +312,7 @@ export const problemSolvingLeadsBlogContent: Record<string, { style: string; con
 
   "adult-embarrassed-to-learn-quran-beginner": {
     style: S,
-    content: `<p>Many adults type <strong>embarrassed to learn Quran as adult</strong> into search at midnight — never having told a spouse or friend. The shame is real: mosque class flashbacks, fear of mispronouncing in front of strangers, or believing “real Muslims already know.” You are not alone, and <strong>adult beginner Quran shame</strong> is a barrier you can cross privately online.</p>
+    content: `<p>You can begin a private lesson by saying, “I can recite some surahs from memory, but I’m nervous about reading from the page. Could you read the first line with me?” That gives your tutor a place to start without asking you to explain the years in between.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Shame fades when learning is one-to-one, paced for zero background, and never broadcast. No group comparisons, no fixed finish promises. Start with a private ${TRIAL.durationMinutes}-minute trial — no credit card — on <a href="/online-quran-classes-for-adults">adult classes</a> or <a href="/free-quran-classes-online">free trial</a>.
@@ -403,7 +403,7 @@ export const problemSolvingLeadsBlogContent: Record<string, { style: string; con
 
   "online-quran-trial-what-to-expect": {
     style: S,
-    content: `<p>Searching <strong>what to expect in online Quran trial</strong> usually means you are ready to try — but fear wasting time on a sales call. An honest <strong>free Quran trial class</strong> should feel like a real mini-lesson: placement listen, gentle correction, and clear next steps — not pressure to pay on the spot.</p>
+    content: `<p>Bring the page you last found difficult to your online Quran trial. Ask the teacher to listen, choose one correction and give you another chance at the same word. Before you leave, see if you can explain what to practise tomorrow.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Expect ${TRIAL.durationMinutes} minutes live one-to-one, a level check (Qaida or reading), one small skill focus, and written follow-up if the academy is organised. No credit card for NoorPath trials. ${TRIAL.availabilityNote} <a href="/free-quran-classes-online">Book your free trial</a>.

@@ -38,6 +38,7 @@ export const SOCIAL_PROFILES = {
   instagram: "https://www.instagram.com/noorpath.online/",
   tiktok: "https://www.tiktok.com/@noorpathacademy",
   youtube: "https://www.youtube.com/@NoorPath.Online",
+  linkedin: "https://www.linkedin.com/company/noorpath-online/",
 } as const;
 
 export const SOCIAL_PROFILE_URLS = Object.values(SOCIAL_PROFILES);

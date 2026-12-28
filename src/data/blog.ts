@@ -21,7 +21,7 @@ export interface BlogPost {
 }
 
 const AUTHOR = "Faisal Tariq";
-const AUTHOR_TITLE = "Islamic Education Specialist & Quran Learning Expert";
+const AUTHOR_TITLE = "Founder, NoorPath Academy";
 const AUTHOR_SLUG = "faisal-tariq";
 
 export const blogPosts: BlogPost[] = [
@@ -254,7 +254,8 @@ export const blogPosts: BlogPost[] = [
       "Ayat al-Shifa: the six Quran verses that mention healing, in Arabic with transliteration and English meaning, and how to recite them when seeking a cure.",
     category: "Dhikr & Duas",
     date: "2026-08-28",
-    readTime: "9 min",
+    updatedAt: "2026-12-28",
+    readTime: "3 min",
     keywords: [
       "ayat al shifa", "ayat e shifa", "verses of healing quran", "quran verses for healing",
       "ayat shifa arabic english", "shifa verses", "dua for healing quran",
@@ -481,12 +482,11 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "la-ilaha-illallah-meaning",
-    title: "La Ilaha Illallah Meaning in English & Arabic (لا إله إلا الله)",
-    description:
-      "La ilaha illallah means 'There is no god but Allah'. Arabic text, transliteration, word-by-word meaning, its virtues and when to say it.",
+    title: "La Ilaha Illallah in Arabic and English | NoorPath",
+    description: "Read La ilaha illallah in Arabic, follow the meaning word by word and see how it fits into the Shahada, with a simple exercise for children.",
     category: "Dhikr & Duas",
     date: "2026-07-10",
-    updatedAt: "2026-12-26",
+    updatedAt: "2026-12-28",
     readTime: "11 min",
     keywords: [
       "la ilaha illallah meaning", "la ilaha illallah meaning in english", "la ilaha illallah arabic",
@@ -495,8 +495,7 @@ export const blogPosts: BlogPost[] = [
       "la ilaha illallah in english", "tawheed meaning", "first pillar of islam shahada",
       "how to say la ilaha illallah", "la ilaha illallah for kids",
     ],
-    excerpt:
-      "La ilaha illallah — 'There is no god worthy of worship except Allah' — is the foundation of Islam and the first words a Muslim says entering this world and among the last leaving it. Read the full Arabic, transliteration, deep English meaning, Shahada connection, and authentic benefits.",
+    excerpt: "Read La ilaha illallah in Arabic, follow the meaning word by word and see how it fits into the Shahada, with a simple exercise for children.",
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {
@@ -539,11 +538,11 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "morning-evening-adhkar-dhikr",
     title: "Morning & Evening Adhkar — Full Dhikr List in Arabic & English",
-    description: "Morning and evening adhkar from authentic hadith — Ayatul Kursi, the 3 Quls, Sayyid al-Istighfar, Hasbiyallahu and more — in Arabic and English.",
+    description: "Morning and evening adhkar in Arabic and English: Ayatul Kursi, the three Quls, Sayyid al-Istighfar and more, with hadith references and timing.",
     category: "Dhikr & Duas",
     date: "2026-07-10",
-    updatedAt: "2026-12-21",
-    readTime: "14 min",
+    updatedAt: "2026-12-28",
+    readTime: "4 min",
     keywords: [
       "morning adhkar", "evening adhkar", "morning and evening adhkar", "adhkar as sabah wal masa",
       "morning dhikr islam", "evening dhikr list", "hisnul muslim morning adhkar", "daily adhkar",
@@ -650,11 +649,11 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "surah-waqiah-benefits",
-    title: "Surah Waqiah — Benefits, Arabic Text & English Translation",
-    description: "Surah Waqiah benefits for rizq and protection from poverty — key verses in Arabic and English, when to recite it, and what the hadith really say.",
+    title: "Surah Al-Waqiah Meaning and Key Verses | NoorPath",
+    description: "Read selected verses from Surah Al-Waqiah about the Hereafter and provision. Try a family activity on gratitude and check claims about wealth.",
     category: "Quran",
     date: "2026-07-09",
-    updatedAt: "2026-11-03",
+    updatedAt: "2026-12-28",
     readTime: "10 min",
     keywords: [
       "surah waqiah", "surah waqiah benefits", "surah al waqiah", "surah waqiah for wealth",
@@ -662,8 +661,7 @@ export const blogPosts: BlogPost[] = [
       "surah waqiah english translation", "surah waqiah in which para", "surah e waqiah",
       "surah waqiah full", "when to read surah waqiah", "surah waqiah at night",
     ],
-    excerpt:
-      "Surah Al-Waqiah (The Inevitable Event) is famously recited for rizq — protection from poverty — and describes the Day of Judgment in vivid detail. Read its themes, key verses with Arabic and English, its authentic benefits, and the best time to recite it every night.",
+    excerpt: "Read selected verses from Surah Al-Waqiah about the Hereafter and provision. Try a family activity on gratitude and check claims about wealth.",
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {
@@ -686,11 +684,11 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "darood-sharif",
-    title: "Darood Sharif in English & Arabic: Durood Ibrahim, Meaning",
-    description: "Darood Sharif (Durood Ibrahim) in Arabic with English translation and transliteration — the Darood recited in Salah, its meaning and rewards from Hadith.",
+    title: "Darood Ibrahim in Arabic and English | NoorPath",
+    description: "Learn the words of Darood Ibrahim, understand the two halves of the prayer and practise the change from salli to barik without losing your place.",
     category: "Dhikr & Duas",
     date: "2026-07-07",
-    updatedAt: "2026-07-07",
+    updatedAt: "2026-12-28",
     readTime: "10 min",
     keywords: [
       "darood sharif", "durood sharif", "darood shareef", "durood shareef", "darood ibrahim",
@@ -698,17 +696,16 @@ export const blogPosts: BlogPost[] = [
       "darood sharif transliteration", "darood in salah", "benefits of darood sharif",
       "durood ibrahim in english", "salawat", "how to read darood sharif", "darood for kids",
     ],
-    excerpt:
-      "Darood Sharif (Durood Ibrahim) is the blessing upon the Prophet ﷺ recited in every Salah. Read the full Arabic text, transliteration, clear English translation, its authentic benefits from Hadith, and how to teach it to your children.",
+    excerpt: "Learn the words of Darood Ibrahim, understand the two halves of the prayer and practise the change from salli to barik without losing your place.",
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {
     slug: "4-quls",
-    title: "4 Quls in Arabic & English — Four Quls with Benefits",
-    description: "The 4 Quls — Al-Kafirun, Al-Ikhlas, Al-Falaq and An-Nas — in Arabic with transliteration and English translation, their benefits and tips for kids.",
+    title: "The 4 Quls in Arabic and English | NoorPath",
+    description: "Find the four Quls by chapter number, read their Arabic and English meanings, and learn which three surahs are recited together at bedtime.",
     category: "Quran",
     date: "2026-07-07",
-    updatedAt: "2026-07-07",
+    updatedAt: "2026-12-28",
     readTime: "11 min",
     keywords: [
       "4 quls", "four quls", "4 quls in english", "4 quls arabic", "char qul",
@@ -716,8 +713,7 @@ export const blogPosts: BlogPost[] = [
       "surah falaq", "surah nas", "4 quls for protection", "4 quls benefits", "quls surahs",
       "4 qul shareef", "four qul", "4 quls transliteration", "quls for kids",
     ],
-    excerpt:
-      "The 4 Quls are four short surahs of the Quran — Al-Kafirun, Al-Ikhlas, Al-Falaq and An-Nas — each beginning with 'Qul' (Say). Read all four with Arabic, transliteration, English translation, their powerful benefits for protection, and tips to help kids memorize them.",
+    excerpt: "Find the four Quls by chapter number, read their Arabic and English meanings, and learn which three surahs are recited together at bedtime.",
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {
@@ -726,8 +722,8 @@ export const blogPosts: BlogPost[] = [
     description: "Arabic alphabet for kids: all 28 letters (Huroof-e-Tahaji) with names, sounds and English transliteration — the easy first step before Noorani Qaida.",
     category: "Quran Learning",
     date: "2026-07-07",
-    updatedAt: "2026-07-07",
-    readTime: "12 min",
+    updatedAt: "2026-12-28",
+    readTime: "2 min",
     keywords: [
       "arabic alphabet for kids", "arabic alphabet", "arabic letters", "haroof e tahaji",
       "huroof e tahaji", "alif baa taa", "arabic alphabet with english", "28 arabic letters",
@@ -832,20 +828,18 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "jazakallah-khair-meaning",
-    title: "Jazakallah Khair Meaning in English + Reply (Man, Woman, Group)",
-    description:
-      "Jazakallah Khair = 'May Allah reward you with good'. Reply: Wa iyyak (to a man), Wa iyyaki (to a woman), Wa iyyakum (group). Arabic and when to say it.",
+    title: "Jazakallah Khair Meaning and How to Reply | NoorPath",
+    description: "What does Jazakallah Khair mean? Find a reply for one person or a group, see the Arabic endings, and try a short exchange with your child.",
     category: "Dhikr & Duas",
     date: "2026-07-03",
-    updatedAt: "2026-12-26",
-    readTime: "7 min",
+    updatedAt: "2026-12-28",
+    readTime: "2 min",
     keywords: [
       "jazakallah khair meaning", "jazakallah meaning", "jazakallah khair", "jazakallahu khairan meaning",
       "what does jazakallah mean", "jazakallah response", "reply to jazakallah", "jazakallah khair in arabic",
       "jazakallah khairan", "meaning of jazakallah",
     ],
-    excerpt:
-      "JazakAllah Khair (جزاك الله خيرا) means 'May Allah reward you with good' — the Islamic way to say thank you. Learn its full meaning, how to respond, and why it is better than 'shukran'.",
+    excerpt: "Someone thanked you with a dua. Here is a simple way to answer and how the ending changes when you address a group.",
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {
@@ -961,9 +955,10 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "dua-e-qunoot-arabic-english",
     title: "Dua e Qunoot: Arabic Text, English Translation & Transliteration",
-    description: "Dua e Qunoot in full: Arabic text, English translation and transliteration, plus when to recite it in Witr and how to learn it correctly.",
+    description: "Dua e Qunoot in Arabic with English translation and transliteration: both common wordings, when it is recited in Witr and how to memorise it.",
     category: "Prayers & Duas",
     date: "2025-09-10",
+    updatedAt: "2026-12-28",
     readTime: "6 min",
     keywords: ["dua e qunoot","qunoot dua arabic","dua qunoot english","witr dua"],
     excerpt: "Dua e Qunoot is a powerful supplication recited in Witr prayer. Get the complete Arabic text, English meaning, and learn exactly when and how to recite it.",
@@ -1061,11 +1056,11 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "signs-of-qiyamah",
     title: "Signs of Qiyamah (Day of Judgment) — Major & Minor Signs in Islam",
-    description: "Complete guide to the signs of Qiyamah — major and minor signs of the Day of Judgment from authentic Hadith and Quran, with explanations.",
+    description: "Signs of Qiyamah from hadith: the minor signs and the ten major signs named in Sahih Muslim 2901, with references and what a Muslim should do.",
     category: "Islamic Knowledge",
     date: "2026-01-20",
-    updatedAt: "2026-12-21",
-    readTime: "13 min",
+    updatedAt: "2026-12-28",
+    readTime: "12 min",
     keywords: ["signs of qiyamah","day of judgment signs","minor signs of qiyamah","major signs of qiyamah"],
     excerpt: "The Prophet ﷺ described many signs before the Day of Judgment. Learn the minor and major signs of Qiyamah from authentic Hadith and what they mean for Muslims today.",
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
@@ -1168,20 +1163,19 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "bismillah-meaning-in-english",
-    title: "Bismillah Meaning in English — Full Translation & Arabic",
-    description:
-      "Bismillah in English: 'In the name of Allah, the Most Gracious, the Most Merciful'. Word-by-word meaning, Arabic text and when to say it (and when not to).",
+    title: "Bismillah Meaning in English and Arabic | NoorPath",
+    description: "Compare Bismillah with the full Basmala in Arabic and English. Learn when to use each form and try a simple mealtime exercise with your child.",
     category: "Dhikr & Duas",
     date: "2026-06-24",
-    updatedAt: "2026-12-26",
-    readTime: "14 min",
+    updatedAt: "2026-12-28",
+    readTime: "2 min",
     keywords: [
       "bismillah meaning", "bismillah meaning in english", "what does bismillah mean",
       "bismillah in arabic", "bismillah ir rahman ir rahim meaning", "bismillah pronunciation",
       "bismillah full form", "in the name of allah meaning", "bismillah before eating",
       "bismillah in quran", "bismillah transliteration",
     ],
-    excerpt: "Bismillah (بِسْمِ اللَّهِ) means 'In the name of Allah' — the phrase Muslims say before eating, traveling, studying, and starting any important action. Learn its full form, Quranic roots, and daily usage.",
+    excerpt: "A child asks why Bismillah is short at the table and longer in the Quran. Compare the two forms and practise reading them together.",
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {
@@ -1367,40 +1361,36 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "attahiyat-full-arabic-english-tashahhud",
-    title: "Attahiyat Lillahi Wa Salawatu: Full Dua, Arabic & English",
-    description:
-      "Read the full Attahiyat dua (Tashahhud) in Arabic, with English transliteration and meaning line by line. When to recite it in Salah, plus mistakes to avoid.",
+    title: "Attahiyat in Arabic with English Meaning | NoorPath",
+    description: "Read the full Tashahhud with transliteration. Learn what each greeting means, when to say it and how to help a child who mixes up the two salams.",
     category: "Prayer & Worship",
     date: "2026-07-14",
-    updatedAt: "2026-12-26",
-    readTime: "9 min",
+    updatedAt: "2026-12-28",
+    readTime: "3 min",
     keywords: [
       "attahiyat", "attahiyat full", "attahiyat in english", "attahiyat lillahi wa salawatu",
       "tashahhud", "tashahhud in english", "attahiyat dua", "attahiyat surah",
       "attahiyat transliteration", "what to say in tashahhud", "attahiyat meaning",
       "at tahiyyat", "attahiyat arabic text",
     ],
-    excerpt:
-      "Attahiyat is recited in every sitting of every salah — yet many Muslims never learned its beautiful meaning: it is the conversation of the Prophet ﷺ with Allah on the night of Mi'raj. Full Arabic, transliteration, English, and memorization tips.",
+    excerpt: "The two greetings sound similar. Learn who each one is for, then practise moving from one to the other without starting over.",
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {
     slug: "safar-ki-dua-travel-dua-arabic-english",
-    title: "Safar Ki Dua in Arabic & English — Travel Dua with Meaning",
-    description:
-      "Safar ki dua (travel dua) in Arabic with English transliteration and meaning — Subhanalladhi sakhkhara lana hadha — for car and plane trips, plus Sunnah tips.",
+    title: "Safar Ki Dua in Arabic and English | NoorPath",
+    description: "Read the travel dua in Arabic and English. See which words come from the Quran, what the Prophet ﷺ added and what to say on the way home.",
     category: "Dhikr & Duas",
     date: "2026-07-14",
-    updatedAt: "2026-12-26",
-    readTime: "8 min",
+    updatedAt: "2026-12-28",
+    readTime: "4 min",
     keywords: [
       "safar ki dua", "travel dua", "dua for travelling", "dua for journey",
       "safar ki dua in english", "subhanallazi sakhkhara lana haza", "dua for safe journey",
       "airplane dua islam", "dua when boarding plane", "musafir ki dua",
       "travelling dua arabic", "dua for travel protection",
     ],
-    excerpt:
-      "Every journey — car, plane or train — begins with the Sunnah travel dua: Subhanalladhi sakhkhara lana hadha. Full Arabic, transliteration, word-by-word English meaning, the extra return-journey lines, and a 5-minute method to teach it to kids.",
+    excerpt: "The short passage many children learn for travel is part of a longer prayer. Follow both, including the words for the journey home.",
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {
@@ -1911,8 +1901,8 @@ export const blogPosts: BlogPost[] = [
       "Teach Surah Al-Fatiha to kids with Arabic, transliteration, and meaning — a step-by-step parent guide for clear pronunciation and Salah-ready memorisation.",
     category: "Kids & Parenting",
     date: "2026-07-27",
-    updatedAt: "2026-07-27",
-    readTime: "12 min",
+    updatedAt: "2026-12-28",
+    readTime: "9 min",
     keywords: [
       "how to teach surah al fatiha to kids",
       "surah al fatiha for kids",
@@ -1992,13 +1982,12 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dua-e-masura-arabic-english",
-    title: "Dua e Masura in Arabic: Full Text, English & Transliteration",
-    description:
-      "Dua e Masura full text in Arabic with English transliteration and meaning, line by line. When to recite it in Salah — after Attahiyat and Durood, before Salam.",
+    title: "Dua Masura in Arabic with English Meaning | NoorPath",
+    description: "Learn Allahumma inni zalamtu nafsi with the Arabic text, transliteration, a phrase-by-phrase explanation and a practice routine for the final sitting.",
     category: "Dhikr & Duas",
     date: "2026-07-27",
-    updatedAt: "2026-12-26",
-    readTime: "10 min",
+    updatedAt: "2026-12-28",
+    readTime: "3 min",
     keywords: [
       "dua e masura",
       "dua masura arabic",
@@ -2007,8 +1996,7 @@ export const blogPosts: BlogPost[] = [
       "allahumma inni zalamtu nafsi",
       "masura dua english",
     ],
-    excerpt:
-      "Full Dua-e-Masura Arabic text with transliteration, English meaning, word-by-word help, and a calm plan to memorise it after Attahiyat.",
+    excerpt: "Follow the prayer for forgiveness taught to Abu Bakr. Use the difference between asking for forgiveness and asking for mercy to remember the ending.",
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {
@@ -2720,13 +2708,12 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "barakallah-meaning",
-    title: "Barakallah Meaning in English & Reply: Wa Feek or Wa Feeki?",
-    description:
-      "Barakallah (بارك الله) means 'May Allah bless'. How to reply to a man or woman (Wa feek, Wa feeki), Barakallahu feek explained, with Arabic and examples.",
+    title: "Barakallahu Feek Meaning and Replies | NoorPath",
+    description: "Learn how to say “May Allah bless you” in Arabic, reply to a friend or a group, and choose between Barakallahu feek and Jazakallah khair.",
     category: "Dhikr & Duas",
     date: "2026-08-03",
-    updatedAt: "2026-12-26",
-    readTime: "10 min",
+    updatedAt: "2026-12-28",
+    readTime: "2 min",
     keywords: [
       "barakallah meaning",
       "barakallah meaning in english",
@@ -2735,8 +2722,7 @@ export const blogPosts: BlogPost[] = [
       "how to reply to barakallah",
       "allahumma barik meaning",
     ],
-    excerpt:
-      "What Barakallah means in English, the common forms Muslims use, how it differs from Mashallah, and simple ways to reply.",
+    excerpt: "How to offer a blessing, return one, and choose the right ending when speaking to a man, a woman or a group.",
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {
@@ -2783,12 +2769,11 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "what-is-wazifa-in-islam",
-    title: "Wazifa Meaning in Islam — What Is a Wazifa? Authentic Guide",
-    description:
-      "Wazifa meaning: a regular daily dhikr or dua. What counts as an authentic wazifa, Sunnah adhkar to use, fake 'wazifa' red flags and a simple 7-day start.",
+    title: "What Is a Wazifa? A Guide to Daily Dhikr | NoorPath",
+    description: "Learn what a wazifa means and how to check a forwarded prayer. See the difference between a personal routine and a claim about a specific reward.",
     category: "Dhikr & Duas",
     date: "2026-08-04",
-    updatedAt: "2026-12-26",
+    updatedAt: "2026-12-28",
     readTime: "16 min",
     keywords: [
       "what is wazifa in islam",
@@ -2799,8 +2784,7 @@ export const blogPosts: BlogPost[] = [
       "islamic wazifa",
       "best wazifa in islam",
     ],
-    excerpt:
-      "A clear guide to wazifa in Islam — authentic adhkar and dua versus invented guaranteed formulas, with a simple daily practice plan.",
+    excerpt: "Learn what a wazifa means and how to check a forwarded prayer. See the difference between a personal routine and a claim about a specific reward.",
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {

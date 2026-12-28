@@ -37,7 +37,7 @@ const S = `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151
 export const highDemandGapBlogContent: Record<string, { style: string; content: string }> = {
   "how-many-quran-classes-per-week": {
     style: S,
-    content: `<p>Parents searching <strong>how many Quran classes per week</strong> usually want a decision rule — not a sales slogan. The honest answer: <strong>most children progress well with 1–2 live one-to-one lessons per week</strong> plus short daily home practice. Hifz-heavy goals may need more live time. The right number is the highest frequency your calendar can keep for three months without burnout.</p>
+    content: `<p>Choose a lesson schedule by looking at the days between classes. If your child forgets each correction before anyone can listen again, two shorter sessions spaced through the week may help. If practice goes well but school nights are crowded, protect the time you already have.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Start with <strong>1×/week</strong> if the household is new to online lessons or energy is low; choose <strong>2×/week</strong> for steady reading/Tajweed progress; reserve <strong>3–4×/week</strong> for intensive Hifz only when revision capacity exists. Compare published plans on <a href="/pricing">pricing</a>, then confirm fit in a <a href="/free-quran-classes-online">free ${TRIAL.durationMinutes}-minute trial</a>.

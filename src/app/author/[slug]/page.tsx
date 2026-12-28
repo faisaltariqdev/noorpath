@@ -29,8 +29,8 @@ const AUTHORS_DATA: Record<
   "faisal-tariq": {
     name: "Faisal Tariq",
     role: "Founder & CEO, NoorPath Academy",
-    title: "Islamic Education Specialist & Quran Learning Expert",
-    bio: "Faisal Tariq is the Founder and CEO of NoorPath Academy (www.noorpath.online). He oversees curriculum standards for Noorani Qaida, Tajweed, and Hifz programs, ensuring authentic Quranic education is accessible to Muslim families worldwide across North America, the UK, Europe, Australia, and the Middle East.",
+    title: "Founder and education writer",
+    bio: "Faisal Tariq founded NoorPath Academy and oversees tutor selection and lesson quality. His guides help families choose a starting level, practise between lessons and decide when a child is ready to read from the Mushaf. For a ruling about your own circumstances, ask a qualified scholar.",
     image: "/assets/faisal-tariq-founder.png",
     expertise: [
       "Noorani Qaida & Reading Foundations",
@@ -40,9 +40,9 @@ const AUTHORS_DATA: Record<
     ],
     credentials: [
       "Founder & CEO of NoorPath Academy",
-      "10+ Years in Islamic Digital Education & Curriculum Development",
+      "Works on the curriculum for Qaida, Tajweed and Hifz",
       "Oversees tutor selection and lesson quality at NoorPath Academy",
-      "Author of 150+ In-Depth Guides on Quranic Duas, Tajweed, and Adhkar",
+      "Writes learning guides for parents and adult students",
     ],
   },
 };
@@ -151,7 +151,7 @@ export default async function AuthorProfilePage({ params }: Props) {
             <div className="space-y-4 text-center sm:text-left">
               <div>
                 <span className="inline-block bg-[var(--emerald)]/10 text-[var(--emerald)] text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-2">
-                  Verified Islamic Educator &amp; Author
+                  NoorPath Academy · Author
                 </span>
                 <h1 className="text-3xl font-serif font-extrabold text-[var(--charcoal)]">
                   {author.name}
@@ -184,7 +184,7 @@ export default async function AuthorProfilePage({ params }: Props) {
             <div className="bg-white border border-[var(--border)] rounded-2xl p-6 shadow-sm space-y-3">
               <h2 className="text-base font-serif font-bold text-[var(--charcoal)] flex items-center gap-2">
                 <GraduationCap size={18} className="text-[var(--emerald)]" />
-                <span>Areas of Pedagogical Expertise</span>
+                <span>Topics Faisal writes about</span>
               </h2>
               <ul className="space-y-2 text-xs sm:text-sm text-[var(--slate)]">
                 {author.expertise.map((item, idx) => (
@@ -199,7 +199,7 @@ export default async function AuthorProfilePage({ params }: Props) {
             <div className="bg-white border border-[var(--border)] rounded-2xl p-6 shadow-sm space-y-3">
               <h2 className="text-base font-serif font-bold text-[var(--charcoal)] flex items-center gap-2">
                 <Award size={18} className="text-[var(--gold)]" />
-                <span>Credentials &amp; Standards</span>
+                <span>Work at NoorPath</span>
               </h2>
               <ul className="space-y-2 text-xs sm:text-sm text-[var(--slate)]">
                 {author.credentials.map((item, idx) => (

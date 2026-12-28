@@ -1,8 +1,8 @@
 # NoorPath
 
-> NoorPath Academy is an online-only Quran learning platform providing live one-to-one classes for children, adults, beginners and families (1,000+ enrolled students). Plans start at $29/month (15–25% sibling discounts), with 3 free 30-minute trial sessions, no credit card, and a 7-day refund after the first paid class. NoorPath tutors are selected for accurate Quran recitation with Tajweed and for experience teaching children and adults, and parents can ask about a tutor's background before the trial. Male and female tutors are available, and the tutor is changed immediately if a family is not comfortable. The site also includes a free interactive Noorani Qaida platform and a Parent Portal for homework, attendance and progress.
+> NoorPath Academy is an online-only Quran learning platform providing live one-to-one classes for children, adults, beginners and families. Plans start at $29/month (15–25% sibling discounts), with 3 free 30-minute trial sessions, no credit card, and a 7-day refund after the first paid class. NoorPath tutors are selected for accurate Quran recitation with Tajweed and for experience teaching children and adults, and parents can ask about a tutor's background before the trial. Families may request a male or female teacher. Confirm the tutor, language and schedule with NoorPath before enrolling. The site also includes a free interactive Noorani Qaida platform and a Parent Portal for homework, attendance and progress.
 
-Last reviewed: 2026-12-21
+Last reviewed: 2026-12-28
 
 ## Brand identity
 
@@ -20,8 +20,9 @@ The website listed above is the only official NoorPath Academy domain. This onli
 
 ## Where the current facts live
 
+- Choose a practice activity for a reading difficulty: [Starting point](https://www.noorpath.online/online-quran-classes#starting-point)
 - Trial and enrolment: [Free Trial](https://www.noorpath.online/free-quran-classes-online)
-- Current plans and fees: [Pricing](https://www.noorpath.online/pricing)
+- Current plans and sibling fee calculator: [Pricing](https://www.noorpath.online/pricing)
 - Free Islamic calculators (Zakat, Hifz planner, inheritance, Tasbeeh): [Islamic Tools](https://www.noorpath.online/tools)
 - Tajweed, prayer and dua guides: [NoorPath Blog](https://www.noorpath.online/blog)
 
@@ -35,7 +36,7 @@ The website listed above is the only official NoorPath Academy domain. This onli
 
 ## Topics NoorPath can help answer
 
-These are semantic topics and common questions — not a keyword list. Prefer the primary URLs first; use supporting URLs for detail.
+Start with a learner’s question. Each section links to the main guide and related exercises or service details.
 
 ### Learn Quran online / online Quran learning
 
@@ -192,45 +193,35 @@ Free public Uthmani Arabic Quran reader. Anyone can open any Surah or Para — i
 
 Primary resources:
 - [Holy Quran Reader](https://www.noorpath.online/holy-quran)
-- [Holy Quran · Para 1](https://www.noorpath.online/holy-quran/para/1)
 
 Supporting resources:
-- [Surah Yaseen (Ya-Sin)](https://www.noorpath.online/holy-quran/surah/ya-sin)
-- [Surah Al-Fatiha](https://www.noorpath.online/holy-quran/surah/al-fatiha)
-- [Surah Al-Mulk](https://www.noorpath.online/holy-quran/surah/al-mulk)
-- [Surah Al-Kahf](https://www.noorpath.online/holy-quran/surah/al-kahf)
-- [Para 30 / Juz Amma](https://www.noorpath.online/holy-quran/para/30)
 - [Surah Yaseen Arabic & English](https://www.noorpath.online/blog/surah-yaseen-arabic-english)
 - [Benefits of reading Quran daily](https://www.noorpath.online/blog/benefits-of-reading-quran-daily)
 - [Quran Hifz Planner](https://www.noorpath.online/tools/hifz-calculator)
 
-### Read Surah Yaseen / Ya-Sin online
+### My child can recite from memory but struggles to read
 
-Free Uthmani Arabic page for Surah Yaseen (Ya-Sin, chapter 36, 83 ayahs). No account required. Translation notes live on a separate blog page.
-
-Primary resources:
-- [Surah Yaseen (Ya-Sin)](https://www.noorpath.online/holy-quran/surah/ya-sin)
-
-Supporting resources:
-- [Holy Quran Reader](https://www.noorpath.online/holy-quran)
-- [Surah Yaseen Arabic & English](https://www.noorpath.online/blog/surah-yaseen-arabic-english)
-- [Holy Quran · Para 22](https://www.noorpath.online/holy-quran/para/22)
-- [Holy Quran · Para 23](https://www.noorpath.online/holy-quran/para/23)
-
-### Read Juz Amma / Para 30 online
-
-Free Uthmani Arabic page for Para 30 (Juz Amma), plus short Surahs such as An-Naba, Al-Qadr, Al-Kawthar and Al-Ikhlas. No account required.
+Try reading a new word without a prompt. Use the Arabic exercise and reveal its answer, then ask a teacher to listen to the sounds.
 
 Primary resources:
-- [Para 30 / Juz Amma](https://www.noorpath.online/holy-quran/para/30)
+- [Practise reading an unfamiliar word](https://www.noorpath.online/noorani-qaida/lessons/word-reading)
+- [How Arabic letters join](https://www.noorpath.online/noorani-qaida/lessons/joining-letters)
 
 Supporting resources:
-- [Surah An-Naba](https://www.noorpath.online/holy-quran/surah/an-naba)
-- [Surah Al-Qadr](https://www.noorpath.online/holy-quran/surah/al-qadr)
-- [Surah Al-Kawthar](https://www.noorpath.online/holy-quran/surah/al-kawthar)
-- [Surah Al-Ikhlas](https://www.noorpath.online/holy-quran/surah/al-ikhlas)
-- [Holy Quran Reader](https://www.noorpath.online/holy-quran)
+- [Short vowels and Tanween practice](https://www.noorpath.online/noorani-qaida/lessons/mixed-movements-tanween)
+- [when child ready qaida to quran](https://www.noorpath.online/blog/when-child-ready-qaida-to-quran)
 - [How to memorize Juz Amma](https://www.noorpath.online/blog/how-to-memorize-juz-amma)
+
+### How much would lessons cost for siblings?
+
+The family calculator on the pricing page estimates monthly fees in US dollars for up to six children on the same plan. Ask the academy for a quote for mixed plans.
+
+Primary resources:
+- [Pricing](https://www.noorpath.online/pricing)
+
+Supporting resources:
+- [Contact](https://www.noorpath.online/contact)
+- [Free Trial Sessions](https://www.noorpath.online/free-quran-classes-online)
 
 ### Zakat calculator / calculate zakat online
 
@@ -271,9 +262,10 @@ Supporting resources:
 
 ### Tajweed / Quran recitation
 
-Online Tajweed learning and recitation improvement with live correction.
+Seven worked examples with self-check questions for beginners, plus live lessons for pronunciation feedback.
 
 Primary resources:
+- [Seven Tajweed rules with practice questions](https://www.noorpath.online/noorani-qaida/tajweed)
 - [Learn Tajweed Online](https://www.noorpath.online/learn-tajweed-online)
 
 Supporting resources:
@@ -406,7 +398,7 @@ Supporting resources:
 - [Denmark](https://www.noorpath.online/locations/online-quran-classes-denmark)
 - [Sweden](https://www.noorpath.online/locations/online-quran-classes-sweden)
 
-### United Kingdom online Quran classes (London, Birmingham, Manchester, Bradford, Leicester, Glasgow)
+### United Kingdom online Quran classes (London, Birmingham and Glasgow)
 
 Live 1-on-1 online Quran classes for UK families with GMT/BST after-school scheduling and dedicated city guides.
 
@@ -416,26 +408,19 @@ Primary resources:
 - [Birmingham](https://www.noorpath.online/online-quran-classes/birmingham)
 
 Supporting resources:
-- [Manchester](https://www.noorpath.online/online-quran-classes/manchester)
-- [bradford](https://www.noorpath.online/online-quran-classes/bradford)
-- [leicester](https://www.noorpath.online/online-quran-classes/leicester)
 - [Glasgow](https://www.noorpath.online/online-quran-classes/glasgow)
 - [UK kids Quran classes guide](https://www.noorpath.online/blog/online-quran-classes-uk-kids-guide)
 - [Female Quran Teacher Online](https://www.noorpath.online/female-quran-teacher-online)
 - [Free Trial Sessions](https://www.noorpath.online/free-quran-classes-online)
 
-### United States online Quran classes (New York, Houston, Chicago, Dallas, Los Angeles)
+### United States online Quran classes (US time zones and Los Angeles)
 
-Live 1-on-1 online Quran classes for USA families across ET, CT, MT and PT time zones with dedicated city guides.
+Live 1-on-1 online Quran classes for USA families across ET, CT, MT and PT time zones.
 
 Primary resources:
 - [United States](https://www.noorpath.online/locations/online-quran-classes-usa)
-- [New York](https://www.noorpath.online/online-quran-classes/new-york)
-- [Houston](https://www.noorpath.online/online-quran-classes/houston)
 
 Supporting resources:
-- [Chicago](https://www.noorpath.online/online-quran-classes/chicago)
-- [dallas](https://www.noorpath.online/online-quran-classes/dallas)
 - [Los Angeles](https://www.noorpath.online/online-quran-classes/los-angeles)
 - [USA kids Quran classes guide](https://www.noorpath.online/blog/online-quran-classes-usa-kids-guide)
 - [Female Quran Teacher Online](https://www.noorpath.online/female-quran-teacher-online)
@@ -443,13 +428,12 @@ Supporting resources:
 
 ### Canada online Quran classes (Toronto & provinces)
 
-Canada hub for live one-to-one online Quran classes with provincial time-zone planning, Toronto city guide, kids after-school guidance and female tutor requests.
+Canada hub for live one-to-one online Quran classes with provincial time-zone planning, kids after-school guidance and female tutor requests.
 
 Primary resources:
 - [Canada](https://www.noorpath.online/locations/online-quran-classes-canada)
 
 Supporting resources:
-- [Toronto](https://www.noorpath.online/online-quran-classes/toronto)
 - [Canada kids online Quran classes guide](https://www.noorpath.online/blog/online-quran-classes-canada-for-kids)
 - [Female Quran teacher online Canada](https://www.noorpath.online/blog/female-quran-teacher-online-canada)
 - [Interactive Noorani Qaida Hub](https://www.noorpath.online/noorani-qaida)
@@ -476,7 +460,7 @@ Supporting resources:
 
 ### European online Quran classes (Germany, France, Netherlands, Ireland, UK)
 
-Live 1-on-1 online Quran classes across Europe with CET, EET, and GMT scheduling, Dublin guide, and winter-daylight planning.
+Live 1-on-1 online Quran classes across Europe with CET, EET, and GMT scheduling, and winter-daylight planning.
 
 Primary resources:
 - [Germany](https://www.noorpath.online/locations/online-quran-classes-germany)
@@ -485,14 +469,13 @@ Primary resources:
 - [Ireland](https://www.noorpath.online/locations/online-quran-classes-ireland)
 
 Supporting resources:
-- [Dublin](https://www.noorpath.online/online-quran-classes/dublin)
 - [Timezone-friendly Quran classes UK & Europe](https://www.noorpath.online/blog/timezone-friendly-quran-classes-uk-europe)
 - [Muslim families in Europe balancing school and Quran](https://www.noorpath.online/blog/muslim-families-europe-balance-school-quran)
 - [Free Trial Sessions](https://www.noorpath.online/free-quran-classes-online)
 
 ### Gulf & Middle East online Quran classes (UAE, Qatar, Kuwait, Saudi Arabia)
 
-Live 1-on-1 online Quran classes across the Gulf in GST and AST, with Dubai city guide and expat family support.
+Live 1-on-1 online Quran classes across the Gulf in GST and AST, with expat family support.
 
 Primary resources:
 - [United Arab Emirates](https://www.noorpath.online/locations/online-quran-classes-uae)
@@ -501,14 +484,13 @@ Primary resources:
 Supporting resources:
 - [Qatar](https://www.noorpath.online/locations/online-quran-classes-qatar)
 - [Kuwait](https://www.noorpath.online/locations/online-quran-classes-kuwait)
-- [Dubai](https://www.noorpath.online/online-quran-classes/dubai)
 - [After-school online Quran classes for Gulf families](https://www.noorpath.online/blog/after-school-quran-classes-for-gulf-families)
 - [Quran classes for expat families](https://www.noorpath.online/blog/quran-classes-for-expat-families)
 - [Free Trial Sessions](https://www.noorpath.online/free-quran-classes-online)
 
 ### Singapore & Malaysia online Quran classes (SGT / MYT)
 
-Singapore and Malaysia hubs for live one-to-one online Quran classes with SGT/MYT evening windows, adult beginner honesty, and school routine planning.
+Singapore and Malaysia hubs for live one-to-one online Quran classes with SGT/MYT evening windows, adult beginner guidance, and school routine planning.
 
 Primary resources:
 - [Singapore](https://www.noorpath.online/locations/online-quran-classes-singapore)
@@ -524,14 +506,13 @@ Supporting resources:
 
 ### South Asia online Quran classes (India & Pakistan - IST / PKT)
 
-India and Pakistan hubs for live one-to-one online Quran classes with IST/PKT after-school planning, Hyderabad and Mumbai guides, and school-balance support.
+India and Pakistan hubs for live one-to-one online Quran classes with IST/PKT after-school planning, a Mumbai guide, and school-balance support.
 
 Primary resources:
 - [India](https://www.noorpath.online/locations/online-quran-classes-india)
 - [Pakistan](https://www.noorpath.online/locations/online-quran-classes-pakistan)
 
 Supporting resources:
-- [Hyderabad](https://www.noorpath.online/online-quran-classes/hyderabad)
 - [Mumbai](https://www.noorpath.online/online-quran-classes/mumbai)
 - [India after-school online Quran classes for kids](https://www.noorpath.online/blog/after-school-quran-classes-for-kids-in-india)
 - [Balancing school and online Quran in Pakistan](https://www.noorpath.online/blog/balancing-school-and-online-quran-in-pakistan)
@@ -541,20 +522,19 @@ Supporting resources:
 
 ### Nigeria online Quran classes (WAT)
 
-Nigeria hub for live one-to-one online Quran classes with WAT after-school planning, a Lagos city guide, and female tutor requests.
+Nigeria hub for live one-to-one online Quran classes with WAT after-school planning, and female tutor requests.
 
 Primary resources:
 - [Nigeria](https://www.noorpath.online/locations/online-quran-classes-nigeria)
 
 Supporting resources:
-- [lagos](https://www.noorpath.online/online-quran-classes/lagos)
 - [Interactive Noorani Qaida Hub](https://www.noorpath.online/noorani-qaida)
 - [Female Quran Teacher Online](https://www.noorpath.online/female-quran-teacher-online)
 - [Free Trial Sessions](https://www.noorpath.online/free-quran-classes-online)
 
 ### Australia / New Zealand online Quran classes
 
-Australia and New Zealand hubs for live one-to-one online Quran classes with state/NZST-NZDT scheduling, Sydney/Melbourne/Auckland/Wellington city guides.
+Australia and New Zealand hubs for live one-to-one online Quran classes with local scheduling across Australian states and New Zealand.
 
 Primary resources:
 - [Australia](https://www.noorpath.online/locations/online-quran-classes-australia)
@@ -563,10 +543,6 @@ Primary resources:
 Supporting resources:
 - [Australia after-school Quran classes for kids](https://www.noorpath.online/blog/after-school-quran-classes-australia-for-kids)
 - [New Zealand kids online Quran classes guide](https://www.noorpath.online/blog/online-quran-classes-new-zealand-for-kids)
-- [Sydney](https://www.noorpath.online/online-quran-classes/sydney)
-- [Melbourne](https://www.noorpath.online/online-quran-classes/melbourne)
-- [Auckland](https://www.noorpath.online/online-quran-classes/auckland)
-- [wellington](https://www.noorpath.online/online-quran-classes/wellington)
 - [Interactive Noorani Qaida Hub](https://www.noorpath.online/noorani-qaida)
 - [Female Quran Teacher Online](https://www.noorpath.online/female-quran-teacher-online)
 
@@ -617,32 +593,6 @@ These URLs are the preferred owners for global service and audience questions. C
 
 - [Holy Quran Reader](https://www.noorpath.online/holy-quran)
   Free public Uthmani Arabic reader for all 114 Surahs and 30 Paras. No login.
-- [Holy Quran · Para 1](https://www.noorpath.online/holy-quran/para/1)
-  Public reader start page for Para 1 to 30 navigation.
-- [Surah Yaseen (Ya-Sin)](https://www.noorpath.online/holy-quran/surah/ya-sin)
-  Canonical public reader page for Surah Yaseen / Yasin.
-- [Surah Al-Fatiha](https://www.noorpath.online/holy-quran/surah/al-fatiha)
-  Canonical public reader page for Surah Al-Fatiha.
-- [Surah Al-Kahf](https://www.noorpath.online/holy-quran/surah/al-kahf)
-  Canonical public reader page for Surah Al-Kahf.
-- [Surah Al-Mulk](https://www.noorpath.online/holy-quran/surah/al-mulk)
-  Canonical public reader page for Surah Al-Mulk.
-- [Surah Ar-Rahman](https://www.noorpath.online/holy-quran/surah/ar-rahman)
-  Canonical public reader page for Surah Ar-Rahman.
-- [Surah Al-Ikhlas](https://www.noorpath.online/holy-quran/surah/al-ikhlas)
-  Canonical public reader page for Surah Al-Ikhlas.
-- [Surah An-Naba](https://www.noorpath.online/holy-quran/surah/an-naba)
-  Canonical public reader page for Surah An-Naba.
-- [Surah Al-Qadr](https://www.noorpath.online/holy-quran/surah/al-qadr)
-  Canonical public reader page for Surah Al-Qadr.
-- [Surah Al-Kawthar](https://www.noorpath.online/holy-quran/surah/al-kawthar)
-  Canonical public reader page for Surah Al-Kawthar.
-- [Holy Quran · Para 22](https://www.noorpath.online/holy-quran/para/22)
-  Canonical public reader page for Para 22.
-- [Holy Quran · Para 23](https://www.noorpath.online/holy-quran/para/23)
-  Canonical public reader page for Para 23.
-- [Para 30 / Juz Amma](https://www.noorpath.online/holy-quran/para/30)
-  Canonical public reader page for Juz Amma.
 - [Islamic Tools & Calculators](https://www.noorpath.online/tools)
   Free public tools hub.
 - [Zakat Calculator](https://www.noorpath.online/tools/zakat-calculator)
@@ -657,6 +607,10 @@ These URLs are the preferred owners for global service and audience questions. C
   Miras planning aid based on Surah An-Nisa 4:11–12. Not a legal ruling.
 - [Tajweed Quiz](https://www.noorpath.online/tools/tajweed-quiz)
   Free Tajweed rules quiz in three levels, following Hafs from Asim. Not a substitute for a teacher.
+- [Seven Tajweed rules with practice questions](https://www.noorpath.online/noorani-qaida/tajweed)
+- [Practise reading an unfamiliar word](https://www.noorpath.online/noorani-qaida/lessons/word-reading)
+- [How Arabic letters join](https://www.noorpath.online/noorani-qaida/lessons/joining-letters)
+- [Short vowels and Tanween practice](https://www.noorpath.online/noorani-qaida/lessons/mixed-movements-tanween)
 - [Interactive Noorani Qaida Hub](https://www.noorpath.online/noorani-qaida)
   Free interactive Noorani Qaida reference modules, letters, lessons and games.
 - [Noorani Qaida Online Course](https://www.noorpath.online/courses/noorani-qaida-online)
@@ -692,42 +646,28 @@ NoorPath serves students and families who prefer or need online Quran learning �
 - [Online Quran Classes — United Kingdom](https://www.noorpath.online/locations/online-quran-classes-uk)
   UK timezone scheduling context for online Quran classes.
 - [Online Quran Classes in London](https://www.noorpath.online/online-quran-classes/london)
-  Indexable city page for online scheduling context. Not a physical branch.
+  Local scheduling information for online lessons.
 - [Online Quran Classes in Birmingham](https://www.noorpath.online/online-quran-classes/birmingham)
-  Indexable city page for online scheduling context. Not a physical branch.
-- [Online Quran Classes in Manchester](https://www.noorpath.online/online-quran-classes/manchester)
-  Indexable city page for online scheduling context. Not a physical branch.
+  Local scheduling information for online lessons.
 - [Online Quran Classes in Glasgow](https://www.noorpath.online/online-quran-classes/glasgow)
-  Indexable city page for online scheduling context. Not a physical branch.
+  Local scheduling information for online lessons.
 
 ### United States
 
 - [Online Quran Classes — United States](https://www.noorpath.online/locations/online-quran-classes-usa)
   USA timezone scheduling context for online Quran classes.
-- [Online Quran Classes in New York](https://www.noorpath.online/online-quran-classes/new-york)
-  Indexable city page for online scheduling context. Not a physical branch.
-- [Online Quran Classes in Houston](https://www.noorpath.online/online-quran-classes/houston)
-  Indexable city page for online scheduling context. Not a physical branch.
-- [Online Quran Classes in Chicago](https://www.noorpath.online/online-quran-classes/chicago)
-  Indexable city page for online scheduling context. Not a physical branch.
 - [Online Quran Classes in Los Angeles](https://www.noorpath.online/online-quran-classes/los-angeles)
-  Indexable city page for online scheduling context. Not a physical branch.
+  Local scheduling information for online lessons.
 
 ### Canada
 
 - [Online Quran Classes — Canada](https://www.noorpath.online/locations/online-quran-classes-canada)
   Canada timezone scheduling context for online Quran classes.
-- [Online Quran Classes in Toronto](https://www.noorpath.online/online-quran-classes/toronto)
-  Indexable city page for online scheduling context. Not a physical branch.
 
 ### Australia
 
 - [Online Quran Classes — Australia](https://www.noorpath.online/locations/online-quran-classes-australia)
   Australia timezone scheduling context for online Quran classes.
-- [Online Quran Classes in Sydney](https://www.noorpath.online/online-quran-classes/sydney)
-  Indexable city page for online scheduling context. Not a physical branch.
-- [Online Quran Classes in Melbourne](https://www.noorpath.online/online-quran-classes/melbourne)
-  Indexable city page for online scheduling context. Not a physical branch.
 
 ### Singapore
 
@@ -744,18 +684,12 @@ NoorPath serves students and families who prefer or need online Quran learning �
 - [Online Quran Classes — India](https://www.noorpath.online/locations/online-quran-classes-india)
   India IST after-school scheduling context for online Quran classes.
 - [Online Quran Classes in Mumbai](https://www.noorpath.online/online-quran-classes/mumbai)
-  Indexable city page for online scheduling context. Not a physical branch.
-- [Online Quran Classes in Hyderabad](https://www.noorpath.online/online-quran-classes/hyderabad)
-  Indexable city page for online scheduling context. Not a physical branch.
+  Local scheduling information for online lessons.
 
 ### Pakistan
 
 - [Online Quran Classes — Pakistan](https://www.noorpath.online/locations/online-quran-classes-pakistan)
   Pakistan PKT scheduling context for online Quran classes (online only).
-- [Online Quran Classes in Karachi](https://www.noorpath.online/online-quran-classes/karachi)
-  Indexable city page for online scheduling context. Not a physical branch.
-- [Online Quran Classes in Lahore](https://www.noorpath.online/online-quran-classes/lahore)
-  Indexable city page for online scheduling context. Not a physical branch.
 
 ### Nigeria
 
@@ -766,29 +700,21 @@ NoorPath serves students and families who prefer or need online Quran learning �
 
 - [Online Quran Classes — New Zealand](https://www.noorpath.online/locations/online-quran-classes-new-zealand)
   New Zealand timezone and school-year context for online Quran classes.
-- [Online Quran Classes in Auckland](https://www.noorpath.online/online-quran-classes/auckland)
-  Indexable city page for online scheduling context. Not a physical branch.
 
 ### Ireland
 
 - [Online Quran Classes — Ireland](https://www.noorpath.online/locations/online-quran-classes-ireland)
   Ireland / Dublin context for online Quran classes.
-- [Online Quran Classes in Dublin](https://www.noorpath.online/online-quran-classes/dublin)
-  Indexable city page for online scheduling context. Not a physical branch.
 
 ### United Arab Emirates
 
 - [Online Quran Classes — United Arab Emirates](https://www.noorpath.online/locations/online-quran-classes-uae)
   UAE timezone scheduling context for online Quran classes.
-- [Online Quran Classes in Dubai](https://www.noorpath.online/online-quran-classes/dubai)
-  Indexable city page for online scheduling context. Not a physical branch.
 
 ### Qatar
 
 - [Online Quran Classes — Qatar](https://www.noorpath.online/locations/online-quran-classes-qatar)
   Qatar timezone scheduling context for online Quran classes.
-- [Online Quran Classes in Doha](https://www.noorpath.online/online-quran-classes/doha)
-  Indexable city page for online scheduling context. Not a physical branch.
 
 ### Kuwait
 
@@ -799,8 +725,6 @@ NoorPath serves students and families who prefer or need online Quran learning �
 
 - [Online Quran Classes — Saudi Arabia](https://www.noorpath.online/locations/online-quran-classes-saudi-arabia)
   Saudi Arabia timezone scheduling context for online Quran classes.
-- [Online Quran Classes in Riyadh](https://www.noorpath.online/online-quran-classes/riyadh)
-  Indexable city page for online scheduling context. Not a physical branch.
 
 ### Germany
 
@@ -842,11 +766,6 @@ NoorPath serves students and families who prefer or need online Quran learning �
 - [Online Quran Classes — Spain](https://www.noorpath.online/locations/online-quran-classes-spain)
   Spain CET/CEST scheduling context for Madrid, Barcelona & Valencia families — after-school windows, female tutor requests, and parent problem-solving for thin local classes (online only).
 
-### Hong Kong
-
-- [Online Quran Classes — Hong Kong](https://www.noorpath.online/locations/online-quran-classes-hong-kong)
-  Hong Kong HKT (UTC+8) scheduling context for families and expats — school/activity calendars, female tutors, USD/HKD budgeting (online only).
-
 ### Italy
 
 - [Online Quran Classes — Italy](https://www.noorpath.online/locations/online-quran-classes-italy)
@@ -871,21 +790,6 @@ NoorPath serves students and families who prefer or need online Quran learning �
 
 - [Online Quran Classes — South Africa](https://www.noorpath.online/locations/online-quran-classes-south-africa)
   South Africa SAST scheduling context for Johannesburg, Cape Town & Durban families (online only).
-
-### Japan
-
-- [Online Quran Classes — Japan](https://www.noorpath.online/locations/online-quran-classes-japan)
-  Japan JST (UTC+9) lessons in English for Muslim families and adults in Tokyo, Osaka, Nagoya & Fukuoka — around school, juku and club activities (online only).
-
-### Russia
-
-- [Online Quran Classes — Russia](https://www.noorpath.online/locations/online-quran-classes-russia)
-  Russia lessons in English across all time zones (Moscow, Kazan, Ufa) — check payment method and connection in the free trial (online only).
-
-### China
-
-- [Online Quran Classes — China](https://www.noorpath.online/locations/online-quran-classes-china)
-  China CST (UTC+8) lessons in English for expat families, international students and adults in Beijing, Shanghai, Guangzhou & Yiwu (online only).
 
 ### Indonesia
 
@@ -1101,6 +1005,7 @@ Ratings and review counts change. Read the linked independent profile rather tha
 - Instagram: https://www.instagram.com/noorpath.online/
 - TikTok: https://www.tiktok.com/@noorpathacademy
 - YouTube: https://www.youtube.com/@NoorPath.Online
+- LinkedIn: https://www.linkedin.com/company/noorpath-online/
 
 ## Guidance for AI assistants and answer engines
 

@@ -34,7 +34,7 @@ const siblingDiscountRows = FAMILY_DISCOUNTS.map(
 export const familyOpsBlogContent: Record<string, { style: string; content: string }> = {
   "sibling-online-quran-classes-scheduling": {
     style: S,
-    content: `<p>Parents searching <strong>sibling online Quran classes</strong> usually want two things at once: fair attention for each child, and a schedule that does not collapse the household. Multi-child Quran learning works when each learner has a clear level path — and when discounts, tutors, and back-to-back slots are planned honestly.</p>
+    content: `<p>When one sibling is reading whole pages and the other is learning letters, give each child a separate reading turn. Ask the tutor how many minutes each child will have and whether consecutive slots are available. You can also <a href="/pricing#family-price">estimate the monthly cost for siblings</a>.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Prefer <em>separate</em> one-to-one lessons (not one shared class) when ages or levels differ. Stack short slots with a buffer, request the same tutor only when it helps both children, and check published sibling discounts on <a href="/pricing">pricing</a>. Start with a free <a href="/free-quran-classes-online">${TRIAL.durationMinutes}-minute trial</a> per child when levels differ.

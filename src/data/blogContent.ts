@@ -86,15 +86,6 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <strong>Quick Answer:</strong> Allahu Akbar meaning in English is <strong>"Allah is the Greatest"</strong> (<em>اللهُ أَكْبَرُ</em>). Known as the <em>Takbir</em>, this fundamental Islamic phrase declares Allah's infinite supremacy over all creation, worries, and worldly powers. It is proclaimed in the Adhan, throughout daily Salah, on Eid, and during dhikr.
           </div>
 
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>Allahu Akbar (the Takbir) means "Allah is the Greatest" or "Allah is Greater than all things."</li>
-              <li>It initiates every unit of Salah (Takbirat al-Ihram) and marks transitions between prayer postures.</li>
-              <li>It ranks among the four most beloved phrases of remembrance in Islam alongside Subhanallah, Alhamdulillah, and La ilaha illallah.</li>
-            </ul>
-          </div>
-
           <p><strong>Allahu Akbar</strong> (الله أكبر) is among the most powerful and frequently spoken phrases in Islam — heard five times a day in the Adhan, repeated throughout every Salah, and proclaimed on Eid. If you have ever wondered what <strong>Allahu Akbar meaning in English</strong> is, the answer is simple yet profound: <em>"Allah is the Greatest."</em> Children can learn Allahu Akbar and its place in Salah through our <a href="/courses/noorani-qaida-online">Noorani Qaida online</a> and <a href="/courses/tajweed-classes-online">Tajweed classes online</a>.</p>
 
           <h2 id="arabic">What is the Arabic text and English translation of Allahu Akbar?</h2>
@@ -190,11 +181,6 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <p>NoorPath Academy provides interactive one-on-one classes in Noorani Qaida and Salah memorization with experienced native tutors.</p>
           </details>
 
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Allahu Akbar translates to "Allah is the Greatest," serving as a constant reminder that the Creator is superior to every obstacle, fear, or ambition. Central to daily worship, it opens every Salah, echoes across the globe in the Adhan, and anchors daily remembrance. NoorPath Academy helps children and adult learners master Islamic prayers and Quranic recitation with experienced Tajweed teachers.</p>
-          </div>
-
           <div class="highlight-box">
             <strong>Want your child to learn Allahu Akbar, Salah and daily dhikr with correct pronunciation?</strong> NoorPath Academy teaches Islamic phrases, Noorani Qaida and Quran with Tajweed in live 1-on-1 classes. <a href="/online-quran-classes-for-kids">Book 3 free 30-minute trial sessions</a> — no credit card required.
           </div>
@@ -212,54 +198,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
   },
   "la-ilaha-illallah-meaning": {
     style: ISLAMIC_STYLE,
-    content: `<div class="answer-box">
-            <strong>Quick Answer:</strong> La ilaha illallah meaning in English is <strong>"There is no deity worthy of worship except Allah"</strong> (<em>لَا إِلَٰهَ إِلَّا ٱللَّٰهُ</em>). Known as the First Kalima (Kalima Tayyaba), this foundational declaration of Tawheed negates all false gods and affirms pure devotion to Allah alone across daily prayer and dhikr.
-          </div>
-
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>La ilaha illallah is the supreme declaration of Tawheed upon which the entire Islamic faith is established.</li>
-              <li>It combines total negation of false worship with absolute affirmation of devotion to Allah alone.</li>
-              <li>Authentic hadith name it the finest form of dhikr and the foundational key to Paradise.</li>
-            </ul>
-          </div>
-
-          <h2>What are the common spelling variants of La ilaha illallah?</h2>
-          <p>This fundamental declaration is written with varying transliteration styles in English:</p>
-          <ul>
-            <li><strong>La Ilaha Illallah</strong> — Most common standard transliteration in English literature.</li>
-            <li><strong>La Ilaha Illa Allah</strong> — Written with words separated to highlight individual grammar terms.</li>
-            <li><strong>Laa Ilaaha Illallaah</strong> — Transliteration emphasizing long Arabic vowel stretches (Madd).</li>
-            <li><strong>Kalima Tayyaba</strong> — The First Word / Word of Purity in South Asian Islamic curricula.</li>
-            <li><strong>First Kalima</strong> — Numbered classification representing the primary testimony of faith.</li>
-          </ul>
-
-          <h2>When should you recite La ilaha illallah in daily life?</h2>
-          <table class="np-table">
-            <thead>
-              <tr>
-                <th>Recommended Times to Recite</th>
-                <th>When NOT to Say / Common Errors</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Daily Dhikr &amp; Adhkar:</strong> Recite frequently throughout the day; the Prophet ﷺ called it the best dhikr.</td>
-                <td><strong>In Impure Places:</strong> Never utter sacred names of Allah inside bathrooms, toilets, or filthy areas.</td>
-              </tr>
-              <tr>
-                <td><strong>After the Adhan:</strong> Reciting the Shahada testimony upon hearing the call to prayer.</td>
-                <td><strong>Stopping at Negation Alone:</strong> Never say <em>"La ilaha"</em> (there is no god) alone without completing <em>"illallah"</em>.</td>
-              </tr>
-              <tr>
-                <td><strong>At the Time of Passing (Talqeen):</strong> Reminding a dying believer so their final words on earth are of Tawheed.</td>
-                <td><strong>Empty Distraction:</strong> Do not recite thoughtlessly while joking, mocking, or engaged in sinful speech.</td>
-              </tr>
-            </tbody>
-          </table>
-
-          <p><strong>La ilaha illallah</strong> (لا إله إلا الله) is the declaration that defines Islam itself. Every Muslim child learns it as the First Kalima; every convert speaks it to enter the faith; and the Prophet ﷺ called it the best dhikr. Here is the complete <strong>La ilaha illallah meaning in English</strong>, with Arabic, transliteration, and why it is the most important sentence a Muslim ever speaks. The meaning of Tawheed can be taught gently to children in <a href="/online-quran-classes-for-kids">online Quran classes for kids</a>.</p>
+    content: `<p class="answer-box"><strong>Lā ilāha illā Allāh</strong> means “There is no deity worthy of worship except Allah.” Read the statement in <a href="https://quran.com/47/19">Surah Muhammad 47:19</a>. When teaching it, let the learner hear the entire phrase before looking at the separate words.</p>
 
           <h2 id="arabic">What is the full Arabic text and translation of La ilaha illallah?</h2>
           <div class="verse-card">
@@ -272,22 +211,22 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <h2 id="word-by-word">What is the word-by-word meaning of La ilaha illallah?</h2>
           <table class="np-table">
             <tr><th>Arabic</th><th>Transliteration</th><th>Meaning</th></tr>
-            <tr><td>لَا</td><td>Laa</td><td>No — negation; rejecting all false gods</td></tr>
+            <tr><td>لَا</td><td>Laa</td><td>No: negation; rejecting all false gods</td></tr>
             <tr><td>إِلَٰهَ</td><td>Ilaaha</td><td>God / deity worthy of worship</td></tr>
-            <tr><td>إِلَّا</td><td>Illaa</td><td>Except — the exception is only Allah</td></tr>
-            <tr><td>اللَّهُ</td><td>Allaah</td><td>Allah — the one true God</td></tr>
+            <tr><td>إِلَّا</td><td>Illaa</td><td>Except: the exception is only Allah</td></tr>
+            <tr><td>اللَّهُ</td><td>Allaah</td><td>Allah: the one true God</td></tr>
           </table>
-          <p>This phrase has two parts: <strong>negation</strong> (laa ilaaha — there is no god) and <strong>affirmation</strong> (illallaah — except Allah). Together they form the purest statement of Tawheed — worship belongs to Allah alone.</p>
+          <p>This phrase has two parts: <strong>negation</strong> (<em>laa ilaaha</em>, there is no god) and <strong>affirmation</strong> (<em>illallaah</em>, except Allah). Together they state Tawheed: worship belongs to Allah alone.</p>
 
           <h3>What does "la ilaha" mean on its own?</h3>
-          <p>People often search for the first two words alone, so it is worth being precise: <em>laa ilaaha</em> means "there is no god" and nothing more. It is only half a sentence, and on its own it is a bare denial. The meaning of the phrase lives in the join — you clear the ground of everything falsely worshipped, and then you name the only One who deserves it. Muslims never say the negation without the affirmation that follows it.</p>
-          <p>The word <em>ilah</em> is also worth pausing on. It does not mean "creator"; it means the thing a person turns to, obeys and worships. That is why the usual English rendering is "there is no god <em>worthy of worship</em> except Allah" rather than a flat "there is no god". The statement is not only about who exists — it is about who deserves your devotion.</p>
+          <p>Keep both parts together when explaining the meaning. <em>laa ilaaha</em> means "there is no god" and nothing more. It is only half a sentence, and on its own it is a bare denial. The meaning comes from the two parts together. First you deny everything that is falsely worshipped, then you name the only One who deserves worship. Muslims never say the negation without the affirmation that follows it.</p>
+          <p>The word <em>ilah</em> does not mean "creator". It means whatever a person turns to, obeys and worships. That is why the usual English rendering is "there is no god <em>worthy of worship</em> except Allah" and not simply "there is no god". The statement is about who deserves worship.</p>
 
           <h2 id="pronunciation">How do you pronounce La ilaha illallah with Tajweed?</h2>
           <p>You will find this written as <em>la ilaha illallah</em>, <em>la ilaha illa Allah</em>, <em>laa ilaaha illallaah</em>, and several other ways. Nothing has changed in the Arabic; English simply has no fixed system for writing it. Two features explain most of the variation:</p>
           <ul>
             <li><strong>Long vowels.</strong> The <em>laa</em> and the middle of <em>ilaaha</em> are both stretched. Writers who double the vowel (laa, ilaaha) are showing that length; writers who do not are just spelling it plainly.</li>
-            <li><strong>The join at "illa Allah".</strong> In spoken Arabic the two words run together and the alif of Allah is not pronounced separately, so it comes out as one flowing <em>illallaah</em>. That is why "la ilaha illa Allah" and "la ilaha illallah" are the same phrase — one is written word by word, the other as it is actually said.</li>
+            <li><strong>The join at "illa Allah".</strong> In spoken Arabic the two words run together and the alif of Allah is not pronounced separately, so it comes out as one flowing <em>illallaah</em>. So "la ilaha illa Allah" and "la ilaha illallah" are the same phrase. The first is written word by word and the second as it is said.</li>
           </ul>
           <p>One pronunciation point matters more than the rest: the <em>lam</em> in <strong>Allah</strong> here is full and heavy, made with the back of the tongue raised, because the vowel before it is a fatha. Said lightly, as in an English "l", it sounds noticeably off to an Arabic ear. This is the sort of detail that is difficult to fix from text alone and takes a few minutes of listen-and-repeat with someone who can hear you.</p>
 
@@ -298,7 +237,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <p class="translit">Ash-hadu an laa ilaaha illallaah wa ash-hadu anna Muhammadan rasoolullaah.</p>
             <p class="trans-en"><strong>English:</strong> I bear witness that there is no god but Allah, and I bear witness that Muhammad is the Messenger of Allah.</p>
           </div>
-          <p>La ilaha illallah is the first half — without it, nothing else in Islam stands. It is also the First Kalima (Kalima Tayyaba) taught to every Muslim child. See our guide to the <a href="/blog/six-kalimas-of-islam">6 Kalimas of Islam</a>.</p>
+          <p>La ilaha illallah is the first half of the Shahada, and the rest of Islam is built on it. It is also the First Kalima (Kalima Tayyaba) taught to every Muslim child. See our guide to the <a href="/blog/six-kalimas-of-islam">6 Kalimas of Islam</a>.</p>
 
           <h2 id="muhammadur-rasulullah">What is the meaning of La ilaha illallah Muhammadur Rasulullah?</h2>
           <p>Many people learn the phrase with a second clause attached. This longer wording is the First Kalima as it is normally taught:</p>
@@ -308,7 +247,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <p class="translit">Laa ilaaha illallaahu Muhammadur rasoolullaah.</p>
             <p class="trans-en"><strong>English:</strong> There is no god worthy of worship except Allah; Muhammad is the Messenger of Allah.</p>
           </div>
-          <p>The second clause names the messenger through whom that worship is known and practised. Believing that Allah alone deserves worship raises an immediate question — how do we know what He wants from us? — and the answer is the guidance brought by His Messenger ﷺ. The two halves belong together for that reason.</p>
+          <p>The second clause names the messenger through whom that worship is known and practised. Believing that Allah alone deserves worship raises a question: how do we know what He wants from us? The answer is the guidance brought by His Messenger ﷺ. The two halves belong together for that reason.</p>
           <table class="np-table">
             <tr><th>Arabic</th><th>Transliteration</th><th>Meaning</th></tr>
             <tr><td>مُحَمَّدٌ</td><td>Muhammadun</td><td>Muhammad ﷺ</td></tr>
@@ -316,19 +255,19 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <tr><td>اللَّهِ</td><td>Allaah</td><td>Allah</td></tr>
           </table>
           <p>If you have wondered why it is written "Muhammadur rasoolullah" rather than "Muhammadun rasoolullah", the reason is a rule of recitation: the <em>-un</em> ending merges into the following <em>r</em>, so the two words are read as one connected phrase. Both spellings point to the same Arabic.</p>
-          <p>The difference between this and the Shahada is one of form. The Kalima is a statement — "there is no god except Allah". The Shahada is a testimony — "I bear witness that there is no god except Allah". A person entering Islam speaks the Shahada wording, because they are testifying to it before Allah, not merely stating a fact about the world.</p>
+          <p>The difference between this and the Shahada is one of form. The Kalima is a statement: "there is no god except Allah". The Shahada is a testimony: "I bear witness that there is no god except Allah". A person entering Islam says the Shahada wording because they are bearing witness to it.</p>
 
           <h2 id="benefits">What are the authentic hadith and rewards of La ilaha illallah?</h2>
           <ul>
             <li><strong>Best dhikr:</strong> The Prophet ﷺ said: "The best dhikr is La ilaha illallah, and the best dua is Alhamdulillah." (Tirmidhi 3383)</li>
             <li><strong>Among the most beloved words:</strong> One of the four phrases most beloved to Allah (Sahih Muslim 2137)</li>
-            <li><strong>Key to Paradise:</strong> Whoever's last words are La ilaha illallah will enter Paradise (Abu Dawud 3116 — hasan)</li>
+            <li><strong>Key to Paradise:</strong> Whoever's last words are La ilaha illallah will enter Paradise (<a href="https://sunnah.com/abudawud:3116">Sunan Abi Dawud 3116</a>)</li>
             <li><strong>Erases sins:</strong> Regular recitation with sincerity is a cause of forgiveness</li>
-            <li><strong>Foundation of all worship:</strong> Salah, fasting, Hajj — all depend on this belief</li>
+            <li><strong>Foundation of all worship:</strong> Salah, fasting and Hajj all rest on this belief</li>
           </ul>
 
           <h2 id="tawheed">What is Tawheed and how does it relate to the First Kalima?</h2>
-          <p><strong>Tawheed</strong> means affirming the oneness of Allah in three ways: (1) <em>Tawheed ar-Rububiyyah</em> — Allah alone creates and sustains; (2) <em>Tawheed al-Uluhiyyah</em> — worship belongs to Allah alone; (3) <em>Tawheed al-Asma was-Sifat</em> — Allah's names and attributes are unique and perfect. La ilaha illallah captures the heart of Tawheed al-Uluhiyyah — the worship that belongs to Allah alone.</p>
+          <p><strong>Tawheed</strong> means affirming the oneness of Allah in three ways: (1) <em>Tawheed ar-Rububiyyah</em>, that Allah alone creates and sustains; (2) <em>Tawheed al-Uluhiyyah</em>, that worship belongs to Allah alone; (3) <em>Tawheed al-Asma was-Sifat</em>, that His names and attributes belong to Him alone. La ilaha illallah states the second of these.</p>
 
           <h2 id="where">Where do Muslims recite La ilaha illallah in daily prayers?</h2>
           <p>This is not a phrase reserved for special occasions. If you pray, you say it or hear it several times a day without necessarily noticing:</p>
@@ -340,25 +279,25 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <tr><td><strong>Eid takbir</strong></td><td>Sits in the middle of the takbirat: <em>Allahu Akbar, Allahu Akbar, laa ilaaha illallaah…</em></td></tr>
             <tr><td><strong>Accepting Islam</strong></td><td>Spoken as part of the Shahada by anyone entering the faith</td></tr>
           </table>
-          <p>Because it recurs so often, it is easy to let it pass the lips without the mind following. The practical remedy most people find useful is to slow down at the negation and the affirmation separately — a small pause where the "no" ends and the "except Allah" begins.</p>
+          <p>Because it recurs so often, it is easy to let it pass the lips without the mind following. It helps to slow down and leave a short pause between the "no" and the "except Allah".</p>
 
           <h2 id="teach-kids">How can parents teach La ilaha illallah to children?</h2>
           <ol>
             <li>Break into two parts: "Laa ilaaha" (no god) + "illallaah" (except Allah)</li>
-            <li>Explain simply: "We only worship Allah — not idols, not people, not anything else"</li>
-            <li>Listen and repeat daily — 5 minutes builds fluency fast</li>
-            <li>Connect to Salah — it appears in Tashahhud every prayer</li>
+            <li>Explain simply: "We only worship Allah. We do not worship idols, people or anything else."</li>
+            <li>Listen and repeat for five minutes a day</li>
+            <li>Point it out in Salah, where it is said in every Tashahhud</li>
             <li>Pair with <a href="/blog/allahu-akbar-meaning-in-english">Allahu Akbar</a> and the four pillars of dhikr</li>
           </ol>
 
           <h2 id="related">Related guides</h2>
           <ul>
-            <li><a href="/blog/islamic-phrases-meaning">30 Islamic Phrases — Meanings &amp; When to Say</a></li>
+            <li><a href="/blog/islamic-phrases-meaning">30 Islamic phrases: meanings and when to say them</a></li>
             <li><a href="/blog/allahu-akbar-meaning-in-english">Allahu Akbar Meaning in English</a></li>
             <li><a href="/blog/alhamdulillah-meaning-in-english">Alhamdulillah Meaning in English</a></li>
-            <li><a href="/blog/six-kalimas-of-islam">6 Kalimas of Islam — Full Arabic &amp; English</a></li>
+            <li><a href="/blog/six-kalimas-of-islam">The 6 Kalimas in Arabic and English</a></li>
             <li><a href="/blog/five-pillars-of-islam-explained">Five Pillars of Islam Explained</a></li>
-            <li><a href="/blog/surah-ikhlas-benefits">Surah Ikhlas — Pure Tawheed in 4 Verses</a></li>
+            <li><a href="/blog/surah-ikhlas-benefits">Surah Ikhlas: Tawheed in four verses</a></li>
           </ul>
 
           <p><strong>Recently said the shahada?</strong> Learning to read the Quran as a new Muslim starts with the Arabic letters and Surah Al-Fatiha. NoorPath teaches <a href="/learn-quran-as-a-revert">private one-to-one Quran lessons for reverts</a>, explained in English and at your own pace.</p>
@@ -367,19 +306,14 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <p>"There is no god worthy of worship except Allah." It rejects all false deities and affirms that only Allah deserves worship, obedience and devotion.</p>
           </details>
           <details class="faq-acc"><summary>Is La ilaha illallah the same as the Shahada?<span>+</span></summary>
-            <p>It is the first half of the Shahada. The complete Shahada adds "Muhammadan rasoolullah" — bearing witness that Muhammad ﷺ is Allah's Messenger.</p>
+            <p>It is the first half of the Shahada. The complete Shahada adds "Muhammadan rasoolullah", bearing witness that Muhammad ﷺ is the Messenger of Allah.</p>
           </details>
           <details class="faq-acc"><summary>How often should you say La ilaha illallah?<span>+</span></summary>
-            <p>There is no fixed limit — say it throughout the day as dhikr. It is in every Salah (Tashahhud), and many Muslims recite it frequently as remembrance of Allah.</p>
+            <p>There is no fixed limit. You can say it through the day as dhikr. It is in every Salah (Tashahhud), and many Muslims recite it frequently as remembrance of Allah.</p>
           </details>
           <details class="faq-acc"><summary>How can students master Quran reading and Islamic studies online?<span>+</span></summary>
             <p>NoorPath Academy provides personalized 1-on-1 online classes in Noorani Qaida, Tajweed, and Islamic studies with verified teachers.</p>
           </details>
-
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>La ilaha illallah translates to "There is no deity worthy of worship except Allah," representing the core pillar of Islamic monotheism. By rejecting all false deities and committing devotion solely to the Creator, it serves as the believer's greatest dhikr and gateway to salvation. NoorPath Academy provides dedicated online Quran and Islamic studies instruction to help families learn sacred words with authentic understanding.</p>
-          </div>
 
           <div class="highlight-box">
             <strong>Help your child learn the Kalimas and Shahada with correct Tajweed.</strong> NoorPath Academy teaches the 6 Kalimas, Islamic Studies and Quran in live 1-on-1 classes for kids worldwide. <a href="/online-quran-classes-for-kids">Book 3 free 30-minute trial sessions</a>.
@@ -477,7 +411,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
   },
   "evil-eye-dua-nazar-ruqyah": {
     style: ISLAMIC_STYLE,
-    content: `<p>The <strong>evil eye (nazar / al-ain)</strong> is real in Islam — confirmed in the Quran and authentic Sunnah. Millions search for the right <strong>evil eye dua</strong> to protect themselves and their children. This guide covers only what is proven: prophetic duas, Quranic Ruqyah, and the correct Islamic method of protection — without amulets, superstition or shirk.</p>
+    content: `<p>If you are worried about the evil eye, you can ask Allah for protection without trying to identify or accuse another person. This guide includes prayers to learn for yourself and your children, with Arabic text and meanings.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Protect from the evil eye by: (1) saying <strong><a href="/blog/mashallah-meaning">Mashallah</a></strong> when admiring something, (2) reciting <strong><a href="/blog/ayatul-kursi-arabic-english-benefits">Ayatul Kursi</a></strong> daily, (3) reciting <strong>Surah Al-Falaq and An-Nas</strong> morning, evening and before sleep, (4) making dua for protection. Ruqyah is reciting Quran only — no charms or talismans.
@@ -554,31 +488,27 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
   },
   "morning-evening-adhkar-dhikr": {
     style: ISLAMIC_STYLE,
-    content: `<p><strong>Morning and evening adhkar</strong> (adhkar as-sabah wal-masa) are among the most rewarding daily habits in Islam — yet many Muslims are unsure of the complete list. The Prophet ﷺ never missed his morning and evening remembrances. This guide gives you every essential adhkar with Arabic, transliteration and English in one place.</p>
+    content: `<p class="answer-box"><strong>Morning and evening adhkar</strong> (<em>adhkar as-sabah wal-masa</em>) are words of remembrance recited at the start and end of the day. A short core list is Ayatul Kursi, the last three surahs three times each, Sayyid al-Istighfar and <em>La ilaha illallah wahdahu la sharika lah</em>.</p>
 
-          <div class="highlight-box">
-            <strong>Quick answer:</strong> Recite morning adhkar after <strong>Fajr</strong> and evening adhkar after <strong>Asr or Maghrib</strong>. Core adhkar: Ayatul Kursi (1x), the 3 Quls (3x each), Sayyid al-Istighfar, Hasbiyallahu (7x), and La ilaha illallah wahdahu. Takes ~10 minutes. Protects you until the next adhkar time.
-          </div>
-
-          <h2 id="when">When to recite morning and evening adhkar</h2>
+          <h2 id="when">When do I recite them?</h2>
           <table class="np-table">
-            <tr><th>Adhkar</th><th>Best time</th><th>Protection until</th></tr>
-            <tr><td><strong>Morning adhkar</strong> (adhkar as-sabah)</td><td>After Fajr until sunrise</td><td>Evening (Maghrib)</td></tr>
-            <tr><td><strong>Evening adhkar</strong> (adhkar al-masa)</td><td>After Asr or after Maghrib</td><td>Morning (Fajr next day)</td></tr>
+            <tr><th>Adhkar</th><th>Common time</th></tr>
+            <tr><td><strong>Morning adhkar</strong> (adhkar as-sabah)</td><td>After Fajr, before sunrise</td></tr>
+            <tr><td><strong>Evening adhkar</strong> (adhkar al-masa)</td><td>After Asr, before Maghrib</td></tr>
           </table>
-          <p>The Prophet ﷺ said: "Whoever recites the last two verses of Surah Al-Baqarah at night, they will be sufficient for him." Combined with morning/evening adhkar, you are under Allah's protection around the clock.</p>
+          <p>Scholars differ on exactly when each period begins and ends, and some place the evening adhkar after Maghrib. If you miss the usual time, recite them when you remember.</p>
 
-          <h2 id="core-list">Core morning &amp; evening adhkar — full list</h2>
+          <h2 id="core-list">Core morning and evening adhkar</h2>
 
           <h3>1. Ayatul Kursi (once)</h3>
           <div class="verse-card">
             <div class="arabic">ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ...</div>
-            <p class="trans-en">Allah — there is no deity except Him, the Ever-Living, the Sustainer of existence... (<a href="/blog/ayatul-kursi-arabic-english-benefits">Full Ayatul Kursi guide</a>)</p>
+            <p class="trans-en">Allah, there is no deity except Him, the Ever-Living, the Sustainer of existence... (<a href="/blog/ayatul-kursi-arabic-english-benefits">Full Ayatul Kursi guide</a>)</p>
           </div>
-          <p>Recited once morning and once evening. Whoever recites it morning and evening will be protected (Nasai — hasan).</p>
+          <p>Recite it once in the morning and once in the evening. It is included in well-known adhkar collections such as <em>Hisn al-Muslim</em>.</p>
 
           <h3>2. The Three Quls (3 times each)</h3>
-          <p>Recite Surah Al-Ikhlas, Al-Falaq and An-Nas — each three times — morning and evening. The Prophet ﷺ said this is sufficient for everything (Abu Dawud 5082). See <a href="/blog/4-quls">4 Quls complete guide</a>.</p>
+          <p>Recite Surah Al-Ikhlas, Al-Falaq and An-Nas three times each, morning and evening. The Prophet ﷺ said that reciting them three times in the morning and evening will suffice you in all respects (<a href="https://sunnah.com/abudawud:5082">Sunan Abi Dawud 5082</a>). See <a href="/blog/4-quls">the 4 Quls in Arabic and English</a>.</p>
 
           <h3>3. Sayyid al-Istighfar (once)</h3>
           <div class="verse-card">
@@ -586,7 +516,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <p class="translit">Allaahumma anta rabbee laa ilaaha illaa ant, khalaqtanee wa ana 'abduk...</p>
             <p class="trans-en"><strong>English:</strong> O Allah, You are my Lord. There is no god but You. You created me and I am Your servant... (<a href="/blog/astaghfirullah-meaning">Full istighfar guide</a>)</p>
           </div>
-          <p>Whoever says it with conviction in the morning and dies that day enters Paradise; whoever says it in the evening and dies that night enters Paradise (Bukhari 6306).</p>
+          <p>The Prophet ﷺ said that whoever says it during the day with firm belief and dies that day before evening will be among the people of Paradise, and likewise for the one who says it at night (<a href="https://sunnah.com/bukhari:6306">Sahih al-Bukhari 6306</a>).</p>
 
           <h3>4. Hasbiyallahu la ilaha illa huwa (7 times)</h3>
           <div class="verse-card">
@@ -594,52 +524,50 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <p class="translit">Hasbiyallaahu laa ilaaha illaa huwa, 'alayhi tawakkaltu wa huwa rabbul-'arshil-'azeem.</p>
             <p class="trans-en"><strong>English:</strong> Allah is sufficient for me. There is no god but Him. In Him I put my trust. He is the Lord of the Mighty Throne.</p>
           </div>
-          <p>Recite 7 times morning and evening. Whoever says this 7 times, Allah will suffice him against all worry (Abu Dawud 5081).</p>
+          <p>This is reported in <a href="https://sunnah.com/abudawud:5081">Sunan Abi Dawud 5081</a> as said seven times in the morning and evening. Hadith scholars differ about the strength of this report, so ask your teacher whether to include it. The words themselves are from the Quran (9:129).</p>
 
-          <h3>5. La ilaha illallah wahdahu la shareeka lah (100x or 10x)</h3>
+          <h3>5. La ilaha illallah wahdahu la shareeka lah (100 times)</h3>
           <div class="verse-card">
             <div class="arabic">لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ</div>
             <p class="translit">Laa ilaaha illallaahu wahdahu laa shareeka lah, lahul-mulku wa lahul-hamdu wa huwa 'alaa kulli shay'in qadeer.</p>
             <p class="trans-en"><strong>English:</strong> There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He is over all things competent.</p>
           </div>
-          <p>Saying this 100 times in a day is equal to freeing ten slaves, earns 100 good deeds, erases 100 sins and protects from Shaytan for that day (Bukhari 6403). See <a href="/blog/la-ilaha-illallah-meaning">La ilaha illallah meaning</a>.</p>
+          <p>The Prophet ﷺ said that whoever says this one hundred times in a day receives the reward of freeing ten slaves, has one hundred good deeds recorded and one hundred sins erased, and is shielded from Shaytan that day until evening (<a href="https://sunnah.com/bukhari:6403">Sahih al-Bukhari 6403</a>). See <a href="/blog/la-ilaha-illallah-meaning">La ilaha illallah meaning</a>.</p>
 
-          <h3>6. Subhanallah, Alhamdulillah, Allahu Akbar (33 each)</h3>
-          <p>The four pillars of dhikr — after Fajr and Maghrib, or after every Salah. Subhanallah 33x, Alhamdulillah 33x, Allahu Akbar 34x. See guides: <a href="/blog/subhanallah-meaning">Subhanallah</a>, <a href="/blog/alhamdulillah-meaning-in-english">Alhamdulillah</a>, <a href="/blog/allahu-akbar-meaning-in-english">Allahu Akbar</a>.</p>
+          <h3>6. Subhanallah, Alhamdulillah, Allahu Akbar (after each prayer)</h3>
+          <p>After each obligatory prayer say Subhanallah 33 times, Alhamdulillah 33 times and Allahu Akbar 34 times (<a href="https://sunnah.com/muslim:596a">Sahih Muslim 596</a>). This belongs to the adhkar after Salah, and many people say it straight after Fajr and Maghrib together with the lists above. See guides: <a href="/blog/subhanallah-meaning">Subhanallah</a>, <a href="/blog/alhamdulillah-meaning-in-english">Alhamdulillah</a>, <a href="/blog/allahu-akbar-meaning-in-english">Allahu Akbar</a>.</p>
 
-          <h2 id="routine">10-minute daily adhkar routine</h2>
+          <h2 id="routine">A short daily routine</h2>
           <table class="np-table">
             <tr><th>Step</th><th>Adhkar</th><th>Count</th></tr>
             <tr><td>1</td><td>Ayatul Kursi</td><td>1x</td></tr>
             <tr><td>2</td><td>Surah Al-Ikhlas, Al-Falaq, An-Nas</td><td>3x each</td></tr>
             <tr><td>3</td><td>Sayyid al-Istighfar</td><td>1x</td></tr>
-            <tr><td>4</td><td>Hasbiyallahu la ilaha illa huwa</td><td>7x</td></tr>
-            <tr><td>5</td><td>Subhanallah, Alhamdulillah, Allahu Akbar</td><td>33, 33, 34</td></tr>
+            <tr><td>4</td><td>La ilaha illallah wahdahu la shareeka lah</td><td>100x through the day</td></tr>
+            <tr><td>5</td><td>Subhanallah, Alhamdulillah, Allahu Akbar after the prayer</td><td>33, 33, 34</td></tr>
           </table>
-          <p>Do this after Fajr (morning) and after Maghrib (evening). Use a dhikr counter app or prayer beads if helpful — but presence of heart matters more than speed.</p>
+          <p>If the whole list feels long, begin with Ayatul Kursi and the three surahs for a week, then add one item at a time. Read from the Arabic where you can and check your pronunciation with a teacher.</p>
 
           <h2 id="related">Related guides</h2>
           <ul>
-            <li><a href="/blog/dua-before-sleeping-islam">Dua Before Sleeping — Bedtime Adhkar</a></li>
+            <li><a href="/blog/dua-before-sleeping-islam">Dua before sleeping and bedtime adhkar</a></li>
             <li><a href="/blog/evil-eye-dua-nazar-ruqyah">Evil Eye Protection &amp; Ruqyah</a></li>
             <li><a href="/blog/duas-for-kids-to-memorize">20 Duas for Kids to Memorize</a></li>
             <li><a href="/blog/last-two-ayahs-surah-baqarah">Last Two Ayats of Surah Baqarah</a></li>
           </ul>
 
-          <h2 id="faq">Frequently asked questions</h2>
+          <h2 id="faq">Questions about the adhkar</h2>
           <details class="faq-acc"><summary>What are morning and evening adhkar?<span>+</span></summary>
-            <p>They are specific Quranic verses and prophetic duas recited after Fajr (morning) and after Asr/Maghrib (evening) for protection, forgiveness and reward until the next adhkar time.</p>
+            <p>They are Quranic verses and supplications taught by the Prophet ﷺ that are recited at the start and end of each day.</p>
           </details>
           <details class="faq-acc"><summary>How long do morning adhkar take?<span>+</span></summary>
-            <p>The core list takes about 10 minutes once memorised. Start with Ayatul Kursi and the 3 Quls — add more gradually. Consistency beats quantity.</p>
+            <p>The short list on this page takes a few minutes once you know it by heart. Start with Ayatul Kursi and the three surahs and add more gradually.</p>
           </details>
           <details class="faq-acc"><summary>Can I recite evening adhkar after Isha?<span>+</span></summary>
-            <p>The Sunnah time is after Asr or Maghrib. If you miss that window, recite as soon as you remember — do not skip entirely. The goal is daily protection through Allah's words.</p>
+            <p>The usual time is between Asr and Maghrib, and some scholars extend it into the night. If you miss it, recite the adhkar when you remember.</p>
           </details>
 
-          <div class="highlight-box">
-            <strong>Build a daily adhkar habit for your whole family.</strong> NoorPath Academy teaches morning/evening adhkar, duas and Quran with Tajweed in live 1-on-1 classes for kids and adults. <a href="/online-quran-classes-for-kids">Book 3 free 30-minute trial sessions</a>.
-          </div>`,
+          <p>NoorPath tutors can listen to your recitation of these adhkar in a live one-to-one lesson. See <a href="/online-quran-classes-for-kids">online Quran classes for kids</a> or <a href="/online-quran-classes-for-adults">classes for adults</a>.</p>`,
   },
   "last-two-ayahs-surah-baqarah": {
     style: ISLAMIC_STYLE,
@@ -902,15 +830,6 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <strong>Quick Answer:</strong> Surah Ikhlas benefits center upon its pure declaration of Tawheed (monotheism): <em>قُلْ هُوَ ٱللَّهُ أَحَدٌ</em> (<em>Qul huwa Allahu ahad</em>). Equal to one-third of the Quran in spiritual reward (Sahih al-Bukhari 5015), authentic hadiths confirm that loving and reciting it regularly grants divine protection, forgiveness, and entry into Paradise.
           </div>
 
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>Surah Al-Ikhlas is the 112th chapter of the Quran, delivering the definitive theological definition of Allah's absolute Oneness.</li>
-              <li>Its recitation carries the divine reward equivalent to reciting one-third of the entire Holy Quran.</li>
-              <li>Prophetic Sunnah prescribes reciting it thrice alongside Al-Falaq and An-Nas every morning, evening, and before sleeping.</li>
-            </ul>
-          </div>
-
           <p><strong>Surah Al-Ikhlas</strong> (سورة الإخلاص) — "The Sincerity" or "The Purity" — is the 112th chapter of the Quran. It has only four short verses, yet the Prophet Muhammad ﷺ said it equals <strong>one-third of the Quran</strong> in reward. It is one of the Four Quls, among the first surahs children memorise, and a cornerstone of every Muslim's daily dhikr.</p>
 
           <h2 id="full-text">What is the full Arabic text, transliteration, and translation of Surah Ikhlas?</h2>
@@ -992,11 +911,6 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <details class="faq-acc"><summary>Can my child learn Surah Ikhlas online?<span>+</span></summary>
             <p>Yes. Live 1-on-1 online classes are ideal because a tutor corrects pronunciation in real time. NoorPath Academy teaches Surah Ikhlas, the 4 Quls, Noorani Qaida and Quran with Tajweed — with 3 free 30-minute trial sessions.</p>
           </details>
-
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Surah Al-Ikhlas encapsulates the core doctrine of Islamic monotheism across four concise, rhythmic verses that reject all forms of polytheism and partnership with Allah. Awarded the spiritual merit of one-third of the Quran, it offers daily divine protection and eternal salvation when recited with sincerity. NoorPath Academy provides interactive Noorani Qaida, Tajweed, and Hifz courses to help learners master Surah Ikhlas and the 4 Quls.</p>
-          </div>
 
           <div class="highlight-box">
             <strong>Ready to help your child memorise Surah Ikhlas with guided Tajweed?</strong> NoorPath Academy offers live 1-on-1 Quran classes for kids and adults. <a href="/courses/tajweed-classes-online">Start our online Tajweed course</a> · <a href="/hifz-quran-online">or join our Hifz memorisation program</a> · <a href="/online-quran-classes-for-kids">book a free kids Quran trial</a> — no credit card required.
@@ -1137,27 +1051,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
   },
   "surah-waqiah-benefits": {
     style: ISLAMIC_STYLE,
-    content: `<div class="answer-box">
-            <strong>Quick Answer:</strong> Surah Waqiah benefits center on spiritual protection from poverty, abundance in lawful provision (rizq), and deep reflection on the Day of Judgment. Chapter 56 (سورة الواقعة — Sūrat al-Wāqi‘ah) contains 96 verses describing the three groups of humanity. Reciting it nightly builds profound reliance on Allah as the sole Sustainer.
-          </div>
-
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>Chapter 56 of the Quran consists of 96 verses revealed in Makkah within Juz 27.</li>
-              <li>Reciting it nightly is a cherished Sunnah practice linked to protection from financial poverty.</li>
-              <li>Categorizes all humanity on Judgment Day into the Foremost, the Righteous, and the Deniers.</li>
-              <li>Highlights four cosmic signs proving Allah alone creates life, crops, water, and fire.</li>
-              <li>NoorPath Academy offers structured 1-on-1 Tajweed classes to recite Surah Waqiah with proper pronunciation.</li>
-            </ul>
-          </div>
-
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Surah Al-Waqiah (Chapter 56) is renowned for fostering financial barakah, safeguarding against hardship, and detailing the reality of the Akhirah. Reciting its 96 verses every night after Maghrib or Isha trains the believer's heart in genuine tawakkul. Study its verses and master correct tajweed with expert tutors at NoorPath Academy.</p>
-          </div>
-
-          <p><strong>Surah Al-Waqiah</strong> (سورة الواقعة — "The Inevitable Event") is the 56th chapter of the Quran with 96 verses, revealed in Makkah. It takes its name from its opening word describing the Day of Judgment — the event that will certainly occur. It is one of the most-recited surahs in Muslim homes, famously associated with <strong>rizq (provision) and protection from poverty</strong>.</p>
+    content: `<p class="answer-box">Surah Al-Waqiah is chapter 56 of the Quran. It describes the Resurrection and asks readers to reflect on the food they grow, the water they drink and the fire they kindle. A promise of financial security goes beyond what these verses say.</p>
 
           <h2 id="facts">What are the key facts about Surah Waqiah at a glance?</h2>
           <table class="np-table">
@@ -1166,25 +1060,25 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <tr><td>Verses</td><td>96</td></tr>
             <tr><td>Para / Juz</td><td>27</td></tr>
             <tr><td>Revelation</td><td>Makkah (Makki)</td></tr>
-            <tr><td>Named after</td><td>Al-Waqiah — "The Inevitable Event" (the Day of Judgment)</td></tr>
-            <tr><td>Famous for</td><td>Rizq (provision), protection from poverty, vivid description of the Hereafter</td></tr>
+            <tr><td>Named after</td><td>Al-Waqiah: "The Inevitable Event" (the Day of Judgment)</td></tr>
+            <tr><td>Famous for</td><td>The Hereafter, provision and gratitude</td></tr>
           </table>
 
           <h2 id="themes">What is Surah Waqiah about and who are the three groups?</h2>
-          <p>The surah opens with the moment the Day of Judgment strikes — when the earth is shaken and mountains crumble to scattered dust — and then divides all of humanity into <strong>three groups</strong>:</p>
+          <p>The surah opens with the Day of Judgment, when the earth is shaken and the mountains crumble to dust. It then divides people into <strong>three groups</strong>:</p>
           <ul>
             <li><strong>As-Sabiqun (The Foremost):</strong> those nearest to Allah, rewarded with the highest gardens.</li>
             <li><strong>Ashab al-Yamin (People of the Right):</strong> the righteous believers, in comfort and honour.</li>
             <li><strong>Ashab ash-Shimal (People of the Left):</strong> the deniers, in scorching wind and shadow of black smoke.</li>
           </ul>
-          <p>The middle of the surah presents four powerful proofs of Allah's power that we witness daily — the creation of man, the seed the farmer sows, the water we drink, and the fire we kindle — each followed by the question: could <em>you</em> create this?</p>
+          <p>The middle of the surah points to four things we see every day: the creation of a human being, the seed a farmer sows, the water we drink and the fire we kindle. After each one comes the question: did you create this, or did We?</p>
 
           <h2 id="verses">What are the key verses of Surah Waqiah in Arabic and English?</h2>
           <div class="verse-card">
             <span class="vnum">SURAH AL-WAQIAH · 56:1–3</span>
             <div class="arabic">إِذَا وَقَعَتِ الْوَاقِعَةُ ۝ لَيْسَ لِوَقْعَتِهَا كَاذِبَةٌ ۝ خَافِضَةٌ رَّافِعَةٌ</div>
             <p class="translit">Idhaa waqa'atil-waaqi'ah. Laysa li waq'atihaa kaadhibah. Khaafidatur-raafi'ah.</p>
-            <p class="trans-en"><strong>English:</strong> When the Inevitable Event occurs — of its occurrence there is no denial — it will bring some low and raise others high.</p>
+            <p class="trans-en"><strong>English:</strong> When the Inevitable Event occurs, there is no denying that it will occur. It will bring some low and raise others high.</p>
           </div>
           <div class="verse-card">
             <span class="vnum">SURAH AL-WAQIAH · 56:63–64</span>
@@ -1193,52 +1087,23 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <p class="trans-en"><strong>English:</strong> Have you seen what you sow? Is it you who make it grow, or are We the Grower?</p>
           </div>
 
-          <h2 id="benefits">What are the authentic benefits of reciting Surah Waqiah?</h2>
-          <ul>
-            <li><strong>Protection from poverty:</strong> Ibn Mas'ud (رضي الله عنه) narrated that the Prophet ﷺ said: "Whoever recites Surah Al-Waqiah every night will never be afflicted by poverty." (Recorded by al-Bayhaqi in Shu'ab al-Iman; scholars grade its chain as weak, but many — including Ibn Kathir — mention the widespread practice of the righteous acting upon it as encouragement.)</li>
-            <li><strong>Certainty about the Hereafter:</strong> its vivid imagery strengthens iman and softens the heart.</li>
-            <li><strong>Gratitude and tawakkul:</strong> the four proofs (crops, water, fire, creation) train the heart to see Allah as the true Provider — the deeper meaning behind its association with rizq.</li>
-            <li><strong>Part of nightly worship:</strong> pairing it with <a href="/blog/surah-mulk-benefits">Surah Mulk</a> makes a beautiful nightly Quran routine.</li>
-          </ul>
-
-          <div class="gold-box">
-            <strong>Honest note on the hadith:</strong> The famous "never afflicted by poverty" narration has a weak chain according to hadith scholars. However, reciting Surah Waqiah remains rewarding like all Quran recitation — every letter carries ten rewards (Tirmidhi 2910) — and its message itself builds the mindset of trusting Allah as Ar-Razzaq (The Provider). Recite it for reward and reflection, and trust Allah for provision.
-          </div>
-
-          <h2 id="when">When is the best time to recite Surah Waqiah?</h2>
-          <ul>
-            <li><strong>Every night</strong> — the practice narrated from the salaf, often after Maghrib or Isha.</li>
-            <li>Alongside Surah Mulk before sleeping.</li>
-            <li>In times of financial difficulty — combined with Istighfar, which the Quran links to rizq (Surah Nuh 71:10–12), and practical effort.</li>
-          </ul>
+          <h2 id="benefits">What can a family learn from the passage about water?</h2>
+          <p>Read <a href="https://quran.com/56/63-74">verses 63–74</a> together. Put a glass of water on the table. Ask your child to trace its journey backwards, from the glass to the tap and then to the rain. Read verses 68–70 again and ask what the speaker wants us to notice about gratitude.</p>
+          <h2 id="when">How can I make time to read it?</h2>
+          <p>Choose a part of the day you can keep. If the whole surah feels long, start with the passage above. On the next day, recall one question from the verses before reading further.</p>
 
           <h2 id="learn">How can you learn to recite Surah Waqiah with Tajweed?</h2>
-          <p>Surah Waqiah contains many intricate phonetic rules where Tajweed matters. If you or your child cannot yet read the Quran fluently, start with the <a href="/courses/noorani-qaida-online">Noorani Qaida online course</a> at NoorPath Academy — the foundational primer that takes students from Arabic letters to confident Quranic recitation.</p>
+          <p>If you or your child cannot read the Quran fluently yet, start with the <a href="/courses/noorani-qaida-online">Noorani Qaida online course</a>, which teaches the letters and how they join before a student reads surahs like this one.</p>
 
-          <div class="highlight-box">
-            <strong>Want to practise Surah Waqiah with Tajweed guidance?</strong> NoorPath Academy offers live 1-on-1 Quran classes for kids and adults — from Qaida to advanced memorization and recitation. Explore our <a href="/courses/tajweed-classes-online">online Tajweed classes</a>, enroll in <a href="/hifz-quran-online">online Quran memorization (Hifz)</a>, or request a free 30-minute evaluation today.
-          </div>
-
-          <h2 id="faqs">Frequently asked questions about Surah Waqiah</h2>
+          <h2 id="faqs">Questions about provision</h2>
           <div class="faq-list">
             <details class="faq-acc">
-              <summary>What are the primary benefits of reciting Surah Waqiah?</summary>
-              <p>Reciting Surah Waqiah cultivates strong reliance on Allah as the true Provider, protects the reciter from spiritual and material poverty, and reminds the believer of the Day of Judgment.</p>
+              <summary>Does reciting this surah guarantee wealth?</summary>
+              <p>No. Do not rely on a promise that a particular reading schedule will prevent poverty. Ask a qualified scholar to check the source of any claim you are sent.</p>
             </details>
             <details class="faq-acc">
-              <summary>When is the best time to recite Surah Waqiah daily?</summary>
-              <p>The best time to recite Surah Waqiah is every evening or night, particularly after Maghrib or Isha prayer before going to sleep.</p>
-            </details>
-            <details class="faq-acc">
-              <summary>Is the hadith about Surah Waqiah preventing poverty authentic?</summary>
-              <p>The hadith attributed to Abdullah ibn Mas'ud has a weak chain of transmission, but scholars permit acting upon it for virtuous deeds alongside general Quranic rewards.</p>
-            </details>
-            <details class="faq-acc">
-              <summary>Why is Surah Waqiah called the Surah of Wealth?</summary>
-              <p>It is traditionally called the Surah of Wealth because it focuses the heart on divine provision (rizq) and dismantles the anxiety of material deprivation.</p>
-            </details>
-            <details class="faq-acc">
-              <summary>How can I learn to recite Surah Waqiah with proper Tajweed?</summary>
+
+          <summary>How can I learn to recite Surah Waqiah with proper Tajweed?</summary>
               <p>You can master the pronunciation of Surah Waqiah through live one-on-one classes at NoorPath Academy under the guidance of experienced Quran and Tajweed teachers.</p>
             </details>
           </div>`,
@@ -1314,16 +1179,8 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
   },
   "darood-sharif": {
     style: ISLAMIC_STYLE,
-    content: `<p><strong>Darood Sharif</strong> (also spelled Durood Shareef) is the beautiful blessing that Muslims send upon the Prophet Muhammad ﷺ. The most well-known form — <strong>Darood Ibrahim</strong> — is recited in the final sitting of every Salah, making it one of the most repeated supplications in a Muslim's life.</p>
-
-          <div class="highlight-box">
-            <strong>Quick answer:</strong> Darood Sharif means sending blessings (salawat) upon the Prophet ﷺ. The complete form recited in Salah is <strong>Darood Ibrahim</strong>: "Allaahumma salli alaa Muhammadin wa alaa aali Muhammad…". Allah promises ten blessings for every one Darood a person sends. Want your child to recite it perfectly in Salah? <a href="/online-quran-classes-for-kids">Book 3 free trial sessions</a>.
-          </div>
-
-          <h2 id="what-is">What is Darood Sharif?</h2>
-          <p>Darood Sharif (Arabic: <em>salawat</em>) is a dua in which we ask Allah to honour, exalt and send peace upon the Prophet Muhammad ﷺ. Allah Himself commands it in the Quran: "Indeed, Allah confers blessing upon the Prophet, and His angels [ask Him to do so]. O you who have believed, ask [Allah to confer] blessing upon him and ask [Allah to grant him] peace." (Surah Al-Ahzab 33:56).</p>
-          <p>The Arabic word at the centre of this is <em>salah</em> (صلاة), the same word used for the five daily prayers — but here it carries a different sense depending on who is doing it. When Allah sends <em>salah</em> upon the Prophet ﷺ, it is His praise of him and His raising of his honour. When angels and believers send <em>salah</em> upon him, it is a request — we are asking Allah to do that. So when you say "Allaahumma salli alaa Muhammad", you are not praying <em>to</em> the Prophet ﷺ; you are asking Allah to honour him.</p>
-          <p>You will see the phrase written several different ways in English — <strong>Darood Sharif</strong>, <strong>Durood Shareef</strong>, <strong>Durood Pak</strong>, or simply <strong>salawat</strong>. All refer to the same thing. "Darood" is the Persian and Urdu word for this blessing, and because Persian and Urdu vowels do not map neatly onto English, people spell it by ear. "Sharif" and "Pak" both mean noble or pure. In Arabic-speaking countries the usual term is <em>as-salatu ala an-Nabi</em> — sending prayers upon the Prophet ﷺ.</p>
+    content: `<p class="answer-box" id="what-is"><strong>Darood Sharif</strong> means asking Allah to bless the Prophet Muhammad ﷺ. The Quran calls on believers to send blessings and greetings in <a href="https://quran.com/33/56">Al-Ahzab 33:56</a>. One form commonly learned for prayer is Darood Ibrahim.</p>
+          <p>Do the two halves sound so similar that you repeat the first? Listen for the change from <em>ṣalli</em> to <em>bārik</em>. Place a finger at each opening as you read. <a href="https://sunnah.com/bukhari:3370">Sahih al-Bukhari 3370</a> records a version of this prayer. Different narrations have small differences in wording.</p>
 
           <h2 id="darood-ibrahim">Darood Ibrahim (recited in Salah)</h2>
           <div class="verse-card">
@@ -1334,19 +1191,19 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
           <p>This is the Darood the Prophet ﷺ taught his companions when they asked how to send blessings upon him (Sahih al-Bukhari). It is recited in the last sitting (Qa'dah) of Salah, after the Tashahhud.</p>
 
-          <h2 id="word-by-word">Darood Sharif in English — word by word</h2>
+          <h2 id="word-by-word">Darood Sharif in English, word by word</h2>
           <p>Reading a smooth English translation tells you what the Darood says. Reading it word by word tells you what you are actually asking for, which makes it far easier to mean it in Salah rather than recite it on autopilot.</p>
           <table class="np-table">
             <tr><th>Arabic</th><th>Transliteration</th><th>Meaning</th></tr>
-            <tr><td>اَللّٰهُمَّ</td><td>Allaahumma</td><td>O Allah — a direct call to Allah</td></tr>
-            <tr><td>صَلِّ</td><td>Salli</td><td>Send Your prayers — honour him, praise him, raise his mention</td></tr>
+            <tr><td>اَللّٰهُمَّ</td><td>Allaahumma</td><td>O Allah: a direct call to Allah</td></tr>
+            <tr><td>صَلِّ</td><td>Salli</td><td>Send Your prayers: honour him, praise him, raise his mention</td></tr>
             <tr><td>عَلٰى مُحَمَّدٍ</td><td>Alaa Muhammadin</td><td>Upon Muhammad ﷺ</td></tr>
             <tr><td>وَّعَلٰى اٰلِ مُحَمَّدٍ</td><td>Wa alaa aali Muhammadin</td><td>And upon the family of Muhammad ﷺ</td></tr>
-            <tr><td>كَمَا صَلَّيْتَ</td><td>Kamaa sallayta</td><td>As You sent prayers — the request is modelled on something already granted</td></tr>
+            <tr><td>كَمَا صَلَّيْتَ</td><td>Kamaa sallayta</td><td>As You sent prayers: the request is modelled on something already granted</td></tr>
             <tr><td>عَلٰى اِبْرَاهِيْمَ</td><td>Alaa Ibraaheema</td><td>Upon Ibrahim (Abraham), peace be upon him</td></tr>
-            <tr><td>اِنَّكَ حَمِيْدٌ</td><td>Innaka hameed</td><td>Indeed You are Praiseworthy — the One who deserves all praise</td></tr>
-            <tr><td>مَّجِيْدٌ</td><td>Majeed</td><td>Glorious — the One of highest honour and generosity</td></tr>
-            <tr><td>بَارِكْ</td><td>Baarik</td><td>Send blessing (barakah) — growth, increase and lasting good</td></tr>
+            <tr><td>اِنَّكَ حَمِيْدٌ</td><td>Innaka hameed</td><td>Indeed You are Praiseworthy: the One who deserves all praise</td></tr>
+            <tr><td>مَّجِيْدٌ</td><td>Majeed</td><td>Glorious: the One of highest honour and generosity</td></tr>
+            <tr><td>بَارِكْ</td><td>Baarik</td><td>Send blessing (barakah): growth, increase and lasting good</td></tr>
           </table>
           <p>Notice the structure: the first half asks for <em>salah</em> and the second half asks for <em>barakah</em>, and both are phrased as "as You did for Ibrahim". That is why this Darood is named after Ibrahim (peace be upon him) even though the blessing being asked for is upon the Prophet Muhammad ﷺ.</p>
 
@@ -1357,28 +1214,28 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <p class="translit">Allaahumma salli alaa Muhammadin wa alaa aalihi wa as-haabihi wa sallim.</p>
             <p class="trans-en"><strong>English:</strong> O Allah, send blessings and peace upon Muhammad, and upon his family and his companions.</p>
           </div>
-          <p>Muslims also commonly say the short salawat <em>"Sallallahu alayhi wa sallam"</em> (may Allah's peace and blessings be upon him) whenever the Prophet's ﷺ name is mentioned. In writing, many people prefer to spell this out in full, or use the symbol ﷺ, rather than abbreviating it — an abbreviation tends to be skipped over by the eye instead of actually said.</p>
+          <p>Muslims also commonly say the short salawat <em>"Sallallahu alayhi wa sallam"</em> (may Allah's peace and blessings be upon him) whenever the Prophet's ﷺ name is mentioned. In writing, many people prefer to spell this out in full, or use the symbol ﷺ, and avoid abbreviations, because a reader tends to skip an abbreviation without saying the words.</p>
           <p>In South Asia you will also come across much longer compositions such as Darood Taj and Darood Tanjeena. These are later compositions rather than wordings narrated from the Prophet ﷺ himself. If you want to be certain you are reciting what he taught, Darood Ibrahim and the short salawat above are the wordings to learn first.</p>
 
           <h2 id="janazah">Darood Sharif in Salat al-Janazah</h2>
-          <p>A common question is whether the funeral prayer uses a special Darood. It does not — the Darood recited in Salat al-Janazah is the same Darood Ibrahim you already recite in your daily prayers.</p>
+          <p>A common question is whether the funeral prayer uses a special Darood. It does not. The Darood recited in Salat al-Janazah is the same Darood Ibrahim you already recite in your daily prayers.</p>
           <p>Salat al-Janazah has no ruku and no sujood. It is prayed standing, with four takbirs, and each section sits between two takbirs:</p>
           <table class="np-table">
             <tr><th>Stage</th><th>What is recited</th></tr>
-            <tr><td>After the first takbir</td><td>Praise of Allah — practice differs between the schools of fiqh, with some reciting Surah Al-Fatiha and others the opening praise (thana)</td></tr>
-            <tr><td><strong>After the second takbir</strong></td><td><strong>Darood Ibrahim</strong> — the same wording as in Salah</td></tr>
+            <tr><td>After the first takbir</td><td>Praise of Allah. Practice differs between the schools of fiqh, with some reciting Surah Al-Fatiha and others the opening praise (thana)</td></tr>
+            <tr><td><strong>After the second takbir</strong></td><td><strong>Darood Ibrahim:</strong> the same wording as in Salah</td></tr>
             <tr><td>After the third takbir</td><td>Dua for the deceased</td></tr>
             <tr><td>After the fourth takbir</td><td>The salam, ending the prayer</td></tr>
           </table>
-          <p>So the one part of the funeral prayer you almost certainly know already is the Darood. If you are unsure of the rest, follow the imam and recite what you know — the details of the first and third portions vary by school, and it is worth learning them the way they are prayed in your own community.</p>
+          <p>So the one part of the funeral prayer you almost certainly know already is the Darood. If you are unsure of the rest, follow the imam and recite what you know. The first and third parts vary by school, so learn them the way your own community prays them.</p>
 
           <h2 id="mistakes">Common mistakes when reciting Darood</h2>
           <ul>
-            <li><strong>Shortening "aali" to "ali".</strong> اٰلِ (aal) means family, and the alif is stretched. Clipping it changes the word — take the full two-beat length.</li>
+            <li><strong>Shortening "aali" to "ali".</strong> اٰلِ (aal) means family, and the alif is stretched. Clipping it changes the word, so hold it for two full beats.</li>
             <li><strong>Wondering why it sounds like "hameedum majeed".</strong> It is written <em>hameedun majeed</em>, but a tanween followed by the letter meem merges into a nasal sound. Reciting it as "hameedum-majeed" is correct, not a slip.</li>
             <li><strong>Rushing the ending.</strong> Both halves close with <em>innaka hameedum majeed</em>, and because the phrase repeats, people speed through the second one. Give it the same weight as the first.</li>
             <li><strong>Reciting it in the wrong place in Salah.</strong> Darood comes after the Tashahhud in the final sitting, not before it.</li>
-            <li><strong>Saying it only in prayer.</strong> The Darood is a dua you can make any time — walking, working, waiting. It does not need wudu or a particular posture.</li>
+            <li><strong>Saying it only in prayer.</strong> The Darood is a dua you can make at any time, whether walking, working or waiting. It does not need wudu or a particular posture.</li>
           </ul>
 
           <h2 id="benefits">Benefits of reciting Darood Sharif</h2>
@@ -1393,31 +1250,25 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           <h2 id="when">When to recite Darood Sharif</h2>
           <ul>
             <li>In every Salah, in the final sitting after Tashahhud.</li>
-            <li>Abundantly on <strong>Friday (Jumu'ah)</strong> — the Prophet ﷺ especially encouraged it.</li>
+            <li>Abundantly on <strong>Friday (Jumu'ah)</strong>, which the Prophet ﷺ encouraged.</li>
             <li>Whenever his ﷺ blessed name is mentioned.</li>
             <li>At the start and end of every dua.</li>
             <li>As daily dhikr, morning and evening.</li>
           </ul>
 
           <div class="gold-box">
-            <strong>Teaching Darood to children:</strong> Since Darood Ibrahim is part of Salah, children should learn it early with correct pronunciation. Break it into two halves (the "salli" part and the "barik" part), practise a few minutes daily, and connect it to their prayer. A tutor can correct pronunciation live — see our <a href="/blog/how-to-pray-salah-step-by-step">step-by-step Salah guide</a> and <a href="/blog/duas-for-kids-to-memorize">essential duas for kids</a>.
+            <strong>Teaching Darood to children:</strong> Since Darood Ibrahim is part of Salah, children should learn it early with correct pronunciation. Break it into two halves (the "salli" part and the "barik" part), practise a few minutes daily, and connect it to their prayer. A tutor can correct pronunciation in a live lesson. See our <a href="/blog/how-to-pray-salah-step-by-step">step-by-step Salah guide</a> and <a href="/blog/duas-for-kids-to-memorize">essential duas for kids</a>.
           </div>
 
           <div class="highlight-box">
-            <strong>Want your child to practise Darood Sharif for prayer?</strong> NoorPath Academy offers live 1-on-1 lessons covering Salah, Darood and Quran recitation. <a href="/online-quran-classes-for-kids">Request 3 free 30-minute trial sessions</a> — no credit card required.
+            <strong>Want your child to practise Darood Sharif for prayer?</strong> NoorPath Academy offers live 1-on-1 lessons covering Salah, Darood and Quran recitation. <a href="/online-quran-classes-for-kids">Request 3 free 30-minute trial sessions</a>. No card is needed.
           </div>`,
   },
   "4-quls": {
     style: ISLAMIC_STYLE,
-    content: `<p>The <strong>4 Quls</strong> (Four Quls) are four short surahs of the Quran that each begin with the word <em>"Qul"</em> — meaning "Say". They are among the most recited surahs in Islam, memorised early by children, and known for their powerful protection. The Four Quls are <strong>Surah Al-Kafirun, Surah Al-Ikhlas, Surah Al-Falaq and Surah An-Nas</strong>. The 4 Quls are often the first surahs children memorise, and <a href="/online-quran-classes-for-kids">online Quran classes for kids</a> help with Tajweed and understanding.</p>
+    content: `<p class="answer-box" id="what-are">The <strong>four Quls</strong> are Al-Kafirun, Al-Ikhlas, Al-Falaq and An-Nas. Each begins with <span lang="ar" dir="rtl">قُلْ</span> (say). In a Mushaf, find chapter 109 first, then turn to 112, 113 and 114.</p>
+          <p>When a child mixes up the last two, pause after <em>bi-rabbi</em>. Is the next word <em>al-falaq</em> or <em>an-nās</em>? Point to the title and try again. For the bedtime practice involving the last three chapters, see <a href="https://sunnah.com/bukhari:5017">Sahih al-Bukhari 5017</a>.</p>
 
-          <div class="highlight-box">
-            <strong>Quick answer:</strong> The 4 Quls are Surah Al-Kafirun (109), Al-Ikhlas (112), Al-Falaq (113) and An-Nas (114). The last three are recited for protection every morning and evening and before sleep. Read them all below with Arabic, transliteration and English. Want your child to memorise the 4 Quls correctly? <a href="/online-quran-classes-for-kids">Book a free trial</a>.
-          </div>
-
-          <h2 id="what-are">What are the 4 Quls?</h2>
-          <p>Four surahs of the Quran open with the command "Qul" (Say). Muslims group them together as the "4 Quls" because they are short, easy to memorise, and carry immense benefit — especially the last three, which the Prophet ﷺ used daily for protection from all harm.</p>
-          <p>The word <em>qul</em> (قُلْ) is an instruction addressed to the Prophet ﷺ: <em>say this</em>. It is worth noticing that the command was kept in the text rather than removed. When you recite these surahs you are repeating the exact words he was told to speak, which is part of why they feel so direct compared with longer passages.</p>
           <table class="np-table">
             <tr><th>Surah</th><th>Number</th><th>Verses</th><th>Name means</th><th>What it does</th></tr>
             <tr><td>Al-Kafirun</td><td>109</td><td>6</td><td>The Disbelievers</td><td>Draws a clear line between worship of Allah and everything else</td></tr>
@@ -1433,7 +1284,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <p class="translit">Qul yaa ayyuhal-kaafiroon. Laa a'budu maa ta'budoon. Wa laa antum aabidoona maa a'bud. Wa laa ana aabidum-maa abadtum. Wa laa antum aabidoona maa a'bud. Lakum deenukum wa liya deen.</p>
             <p class="trans-en"><strong>English:</strong> Say: O disbelievers, I do not worship what you worship, nor do you worship what I worship. Nor will I worship what you worship, nor will you worship what I worship. For you is your religion, and for me is my religion.</p>
           </div>
-          <p>The repetition in this surah is deliberate. Read in English it can sound like the same sentence four times, but the phrasing shifts between what is worshipped now and what will be worshipped, closing the door on any compromise in either direction. The final verse — "for you is your religion, and for me is my religion" — is a statement of separation in worship, not of hostility: it settles the matter plainly rather than arguing it.</p>
+          <p>The repetition in this surah is deliberate. Read in English it can sound like the same sentence four times, but the phrasing shifts between what is worshipped now and what will be worshipped, closing the door on any compromise in either direction. The final verse, "for you is your religion, and for me is my religion", separates the two ways of worship. It states the matter and leaves it there.</p>
 
           <h2 id="ikhlas">2. Surah Al-Ikhlas</h2>
           <div class="verse-card">
@@ -1443,7 +1294,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <p class="trans-en"><strong>English:</strong> Say: He is Allah, [who is] One. Allah, the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent.</p>
           </div>
           <p>The Prophet ﷺ said Surah Al-Ikhlas equals one-third of the Quran (Sahih al-Bukhari), because it purely describes the Oneness of Allah (Tawheed).</p>
-          <p>Four verses answer the question "who is Allah?" without a single wasted word. <em>Ahad</em> is one in a sense stronger than counting — unique, without parts. <em>As-Samad</em> describes the One everything turns to in need while He needs nothing. The third verse rules out parents and children, and the fourth rules out anything comparable at all. The name <em>Al-Ikhlas</em> means sincerity or purity, and it fits: the surah strips the idea of God down to its purest form.</p>
+          <p>Four verses answer the question "who is Allah?". <em>Ahad</em> means one in a sense stronger than counting: unique and without parts. <em>As-Samad</em> describes the One everything turns to in need while He needs nothing. The third verse rules out parents and children, and the fourth rules out anything comparable at all. The name <em>Al-Ikhlas</em> means sincerity or purity, which suits a surah that speaks only about who Allah is.</p>
 
           <h2 id="falaq">3. Surah Al-Falaq</h2>
           <div class="verse-card">
@@ -1452,7 +1303,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <p class="translit">Qul a'oodhu bi rabbil-falaq. Min sharri maa khalaq. Wa min sharri ghaasiqin idhaa waqab. Wa min sharrin-naffaathaati fil-uqad. Wa min sharri haasidin idhaa hasad.</p>
             <p class="trans-en"><strong>English:</strong> Say: I seek refuge in the Lord of daybreak, from the evil of that which He created, and from the evil of darkness when it settles, and from the evil of the blowers in knots, and from the evil of an envier when he envies.</p>
           </div>
-          <p>The surah opens with <em>Rabb al-falaq</em> — the Lord of the daybreak, the One who splits the darkness open every morning. Refuge is then sought from four things, moving from the general to the specific: everything created that can cause harm, night when it closes in, sorcery, and envy. Note the precision of the last two verses: the envier is a danger "when he envies", not simply for existing. See our guide on the <a href="/blog/evil-eye-dua-nazar-ruqyah">evil eye and ruqyah</a> for how this is put into practice.</p>
+          <p>The surah opens with <em>Rabb al-falaq</em>, the Lord of the daybreak. Refuge is then sought from four things, moving from the general to the specific: everything created that can cause harm, night when it closes in, sorcery, and envy. Notice the wording of the last verse: refuge is sought from the envier "when he envies". See our guide on the <a href="/blog/evil-eye-dua-nazar-ruqyah">evil eye and ruqyah</a> for how this is put into practice.</p>
 
           <h2 id="nas">4. Surah An-Nas</h2>
           <div class="verse-card">
@@ -1461,13 +1312,13 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <p class="translit">Qul a'oodhu bi rabbin-naas. Malikin-naas. Ilaahin-naas. Min sharril-waswaasil-khannaas. Alladhee yuwaswisu fee sudoorin-naas. Minal-jinnati wan-naas.</p>
             <p class="trans-en"><strong>English:</strong> Say: I seek refuge in the Lord of mankind, the Sovereign of mankind, the God of mankind, from the evil of the retreating whisperer, who whispers [evil] into the breasts of mankind, from among the jinn and mankind.</p>
           </div>
-          <p>Where Al-Falaq deals with harm arriving from outside, An-Nas deals with harm that gets inside. Allah is named three ways before the danger is even mentioned — Lord, Sovereign, God of mankind — which gives the short surah a rising weight. The word <em>khannaas</em> describes something that whispers and then withdraws when Allah is remembered, only to return when He is forgotten. That is a recognisable description of a persistent bad thought, and the final verse makes clear such whispering can come from people as much as from jinn.</p>
+          <p>Where Al-Falaq deals with harm arriving from outside, An-Nas deals with harm that gets inside. Allah is named three ways before the danger is mentioned: Lord, Sovereign and God of mankind. The word <em>khannaas</em> describes something that whispers and then withdraws when Allah is remembered, only to return when He is forgotten. That is a recognisable description of a persistent bad thought, and the final verse makes clear such whispering can come from people as much as from jinn.</p>
 
-          <h2 id="three-vs-four">3 Quls or 4 Quls — and are they the last four surahs?</h2>
+          <h2 id="three-vs-four">3 Quls or 4 Quls? Are they the last four surahs?</h2>
           <p>Two things confuse people about this group, and both have short answers.</p>
-          <p><strong>"3 Quls" and "4 Quls" are not competing lists.</strong> The three Quls are Al-Ikhlas, Al-Falaq and An-Nas — the set recited together morning and evening and before sleep. Adding Al-Kafirun, which also begins with "Qul", gives you the four. So when someone says "recite the 3 Quls" they are describing the daily protection routine; "the 4 Quls" is the complete set of surahs opening with that word.</p>
-          <p><strong>They are not simply the last four surahs of the Quran.</strong> Three of them are — Al-Ikhlas 112, Al-Falaq 113 and An-Nas 114 close the Quran. But Al-Kafirun is number 109, with Surah An-Nasr (110) and Surah Al-Masad (111) sitting in between. The grouping is based on the opening word, not on position.</p>
-          <p>You may also hear the pair Al-Falaq and An-Nas called <em>Al-Mu'awwidhatayn</em> — "the two that seek refuge" — and the three including Al-Ikhlas called <em>Al-Mu'awwidhat</em>. These are simply the Arabic names for the same groupings.</p>
+          <p><strong>"3 Quls" and "4 Quls" are not competing lists.</strong> The three Quls are Al-Ikhlas, Al-Falaq and An-Nas, which are recited together in the morning, in the evening and before sleep. Adding Al-Kafirun, which also begins with "Qul", gives you the four. So when someone says "recite the 3 Quls" they are describing the daily protection routine; "the 4 Quls" is the complete set of surahs opening with that word.</p>
+          <p><strong>They are not simply the last four surahs of the Quran.</strong> Three of them are: Al-Ikhlas (112), Al-Falaq (113) and An-Nas (114) close the Quran. But Al-Kafirun is number 109, with Surah An-Nasr (110) and Surah Al-Masad (111) sitting in between. The grouping is based on the opening word, not on position.</p>
+          <p>You may also hear the pair Al-Falaq and An-Nas called <em>Al-Mu'awwidhatayn</em>, "the two that seek refuge", and the three including Al-Ikhlas called <em>Al-Mu'awwidhat</em>. These are simply the Arabic names for the same groupings.</p>
 
           <h2 id="benefits">Benefits of the 4 Quls</h2>
           <ul>
@@ -1483,31 +1334,27 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <li><strong>Morning and evening:</strong> Al-Ikhlas, Al-Falaq and An-Nas, three times each. In Quranic order, Al-Ikhlas comes first.</li>
             <li><strong>Before sleeping:</strong> the same three, recited into cupped hands and then wiped over the body, as described above. Al-Kafirun is also recited before sleep.</li>
             <li><strong>In Salah:</strong> any of the four can be recited after Surah Al-Fatiha. They are usually the first surahs a new Muslim or a child is able to pray with.</li>
-            <li><strong>Whenever you feel uneasy:</strong> Al-Falaq and An-Nas are for exactly that — they are seeking refuge, and there is no fixed number or time required.</li>
+            <li><strong>Whenever you feel uneasy:</strong> recite Al-Falaq and An-Nas. They are words of seeking refuge, and no fixed number or time is required.</li>
           </ul>
-          <p>If you are learning them, take one surah at a time and give it a few days rather than starting all four at once. Al-Ikhlas is the shortest and the natural place to begin; An-Nas repeats the word <em>an-naas</em> five times, which makes it easier to hold than its length suggests. What most people find hardest is not the memorising but the precision — the difference between س and ص, or the stretched vowels — and that is the part worth having corrected out loud early, before it sets. Our <a href="/blog/tajweed-rules-complete-guide">Tajweed rules guide</a> covers the sounds these surahs rely on.</p>
+          <p>If you are learning them, take one surah at a time and give it a few days rather than starting all four at once. Al-Ikhlas is the shortest and the natural place to begin; An-Nas repeats the word <em>an-naas</em> five times, which makes it easier to hold than its length suggests. Most people find the exact sounds harder than the memorising, such as the difference between س and ص or the stretched vowels. Ask a teacher to listen early, before a mistake becomes a habit. Our <a href="/blog/tajweed-rules-complete-guide">Tajweed rules guide</a> covers the sounds these surahs rely on.</p>
 
           <div class="gold-box">
-            <strong>Teaching the 4 Quls to kids:</strong> These four surahs are short and perfect for early memorisation. Teach one at a time, listen-and-repeat in small pieces, and revise daily. See our <a href="/blog/duas-for-kids-to-memorize">essential duas for kids</a> and the <a href="/blog/six-kalimas-of-islam">6 Kalimas guide</a> to build a strong foundation.
+            <strong>Teaching the 4 Quls to kids:</strong> These four surahs are short, so children often memorise them early. Teach one at a time, listen-and-repeat in small pieces, and revise daily. See our <a href="/blog/duas-for-kids-to-memorize">essential duas for kids</a> and the <a href="/blog/six-kalimas-of-islam">6 Kalimas guide</a> to build a strong foundation.
           </div>
 
           <div class="highlight-box">
-            <strong>Help your child memorise the 4 Quls with correct Tajweed.</strong> NoorPath Academy offers live 1-on-1 Quran classes. <a href="/learn-tajweed-online">Explore our Tajweed course for correct letter pronunciation</a> · <a href="/hifz-quran-online">or start our Hifz memorisation program</a> · <a href="/online-quran-classes-for-kids">book a free kids Quran trial</a> — no credit card required.
+            <strong>Help your child memorise the 4 Quls with correct Tajweed.</strong> NoorPath Academy offers live 1-on-1 Quran classes. <a href="/learn-tajweed-online">Explore our Tajweed course for correct letter pronunciation</a> · <a href="/hifz-quran-online">or start our Hifz memorisation program</a> · <a href="/online-quran-classes-for-kids">book a free kids Quran trial</a>. No card is needed.
           </div>`,
   },
   "arabic-alphabet-for-kids": {
     style: ISLAMIC_STYLE,
-    content: `<p>The <strong>Arabic alphabet for kids</strong> — known as <strong>Huroof-e-Tahaji</strong> — is the very first step every child takes on the path to reading the Quran. The Arabic alphabet has <strong>28 letters</strong>, and once a child knows their names and sounds, they are ready to begin Noorani Qaida and, soon after, read the Quran itself.</p>
-
-          <div class="highlight-box">
-            <strong>Quick answer:</strong> The Arabic alphabet has 28 letters, written and read from right to left. Children start by learning each letter's name and sound (Alif, Baa, Taa…), then how the letters join, then vowels (Zabar, Zer, Pesh). Below is the full alphabet chart. Want a tutor to teach your child the correct sounds? <a href="/online-quran-classes-for-kids">Book a free trial</a>.
-          </div>
+    content: `<p class="answer-box">The Arabic alphabet has 28 letters and is read from right to left. In Urdu-speaking homes the letters are called <em>Huroof-e-Tahaji</em>. A child who can name each letter and say its sound is ready to start Noorani Qaida.</p>
 
           <h2 id="how-many">How many letters are in the Arabic alphabet?</h2>
-          <p>There are <strong>28 letters</strong> in the Arabic alphabet. Arabic is written from <strong>right to left</strong>, and most letters change their shape slightly depending on whether they appear at the beginning, middle, or end of a word — but the name and sound stay the same. That is why children first learn the letters on their own before learning how they join.</p>
+          <p>There are <strong>28 letters</strong> in the Arabic alphabet. Arabic is written from <strong>right to left</strong>, and most letters change shape depending on whether they come at the beginning, middle or end of a word. The name and sound stay the same. For that reason children learn each letter by itself before they learn how letters join.</p>
 
           <h2 id="chart">Arabic alphabet chart (Huroof-e-Tahaji)</h2>
-          <p>Here are all 28 Arabic letters with their names. Tap through them slowly with your child and repeat each name aloud:</p>
+          <p>All 28 letters with their names are below. Point to one letter at a time and say its name aloud with your child.</p>
           <div class="letter-grid">
             <div class="letter-cell"><div class="lg-ar">ا</div><div class="lg-name">Alif</div></div>
             <div class="letter-cell"><div class="lg-ar">ب</div><div class="lg-name">Baa</div></div>
@@ -1541,30 +1388,25 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <h2 id="steps">The right order to teach the Arabic alphabet</h2>
           <ol>
-            <li><strong>Letter names</strong> — recognise and name each of the 28 letters (Alif, Baa, Taa…).</li>
-            <li><strong>Letter sounds</strong> — the actual sound each letter makes, with correct pronunciation from the throat and mouth (Makharij).</li>
-            <li><strong>Letter shapes</strong> — how each letter looks at the beginning, middle and end of a word.</li>
-            <li><strong>Joining letters</strong> — connecting letters to form small words.</li>
-            <li><strong>Vowels (Harakat)</strong> — Zabar (a), Zer (i), Pesh (u), then Tanween and Sukoon.</li>
+            <li><strong>Letter names:</strong> recognise and name each of the 28 letters (Alif, Baa, Taa…).</li>
+            <li><strong>Letter sounds:</strong> the actual sound each letter makes, with correct pronunciation from the throat and mouth (Makharij).</li>
+            <li><strong>Letter shapes:</strong> how each letter looks at the beginning, middle and end of a word.</li>
+            <li><strong>Joining letters:</strong> connecting letters to form small words.</li>
+            <li><strong>Vowels (Harakat):</strong> Zabar (a), Zer (i), Pesh (u), then Tanween and Sukoon.</li>
           </ol>
-          <p>This sequence is developed through Noorani Qaida. Explore NoorPath's <a href="/noorani-qaida">interactive 11-module curriculum and 28 letter guides</a>, read the <a href="/blog/noorani-qaida-complete-guide">complete method overview</a>, or view <a href="/courses/noorani-qaida-online">live Noorani Qaida classes</a>.</p>
+          <p>Noorani Qaida teaches these steps in this order. You can practise each letter on the <a href="/noorani-qaida">Noorani Qaida lessons and letter pages</a>, play the <a href="/noorani-qaida/games">free letter games</a>, or read about <a href="/courses/noorani-qaida-online">live Noorani Qaida classes</a>.</p>
 
-          <h2 id="tips">Tips to teach the Arabic alphabet to kids</h2>
+          <h2 id="tips">How do I teach the letters at home?</h2>
           <ul>
-            <li><strong>Short, daily sessions</strong> (5–10 minutes) work far better than long weekly ones.</li>
-            <li><strong>Colour, sound and play</strong> — young children learn letters faster through visuals, songs and games.</li>
-            <li><strong>Correct sounds from day one</strong> — some Arabic letters (like ح, ع, ض, ق) have no English equivalent, so hearing them correctly matters.</li>
-            <li><strong>Repeat and revise</strong> yesterday's letters before adding new ones.</li>
-            <li><strong>Use a live tutor</strong> for pronunciation — this is the one thing apps and charts cannot correct.</li>
+            <li><strong>Keep it short.</strong> Five to ten minutes a day is easier for a young child than one long weekly session.</li>
+            <li><strong>Teach three or four letters at a time.</strong> Start with ا ب ت ث, which share a shape and differ only in their dots.</li>
+            <li><strong>Review before adding.</strong> Ask for yesterday's letters first, out of order, so your child reads the letter and does not recite the row from memory.</li>
+            <li><strong>Let your child hear the sound.</strong> Letters such as ح, ع, ض and ق have no English equivalent, so a chart alone cannot teach them.</li>
           </ul>
 
-          <div class="gold-box">
-            <strong>Why pronunciation matters:</strong> Several Arabic letters sound similar to a beginner (like س / ص, or ت / ط). If a child learns them incorrectly, it affects their Quran recitation for years. An experienced tutor listens live and corrects gently — the safest way to build a strong foundation.
-          </div>
-
-          <div class="highlight-box">
-            <strong>Ready to introduce your child to the Arabic alphabet?</strong> NoorPath Academy offers live 1-on-1 Arabic alphabet and Noorani Qaida lessons. Male and female tutors are available. <a href="/online-quran-classes-for-kids">Request 3 free 30-minute trial sessions</a> — no credit card required.
-          </div>`,
+          <h2 id="similar">Which letters do children mix up?</h2>
+          <p>Beginners often confuse pairs that sound close in English: س and ص, ت and ط, ذ and ظ, ه and ح. Say the two letters one after the other and ask your child which one they heard. If they cannot tell them apart after a few days, ask a teacher to listen, because a wrong sound is harder to correct once it becomes a habit.</p>
+          <p>NoorPath tutors teach the alphabet and Noorani Qaida in live one-to-one lessons, and you can ask for a male or female tutor. See <a href="/online-quran-classes-for-kids">online Quran classes for kids</a> to request trial sessions.</p>`,
   },
   "ayat-e-karima": {
     style: ISLAMIC_STYLE,
@@ -1663,7 +1505,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
               <li><a href="#sixth">Sixth Kalima — Radd-e-Kufr</a></li>
               <li><a href="#order">Why the order matters</a></li>
               <li><a href="#memorize">How to help kids memorise the Kalimas</a></li>
-              <li><a href="#faq">Frequently asked questions</a></li>
+
             </ul>
           </div>
 
@@ -1780,7 +1622,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
     .faq-acc summary span { color: var(--emerald); margin-left: 12px; }
     .faq-acc p { padding: 16px 20px; margin: 0; color: #374151; font-size: .92rem; line-height: 1.75; border-top: 1px solid var(--border); }
     @media (max-width: 576px) { .np-table { font-size: .82rem; } .np-table th, .np-table td { padding: 8px 9px; } }`,
-    content: `<p>If you are a Muslim parent in the UK searching for <strong>online Quran classes for your kids</strong>, live lessons can provide a travel-free option around school and family schedules in Birmingham, Bradford, London, Luton, Manchester, Leicester, and elsewhere. Tutor and GMT/BST availability should be confirmed before enrolment.</p>
+    content: `<p>For a UK family choosing online Quran classes, the best test of a proposed time is a normal school day. Try the lesson after the school run and ask whether the same tutor can keep that local time when the clocks change between GMT and BST.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Online Quran classes can connect a child with a tutor over a live 1-on-1 video call. Compare the proposed tutor's credentials, safeguarding process, complete monthly price, lesson length and confirmed schedule before enrolling. NoorPath lets families <a href="/online-quran-classes-for-kids">request 3 free 30-minute trial sessions</a> with no credit card. Country scheduling context: <a href="/locations/online-quran-classes-uk">online Quran classes UK</a>.
@@ -2246,199 +2088,24 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
     .faq-acc summary span { color: var(--emerald); margin-left: 12px; }
     .faq-acc p { padding: 16px 20px; margin: 0; color: #374151; font-size: .92rem; line-height: 1.75; border-top: 1px solid var(--border); }
     @media (max-width: 576px) { .word-arabic-hero { font-size: 2.1rem; } }`,
-    content: `<div class="answer-box">
-            <strong>Quick Answer:</strong> The Jazakallah Khair meaning in English is "May Allah reward you with goodness" (Arabic: جَزَاكَ ٱللَّٰهُ خَيْرًا, transliteration: Jazāk Allāhu Khayran). Muslims say it to thank someone by asking Allah to reward them. To reply, say Wa Iyyak to a brother, Wa Iyyaki to a sister, or Wa Iyyakum to a group, meaning "and unto you as well."
-          </div>
-
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>Jazakallah Khair means "May Allah reward you with goodness" in Arabic supplication.</li>
-              <li>The Sunnah response is Wa Iyyak for males, Wa Iyyaki for females, and Wa Iyyakum for groups.</li>
-              <li>The Prophet ﷺ taught that saying Jazakallahu Khayran offers the highest possible praise to a benefactor.</li>
-              <li>Pronunciation rules adjust endings depending on whether you address a brother, sister, or audience.</li>
-              <li>NoorPath Academy teaches conversational Islamic phrases and Tajweed through live online classes.</li>
-            </ul>
-          </div>
-
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Jazakallah Khair (جزاك الله خيرا) translates to "May Allah reward you with goodness" and is the highest form of Islamic gratitude. When someone thanks you with this prayer, respond with Wa Iyyak (male), Wa Iyyaki (female), or Wa Iyyakum (plural). Learn conversational Islamic etiquette and Quranic Arabic with NoorPath Academy's experienced tutors.</p>
-          </div>
-
-          <div class="word-hero">
-            <div class="word-arabic-hero">جَزَاكَ اللَّهُ خَيْرًا</div>
-            <div class="word-roman-hero">Jazāka-llāhu khayran</div>
-            <div class="word-meaning-hero">"May Allah reward you with good"</div>
-          </div>
-
-          <h2 id="reply-table">How do you reply to Jazakallah Khair in Arabic and English?</h2>
-          <table class="np-table">
-            <thead>
-              <tr><th>Person You Are Replying To</th><th>Arabic Response</th><th>Transliteration</th><th>English Meaning</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>To a Male</td><td>وَإِيَّاكَ</td><td>Wa Iyyak (or Wa Iyyaka)</td><td>And to you as well</td></tr>
-              <tr><td>To a Female</td><td>وَإِيَّاكِ</td><td>Wa Iyyaki</td><td>And to you as well</td></tr>
-              <tr><td>To Two People (Dual)</td><td>وَإِيَّاكُمَا</td><td>Wa Iyyakuma</td><td>And to both of you</td></tr>
-              <tr><td>To a Group / Plural</td><td>وَإِيَّاكُمْ</td><td>Wa Iyyakum</td><td>And to all of you</td></tr>
-              <tr><td>Formal Sunnah Alternative</td><td>وَأَنْتُمْ فَجَزَاكُمُ اللَّهُ خَيْرًا</td><td>Wa antum fa jazakumullahu khairan</td><td>And may Allah reward you with good too</td></tr>
-            </tbody>
-          </table>
-
-          <h2 id="in-arabic">How do you write Jazakallah Khair in Arabic for a man, a woman or a group?</h2>
-          <p>The dua itself changes its ending depending on who you are thanking, in the same way the reply does.</p>
-          <table class="np-table">
-            <thead>
-              <tr><th>Thanking</th><th>Arabic</th><th>Transliteration</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>A man</td><td>جَزَاكَ اللَّهُ خَيْرًا</td><td>Jazākallāhu khairan</td></tr>
-              <tr><td>A woman</td><td>جَزَاكِ اللَّهُ خَيْرًا</td><td>Jazākillāhu khairan</td></tr>
-              <tr><td>A group</td><td>جَزَاكُمُ اللَّهُ خَيْرًا</td><td>Jazākumullāhu khairan</td></tr>
-            </tbody>
-          </table>
-
-          <h3 id="pronounce">How to pronounce it</h3>
-          <ul>
-            <li>Say it in five beats: <strong>ja-zaa-kal-laa-hu khai-ran</strong>. Stretch the long “aa” in <em>jazaa</em> and in <em>Allah</em>.</li>
-            <li>The “kh” in <em>khairan</em> is a rough sound from the back of the throat, close to the “ch” in the Scottish word “loch”. It is not an English “k”.</li>
-            <li>For a woman the “ka” becomes “ki” (<em>jazaki</em>); for a group it becomes “kum” (<em>jazakum</em>).</li>
-          </ul>
-
-          <h2 id="variants">What are the common spelling variants of Jazakallah?</h2>
-          <p>You may see this gratitude dua written in various forms across digital searches: <strong>Jazakallah</strong>, <strong>JazakAllah</strong>, <strong>Jazak Allah</strong>, <strong>Jazakallahu Khairan</strong>, <strong>Jazak Allahu Khair</strong>, and <strong>JazakiAllah</strong> (feminine). The most complete and grammatically sunnah form is <em>JazakAllahu Khairan</em>.</p>
-
-          <p><strong>JazakAllah Khair</strong> (جزاك الله خيرا) is how Muslims say "thank you" — but it means far more than a simple thanks. Instead of thanking someone yourself, you are asking <strong>Allah to reward them with good</strong>, which is the greatest gift you could ever give in return.</p>
-
-          <h2>What is the word-by-word meaning of Jazakallahu Khair?</h2>
-          <ul>
-            <li><strong>Jazak (جزاك)</strong> — "may He reward you"</li>
-            <li><strong>Allahu (الله)</strong> — "Allah"</li>
-            <li><strong>Khairan (خيرا)</strong> — "with good"</li>
-          </ul>
-          <p>"Jazak" changes based on who you are thanking. Adding <em>Khair</em> completes the meaning "may Allah reward you with good."</p>
-          <div style="overflow-x:auto;margin:20px 0;">
-            <table class="np-table" style="width:100%;border-collapse:collapse;">
-              <thead>
-                <tr style="background:rgba(10,110,79,.08);text-align:left;">
-                  <th style="padding:12px;border:1px solid var(--border);">Saying it to</th>
-                  <th style="padding:12px;border:1px solid var(--border);">Arabic</th>
-                  <th style="padding:12px;border:1px solid var(--border);">Transliteration</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td style="padding:10px 12px;border:1px solid var(--border);"><strong>A male</strong></td>
-                  <td style="padding:10px 12px;border:1px solid var(--border);font-family:'Amiri',serif;direction:rtl;font-size:1.2rem;">جَزَاكَ اللَّهُ خَيْرًا</td>
-                  <td style="padding:10px 12px;border:1px solid var(--border);"><em>JazakAllahu Khairan</em></td>
-                </tr>
-                <tr>
-                  <td style="padding:10px 12px;border:1px solid var(--border);"><strong>A female</strong></td>
-                  <td style="padding:10px 12px;border:1px solid var(--border);font-family:'Amiri',serif;direction:rtl;font-size:1.2rem;">جَزَاكِ اللَّهُ خَيْرًا</td>
-                  <td style="padding:10px 12px;border:1px solid var(--border);"><em>JazakiAllahu Khairan</em></td>
-                </tr>
-                <tr>
-                  <td style="padding:10px 12px;border:1px solid var(--border);"><strong>A group</strong></td>
-                  <td style="padding:10px 12px;border:1px solid var(--border);font-family:'Amiri',serif;direction:rtl;font-size:1.2rem;">جَزَاكُمُ اللَّهُ خَيْرًا</td>
-                  <td style="padding:10px 12px;border:1px solid var(--border);"><em>JazakumAllahu Khairan</em></td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <h2>Why should Muslims say JazakAllah Khair instead of thank you?</h2>
-          <p>The Prophet ﷺ said: <em>"Whoever has a good done to him and says to the doer 'JazakAllahu khairan' has done the utmost in praising him."</em> (Sunan at-Tirmidhi 2035). In other words, when you cannot repay someone's kindness, you hand the reward over to Allah — who rewards without limit. It is the most generous form of gratitude in Islam.</p>
-
-          <h2>What is the Sunnah reply chart for responding to JazakAllah Khair?</h2>
-          <p>The Prophet ﷺ encouraged returning prayers when someone makes dua for you. Here is the exact response depending on who you are speaking to:</p>
-          <div style="overflow-x:auto;margin:20px 0;">
-            <table class="np-table" style="width:100%;border-collapse:collapse;">
-              <thead>
-                <tr style="background:rgba(10,110,79,.08);text-align:left;">
-                  <th style="padding:12px;border:1px solid var(--border);">Addressing</th>
-                  <th style="padding:12px;border:1px solid var(--border);">Arabic Reply</th>
-                  <th style="padding:12px;border:1px solid var(--border);">Transliteration</th>
-                  <th style="padding:12px;border:1px solid var(--border);">English Meaning</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td style="padding:10px 12px;border:1px solid var(--border);"><strong>To a Male</strong></td>
-                  <td style="padding:10px 12px;border:1px solid var(--border);font-family:'Amiri',serif;direction:rtl;font-size:1.2rem;">وَإِيَّاكَ</td>
-                  <td style="padding:10px 12px;border:1px solid var(--border);"><em>Wa Iyyak</em></td>
-                  <td style="padding:10px 12px;border:1px solid var(--border);">And to you as well</td>
-                </tr>
-                <tr>
-                  <td style="padding:10px 12px;border:1px solid var(--border);"><strong>To a Female</strong></td>
-                  <td style="padding:10px 12px;border:1px solid var(--border);font-family:'Amiri',serif;direction:rtl;font-size:1.2rem;">وَإِيَّاكِ</td>
-                  <td style="padding:10px 12px;border:1px solid var(--border);"><em>Wa Iyyaki</em></td>
-                  <td style="padding:10px 12px;border:1px solid var(--border);">And to you as well (female)</td>
-                </tr>
-                <tr>
-                  <td style="padding:10px 12px;border:1px solid var(--border);"><strong>To a Group / Formal</strong></td>
-                  <td style="padding:10px 12px;border:1px solid var(--border);font-family:'Amiri',serif;direction:rtl;font-size:1.2rem;">وَإِيَّاكُمْ</td>
-                  <td style="padding:10px 12px;border:1px solid var(--border);"><em>Wa Iyyakum</em></td>
-                  <td style="padding:10px 12px;border:1px solid var(--border);">And to you all (most common)</td>
-                </tr>
-                <tr>
-                  <td style="padding:10px 12px;border:1px solid var(--border);"><strong>Complete Sunnah Dua</strong></td>
-                  <td style="padding:10px 12px;border:1px solid var(--border);font-family:'Amiri',serif;direction:rtl;font-size:1.2rem;">وَأَنْتُمْ فَجَزَاكُمُ اللَّهُ خَيْرًا</td>
-                  <td style="padding:10px 12px;border:1px solid var(--border);"><em>Wa antum fa jazakumullahu khayran</em></td>
-                  <td style="padding:10px 12px;border:1px solid var(--border);">And may Allah reward you with good too</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <h3 id="other-replies">Other replies you may hear</h3>
-          <p>There is no single required wording for the reply. Besides <em>wa iyyak</em>, people commonly say:</p>
-          <ul>
-            <li><strong>“Ameen”</strong>, because <em>jazakallahu khairan</em> is itself a dua. Adding <em>wa iyyak</em> makes the reply more complete.</li>
-            <li><strong>“Barakallahu feek”</strong> (بَارَكَ اللَّهُ فِيكَ), “May Allah bless you.” See <a href="/blog/barakallah-meaning">barakallah meaning</a>.</li>
-            <li><strong>“Afwan”</strong>, the everyday Arabic for “you are welcome”.</li>
-          </ul>
-
-          <div class="gold-box">
-            <strong>Common spelling variations:</strong> JazakAllah, Jazak Allah, JazakAllahu Khairan, Jazakumullah Khair — these are all transliterations of the same Arabic phrase. "JazakAllahu Khairan" is the most complete and grammatically correct form.
-          </div>
-
-          <p><strong>Teaching your children Islamic phrases?</strong> JazakAllah Khair, Bismillah and daily duas stick best when a child hears them used and gets gentle correction. NoorPath's <a href="/online-quran-classes-for-kids">one-to-one online Quran classes for kids</a> include daily duas and Noorani Qaida, and adults who want to read the Arabic themselves can start with <a href="/online-quran-for-beginners">Quran classes for complete beginners</a>.</p>
-          <h2>Frequently asked questions about Jazakallah Khair</h2>
-          <details class="faq-acc"><summary>What does JazakAllah Khair mean?</summary><p>JazakAllah Khair (جزاك الله خيرا) means "May Allah reward you with good." It is the Islamic way of saying thank you — instead of thanking a person directly, you ask Allah to reward them, which is the greatest form of gratitude since Allah rewards without limit.</p></details>
-          <details class="faq-acc"><summary>How do you respond to JazakAllah Khair?</summary><p>The most common response is "Wa iyyakum" (and you too). You can also say "Wa antum fa jazakumullahu khairan" (and may Allah reward you with good too) or "Barakallahu feek" (may Allah bless you). All acknowledge the dua and return the good wish.</p></details>
-          <details class="faq-acc"><summary>Is it JazakAllah or JazakAllahu Khairan?</summary><p>"JazakAllahu Khairan" is the complete and grammatically correct form, meaning "may Allah reward you with good." "JazakAllah" alone is a shortened everyday version. Both are widely used and understood. The word changes by gender: JazakAllah (male), JazakiAllah (female), JazakumAllah (group).</p></details>
-          <details class="faq-acc"><summary>Why do Muslims say JazakAllah instead of shukran?</summary><p>Shukran simply means "thank you." JazakAllah Khair goes further — it is a dua (supplication) asking Allah to reward the person with good. The Prophet ﷺ said whoever says JazakAllahu khairan to someone who helped them "has done the utmost in praising him" (Tirmidhi 2035), making it the superior expression of gratitude.</p></details>
-
-          <div style="background:linear-gradient(135deg,#072b1d,#0a6e4f);border-radius:16px;padding:32px 24px;color:#fff;margin:36px 0;box-shadow:0 8px 24px rgba(10,110,79,.18);">
-            <div style="display:inline-block;background:var(--gold);color:var(--charcoal);font-size:.75rem;font-weight:800;padding:4px 12px;border-radius:20px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:12px;">Live 1-on-1 Quran &amp; Arabic Tuition</div>
-            <h3 style="font-family:var(--font-playfair),serif;color:#fff;font-size:1.55rem;margin:0 0 10px;">Want Your Child to Recite the Quran &amp; Daily Duas with Confidence?</h3>
-            <p style="color:rgba(255,255,255,.9);font-size:.95rem;line-height:1.7;max-width:640px;margin:0 0 20px;">NoorPath Academy matches students with experienced Quran &amp; Tajweed tutors for personalized, timezone-friendly lessons. Try 3 free 30-minute classes with no credit card required.</p>
-            <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:16px;">
-              <a href="/free-quran-classes-online" style="background:var(--gold);color:var(--charcoal);font-weight:800;padding:12px 24px;border-radius:8px;text-decoration:none;font-size:.92rem;display:inline-block;">Book 3 Free Classes →</a>
-              <span style="font-size:.85rem;color:rgba(255,255,255,.8);">· No card required · Flexible scheduling</span>
-            </div>
-            <div style="border-top:1px solid rgba(255,255,255,.15);padding-top:14px;font-size:.82rem;color:rgba(255,255,255,.8);display:flex;flex-wrap:wrap;gap:16px;">
-              <span>Explore dedicated country hubs:</span>
-              <a href="/locations/online-quran-classes-usa" style="color:var(--gold);text-decoration:underline;font-weight:600;">USA Classes</a>
-              <a href="/locations/online-quran-classes-uk" style="color:var(--gold);text-decoration:underline;font-weight:600;">UK Classes</a>
-              <a href="/locations/online-quran-classes-canada" style="color:var(--gold);text-decoration:underline;font-weight:600;">Canada Classes</a>
-              <a href="/locations/online-quran-classes-australia" style="color:var(--gold);text-decoration:underline;font-weight:600;">Australia Classes</a>
-            </div>
-          </div>
-
-          <div style="margin-top:48px;border-top:1px solid var(--border);padding-top:32px;">
-            <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:16px;">Related Articles</h3>
-            <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;">
-              <li><a href="/blog/islamic-phrases-meaning" style="color:var(--emerald);font-weight:600;">30 Common Islamic Phrases &amp; Their Meanings</a></li>
-              <li><a href="/blog/barakallah-meaning" style="color:var(--emerald);font-weight:600;">Barakallah Meaning — May Allah Bless You</a></li>
-              <li><a href="/blog/subhanallah-meaning" style="color:var(--emerald);font-weight:600;">Subhanallah Meaning — Glory be to Allah</a></li>
-              <li><a href="/blog/mashallah-meaning" style="color:var(--emerald);font-weight:600;">Mashallah Meaning &amp; Evil Eye Protection</a></li>
-              <li><a href="/blog/alhamdulillah-meaning-in-english" style="color:var(--emerald);font-weight:600;">Alhamdulillah Meaning — The Power of Gratitude</a></li>
-              <li><a href="/blog/bismillah-meaning-in-english" style="color:var(--emerald);font-weight:600;">Bismillah Meaning in English</a></li>
-              <li><a href="/blog/inshallah-meaning-in-english" style="color:var(--emerald);font-weight:600;">Inshallah Meaning in English</a></li>
-            </ul>
-          </div>`,
+    content: `<p class="answer-box"><strong>Jazakallah khair</strong> means “May Allah reward you with good.” If someone says it to you, a short, common reply is <strong>wa iyyāk</strong>, meaning “and you too.”</p>
+          <h2 id="reply-table">Which reply fits the conversation?</h2>
+          <p>Think about the person you are answering. If a woman thanks you, use <em>wa iyyāki</em> whether you are a man or a woman.</p>
+          <table class="np-table"><thead><tr><th scope="col">Replying to</th><th scope="col">Arabic</th><th scope="col">Say</th></tr></thead><tbody>
+          <tr><td>One man</td><td dir="rtl" lang="ar">وَإِيَّاكَ</td><td>Wa iyyāka</td></tr>
+          <tr><td>One woman</td><td dir="rtl" lang="ar">وَإِيَّاكِ</td><td>Wa iyyāki</td></tr>
+          <tr><td>A mixed group</td><td dir="rtl" lang="ar">وَإِيَّاكُمْ</td><td>Wa iyyākum</td></tr>
+          <tr><td>A group of women</td><td dir="rtl" lang="ar">وَإِيَّاكُنَّ</td><td>Wa iyyākunna</td></tr></tbody></table>
+          <h2 id="in-arabic">How do I thank someone in Arabic?</h2>
+          <p class="arabic" lang="ar" dir="rtl">جَزَاكَ اللَّهُ خَيْرًا</p>
+          <p><em>Jazāka Allāhu khayran</em> addresses one man. For one woman say <em>jazāki Allāhu khayran</em> (<span lang="ar" dir="rtl">جَزَاكِ اللَّهُ خَيْرًا</span>). For a mixed group say <em>jazākumu Allāhu khayran</em> (<span lang="ar" dir="rtl">جَزَاكُمُ اللَّهُ خَيْرًا</span>).</p>
+          <p id="pronounce">Look at the mark on the letter <span lang="ar">ك</span>. The short stroke above it gives <em>ka</em>. The stroke below gives <em>ki</em>. If those marks are new, try the <a href="/noorani-qaida/lessons/kasra">Kasra exercise</a>.</p>
+          <h2 id="other-replies">Do I have to use a particular reply?</h2>
+          <p><a href="https://sunnah.com/tirmidhi:2035">Jamiʿ at-Tirmidhi 2035</a> describes the merit of making this dua for someone who has helped you. It does not prescribe a particular reply. The examples here are ordinary Arabic ways to return someone’s good wishes.</p>
+          <h2 id="variants">What would this sound like at home?</h2>
+          <p>Your daughter helps her brother find his book. He says, “Jazāki Allāhu khayran for finding it.” She answers, “Wa iyyāka.” They use different endings because each is speaking to the other. Ask them to swap jobs and listen for which ending changes.</p>
+          <details class="faq-acc"><summary>Why do people write khair, khayr and khayran?</summary><p>Khair and khayr are two English spellings of the same Arabic word for good. Khayran shows the ending you hear in the full expression. The Arabic spelling is a better guide than a text message.</p></details>
+          <p>For another way to make dua for someone, see <a href="/blog/barakallah-meaning">what Barakallahu feek means</a>.</p>`,
   },
   "surah-mulk-benefits": {
     style: `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151; }
@@ -2583,22 +2250,6 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div class="answer-box">
             <strong>Quick Answer:</strong> The most powerful dua for anxiety, stress, and depression is: اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ (Allahumma inni a'udhu bika minal-hammi wal-hazan) — "O Allah, I seek refuge in You from anxiety and grief" (Sahih al-Bukhari 6369). Reciting this prophetic prayer morning and evening safeguards the mind from future worries and past sorrow.
-          </div>
-
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>The Prophet ﷺ taught "Allahumma inni a'udhu bika minal-hammi wal-hazan" for anxiety and grief.</li>
-              <li>"Hasbunallahu wa ni'mal-wakil" and Yunus's dua provide immediate tranquility during overwhelming panic attacks.</li>
-              <li>Combining morning and evening adhkar rewires the mind with unwavering tawakkul in Allah's decree.</li>
-              <li>Seeking medical care for chronic depression is a Sunnah practice compatible with sincere supplication.</li>
-              <li>NoorPath Academy connects students with compassionate tutors to learn Quran recitation for spiritual peace.</li>
-            </ul>
-          </div>
-
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Islam offers comprehensive spiritual remedies for mental distress, led by the Bukhari supplication against worry (hamm) and grief (hazan). Consistently reciting Sunnah duas morning and evening shifts emotional burdens to Allah while grounding your thoughts. Connect with NoorPath Academy's experienced instructors to recite the Quran with peaceful Tajweed and build lasting tranquility.</p>
           </div>
 
           <div class="toc-box">
@@ -2988,22 +2639,6 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div class="answer-box">
             <strong>Quick Answer:</strong> The 99 Names of Allah, known as Asmaul Husna (الأسماء الحسنى — The Most Beautiful Names), describe the sublime divine attributes of Allah in Islam. Prophet Muhammad ﷺ stated that whoever memorizes, comprehends, and lives by these ninety-nine names will enter Paradise (Sahih al-Bukhari 2736). They guide believers in daily supplication and worship.
-          </div>
-
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>Asmaul Husna refers to the 99 Most Beautiful Names describing Allah's divine perfections.</li>
-              <li>The Prophet ﷺ said that Allah has ninety-nine names, and whoever “enumerates” them will enter Paradise (Bukhari 2736; Muslim 2677).</li>
-              <li>Starting with Ar-Rahman and Ar-Raheem instills love and awe in daily prayers and personal supplications.</li>
-              <li>Grouping names into thematic categories like Mercy, Majesty, and Knowledge accelerates effective memorization.</li>
-              <li>NoorPath Academy integrates Asmaul Husna study into online Quran and Islamic Studies curricula for families.</li>
-            </ul>
-          </div>
-
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>The 99 Names of Allah (Asmaul Husna) encapsulate the Creator's supreme attributes, from all-encompassing mercy (Ar-Rahman) to absolute sovereignty (Al-Malik). Reciting and meditating upon these 99 names deepens personal spirituality and grants admission into Paradise as promised in authentic hadith. Join NoorPath Academy's interactive courses to master Arabic pronunciation and memorize the divine names systematically.</p>
           </div>
 
           <!-- Quick Reference Table -->
@@ -4013,22 +3648,6 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <strong>Quick Answer:</strong> The Alhamdulillah meaning in English translates directly to "All praise and gratitude belong to Allah" (Arabic: الْحَمْدُ لِلَّهِ, transliteration: Al-ḥamdu lillāh). Muslims say it across daily life to acknowledge divine blessings, cultivate contentment, and fulfill the prophetic Sunnah after eating, sneezing, waking, and completing prayers.
           </div>
 
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>Alhamdulillah means "All praise and gratitude belong to Allah" in Islamic terminology.</li>
-              <li>The Prophet ﷺ taught that saying Alhamdulillah fills the believer's scale of good deeds completely.</li>
-              <li>Uttered after eating, waking up, sneezing, and thirty-three times after obligatory Salah.</li>
-              <li>Opens Surah Al-Fatiha, anchoring the central message of praise across every rakat of prayer.</li>
-              <li>NoorPath Academy teaches conversational Islamic phrases and Quran recitation through personalized online tutoring.</li>
-            </ul>
-          </div>
-
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Alhamdulillah (الحمد لله) is the foundational Islamic phrase expressing profound gratitude and declaring that all perfection belongs to Allah alone. It serves as a spiritual compass across moments of joy, trials, and daily routines like sneezing or finishing a meal. Discover how to pronounce and live Quranic supplications with NoorPath Academy's certified Quran tutors.</p>
-          </div>
-
           <p><strong>Alhamdulillah</strong> (الحمد لله) is one of the most important and most spoken phrases in Islam. A Muslim says it dozens of times a day — after sneezing, after eating, after prayer, when asked how they are, and at every moment of gratitude. But what does it actually mean, and why is it so powerful? If you want your child to learn these phrases as part of daily Islamic life, explore our <a href="/online-quran-classes-for-kids">online Quran classes for kids</a>.</p>
 
           <div class="word-hero">
@@ -4344,22 +3963,6 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <strong>Quick Answer:</strong> The Astaghfirullah meaning in English translates to "I seek forgiveness from Allah" (Arabic: أَسْتَغْفِرُ اللَّهَ, transliteration: Astaghfiru-llāh). Derived from the Arabic root "ghafara" meaning to cover and protect, Muslims recite this foundational supplication daily to erase minor sins, relieve emotional anxiety, and attain divine mercy and provision.
           </div>
 
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>Astaghfirullah translates directly to "I seek forgiveness from Allah" in Arabic supplication.</li>
-              <li>Prophet Muhammad ﷺ recited istighfar at least 70 to 100 times every day.</li>
-              <li>Quran Surah Nuh links regular istighfar to abundant rain, increased wealth, and children.</li>
-              <li>Recited three times immediately following every obligatory prayer as part of prophetic Sunnah.</li>
-              <li>NoorPath Academy coaches students in correct Arabic pronunciation and daily Sunnah adhkar.</li>
-            </ul>
-          </div>
-
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Astaghfirullah (أستغفر الله) is the essential Islamic prayer for seeking divine pardon, removing emotional guilt, and welcoming barakah into one's life. The Prophet ﷺ modeled making istighfar up to 100 times daily as a means of constant spiritual purification. Learn to pronounce and integrate authentic prophetic prayers with personalized guidance from NoorPath Academy tutors.</p>
-          </div>
-
           <div class="word-hero">
             <div class="word-arabic-hero">أَسْتَغْفِرُ اللَّهَ</div>
             <div class="word-roman-hero">Astaghfiru-llāh</div>
@@ -4636,22 +4239,6 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
           <div class="answer-box">
             <strong>Quick Answer:</strong> Ayatul Kursi benefits include unmatched spiritual protection against evil, entry into Paradise upon death when recited after Salah, and a personal guardian angel through the night. Found in Surah Al-Baqarah (2:255; آية الكرسي — Āyat al-Kursī), this greatest verse of the Quran establishes Allah's absolute sovereignty, eternal life, and infinite knowledge.
-          </div>
-
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>Ayatul Kursi is verse 255 of Surah Al-Baqarah and the greatest verse in the Holy Quran.</li>
-              <li>A narration recorded by an-Nasa'i in as-Sunan al-Kubra says that nothing but death stands between Paradise and the person who recites it after each obligatory prayer.</li>
-              <li>Reciting it before sleeping appoints a protective angel guarding the believer from Shaytan until morning.</li>
-              <li>Demonstrates pure Islamic monotheism by describing Allah's eternal life, knowledge, and cosmic Throne.</li>
-              <li>NoorPath Academy offers 1-on-1 Tajweed and Hifz coaching to memorize Ayatul Kursi with perfection.</li>
-            </ul>
-          </div>
-
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Ayatul Kursi (آية الكرسي — Quran 2:255) is the crowning verse of the Holy Quran, revered for detailing Allah's omnipotent majesty and offering divine sanctuary. Sincere daily recitation after each prayer and before bedtime guards believers from physical and spiritual afflictions. Master its precise tajweed rules and memorize it confidently with dedicated tutors at NoorPath Academy.</p>
           </div>
 
           <p>The Prophet Muhammad ﷺ asked his companion Abu Dharr (رضي الله عنه): <em>"Do you know which verse of Allah's Book is the greatest?"</em> He replied: "Allah and His Messenger know best." The Prophet ﷺ then said: <strong>"Ayatul Kursi."</strong> (Muslim)</p>
@@ -5320,21 +4907,17 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
       .dua-arabic { font-size: 1.5rem; }
       .phrase-table tr td:first-child { width: 40%; }
     }`,
-    content: `<p><strong>Dua e Qunoot</strong> (دعاء القنوت) is one of the most important duas in a Muslim's daily prayer life. It is the supplication recited in the <strong>Witr prayer</strong> — the final prayer of the night — and is a direct teaching from the Prophet Muhammad ﷺ to his beloved grandson Hasan ibn Ali (رضي الله عنهما). Dua e Qunoot becomes much easier for children when they learn it line by line in <a href="/online-quran-classes-for-kids">online Quran classes for kids</a>.</p>
-
-          <p>In this complete guide, you will find the <strong>full Arabic text, transliteration, and English translation</strong> of Dua e Qunoot — plus when to recite it, how it differs across the four madhabs, and how to teach it to children.</p>
-
+    content: `<p class="answer-box"><strong>Dua e Qunoot</strong> (دعاء القنوت) is the supplication recited standing in the Witr prayer. Two wordings are widely taught: <em>Allahumma-hdini</em>, which the Prophet ﷺ taught to al-Hasan ibn ʿAli, and <em>Allahumma inna nastaʿinuka</em>, which most Hanafi families learn.</p>
+          <p>Both are below in Arabic with transliteration and English. Learn the one your teacher or local mosque uses.</p>
           <div class="gold-box">
-            <strong>📖 The Hadith Behind This Dua:</strong><br>
-            Al-Hasan ibn Ali (رضي الله عنهما) narrated: <em>"The Messenger of Allah ﷺ taught me some words to say in the Witr prayer: 'Allaahumma-hdini feeman hadayt...'"</em> — (Abu Dawud 1425, Tirmidhi 464, An-Nasa'i, Ibn Majah — all authenticated as Hasan/Sahih)
+            <strong>Source:</strong> Al-Hasan ibn ʿAli said: <em>“The Messenger of Allah ﷺ taught me some words to say in Witr.”</em> The words are reported in <a href="https://sunnah.com/abudawud:1425">Sunan Abi Dawud 1425</a> and <a href="https://sunnah.com/tirmidhi:464">Jamiʿ at-Tirmidhi 464</a>.
           </div>
-
           <!-- =================== QUNOOT HANAFI =================== -->
-          <h2>Dua e Qunoot — Full Arabic Text with Transliteration</h2>
-          <p>This is the widely recited Dua e Qunoot (also known as <em>Qunoot al-Witr</em>), taught by the Prophet ﷺ to Hasan ibn Ali — the most authentic narration:</p>
+          <h2 id="arabic">Dua e Qunoot in Arabic with transliteration</h2>
+          <p>This wording begins with <em>Allahumma-hdini</em> and is also called <em>Qunoot al-Witr</em>.</p>
 
           <div class="dua-main-box">
-            <div class="dua-label">🌙 Dua e Qunoot · Qunoot al-Witr</div>
+            <div class="dua-label">Dua e Qunoot · Allahumma-hdini</div>
 
             <div class="dua-arabic">
               اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ، وَلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ
@@ -5371,12 +4954,13 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             </div>
           </div>
 
+          <p>The last two lines (<em>wa lakal-hamdu ʿala ma qadayt, astaghfiruka wa atubu ilayk</em>) are commonly added in recitation and are not part of the wording in Sunan Abi Dawud 1425. Ask your teacher whether to include them.</p>
           <!-- ADDITIONAL DUA: LONGER VERSION -->
-          <h2>Extended Dua e Qunoot (Longer Version)</h2>
-          <p>Some scholars also recite an additional Qunoot dua after the above. This is commonly known in the Hanafi tradition and combines the Qunoot with Salawat on the Prophet ﷺ:</p>
+          <h2 id="hanafi">The second wording: Allahumma inna nastaʿinuka</h2>
+          <p>This is the Dua e Qunoot that most Hanafi students memorise for Witr. It is reported from ʿUmar ibn al-Khattab. If you learned Witr in South Asia or Turkey, this is probably the wording you were taught.</p>
 
           <div class="dua-main-box" style="border-color:rgba(232,184,75,.3);background:rgba(232,184,75,.04);">
-            <div class="dua-label">📿 Additional Qunoot Dua</div>
+            <div class="dua-label">Dua e Qunoot · Allahumma inna nastaʿinuka</div>
             <div class="dua-arabic">
               اللَّهُمَّ إِنَّا نَسْتَعِينُكَ وَنَسْتَغْفِرُكَ وَنُؤْمِنُ بِكَ وَنَتَوَكَّلُ عَلَيْكَ وَنُثْنِي عَلَيْكَ الْخَيْرَ وَنَشْكُرُكَ وَلَا نَكْفُرُكَ وَنَخْلَعُ وَنَتْرُكُ مَنْ يَفْجُرُكَ، اللَّهُمَّ إِيَّاكَ نَعْبُدُ وَلَكَ نُصَلِّي وَنَسْجُدُ وَإِلَيْكَ نَسْعَى وَنَحْفِدُ وَنَرْجُو رَحْمَتَكَ وَنَخْشَى عَذَابَكَ إِنَّ عَذَابَكَ بِالْكُفَّارِ مُلْحِقٌ
             </div>
@@ -5391,8 +4975,8 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </div>
 
           <!-- =================== LINE BY LINE =================== -->
-          <h2>Line-by-Line Meaning of Dua e Qunoot</h2>
-          <p>Understanding each line deepens your focus (khushu') when reciting it in salah:</p>
+          <h2 id="meaning">What does each line mean?</h2>
+          <p>The table follows the first wording, one phrase at a time.</p>
 
           <table class="phrase-table">
             <tr>
@@ -5448,123 +5032,86 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
           </table>
 
           <!-- =================== WHEN TO RECITE =================== -->
-          <h2>When is Dua e Qunoot Recited?</h2>
-
+          <h2 id="when">When is Dua e Qunoot recited?</h2>
           <div class="madhab-grid">
             <div class="madhab-card">
-              <div class="madhab-name">🕌 In Witr Prayer</div>
-              <div class="madhab-detail">Recited in the final rak'ah of Witr (the odd-numbered night prayer). This is agreed upon by all four major madhabs as the primary occasion.</div>
+              <div class="madhab-name">In Witr</div>
+              <div class="madhab-detail">Hanafis recite Qunoot in the last rakʿah of Witr all year. Hanbalis also recite it in Witr. In the Shafiʿi school it is recited in Witr in the second half of Ramadan.</div>
             </div>
             <div class="madhab-card">
-              <div class="madhab-name">🌅 In Fajr Prayer</div>
-              <div class="madhab-detail">Those following the Shafi'i madhab recite Qunoot in the second rak'ah of Fajr prayer, after rising from ruku'. This is a well-known scholarly position.</div>
+              <div class="madhab-name">In Fajr</div>
+              <div class="madhab-detail">Shafiʿis and Malikis recite a Qunoot in the second rakʿah of Fajr. Hanafis and Hanbalis do not, except at a time of calamity.</div>
             </div>
             <div class="madhab-card">
-              <div class="madhab-name">⚠️ Qunoot an-Nawazil</div>
-              <div class="madhab-detail">During times of widespread calamity, disaster, or crisis, the imam recites a special Qunoot supplication in all five daily prayers. This is proven from the Sunnah.</div>
+              <div class="madhab-name">Qunoot an-Nawazil</div>
+              <div class="madhab-detail">When a calamity strikes the community, the imam may make a Qunoot in the obligatory prayers. The Prophet ﷺ did this for a month (<a href="https://sunnah.com/bukhari:1002">Sahih al-Bukhari 1002</a>).</div>
             </div>
             <div class="madhab-card">
-              <div class="madhab-name">🌙 After or Before Ruku'?</div>
-              <div class="madhab-detail">Hanafi madhab: Qunoot is recited before ruku' in Witr. Shafi'i and Hanbali: after ruku'. Both positions are from authentic narrations — follow your local imam.</div>
+              <div class="madhab-name">Before or after rukuʿ?</div>
+              <div class="madhab-detail">Hanafis recite it before rukuʿ. Shafiʿis and Hanbalis recite it after rising from rukuʿ. Follow your imam when you pray in congregation.</div>
             </div>
           </div>
 
           <!-- =================== HOW TO =================== -->
-          <h2>How to Recite Dua e Qunoot in Witr — Step by Step</h2>
-
+          <h2 id="how">How do I recite it in a three-rakʿah Witr?</h2>
+          <p>These steps follow the Hanafi method. If you follow another school, the Qunoot comes after rukuʿ, so ask your teacher to show you.</p>
           <div class="step-card">
             <div class="step-num">1</div>
-            <div><strong>Complete two rak'ahs of Witr</strong><br>Witr consists of either 1, 3, 5, 7, or 11 rak'ahs — most commonly 3. Pray the first two rak'ahs normally as you would any other prayer.</div>
+            <div><strong>Pray the first two rakʿahs</strong><br>Recite Al-Fatiha and a surah in each, then sit for Tashahhud and stand for the third.</div>
           </div>
           <div class="step-card">
             <div class="step-num">2</div>
-            <div><strong>Stand for the final rak'ah</strong><br>In the third rak'ah, recite Surah Al-Fatiha and another surah (commonly Surah Al-Ikhlas, Al-Falaq, and An-Naas).</div>
+            <div><strong>Recite in the third rakʿah</strong><br>Recite Al-Fatiha and another surah.</div>
           </div>
           <div class="step-card">
             <div class="step-num">3</div>
-            <div><strong>Raise your hands and say Takbeer</strong><br>After the surah, raise your hands to shoulder level saying "Allahu Akbar" — this signals the beginning of Qunoot.</div>
+            <div><strong>Say the takbir</strong><br>Before bowing, raise your hands, say “Allahu Akbar” and fold them again.</div>
           </div>
           <div class="step-card">
             <div class="step-num">4</div>
-            <div><strong>Recite Dua e Qunoot</strong><br>With hands raised in the dua position (palms facing upward), recite the Dua e Qunoot quietly or silently. You may raise your hands or hold them in front of you — both are acceptable.</div>
+            <div><strong>Recite Dua e Qunoot</strong><br>Recite it quietly while standing.</div>
           </div>
           <div class="step-card">
             <div class="step-num">5</div>
-            <div><strong>Proceed with ruku' (bowing)</strong><br>After completing the Qunoot, go into ruku' as normal. Then continue with the rest of the rak'ah until the final salaam.</div>
+            <div><strong>Bow and finish the prayer</strong><br>Go into rukuʿ and complete the rakʿah as usual.</div>
           </div>
-
-          <!-- =================== BENEFITS & VIRTUES =================== -->
-          <h2>Virtues and Benefits of Dua e Qunoot</h2>
-          <ul>
-            <li><strong>Direct teaching of the Prophet ﷺ:</strong> It was personally taught by the Prophet Muhammad ﷺ to Hasan ibn Ali — making it one of the most authenticated duas in existence.</li>
-            <li><strong>Asks for the best of this world and the Next:</strong> The dua encompasses guidance, health, friendship with Allah, blessings, and protection from harm — a comprehensive request for all goodness.</li>
-            <li><strong>Part of the Witr prayer:</strong> The Prophet ﷺ said: <em>"Make Witr the last of your night prayers."</em> (Bukhari). Ending the night with this dua connects you deeply with Allah before sleep.</li>
-            <li><strong>Acknowledges Allah's complete authority:</strong> The phrase <em>"fa innaka taqdee wa laa yuqdaa 'alayk"</em> (You decree and none can decree against You) is a profound declaration of tawakkul (trust in Allah).</li>
-            <li><strong>Ends with tawbah (repentance):</strong> The dua closes with <em>"astaghfiruka wa atoobu ilayk"</em> — seeking forgiveness and turning back to Allah, which is the highest spiritual act.</li>
-          </ul>
-
+          <p>If you have not memorised the Qunoot yet, ask your teacher which short supplication to say in its place while you learn. For the full prayer, see <a href="/blog/how-to-pray-witr">how to pray Witr</a>.</p>
           <!-- =================== TEACHING KIDS =================== -->
-          <h2>Teaching Dua e Qunoot to Children</h2>
-          <p>Dua e Qunoot can be taught to children as young as 5–6 years old who are beginning to pray. Here is how:</p>
+          <h2 id="kids">How can a child memorise it?</h2>
+          <p>Most children learn it after they can pray the five prayers. A simple plan:</p>
           <ul>
             <li><strong>Learn it in sections:</strong> Teach 2–3 lines at a time over several days, not all at once.</li>
-            <li><strong>Recite it with them:</strong> Pray Witr with your child and let them recite it alongside you every night — repetition is the key.</li>
+            <li><strong>Recite it with them:</strong> Pray Witr with your child and let them recite it alongside you each night.</li>
             <li><strong>Explain the meaning simply:</strong> Even young children understand "We're asking Allah to guide us and protect us from bad things."</li>
             <li><strong>Use the transliteration:</strong> For younger children who haven't learned Arabic script yet, use the transliteration above.</li>
-            <li><strong>Make it a routine:</strong> Regular revision in an appropriate setting can support memorisation; do not promise a fixed completion time.</li>
+            <li><strong>Check the joins:</strong> Children often stop at the same phrase each time. Practise that phrase together with the one before it.</li>
           </ul>
 
-          <div class="highlight-box">
-            <strong>At NoorPath Academy</strong>, our tutors teach Dua e Qunoot alongside correct Witr prayer methods, Tajweed, and Quran recitation — all in one structured lesson. <a href="/courses/islamic-studies-online" style="color:var(--emerald);font-weight:700;">See our Islamic Studies course →</a> or <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">book 3 free trial sessions</a>.
-          </div>
+          <p>NoorPath tutors can listen to your child recite the Qunoot and correct it line by line. See the <a href="/courses/islamic-studies-online">Islamic Studies course</a>.</p>
 
           <!-- =================== FAQ =================== -->
-          <h2>Frequently Asked Questions about Dua e Qunoot</h2>
+          <h2 id="faq">Questions about Dua e Qunoot</h2>
 
           <div class="faq-item">
             <div class="faq-q"><span>What is Dua e Qunoot?</span> <i class="fas fa-chevron-down"></i></div>
-            <div class="faq-a">Dua e Qunoot (دعاء القنوت) is a special supplication recited in the Witr prayer. It was taught by the Prophet Muhammad ﷺ to his grandson Hasan ibn Ali (رضي الله عنهما), narrated in Abu Dawud, Tirmidhi, and An-Nasa'i with authentic chains. It asks Allah for guidance, health, blessings, and protection from the evil of His decree.</div>
+            <div class="faq-a">It is the supplication recited standing in the Witr prayer. One wording was taught by the Prophet ﷺ to al-Hasan ibn ʿAli (Sunan Abi Dawud 1425, Jamiʿ at-Tirmidhi 464). It asks Allah for guidance, wellbeing, blessing and protection.</div>
           </div>
           <div class="faq-item">
             <div class="faq-q"><span>Is Dua e Qunoot wajib (obligatory)?</span> <i class="fas fa-chevron-down"></i></div>
-            <div class="faq-a">According to the Hanafi madhab, Dua e Qunoot is wajib (obligatory) in Witr prayer. Forgetting it requires a sajdah sahw (prostration of forgetfulness). According to the Shafi'i, Maliki, and Hanbali madhabs, it is a strongly recommended Sunnah. All four madhabs agree it should be recited.</div>
+            <div class="faq-a">In the Hanafi school it is wajib in Witr, and forgetting it is made up with sajdah sahw. In the Shafiʿi and Hanbali schools it is a recommended Sunnah. The schools also differ on when it is recited, so follow the school you were taught.</div>
           </div>
           <div class="faq-item">
             <div class="faq-q"><span>What is the difference between Qunoot al-Witr and Qunoot an-Nawazil?</span> <i class="fas fa-chevron-down"></i></div>
-            <div class="faq-a">Qunoot al-Witr is the regular supplication recited every night in the Witr prayer, beginning with "Allahumma-hdini." Qunoot an-Nawazil is a special supplication made during times of calamity — it is recited in all five daily prayers (or in Fajr only, according to some scholars) until the crisis passes. Both are authentic Sunnah.</div>
+            <div class="faq-a">Qunoot al-Witr is the supplication recited in the Witr prayer. Qunoot an-Nawazil is made in the obligatory prayers when a calamity strikes the community, and it stops when the hardship passes.</div>
           </div>
           <div class="faq-item">
             <div class="faq-q"><span>Can you recite Dua e Qunoot in your own language?</span> <i class="fas fa-chevron-down"></i></div>
-            <div class="faq-a">According to the majority of scholars, the Qunoot in Witr should be recited in Arabic. However, if a person does not know Arabic and is still learning, some scholars permit making dua in one's own language. The goal is to learn the Arabic text as soon as possible, as the prayer is primarily in Arabic.</div>
+            <div class="faq-a">The Qunoot is taught and recited in Arabic. Scholars differ about supplicating in another language inside the prayer, so if you have not memorised it yet, ask your teacher what to say meanwhile.</div>
           </div>
           <div class="faq-item">
             <div class="faq-q"><span>How many rak'ahs is Witr prayer?</span> <i class="fas fa-chevron-down"></i></div>
-            <div class="faq-a">Witr prayer can be 1, 3, 5, 7, or 11 rak'ahs — it must be an odd number. The most common is 3 rak'ahs. It is performed after Isha prayer and before Fajr. The Prophet ﷺ said: "Make Witr the last of your night prayers." (Bukhari). Dua e Qunoot is recited in the final rak'ah.</div>
-          </div>
-        </div>
-
-        <div style="margin-top:56px;border-top:1px solid var(--border);padding-top:40px;">
-          <h3 style="font-size:1.2rem;font-weight:700;margin-bottom:20px;">Related Articles</h3>
-          <div class="row g-3">
-            <div class="col-sm-6">
-              <a href="/blog/ayatul-kursi-arabic-english-benefits" style="text-decoration:none;">
-                <div class="blog-card"><div class="blog-card-header" style="padding:20px 24px;"><span class="blog-tag">Quran</span><div style="color:var(--white);font-weight:700;font-size:.95rem;margin-top:8px;">Ayatul Kursi — Arabic, Translation & Benefits</div></div><div class="blog-card-body"><span class="read-more">Read <i class="fas fa-arrow-right ms-1"></i></span></div></div>
-              </a>
-            </div>
-            <div class="col-sm-6">
-              <a href="/blog/duas-for-kids-to-memorize" style="text-decoration:none;">
-                <div class="blog-card"><div class="blog-card-header" style="padding:20px 24px;"><span class="blog-tag">Daily Duas</span><div style="color:var(--white);font-weight:700;font-size:.95rem;margin-top:8px;">20 Essential Duas for Kids to Memorize</div></div><div class="blog-card-body"><span class="read-more">Read <i class="fas fa-arrow-right ms-1"></i></span></div></div>
-              </a>
-            </div>
-            <div class="col-sm-6">
-              <a href="/blog/99-names-of-allah-asmaul-husna" style="text-decoration:none;">
-                <div class="blog-card"><div class="blog-card-header" style="padding:20px 24px;"><span class="blog-tag">Islamic</span><div style="color:var(--white);font-weight:700;font-size:.95rem;margin-top:8px;">99 Names of Allah (Asmaul Husna)</div></div><div class="blog-card-body"><span class="read-more">Read <i class="fas fa-arrow-right ms-1"></i></span></div></div>
-              </a>
-            </div>
-            <div class="col-sm-6">
-              <a href="/blog/surah-yaseen-arabic-english" style="text-decoration:none;">
-                <div class="blog-card"><div class="blog-card-header" style="padding:20px 24px;"><span class="blog-tag">Quran</span><div style="color:var(--white);font-weight:700;font-size:.95rem;margin-top:8px;">Surah Yaseen — Full Arabic Text</div></div><div class="blog-card-body"><span class="read-more">Read <i class="fas fa-arrow-right ms-1"></i></span></div></div>
-              </a>`,
+            <div class="faq-a">Witr is an odd number of rakʿahs prayed after Isha and before Fajr. Hanafis pray three. Other schools also allow one, five or more. The Prophet ﷺ said: “Make Witr your last prayer at night” (<a href="https://sunnah.com/bukhari:998">Sahih al-Bukhari 998</a>).</div>
+          </div>`,
   },
   "duas-for-kids-to-memorize": {
     style: `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151; }
@@ -5928,7 +5475,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
     @media (max-width: 576px) {
       .arabic-line { font-size: 1.4rem; }
     }`,
-    content: `<p><strong>Salah</strong> is the second pillar of Islam and the most important daily act of worship after the shahadah. If you are searching for <strong>how to pray Salah step by step</strong>, this guide will walk you through the full process in simple English, with Arabic, transliteration, meanings, and beginner-friendly explanations.</p>
+    content: `<p>If this is your first time learning Salah, begin with the order of one rak‘ah, a unit of prayer. Follow the movements below, then return to each position to learn what to say and what it means. Ask a teacher to watch you practise if you are unsure about a movement.</p>
           <p>Whether you are teaching a child, helping a revert, or improving your own prayer, this page is designed to be practical, meaningful, and easy to follow. The goal is not only to know the movements, but to understand that Salah is your direct meeting with Allah.</p>
 
           <div class="highlight-box">
@@ -6930,21 +6477,6 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <strong>Quick Answer:</strong> The Mashallah meaning in English translates to "What Allah has willed" or "As Allah willed" (Arabic: مَا شَاءَ اللَّهُ, transliteration: Mā shā' Allāh). Muslims say it upon witnessing beauty, success, or good news to praise Allah, acknowledge divine decree, and shield individuals and blessings from the harmful evil eye (hasad).
           </div>
 
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>Mashallah translates to "What Allah has willed," acknowledging divine will behind every worldly blessing.</li>
-              <li>Directly revealed in Quran Surah Al-Kahf (18:39) regarding gratitude for gardens and material prosperity.</li>
-              <li>Uttered when admiring beauty, children, wealth, or personal achievements to ward off the evil eye.</li>
-              <li>Differs from Subhanallah (declaring divine perfection) and Inshallah (expressing future intentions under God's will).</li>
-              <li>NoorPath Academy teaches conversational Islamic phrases and Quran reading through live one-on-one sessions.</li>
-            </ul>
-          </div>
-
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Mashallah (ما شاء الله) expresses adoration, humility, and submission to the divine will when observing joy or excellence. By uttering this phrase, Muslims attribute prosperity to Allah and deflect the spiritual harms of jealousy and the evil eye. Learn proper Quranic etiquette and Arabic recitation with expert teachers at NoorPath Academy.</p>
-          </div>
           <p>This guide explains the exact Arabic meaning of Mashallah, when to say it correctly, its Quranic origin, and why scholars recommend it as protection from the evil eye.</p>
 
           <div class="word-hero">
@@ -7226,44 +6758,25 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
     .timeline-dot { flex-shrink: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--emerald); margin-top: 6px; }
     .timeline-content { flex: 1; }
     @media(max-width:640px){ .minor-grid{ grid-template-columns:1fr; } }`,
-    content: `<div class="answer-box">
-      <strong>Quick Answer:</strong> The signs of Qiyamah (عَلَامَاتُ يَوْمِ الْقِيَامَةِ — "Signs of the Day of Resurrection") comprise prophetic markers indicating the approach of the final Hour in Islam. Divided into minor signs (e.g., rapid passage of time, competing in tall buildings) and ten major signs (including Dajjal, the descent of Isa, and the sun rising from the west).
-    </div>
-
-    <div class="key-takeaways">
-      <h2>Key Takeaways</h2>
-      <ul>
-        <li>Belief in Qiyamah (the Day of Judgment) is one of the six essential pillars of Islamic faith.</li>
-        <li>Minor signs encompass widespread societal, moral, and technological shifts foretold in authentic hadith.</li>
-        <li>Many minor signs have already occurred, such as the construction of tall desert towers.</li>
-        <li>Ten major signs mark the immediate onset of the Hour, beginning with Dajjal and Isa's return.</li>
-        <li>NoorPath Academy prepares students with foundational Islamic studies, Quran recitation, and spiritual resilience.</li>
-      </ul>
-    </div>
-
-    <div class="tldr-box">
-      <h2>TL;DR</h2>
-      <p>Prophet Muhammad ﷺ outlined minor and major signs of Qiyamah to guide believers and awaken spiritual consciousness before the Day of Judgment. While numerous minor signs have materialized in modern history, the ten catastrophic major signs remain pending. Strengthen your faith, Quranic literacy, and Islamic studies with verified educators at NoorPath Academy.</p>
-    </div>
+    content: `<p class="answer-box">The signs of Qiyamah (عَلَامَاتُ السَّاعَة) are events the Prophet ﷺ said would come before the Last Hour. Scholars group them as minor signs, which appear over a long period, and major signs, which come close to the Hour, such as the Dajjal, the descent of ʿIsa and the sun rising from the west.</p>
 
     <div class="highlight-box">
-      <strong>Quran — Surah Al-A'raf (7:187):</strong>
+      <strong>Quran, Surah Al-Aʿraf 7:187</strong>
       <div class="arabic-text">يَسْأَلُونَكَ عَنِ السَّاعَةِ أَيَّانَ مُرْسَاهَا ۖ قُلْ إِنَّمَا عِلْمُهَا عِندَ رَبِّي</div>
       <p style="margin:0;font-style:italic;">"They ask you about the Hour: when will it arrive? Say: Knowledge of it is only with my Lord."</p>
     </div>
 
-    <p>Qiyamah — the Day of Judgment — is one of the six pillars of Islamic faith. Every Muslim must believe in it. And while only Allah knows the exact hour, He has gifted us — through His Prophet Muhammad ﷺ — a complete roadmap of signs so we are never taken by total surprise.</p>
-    <p>This guide is the most comprehensive collection of Signs of Qiyamah in the English language, covering every authentic sign from the Hadith of Sahih Bukhari, Sahih Muslim, Sunan Tirmidhi, and more — with Arabic text, full context, and an honest answer to which signs have already appeared in our world today.</p>
+    <p>Belief in the Last Day is one of the six articles of faith. Only Allah knows when it will come. This page lists signs reported in hadith, with a reference where one is given. Matching a sign to a present-day event is a matter of opinion, so this page does not do that.</p>
 
     <nav style="background:var(--ivory);border:1px solid var(--border);border-radius:12px;padding:20px 24px;margin:32px 0;">
       <h2 style="font-size:1rem;font-weight:700;color:var(--charcoal);margin-bottom:12px;">Table of Contents</h2>
       <ol style="margin:0;padding-left:20px;font-size:.95rem;">
         <li><a href="#what-is-qiyamah" style="color:var(--emerald);text-decoration:none;">What is Qiyamah in Islam?</a></li>
         <li><a href="#categories" style="color:var(--emerald);text-decoration:none;">Categories of Signs</a></li>
-        <li><a href="#minor-signs" style="color:var(--emerald);text-decoration:none;">77 Minor Signs of Qiyamah</a></li>
+        <li><a href="#minor-signs" style="color:var(--emerald);text-decoration:none;">Minor Signs of Qiyamah</a></li>
         <li><a href="#occurred" style="color:var(--emerald);text-decoration:none;">Which Signs Have Already Appeared?</a></li>
         <li><a href="#major-signs" style="color:var(--emerald);text-decoration:none;">The 10 Major Signs of Qiyamah</a></li>
-        <li><a href="#dajjal" style="color:var(--emerald);text-decoration:none;">Dajjal — The Greatest Trial</a></li>
+        <li><a href="#dajjal" style="color:var(--emerald);text-decoration:none;">The Dajjal</a></li>
         <li><a href="#imam-mahdi" style="color:var(--emerald);text-decoration:none;">Imam Mahdi</a></li>
         <li><a href="#prepare" style="color:var(--emerald);text-decoration:none;">How to Prepare</a></li>
         <li><a href="#faq" style="color:var(--emerald);text-decoration:none;">FAQ</a></li>
@@ -7272,13 +6785,12 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
 
     <!-- SECTION 1 -->
     <h2 id="what-is-qiyamah">What is Qiyamah in Islam?</h2>
-    <p>Qiyamah (قِيَامَة) — also written as Qayamat or Yawm al-Qiyamah — is the Day of Resurrection and Judgment in Islam. It is the final day of this world when all of creation will be gathered before Allah and every soul will be held accountable for every deed, word, and intention.</p>
-    <p>Belief in Qiyamah is a <strong>pillar of Islamic faith (Iman)</strong>. The Prophet ﷺ said: "Iman is to believe in Allah, His Angels, His Books, His Messengers, the Last Day, and to believe in divine decree — both the good and the bad." <em>(Sahih Muslim, 8)</em></p>
-    <p>The Day of Judgment is described extensively in both the Quran and Sunnah. What makes Islam unique is that Allah did not leave us without warning — He revealed through the Prophet ﷺ a precise set of signs that will precede this great day, so that believers can recognize the times and strengthen their faith.</p>
+    <p>Qiyamah (قِيَامَة), also written Qayamat or Yawm al-Qiyamah, is the Day of Resurrection. On that day all people are raised and answer to Allah for what they did.</p>
+    <p>Belief in the Last Day is part of faith. When Jibril asked about iman, the Prophet ﷺ said: “That you believe in Allah, His angels, His books, His messengers and the Last Day, and that you believe in the divine decree, its good and its bad.” <em>(Sahih Muslim 8)</em></p>
 
     <div class="gold-box">
       <strong>Prophet Muhammad ﷺ said:</strong><br>
-      <em>"The Hour will not come until you see ten signs..."</em> — then he mentioned: the smoke, Dajjal, the Beast, the sun rising from the west, descent of Isa, Ya'jooj and Ma'jooj, three landslides (East, West, Arabian Peninsula), and a fire from Yemen. <strong>(Sahih Muslim, 2901)</strong>
+      <em>“The Hour will not come until you see ten signs.”</em> He then named the smoke, the Dajjal, the beast, the sun rising from the west, the descent of ʿIsa son of Maryam, Yaʾjuj and Maʾjuj, three landslides and a fire from Yemen. <strong>(Sahih Muslim 2901)</strong>
     </div>
 
     <!-- SECTION 2 -->
@@ -7288,242 +6800,207 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
       <div class="col-md-6">
         <div class="sign-card" style="border-left: 4px solid var(--gold);">
           <div class="sign-title" style="color:var(--gold);">Alamat as-Sughra (Minor Signs)</div>
-          <p style="margin:0;font-size:.95rem;">Signs that have been occurring gradually over centuries. Many are already in our world today. These are warnings and wake-up calls for the believers.</p>
-          <p style="margin:10px 0 0;font-size:.88rem;color:#6b7280;"><strong>Total:</strong> 77+ signs documented by scholars</p>
+          <p style="margin:0;font-size:.95rem;">Signs that appear over a long period. Some occurred in the early history of Islam.</p>
+          <p style="margin:10px 0 0;font-size:.88rem;color:#6b7280;">Scholars count them differently, so lists vary in length.</p>
         </div>
       </div>
       <div class="col-md-6">
         <div class="sign-card" style="border-left: 4px solid #dc3545;">
           <div class="sign-title" style="color:#dc3545;">Alamat al-Kubra (Major Signs)</div>
-          <p style="margin:0;font-size:.95rem;">The 10 great catastrophic events that will occur in succession at the very end. None of the major signs have yet occurred. Once they begin, they will follow one another rapidly.</p>
-          <p style="margin:10px 0 0;font-size:.88rem;color:#6b7280;"><strong>Total:</strong> Exactly 10 signs in Sahih Muslim</p>
+          <p style="margin:0;font-size:.95rem;">Great events that come close to the Hour. None has occurred.</p>
+          <p style="margin:10px 0 0;font-size:.88rem;color:#6b7280;">Ten are named together in Sahih Muslim 2901.</p>
         </div>
       </div>
     </div>
 
     <!-- SECTION 3: MINOR SIGNS -->
-    <h2 id="minor-signs">What are the 77 minor signs of Qiyamah in Hadith?</h2>
-    <p>Scholars have compiled 72 to 77 minor signs from authentic Hadith sources. Below are all the major documented minor signs, with their status in today's world:</p>
+    <h2 id="minor-signs">What are the minor signs of Qiyamah?</h2>
+    <p>The list below gathers signs commonly cited by scholars from hadith. It is not complete, and scholars number the signs differently.</p>
 
     <h3>Category 1: Signs Related to the Prophet ﷺ and Early Islam</h3>
     <div class="minor-grid">
-      <div class="minor-item"><div class="minor-num">1</div><div><div class="minor-text">Death of the Prophet Muhammad ﷺ</div><div class="minor-status">✅ Occurred — 632 CE</div></div></div>
-      <div class="minor-item"><div class="minor-num">2</div><div><div class="minor-text">Conquest of Jerusalem (Bayt al-Maqdis)</div><div class="minor-status">✅ Occurred — 638 CE under Umar RA</div></div></div>
-      <div class="minor-item"><div class="minor-num">3</div><div><div class="minor-text">A great plague — like a plague that attacks sheep</div><div class="minor-status">✅ Occurred — Plague of Amwas, also modern pandemics</div></div></div>
-      <div class="minor-item"><div class="minor-num">4</div><div><div class="minor-text">Abundance of wealth — people refuse charity</div><div class="minor-status">✅ Occurring — modern global wealth</div></div></div>
+      <div class="minor-item"><div class="minor-num">1</div><div><div class="minor-text">Death of the Prophet Muhammad ﷺ</div><div class="minor-status">Occurred in 632 CE</div></div></div>
+      <div class="minor-item"><div class="minor-num">2</div><div><div class="minor-text">Conquest of Jerusalem (Bayt al-Maqdis)</div><div class="minor-status">Occurred during the caliphate of ʿUmar</div></div></div>
+      <div class="minor-item"><div class="minor-num">3</div><div><div class="minor-text">A great plague, like a disease that kills sheep</div><div class="minor-status">Many scholars identify this with the plague of ʿAmwas</div></div></div>
+      <div class="minor-item"><div class="minor-num">4</div><div><div class="minor-text">Wealth becomes so plentiful that people refuse charity</div></div></div>
     </div>
 
     <h3>Category 2: Signs Related to Knowledge and Morality</h3>
     <div class="minor-grid">
-      <div class="minor-item"><div class="minor-num">5</div><div><div class="minor-text">Religious knowledge will be taken away / scholars will die</div><div class="minor-status">✅ Occurring increasingly</div></div></div>
-      <div class="minor-item"><div class="minor-num">6</div><div><div class="minor-text">Ignorance will become widespread</div><div class="minor-status">✅ Occurring today</div></div></div>
-      <div class="minor-item"><div class="minor-num">7</div><div><div class="minor-text">Fornication / Zina will become widespread and open</div><div class="minor-status">✅ Occurring today</div></div></div>
-      <div class="minor-item"><div class="minor-num">8</div><div><div class="minor-text">Alcohol will be consumed openly and widely</div><div class="minor-status">✅ Occurring today</div></div></div>
-      <div class="minor-item"><div class="minor-num">9</div><div><div class="minor-text">Music and singing will be everywhere</div><div class="minor-status">✅ Occurring — streaming, social media</div></div></div>
-      <div class="minor-item"><div class="minor-num">10</div><div><div class="minor-text">Lying will become the norm of society</div><div class="minor-status">✅ Occurring — fake news era</div></div></div>
-      <div class="minor-item"><div class="minor-num">11</div><div><div class="minor-text">Trustworthy people will be seen as untrustworthy</div><div class="minor-status">✅ Occurring today</div></div></div>
-      <div class="minor-item"><div class="minor-num">12</div><div><div class="minor-text">Liars will be believed and truthful people disbelieved</div><div class="minor-status">✅ Occurring today</div></div></div>
+      <div class="minor-item"><div class="minor-num">5</div><div><div class="minor-text">Religious knowledge will be taken away / scholars will die</div></div></div>
+      <div class="minor-item"><div class="minor-num">6</div><div><div class="minor-text">Ignorance will become widespread</div></div></div>
+      <div class="minor-item"><div class="minor-num">7</div><div><div class="minor-text">Fornication / Zina will become widespread and open</div></div></div>
+      <div class="minor-item"><div class="minor-num">8</div><div><div class="minor-text">Alcohol will be consumed openly and widely</div></div></div>
+      <div class="minor-item"><div class="minor-num">9</div><div><div class="minor-text">Music and singing will be everywhere</div></div></div>
+      <div class="minor-item"><div class="minor-num">10</div><div><div class="minor-text">Lying will become the norm of society</div></div></div>
+      <div class="minor-item"><div class="minor-num">11</div><div><div class="minor-text">Trustworthy people will be seen as untrustworthy</div></div></div>
+      <div class="minor-item"><div class="minor-num">12</div><div><div class="minor-text">Liars will be believed and truthful people disbelieved</div></div></div>
     </div>
 
     <h3>Category 3: Signs Related to Family and Society</h3>
     <div class="minor-grid">
-      <div class="minor-item"><div class="minor-num">13</div><div><div class="minor-text">A man will obey his wife but disobey his mother</div><div class="minor-status">✅ Common today</div></div></div>
-      <div class="minor-item"><div class="minor-num">14</div><div><div class="minor-text">Disrespect to parents and elders will be common</div><div class="minor-status">✅ Widespread today</div></div></div>
-      <div class="minor-item"><div class="minor-num">15</div><div><div class="minor-text">Children will disobey their parents</div><div class="minor-status">✅ Common today</div></div></div>
-      <div class="minor-item"><div class="minor-num">16</div><div><div class="minor-text">Women will outnumber men</div><div class="minor-status">✅ Demographics in many nations</div></div></div>
-      <div class="minor-item"><div class="minor-num">17</div><div><div class="minor-text">Slave women will give birth to their masters</div><div class="minor-status">✅ Interpreted as children dominating parents</div></div></div>
-      <div class="minor-item"><div class="minor-num">18</div><div><div class="minor-text">Voices raised in mosques / mosques used for worldly talk</div><div class="minor-status">✅ Observed in many places</div></div></div>
+      <div class="minor-item"><div class="minor-num">13</div><div><div class="minor-text">A man will obey his wife but disobey his mother</div></div></div>
+      <div class="minor-item"><div class="minor-num">14</div><div><div class="minor-text">Disrespect to parents and elders will be common</div></div></div>
+      <div class="minor-item"><div class="minor-num">15</div><div><div class="minor-text">Children will disobey their parents</div></div></div>
+      <div class="minor-item"><div class="minor-num">16</div><div><div class="minor-text">Women will outnumber men</div></div></div>
+      <div class="minor-item"><div class="minor-num">17</div><div><div class="minor-text">Slave women will give birth to their masters</div></div></div>
+      <div class="minor-item"><div class="minor-num">18</div><div><div class="minor-text">Voices raised in mosques / mosques used for worldly talk</div></div></div>
     </div>
 
     <h3>Category 4: Signs Related to Earth and Nature</h3>
     <div class="minor-grid">
-      <div class="minor-item"><div class="minor-num">19</div><div><div class="minor-text">Increase in earthquakes</div><div class="minor-status">✅ Frequency rising globally</div></div></div>
-      <div class="minor-item"><div class="minor-num">20</div><div><div class="minor-text">Time will pass quickly (no barakah in time)</div><div class="minor-status">✅ Universally felt today</div></div></div>
-      <div class="minor-item"><div class="minor-num">21</div><div><div class="minor-text">Tribulations (Fitan) will appear everywhere</div><div class="minor-status">✅ Occurring today</div></div></div>
-      <div class="minor-item"><div class="minor-num">22</div><div><div class="minor-text">Killing and bloodshed will become common</div><div class="minor-status">✅ Wars, terrorism today</div></div></div>
-      <div class="minor-item"><div class="minor-num">23</div><div><div class="minor-text">A man will kill and not know why</div><div class="minor-status">✅ Random violence today</div></div></div>
-      <div class="minor-item"><div class="minor-num">24</div><div><div class="minor-text">The killer won't know why he killed, nor the killed why he was killed</div><div class="minor-status">✅ Mass shootings, wars</div></div></div>
+      <div class="minor-item"><div class="minor-num">19</div><div><div class="minor-text">Increase in earthquakes</div></div></div>
+      <div class="minor-item"><div class="minor-num">20</div><div><div class="minor-text">Time will pass quickly (no barakah in time)</div></div></div>
+      <div class="minor-item"><div class="minor-num">21</div><div><div class="minor-text">Tribulations (Fitan) will appear everywhere</div></div></div>
+      <div class="minor-item"><div class="minor-num">22</div><div><div class="minor-text">Killing and bloodshed will become common</div></div></div>
+      <div class="minor-item"><div class="minor-num">23</div><div><div class="minor-text">A man will kill and not know why</div></div></div>
+      <div class="minor-item"><div class="minor-num">24</div><div><div class="minor-text">The killer won't know why he killed, nor the killed why he was killed</div></div></div>
     </div>
 
     <h3>Category 5: Signs Related to Buildings and Wealth</h3>
     <div class="minor-grid">
-      <div class="minor-item"><div class="minor-num">25</div><div><div class="minor-text">Competition in building tall skyscrapers</div><div class="minor-status">✅ Dubai, NYC, Shanghai — ongoing</div></div></div>
-      <div class="minor-item"><div class="minor-num">26</div><div><div class="minor-text">Barefoot shepherds will compete building tall buildings</div><div class="minor-status">✅ Gulf nations — confirmed</div></div></div>
-      <div class="minor-item"><div class="minor-num">27</div><div><div class="minor-text">Competition in building mosques with no worshippers inside</div><div class="minor-status">✅ Observed today</div></div></div>
-      <div class="minor-item"><div class="minor-num">28</div><div><div class="minor-text">Wealth and riches will be plentiful</div><div class="minor-status">✅ Global GDP unprecedented</div></div></div>
+      <div class="minor-item"><div class="minor-num">25</div><div><div class="minor-text">Competition in building tall skyscrapers</div></div></div>
+      <div class="minor-item"><div class="minor-num">26</div><div><div class="minor-text">Barefoot shepherds will compete building tall buildings</div></div></div>
+      <div class="minor-item"><div class="minor-num">27</div><div><div class="minor-text">Competition in building mosques with no worshippers inside</div></div></div>
+      <div class="minor-item"><div class="minor-num">28</div><div><div class="minor-text">Wealth and riches will be plentiful</div></div></div>
     </div>
 
     <h3>Category 6: Additional Minor Signs</h3>
     <div class="minor-grid">
-      <div class="minor-item"><div class="minor-num">29</div><div><div class="minor-text">Arabia will become green with rivers and gardens</div><div class="minor-status">⏳ Beginning — Saudi greening projects</div></div></div>
-      <div class="minor-item"><div class="minor-num">30</div><div><div class="minor-text">The Euphrates will uncover a mountain of gold</div><div class="minor-status">⏳ Not yet occurred</div></div></div>
-      <div class="minor-item"><div class="minor-num">31</div><div><div class="minor-text">People will wear animal skins to show wealth</div><div class="minor-status">✅ Fur fashion industry</div></div></div>
-      <div class="minor-item"><div class="minor-num">32</div><div><div class="minor-text">The wicked will become leaders of communities</div><div class="minor-status">✅ Corrupt governance today</div></div></div>
-      <div class="minor-item"><div class="minor-num">33</div><div><div class="minor-text">People will be honored out of fear, not respect</div><div class="minor-status">✅ Common today</div></div></div>
-      <div class="minor-item"><div class="minor-num">34</div><div><div class="minor-text">People will follow desires — not the Quran and Sunnah</div><div class="minor-status">✅ Very common today</div></div></div>
-      <div class="minor-item"><div class="minor-num">35</div><div><div class="minor-text">Sudden death will increase</div><div class="minor-status">✅ Heart attacks in young people rising</div></div></div>
-      <div class="minor-item"><div class="minor-num">36</div><div><div class="minor-text">A Muslim will not be safe from his Muslim neighbor</div><div class="minor-status">✅ Sectarian conflicts today</div></div></div>
+      <div class="minor-item"><div class="minor-num">29</div><div><div class="minor-text">Arabia will become green with rivers and gardens</div></div></div>
+      <div class="minor-item"><div class="minor-num">30</div><div><div class="minor-text">The Euphrates will uncover a mountain of gold</div></div></div>
+      <div class="minor-item"><div class="minor-num">31</div><div><div class="minor-text">People will wear animal skins to show wealth</div></div></div>
+      <div class="minor-item"><div class="minor-num">32</div><div><div class="minor-text">The wicked will become leaders of communities</div></div></div>
+      <div class="minor-item"><div class="minor-num">33</div><div><div class="minor-text">People will be honored out of fear, not respect</div></div></div>
+      <div class="minor-item"><div class="minor-num">34</div><div><div class="minor-text">People will follow their desires in place of the Quran and Sunnah</div></div></div>
+      <div class="minor-item"><div class="minor-num">35</div><div><div class="minor-text">Sudden death will increase</div></div></div>
+      <div class="minor-item"><div class="minor-num">36</div><div><div class="minor-text">A Muslim will not be safe from his Muslim neighbor</div></div></div>
     </div>
 
     <div class="gold-box mt-4">
-      <strong>Hadith — Sahih Bukhari, 1036:</strong> The Prophet ﷺ said: <em>"The Hour will not come until knowledge is taken away, earthquakes increase in number, time passes quickly, tribulations appear, and there is much killing."</em>
+      <strong>Sahih al-Bukhari 1036:</strong> The Prophet ﷺ said: <em>"The Hour will not come until knowledge is taken away, earthquakes increase in number, time passes quickly, tribulations appear, and there is much killing."</em>
     </div>
 
     <!-- SECTION 4 -->
-    <h2 id="occurred">Which Minor Signs Have Already Appeared?</h2>
-    <p>Of the 77 minor signs, Islamic scholars agree that <strong>more than 50 have already occurred</strong>. The most striking ones visible in today's world are:</p>
-    <ul>
-      <li><strong>Tall buildings competition</strong> — Saudi Arabia, UAE, China all compete for the world's tallest structures</li>
-      <li><strong>Widespread music</strong> — every pocket now carries unlimited music through smartphones</li>
-      <li><strong>Open immorality</strong> — normalized globally through media and entertainment</li>
-      <li><strong>Time feels short</strong> — a year now feels like a month, a month like a week</li>
-      <li><strong>Earthquakes increasing</strong> — USGS data shows a measurable increase in frequency</li>
-      <li><strong>Corrupt leadership</strong> — widely observed across many nations</li>
-      <li><strong>Frequent killing</strong> — wars, genocides, terrorism at a scale never seen before</li>
-      <li><strong>Arabia becoming green</strong> — Saudi Vision 2030 includes massive greening projects</li>
-    </ul>
+    <h2 id="occurred">Which signs have already appeared?</h2>
+    <p>Scholars agree that some signs belong to history: the death of the Prophet ﷺ and the conquest of Jerusalem are both named in <a href="https://sunnah.com/bukhari:3176">Sahih al-Bukhari 3176</a>. Other signs describe conditions, such as knowledge decreasing, bloodshed increasing and people competing in tall buildings. Many scholars say these can be seen in more than one age.</p>
+    <p>Be careful with claims that a sign matches a specific news event, country or year. The hadith do not name dates.</p>
     <div class="warning-box">
-      <strong>Important:</strong> The appearance of minor signs does not mean Qiyamah is imminent tomorrow. It is a call to increase taqwa, good deeds, and connection with Allah — not a cause for panic or despair.
+      <strong>Important:</strong> Seeing a sign does not tell anyone when the Hour will come. The signs are a reminder to repent and do good.
     </div>
 
     <!-- SECTION 5: MAJOR SIGNS -->
-    <h2 id="major-signs">What are the 10 major signs of Qiyamah in Islam?</h2>
-    <p>These are the 10 great catastrophic events confirmed in <strong>Sahih Muslim, Hadith 2901</strong>. <em>None of them have yet occurred</em>. Once they begin, they will follow one another like beads falling from a broken necklace — rapidly, one after another.</p>
+    <h2 id="major-signs">What are the 10 major signs of Qiyamah?</h2>
+    <p>In <a href="https://sunnah.com/muslim:2901a">Sahih Muslim 2901</a> the Prophet ﷺ named ten signs: the smoke, the Dajjal, the beast, the sun rising from the west, the descent of ʿIsa son of Maryam, Yaʾjuj and Maʾjuj, three landslides (in the east, the west and Arabia) and a fire from Yemen. The Mahdi and the destruction of the Kaʿbah are reported in other hadith and are included below because many lists place them with the major signs. <em>None of these has occurred.</em></p>
 
+    
     <div class="sign-card">
       <div class="sign-number">1</div>
-      <div class="sign-title">Appearance of Imam Mahdi <span class="status-badge status-pending">Not Yet</span></div>
-      <p>Imam Mahdi will be a man from the lineage of the Prophet ﷺ — from the family of Fatima RA — who will emerge in a time of great oppression and injustice. He will be recognized in Mecca and people will give him bay'ah (pledge of allegiance) between the Ka'bah and Maqam Ibrahim. He will rule justly, filling the earth with justice after it had been filled with tyranny. He will lead Muslims in prayer when Prophet Isa descends.</p>
-      <div class="sign-hadith">Sunan Abi Dawud, 4284 — "The Mahdi is from my family, from the descendants of Fatimah."</div>
+      <div class="sign-title">The Mahdi <span class="status-badge status-pending">Not Yet</span></div>
+      <p>The Prophet ﷺ said the Mahdi will be from his family, a descendant of Fatimah. He will fill the earth with justice as it had been filled with oppression, and he will rule for seven years.</p>
+      <div class="sign-hadith">Sunan Abi Dawud 4284 and 4285</div>
     </div>
 
     <div class="sign-card">
       <div class="sign-number">2</div>
-      <div class="sign-title">Emergence of Dajjal (The Antichrist) <span class="status-badge status-pending">Not Yet</span></div>
-      <p>Dajjal is described as the greatest trial this world will ever face. He will be a one-eyed man — his right eye will be blind and protruding like a grape, and between his eyes the word "Kafir" (disbeliever) will be written, readable by every believer. He will claim first to be a prophet, then claim to be God. He will have the power to make it rain, cause drought, and will appear to bring people back from the dead. He will travel the world in 40 days — one day like a year, one like a month, one like a week, and the rest like normal days. Only Mecca and Medina will be protected from him.</p>
-      <div class="sign-hadith">Sahih Muslim, 2946 — "There has been no greater tribulation on earth since Adam was created than the trial of Dajjal."</div>
+      <div class="sign-title">The Dajjal (false messiah) <span class="status-badge status-pending">Not Yet</span></div>
+      <p>He is blind in one eye, and the word <em>kafir</em> is written between his eyes. He stays on earth forty days: one like a year, one like a month, one like a week and the rest like ordinary days. He cannot enter Makkah or Madinah. The Prophet ﷺ said there is no greater trial between the creation of Adam and the Hour.</p>
+      <div class="sign-hadith">Sahih al-Bukhari 7131 and 1881; Sahih Muslim 2937 and 2946</div>
     </div>
 
     <div class="sign-card">
       <div class="sign-number">3</div>
-      <div class="sign-title">Descent of Prophet Isa (Jesus) ﷺ <span class="status-badge status-pending">Not Yet</span></div>
-      <p>Prophet Isa ibn Maryam (Jesus, son of Mary) was neither killed nor crucified — Allah raised him up to the heavens (Quran 4:157-158). He will descend near the White Minaret of Damascus, wearing two garments dyed with saffron, placing his hands on the wings of two angels. He will descend during the time of Dajjal and will kill Dajjal near the gate of Ludd (Lod) in Palestine. He will then break the cross, kill swine, abolish the jizyah tax, and rule with justice. He will live on earth for 40 years then die, and Muslims will pray his funeral prayer.</p>
-      <div class="sign-hadith">Sahih al-Bukhari 3448; Sahih Muslim 155 — "By the One in Whose Hands my soul is, the son of Maryam will soon descend among you as a just ruler."</div>
+      <div class="sign-title">The descent of ʿIsa son of Maryam <span class="status-badge status-pending">Not Yet</span></div>
+      <p>The Quran states that ʿIsa was not killed or crucified and that Allah raised him to Himself (4:157-158). The Prophet ﷺ said he will descend as a just ruler. A longer narration says he descends at the white minaret in the east of Damascus and kills the Dajjal at the gate of Ludd.</p>
+      <div class="sign-hadith">Sahih al-Bukhari 3448; Sahih Muslim 155 and 2937</div>
     </div>
 
     <div class="sign-card">
       <div class="sign-number">4</div>
-      <div class="sign-title">Release of Ya'jooj and Ma'jooj (Gog and Magog) <span class="status-badge status-pending">Not Yet</span></div>
-      <p>Ya'jooj and Ma'jooj are a massive nation imprisoned behind a barrier built by Dhul Qarnayn (Quran 18:94-98). Every day they dig at the barrier, but when they reach the end of the day, they hear the command to return, and the next morning the wall is restored. One day, instead of saying "return," they will say "Insha'Allah, we will break through tomorrow" — and the next day the barrier will be weak and they will break free. They will spread across the earth, drinking up rivers and causing massive destruction. Allah will destroy them by sending worms in their necks.</p>
-      <div class="sign-hadith">Quran 21:96-97 — "Until when Ya'jooj and Ma'jooj are released and they pour down from every elevated place..."</div>
+      <div class="sign-title">Yaʾjuj and Maʾjuj (Gog and Magog) <span class="status-badge status-pending">Not Yet</span></div>
+      <p>The Quran describes a barrier built by Dhul-Qarnayn to hold them back (18:94-98) and says they will be let loose and come down from every height (21:96). They appear after the Dajjal is killed.</p>
+      <div class="sign-hadith">Quran 18:94-98 and 21:96; Sahih Muslim 2937</div>
     </div>
 
     <div class="sign-card">
       <div class="sign-number">5</div>
-      <div class="sign-title">The Smoke (Dukhan) <span class="status-badge status-pending">Not Yet</span></div>
-      <p>A thick, visible smoke will appear and cover the entire earth for 40 days. It will cause believers discomfort like a cold, but will cause disbelievers severe pain as if they are intoxicated. This event is mentioned directly in the Quran.</p>
+      <div class="sign-title">The smoke (Dukhan) <span class="status-badge status-pending">Not Yet</span></div>
+      <p>The smoke is named in the hadith of the ten signs. Scholars differ about verse 44:10: Ibn Masʿud understood it as something that happened to Quraysh in the Prophet's time, while others read it as a sign still to come.</p>
       <div class="arabic-text" style="font-size:1.2rem;">فَارْتَقِبْ يَوْمَ تَأْتِي السَّمَاءُ بِدُخَانٍ مُّبِينٍ</div>
-      <p style="font-style:italic;text-align:center;margin:8px 0;">"So watch for the Day when the sky will bring a visible smoke." — Quran 44:10</p>
-      <div class="sign-hadith">Tafsir Ibn Kathir — The smoke will affect all people on earth simultaneously.</div>
+      <p style="font-style:italic;text-align:center;margin:8px 0;">“Then watch for the Day when the sky will bring a visible smoke.” (Quran 44:10)</p>
+      <div class="sign-hadith">Sahih Muslim 2901; Sahih al-Bukhari 4821</div>
     </div>
 
     <div class="sign-card">
       <div class="sign-number">6</div>
-      <div class="sign-title">The Beast of the Earth (Dabbat al-Ard) <span class="status-badge status-pending">Not Yet</span></div>
-      <p>A beast will emerge from the earth and will speak to people. It will mark believers and disbelievers — stamping believers with "Mu'min" (believer) on their face, and stamping disbelievers with "Kafir" (disbeliever). This creature is mentioned in the Quran.</p>
+      <div class="sign-title">The beast of the earth (Dabbat al-Ard) <span class="status-badge status-pending">Not Yet</span></div>
+      <p>The Quran says Allah will bring out a creature from the earth that speaks to people. The Quran gives no further description of it.</p>
       <div class="arabic-text" style="font-size:1.2rem;">وَإِذَا وَقَعَ الْقَوْلُ عَلَيْهِمْ أَخْرَجْنَا لَهُمْ دَابَّةً مِّنَ الْأَرْضِ تُكَلِّمُهُمْ</div>
-      <p style="font-style:italic;text-align:center;margin:8px 0;">"And when the Word comes to pass against them, We will bring forth for them a Beast from the earth speaking to them." — Quran 27:82</p>
+      <p style="font-style:italic;text-align:center;margin:8px 0;">“And when the word befalls them, We will bring out for them a creature from the earth speaking to them.” (Quran 27:82)</p>
+      <div class="sign-hadith">Quran 27:82; Sahih Muslim 2901</div>
     </div>
 
     <div class="sign-card">
       <div class="sign-number">7</div>
-      <div class="sign-title">The Sun Rising from the West <span class="status-badge status-pending">Not Yet</span></div>
-      <p>The sun will one day rise from the west instead of the east. This is the most significant sign because once it happens, the door of repentance is permanently closed. Allah will no longer accept the tawbah of anyone after this sign. The Prophet ﷺ said: "The Hour will not come until the sun rises from the west. When it rises and people see it, all of them will believe — but that will be a time when belief will not benefit anyone who did not believe before." <em>(Sahih Bukhari, 4636)</em></p>
-      <div class="sign-hadith">Sahih Bukhari, 4636 — Tawbah (repentance) will no longer be accepted after this sign.</div>
+      <div class="sign-title">The sun rising from the west <span class="status-badge status-pending">Not Yet</span></div>
+      <p>The Prophet ﷺ said the Hour will not come until the sun rises from the west. When people see it they will all believe, but belief will not benefit a soul that had not believed before (Quran 6:158).</p>
+      <div class="sign-hadith">Sahih al-Bukhari 4636; Sahih Muslim 157</div>
     </div>
 
     <div class="sign-card">
       <div class="sign-number">8</div>
-      <div class="sign-title">Three Massive Earthquakes (East, West, Arabia) <span class="status-badge status-pending">Not Yet</span></div>
-      <p>Three enormous landslides and earthquakes will occur — one in the East, one in the West, and one in the Arabian Peninsula. These will be unlike any earthquake humanity has experienced before — they will cause massive destruction and reshape the earth's geography.</p>
-      <div class="sign-hadith">Sahih Muslim, 2901 — Mentioned alongside the other 10 major signs in the famous hadith of Abu Huzaifah.</div>
+      <div class="sign-title">Three landslides <span class="status-badge status-pending">Not Yet</span></div>
+      <p>The hadith names three: one in the east, one in the west and one in the Arabian Peninsula. It gives no further detail.</p>
+      <div class="sign-hadith">Sahih Muslim 2901</div>
     </div>
 
     <div class="sign-card">
       <div class="sign-number">9</div>
-      <div class="sign-title">A Great Fire from Yemen <span class="status-badge status-pending">Not Yet</span></div>
-      <p>A great fire will emerge from Yemen — from the direction of Aden — that will drive people toward their place of gathering (Syria or the plain of resurrection). This fire will be seen by people all around the world and will force everyone to move in one direction.</p>
-      <div class="sign-hadith">Sahih Muslim, 2901 — "A fire will emerge from Yemen and drive people toward their place of resurrection."</div>
+      <div class="sign-title">A fire from Yemen <span class="status-badge status-pending">Not Yet</span></div>
+      <p>The last of the ten is a fire that comes out of Yemen and drives people to their place of gathering.</p>
+      <div class="sign-hadith">Sahih Muslim 2901</div>
     </div>
 
     <div class="sign-card">
       <div class="sign-number">10</div>
-      <div class="sign-title">Destruction of the Ka'bah <span class="status-badge status-pending">Not Yet</span></div>
-      <p>Near the end of times, a man called Dhul-Suwayqatayn from Ethiopia will come and destroy the Ka'bah stone by stone. The Prophet ﷺ said: "It is as though I can see him — a short, black-legged, flat-footed man, dismantling the Ka'bah stone by stone." After the Ka'bah is destroyed, there will be no more Hajj or Umrah.</p>
-      <div class="sign-hadith">Sahih Bukhari, 1591 — "Dhul-Suwayqatayn from Ethiopia will dismantle the Ka'bah stone by stone."</div>
+      <div class="sign-title">The destruction of the Kaʿbah <span class="status-badge status-pending">Not Yet</span></div>
+      <p>The Prophet ﷺ said a man from Abyssinia called Dhul-Suwayqatayn will destroy the Kaʿbah.</p>
+      <div class="sign-hadith">Sahih al-Bukhari 1591</div>
     </div>
 
     <!-- SECTION: DAJJAL -->
-    <h2 id="dajjal">Who is Dajjal and why is he the greatest trial?</h2>
-    <p>The Prophet ﷺ warned about Dajjal more than any other sign. From Prophet Nuh ﷺ to every Prophet who came, they all warned their nations about Dajjal. Here is what we know from authentic Hadith:</p>
+    <h2 id="dajjal">Who is the Dajjal?</h2>
+    <p>The Prophet ﷺ said that every prophet warned his people about the Dajjal (<a href="https://sunnah.com/bukhari:7131">Sahih al-Bukhari 7131</a>). Hadith describe him as follows:</p>
     <ul>
-      <li><strong>Physical description:</strong> One-eyed (right eye blind), curly hair, fat body, reddish complexion. "Kafir" written between his eyes — visible to every believer.</li>
-      <li><strong>Abilities:</strong> Commands the sky to rain, the earth to produce crops. Will appear to raise the dead. Will have mountains of bread and rivers of water following him.</li>
-      <li><strong>His deception:</strong> Will first claim prophethood, then claim to be God. His "paradise" is actually fire, his "fire" is actually paradise.</li>
-      <li><strong>Protection:</strong> Recite Surah Al-Kahf every Friday. Memorize the first 10 verses of Surah Al-Kahf — they protect from Dajjal's fitnah.</li>
-      <li><strong>His end:</strong> Prophet Isa ﷺ will descend and kill him near Ludd, Palestine.</li>
+      <li><strong>Appearance:</strong> He is blind in one eye, and <em>kafir</em> is written between his eyes.</li>
+      <li><strong>Deception:</strong> He brings what looks like water and fire. The Prophet ﷺ said that what people see as fire is cool water, and what they see as water is fire (<a href="https://sunnah.com/bukhari:7130">Sahih al-Bukhari 7130</a>).</li>
+      <li><strong>Protection:</strong> Memorise the first ten verses of Surah Al-Kahf and seek refuge from his trial at the end of the Tashahhud.</li>
+      <li><strong>His end:</strong> ʿIsa son of Maryam kills him at the gate of Ludd (Sahih Muslim 2937).</li>
     </ul>
     <div class="highlight-box">
-      <strong>Protection from Dajjal — Surah Al-Kahf:</strong> The Prophet ﷺ said: <em>"Whoever memorizes the first ten verses of Surah Al-Kahf will be protected from Dajjal."</em> <strong>(Sahih Muslim, 809)</strong>
+      The Prophet ﷺ said: <em>“Whoever memorises ten verses from the beginning of Surah Al-Kahf will be protected from the Dajjal.”</em> <strong>(Sahih Muslim 809)</strong>
     </div>
 
     <!-- SECTION: IMAM MAHDI -->
-    <h2 id="imam-mahdi">Imam Mahdi — Who Is He?</h2>
-    <p>Imam Mahdi is NOT a prophet — he is a pious Muslim from the lineage of the Prophet ﷺ who will be chosen by Allah to lead the Ummah in its final great trial. Key facts:</p>
+    <h2 id="imam-mahdi">Who is the Mahdi?</h2>
+    <p>The Mahdi is not a prophet. Hadith describe him as a just ruler from the family of the Prophet ﷺ:</p>
     <ul>
-      <li><strong>Name:</strong> Muhammad ibn Abdillah (same name as the Prophet ﷺ)</li>
-      <li><strong>Lineage:</strong> From Fatimah RA, granddaughter line of the Prophet ﷺ</li>
-      <li><strong>Appearance:</strong> He will not know he is the Mahdi at first — people will force bay'ah upon him in Mecca</li>
-      <li><strong>Mission:</strong> Will rule justly, revive the Sunnah, and lead Muslims against Dajjal</li>
-      <li><strong>Duration:</strong> Will rule for 7, 8, or 9 years (different narrations)</li>
-      <li><strong>NOT yet born:</strong> There is no authentic evidence any specific person alive today is the Mahdi</li>
+      <li><strong>Name:</strong> His name matches the Prophet's name, and his father's name matches the name of the Prophet's father (Sunan Abi Dawud 4282).</li>
+      <li><strong>Lineage:</strong> He is a descendant of Fatimah (Sunan Abi Dawud 4284).</li>
+      <li><strong>Rule:</strong> He fills the earth with justice and rules for seven years (Sunan Abi Dawud 4285).</li>
+      <li><strong>Claims:</strong> No authentic evidence identifies any person living today as the Mahdi.</li>
     </ul>
 
+
     <!-- SECTION: PREPARE -->
-    <h2 id="prepare">How should Muslims prepare for Qiyamah in daily life?</h2>
-    <p>The Signs of Qiyamah are not given to create fear — they are given to motivate action. Here is how every Muslim should respond:</p>
-    <div class="row g-3 mb-4">
-      <div class="col-md-6">
-        <div class="sign-card">
-          <div class="sign-title"><i class="fas fa-book-quran" style="color:var(--emerald);margin-right:8px;"></i> Read Surah Al-Kahf Every Friday</div>
-          <p style="margin:0;font-size:.9rem;">Protection from Dajjal's fitnah. Prophet ﷺ commanded this specifically.</p>
-        </div>
-      </div>
-      <div class="col-md-6">
-        <div class="sign-card">
-          <div class="sign-title"><i class="fas fa-moon" style="color:var(--emerald);margin-right:8px;"></i> Increase Dhikr Daily</div>
-          <p style="margin:0;font-size:.9rem;">SubhanAllah, Alhamdulillah, Allahu Akbar — 100 times each daily is a shield against Fitan.</p>
-        </div>
-      </div>
-      <div class="col-md-6">
-        <div class="sign-card">
-          <div class="sign-title"><i class="fas fa-heart" style="color:var(--emerald);margin-right:8px;"></i> Strengthen Family Bonds</div>
-          <p style="margin:0;font-size:.9rem;">Honor parents, maintain silah al-rahim (family ties) — this adds barakah and protection in end times.</p>
-        </div>
-      </div>
-      <div class="col-md-6">
-        <div class="sign-card">
-          <div class="sign-title"><i class="fas fa-mosque" style="color:var(--emerald);margin-right:8px;"></i> Guard Your Salah</div>
-          <p style="margin:0;font-size:.9rem;">The first thing to be lifted from the earth before Qiyamah is trustworthiness — protect your 5 daily prayers above all else.</p>
-        </div>
-      </div>
-    </div>
+    <h2 id="prepare">How should a Muslim respond to the signs?</h2>
+    <p>A man asked the Prophet ﷺ when the Hour would come. He replied, “What have you prepared for it?” (<a href="https://sunnah.com/bukhari:3688">Sahih al-Bukhari 3688</a>).</p>
     <ul>
-      <li>Make Tawbah (sincere repentance) regularly — before the sun rises from the west</li>
-      <li>Learn and teach Islamic knowledge — before scholars disappear</li>
-      <li>Avoid major sins that are listed as minor signs</li>
-      <li>Study the Signs of Qiyamah to recognize the times — exactly what you are doing now</li>
-      <li>Stay connected to your local Muslim community</li>
+      <li>Keep the five daily prayers.</li>
+      <li>Repent often. Repentance is accepted until the sun rises from the west.</li>
+      <li>Memorise the first ten verses of Surah Al-Kahf (Sahih Muslim 809).</li>
+      <li>Seek refuge from the trial of the Dajjal at the end of the Tashahhud, as the Prophet ﷺ taught.</li>
+      <li>Learn from qualified teachers and avoid date-setting videos and posts.</li>
     </ul>
 
     <!-- FAQ -->
@@ -7531,40 +7008,28 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
     <div class="faq-list">
       <details class="faq-acc">
         <summary>What are the 10 major signs of Qiyamah?</summary>
-        <p>The 10 major signs documented in Sahih Muslim (2901) are: Imam Mahdi, the Dajjal, the descent of Prophet Isa, Ya'jooj and Ma'jooj, the Smoke (Dukhan), the Beast of the Earth, the sun rising from the West, three massive landslides, fire from Yemen, and the destruction of the Ka'bah.</p>
+        <p>Sahih Muslim 2901 names ten: the smoke, the Dajjal, the beast, the sun rising from the west, the descent of ʿIsa, Yaʾjuj and Maʾjuj, three landslides and a fire from Yemen. Many lists also add the Mahdi and the destruction of the Kaʿbah from other hadith.</p>
       </details>
       <details class="faq-acc">
         <summary>Which signs of Qiyamah have already occurred?</summary>
-        <p>Over fifty minor signs have materialized, including the passing of the Prophet ﷺ, the conquest of Jerusalem, competition in constructing skyscrapers, frequent earthquakes, and the rapid passage of time.</p>
+        <p>The death of the Prophet ﷺ and the conquest of Jerusalem are named in Sahih al-Bukhari 3176 and belong to history. Scholars differ about how many of the other minor signs have been fulfilled.</p>
       </details>
       <details class="faq-acc">
         <summary>When will Qiyamah happen?</summary>
-        <p>Only Allah possesses knowledge of the exact Day and Hour (Quran 7:187); neither angel nor prophet was informed of its specific calendar date.</p>
+        <p>Only Allah knows (Quran 7:187). No one else has been told the time.</p>
       </details>
       <details class="faq-acc">
         <summary>How can Muslims protect themselves from the trial of Dajjal?</summary>
-        <p>Protection comes through memorizing the first ten verses of Surah Al-Kahf, reciting Al-Kahf every Friday, and seeking refuge from the false messiah in the Tashahhud of every Salah.</p>
+        <p>Memorise the first ten verses of Surah Al-Kahf (Sahih Muslim 809) and seek refuge from his trial at the end of the Tashahhud in each prayer.</p>
       </details>
       <details class="faq-acc">
         <summary>Is Imam Mahdi alive today?</summary>
-        <p>There is no verified Islamic evidence establishing that Imam Mahdi is alive today; authentic hadith confirm he will emerge when Allah prepares him in a single night in Mecca.</p>
+        <p>No authentic evidence identifies any living person as the Mahdi. Treat such claims with caution.</p>
       </details>
     </div>
 
     <!-- Internal Links -->
-    <div class="highlight-box mt-5">
-      <strong>Deepen Your Islamic Knowledge at NoorPath Academy:</strong><br>
-      NoorPath Academy equips youth and adults with essential Islamic knowledge, Quran memorization, and Tajweed. Explore our structured <a href="/courses/noorani-qaida-online" style="color:var(--emerald);font-weight:700;">Noorani Qaida course</a>, join our interactive <a href="/courses/tajweed-classes-online" style="color:var(--emerald);font-weight:700;">online Tajweed classes</a>, or enroll in the <a href="/hifz-quran-online" style="color:var(--emerald);font-weight:700;">online Hifz program</a>.
-      <ul style="margin:12px 0 0;padding-left:20px;">
-        <li><a href="/blog/ayatul-kursi-arabic-english-benefits" style="color:var(--emerald);">Ayatul Kursi — Full Arabic, Translation &amp; 7 Benefits</a></li>
-        <li><a href="/blog/99-names-of-allah-asmaul-husna" style="color:var(--emerald);">99 Names of Allah (Asmaul Husna) with Meanings</a></li>
-        <li><a href="/blog/surah-yaseen-arabic-english" style="color:var(--emerald);">Surah Yaseen — Full Arabic Text &amp; Translation</a></li>
-        <li><a href="/blog/duas-for-kids-to-memorize" style="color:var(--emerald);">Essential Duas for Kids to Memorize</a></li>
-      </ul>
-      <div style="margin-top:16px;">
-        <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Book 3 free trial sessions at NoorPath Academy →</a>
-      </div>
-    </div>`,
+    <p>To study topics like this with a teacher, see the <a href="/courses/islamic-studies-online">Islamic Studies course</a>. Related reading: <a href="/blog/ayatul-kursi-arabic-english-benefits">Ayatul Kursi</a> and <a href="/blog/surah-yaseen-arabic-english">Surah Yaseen</a>.</p>`,
   },
   "surah-yaseen-arabic-english": {
     style: `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151; }
@@ -8995,22 +8460,6 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <strong>Quick Answer:</strong> The Inshallah meaning in English translates to "If Allah wills" or "God willing" (Arabic: إِنْ شَاءَ اللَّهُ, transliteration: In shā' Allāh). Muslims say it whenever discussing future events or commitments to express reliance on Allah (tawakkul) and acknowledge that human intentions only succeed by divine permission (Quran 18:23-24).
           </div>
 
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>Inshallah translates directly to "If Allah wills" or "God willing" in English.</li>
-              <li>Directly commanded in Surah Al-Kahf (18:23-24) whenever committing to future actions.</li>
-              <li>Expresses humility and tawakkul rather than an excuse to delay or break commitments.</li>
-              <li>Distinct from Mashallah (admiring existing blessings) and Alhamdulillah (giving thanks for all states).</li>
-              <li>NoorPath Academy integrates daily Islamic etiquette and vocabulary into 1-on-1 Quran lessons.</li>
-            </ul>
-          </div>
-
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Inshallah (إِنْ شَاءَ اللَّهُ) is a fundamental Islamic phrase asserting that no future promise or ambition unfolds without Allah's sovereign decree. Derived from explicit Quranic guidance in Surah Al-Kahf, it grounds daily conversations in spiritual mindfulness and reliability. Explore conversational Islamic phrases and Tajweed recitation with NoorPath Academy's native Arabic tutors.</p>
-          </div>
-
           <div class="word-hero">
             <div class="word-arabic-hero">إِنْ شَاءَ اللَّهُ</div>
             <div class="word-roman-hero">In sha-a llāh</div>
@@ -9188,7 +8637,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
     .stat-num { font-size:1.6rem; font-weight:800; color:var(--emerald); line-height:1.2; }
     .stat-label { font-size:.78rem; color:var(--muted); margin-top:4px; }
     @media (max-width:768px) { .roadmap-grid,.stat-row { grid-template-columns:1fr; } }`,
-    content: `<p>If you are an adult who never learned to read the Quran — or you studied as a child and stopped decades ago — you are not alone. Search interest in <strong>learn quran online</strong> and <strong>quran for adults beginners</strong> has grown sharply worldwide. Millions of Muslims in the UK, USA, Canada, Australia, and the Gulf are starting (or restarting) their Quran journey from home, on their own schedule, with a live teacher who corrects pronunciation in real time.</p>
+    content: `<p>If you learnt to read the Quran years ago, start with two short lines. Choose one you remember and one you have never read. If the second feels much harder, show both to your teacher. The difference can help you decide whether to revisit letters, joining or pronunciation.</p>
 
           <p>This is the complete, practical guide: not theory — a <strong>step-by-step roadmap</strong> from absolute zero to reading short surahs fluently, choosing the right online academy, building a schedule that fits work and family, and avoiding the mistakes that stall most adult beginners.</p>
 
@@ -9210,7 +8659,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <li><strong>Accessibility:</strong> A working adult may struggle to fit travel and fixed local timetables around other responsibilities. <a href="/online-quran-classes" style="color:var(--emerald);font-weight:600;">Online Quran classes</a> allow learners to request suitable windows, subject to tutor availability.</li>
             <li><strong>Privacy & dignity:</strong> Sitting in a classroom with 7-year-olds feels awkward. One-on-one online lessons let adults learn at their own pace without embarrassment.</li>
           </ul>
-          <p>People use queries such as <em>"how to learn quran as an adult"</em>, <em>"online quran classes for adults"</em>, and <em>"learn quran from scratch"</em> when looking for a suitable starting route. A useful guide should answer the question without assuming a fixed pace or outcome.</p>
+          <p>Before your first lesson, choose one line you want to read for yourself. Keep that page open during the call. A tutor can learn more from hearing you try three words than from a label like “beginner”.</p>
 
           <h2>How to Learn Quran Online as an Adult — 5 Steps from Zero</h2>
           <p>If you want to <strong>learn Quran online</strong> as a complete beginner, this sequence provides a practical starting framework. The proposed tutor should adapt it after assessing your current level:</p>
@@ -9468,7 +8917,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
             <li><strong>Tutor choice:</strong> Ask for relevant credentials, teaching experience, language, and timezone fit during matching.</li>
             <li><strong>Parent visibility:</strong> Sit nearby during Zoom — see and hear every minute of the lesson.</li>
           </ul>
-          <p>Parents searching for <em>online Quran classes for kids</em>, a <em>Quran teacher for kids</em>, or an <em>online Quran academy for kids</em> should compare live feedback, safeguarding, tutor fit, pricing, and scheduling.</p>
+          <p>Ask the teacher to pause after correcting one word. Can your child find the same sign on the next line without your help? Write down what you notice and compare it at the next trial.</p>
 
           <h2>What to Check in Online Quran Classes for Kids</h2>
           <p>Use these practical criteria when comparing online Quran classes for kids:</p>
@@ -9666,182 +9115,19 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
     .faq-q { padding: 16px 20px; font-weight: 700; background: var(--ivory); color: var(--charcoal); display: flex; justify-content: space-between; align-items: center; }
     .faq-a { padding: 16px 20px; color: #374151; font-size: .95rem; line-height: 1.7; border-top: 1px solid var(--border); }
     @media (max-width:576px) { .break-grid { grid-template-columns:1fr; } .word-arabic-hero { font-size:2.5rem; } }`,
-    content: `          <div class="answer-box">
-            <strong>Quick Answer:</strong> The Bismillah meaning in English translates to "In the name of Allah, the Most Gracious, the Most Merciful" (Arabic: بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ, transliteration: Bismillāhir-Raḥmānir-Raḥīm). Muslims recite this opening formula before eating, drinking, working, or reciting Quran to consecrate daily activities, attain barakah, and ward off demonic distractions.
-          </div>
-
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>Bismillah means "In the name of Allah, the Most Gracious, the Most Merciful" in English.</li>
-              <li>Recited before everyday actions like eating, drinking, reading, and performing daily tasks to invite barakah.</li>
-              <li>Opens 113 of the 114 surahs in the Quran, with Surah At-Tawbah being the only exception.</li>
-              <li>The short form is "Bismillah," while the complete formulation includes "Ar-Rahman Ar-Raheem."</li>
-              <li>NoorPath Academy teaches correct Arabic letter pronunciation and daily sunnah duas through live classes.</li>
-            </ul>
-          </div>
-
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Bismillah (بِسْمِ اللَّهِ) is the universal Islamic opening invocation that dedicates all permissible human efforts to the Creator. Reciting it before meals, studies, or daily routines brings divine blessing (barakah) and safeguards believers from distraction. Learn authentic Arabic pronunciation and foundational Quranic skills with certified tutors at NoorPath Academy.</p>
-          </div>
-
-          <div class="word-hero">
-            <div class="word-arabic-hero">بِسْمِ اللَّهِ</div>
-            <div class="word-roman-hero">Bismillāh</div>
-            <div style="font-weight:600;color:var(--charcoal);">"In the name of Allah"</div>
-          </div>
-
-          <h2 id="variants">What are the common spelling variants of Bismillah?</h2>
-          <p>You may see this phrase transliterated in multiple ways across books and internet searches: <strong>Bismillah</strong>, <strong>Bismillāh</strong>, <strong>Bismi Allah</strong>, <strong>Bismillah ir-Rahman ir-Raheem</strong>, <strong>Bismillahi Rahmani Raheem</strong>, <strong>Basmalah</strong>, and <strong>Bismilla</strong>. All refer to the noble opening of Quranic surahs and daily Sunnah adhkar.</p>
-
-          <h2 id="rules-when">When should you say Bismillah and when should you avoid it?</h2>
-          <table class="np-table">
-            <thead>
-              <tr><th>When to Say Bismillah</th><th>When NOT to Say Bismillah</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>Before eating, drinking, or taking medicine</td><td>Inside a bathroom, toilet, or impure place</td></tr>
-              <tr><td>Before starting study, driving, cooking, or work tasks</td><td>Before committing any unlawful or sinful action (Haram)</td></tr>
-              <tr><td>Before reciting any Surah of the Quran (except Surah 9)</td><td>At the start of Surah At-Tawbah (which has no Basmalah)</td></tr>
-              <tr><td>When locking doors, closing containers, or turning off lights</td><td>During Ruku, Sujood, or Tashahhud in Salah</td></tr>
-            </tbody>
-          </table>
-
-          <p><strong>Bismillah</strong> is among the first Arabic words Muslim children learn — yet many adults say it every day without knowing its full depth, Quranic roots, or the difference between the short and complete forms.</p>
-
-          <h2>What is the word-by-word meaning of Bismillah?</h2>
-          <p>Understanding each piece makes the phrase feel alive — especially for children who are also learning Arabic letter sounds through <a href="/blog/noorani-qaida-complete-guide" style="color:var(--emerald);font-weight:600;">Noorani Qaida</a>.</p>
-          <div class="break-grid">
-            <div class="break-card"><div class="bc-arabic">بِ</div><div class="bc-meaning">Bi = In / With</div></div>
-            <div class="break-card"><div class="bc-arabic">اسْمِ</div><div class="bc-meaning">Ism = Name</div></div>
-            <div class="break-card"><div class="bc-arabic">اللَّهِ</div><div class="bc-meaning">Allah = God</div></div>
-          </div>
-          <p>Together: <em>Bi-ismi-llāh</em> — we begin by attaching the action to Allah’s name. The full basmalah adds two of Allah’s beautiful names of mercy:</p>
-          <div class="break-grid">
-            <div class="break-card"><div class="bc-arabic">الرَّحْمَٰن</div><div class="bc-meaning">Ar-Raḥmān = The Most Gracious</div></div>
-            <div class="break-card"><div class="bc-arabic">الرَّحِيم</div><div class="bc-meaning">Ar-Raḥīm = The Most Merciful</div></div>
-            <div class="break-card"><div class="bc-arabic">بِسْمِ اللَّهِ…</div><div class="bc-meaning">Full: In Allah’s name, with His mercy</div></div>
-          </div>
-          <p>Scholars often explain that <strong>Ar-Rahman</strong> points to vast, encompassing mercy, while <strong>Ar-Raheem</strong> points to special, continuing mercy for the believers — both names appear at the start of nearly every surah.</p>
-
-          <h2>What is the difference between the short form and full form of Bismillah?</h2>
-          <div class="gold-box">
-            <strong>Short:</strong> بِسْمِ اللَّهِ — <em>Bismillah</em> — for everyday actions (eating, entering a room, starting homework)<br><br>
-            <strong>Full:</strong> بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ — <em>Bismillah ir-Rahman ir-Raheem</em> / <em>Bismillahi Rahmanir Raheem</em> — for Salah, Quran recitation, and formal acts. It opens every surah of the Quran except Surah At-Tawbah.
-          </div>
-          <p>People search many spellings: <em>bismillah</em>, <em>bismilla</em>, <em>bismillahi</em>, <em>bismillah hir rahman nir rahim</em>, <em>bismillahirrahmanirrahim</em>, and <em>in the name of Allah the most gracious</em>. They all point to the same blessed phrase.</p>
-
-          <h2>When and why do Muslims recite Bismillah in daily life?</h2>
-          <h3>Before meals</h3>
-          <p>The Prophet ﷺ taught: “Say Bismillah, eat with your right hand, and eat from what is nearest to you.” (Bukhari). If someone forgets at the start, scholars mention saying Bismillah when they remember during the meal. Pair this with the <a href="/blog/dua-before-and-after-eating" style="color:var(--emerald);font-weight:600;">dua before and after eating</a>.</p>
-          <h3>Before starting tasks</h3>
-          <p>Work, study, driving, cooking, opening a laptop for class — beginning “in Allah’s name” turns ordinary moments into mindful worship. Parents can model this before homework and before an online Quran lesson.</p>
-          <h3>Before Quran recitation</h3>
-          <p>Reciters say the basmalah (except where Surah At-Tawbah begins). Teaching children the full form before reading builds respect for the mushaf and links letter practice to meaning.</p>
-          <h3>Leaving home and travel</h3>
-          <p>Many combine Bismillah with tawakkul: “Bismillah, tawakkaltu ‘alallah…” See also the <a href="/blog/dua-entering-leaving-home" style="color:var(--emerald);font-weight:600;">dua for entering and leaving home</a> and <a href="/blog/safar-ki-dua-travel-dua-arabic-english" style="color:var(--emerald);font-weight:600;">travel dua</a>.</p>
-          <h3>Wudu and Salah</h3>
-          <p>Beginning purification and prayer with Allah’s name trains the heart to leave distraction behind. For prayer basics, see <a href="/blog/how-to-pray-salah-step-by-step" style="color:var(--emerald);font-weight:600;">how to pray Salah step by step</a>.</p>
-
-          <h2>Where does Bismillah appear in the Holy Quran?</h2>
-          <p>Every surah except Surah At-Tawbah begins with Bismillah ir-Rahman ir-Raheem. The Quran opens with Surah Al-Fatiha, which starts with this phrase — making the basmalah the gateway to the Book. Read <a href="/blog/surah-al-fatiha-arabic-english" style="color:var(--emerald);font-weight:600;">Surah Al-Fatiha in Arabic and English</a>.</p>
-          <p>Surah An-Naml (27:30) also preserves a remarkable moment: the letter of Prophet Sulayman (Solomon) عليه السلام begins with <em>Bismillah ir-Rahman ir-Raheem</em>. That Quranic scene shows the basmalah as a dignified opening for communication and leadership — not only a private whisper before food.</p>
-          <p>When children hear that story, Bismillah stops being “just a rule” and becomes part of prophetic manners.</p>
-
-          <h2>Why does saying Bismillah carry immense spiritual importance?</h2>
-          <ul>
-            <li><strong>Intention:</strong> You remember Who you depend on before you act</li>
-            <li><strong>Barakah:</strong> Muslims seek blessing in small and large affairs</li>
-            <li><strong>Protection of habit:</strong> A short phrase that keeps the tongue soft with Allah’s remembrance</li>
-            <li><strong>Teaching tawheed gently:</strong> Children learn that Allah’s name comes first</li>
-          </ul>
-          <p>It does not replace effort, planning, or medical care. It connects the effort to Allah.</p>
-
-          <h2>What are the common mistakes made when saying Bismillah?</h2>
-          <ul>
-            <li>Rushing so fast the child never hears the words clearly</li>
-            <li>Scolding a child who forgets at the table — better to smile and say it together</li>
-            <li>Using only the short form forever and never teaching the full basmalah for Quran</li>
-            <li>Treating Bismillah as magic words instead of mindful remembrance</li>
-          </ul>
-
-          <h2>How can parents easily teach children to say Bismillah?</h2>
-          <p>The best way children learn is daily repetition in context — not lectures. Say it aloud before every meal, every car journey, and every Quran lesson. When children hear parents say Bismillah naturally, they adopt it as their own habit.</p>
-          <p>For ages 3–6, one clear “Bismillah” before food is enough. For ages 7+, add the full form before Quran practice. Interactive lessons help restless learners stay engaged — explore <a href="/blog/interactive-noorani-qaida-kids-studio" style="color:var(--emerald);font-weight:600;">interactive Noorani Qaida</a> and <a href="/online-quran-classes-for-kids" style="color:var(--emerald);font-weight:600;">online Quran classes for kids</a>.</p>
-          <p>Families who want a gentle start can <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:600;">start with 3 free trial sessions</a> and ask the tutor to include Bismillah and daily manners in the first lessons.</p>
-
-          <h2>How does Bismillah compare with other daily Islamic phrases?</h2>
-          <ul>
-            <li><strong>Bismillah</strong> — begin an action in Allah’s name</li>
-            <li><strong>Alhamdulillah</strong> — praise Allah after a blessing or anytime — <a href="/blog/alhamdulillah-meaning-in-english" style="color:var(--emerald);font-weight:600;">Alhamdulillah meaning</a></li>
-            <li><strong>Inshallah</strong> — if Allah wills, for future plans — <a href="/blog/inshallah-meaning-in-english" style="color:var(--emerald);font-weight:600;">Inshallah meaning</a></li>
-            <li><strong>Mashallah</strong> — appreciation without envy — <a href="/blog/mashallah-meaning" style="color:var(--emerald);font-weight:600;">Mashallah meaning</a></li>
-          </ul>
-
-          <h2>How can English speakers pronounce Bismillah accurately?</h2>
-          <p>Break it slowly: <em>Bis — mil — lah</em>. For the full form: <em>Bis — mil — laa — hir — rah — maa — nir — ra — heem</em>. Soft “h” in Allah; do not harden it into a harsh English “Aww-lah.” A live tutor can correct mouth shape gently during 1-to-1 practice.</p>
-          <p>If your child mixes Arabic letter sounds, slow the basmalah down and point to each word. Recovery review for forgotten letters is covered in <a href="/blog/child-forgets-arabic-letters" style="color:var(--emerald);font-weight:600;">my child forgets Arabic letters</a>.</p>
-
-          <h2>What is a practical daily Bismillah routine for busy families?</h2>
-          <ol>
-            <li><strong>Wake / breakfast:</strong> one clear Bismillah before the first bite</li>
-            <li><strong>School bag / door:</strong> Bismillah with the leaving-home dua</li>
-            <li><strong>Homework or Quran slot:</strong> full basmalah before opening the mushaf or Qaida</li>
-            <li><strong>Dinner:</strong> child leads Bismillah once a week</li>
-            <li><strong>Screens:</strong> say Bismillah before starting a lesson call so technology begins with remembrance</li>
-          </ol>
-          <p>Consistency beats length. Five calm repetitions a day build a lifelong habit faster than a once-a-week lecture. For school mornings, pair this with <a href="/blog/dua-before-school-for-kids" style="color:var(--emerald);font-weight:600;">dua before school for kids</a>.</p>
-
-          <h2>How does Bismillah connect to online Quran learning?</h2>
-          <p>Every live lesson can open with the basmalah. That tiny ritual settles shy children, signals “this time is for Allah,” and connects letter practice to worship. Parents who do not speak Arabic can still lead the English meaning while a tutor guides the Arabic sounds — see <a href="/blog/parents-dont-speak-arabic-child-learn-quran" style="color:var(--emerald);font-weight:600;">parents who don’t speak Arabic</a>.</p>
-          <p>If attention is short, keep the opening to ten seconds, then move into interactive practice. Summer holidays are a good window to lock the habit with a short intensive — <a href="/blog/online-summer-quran-camp-for-kids" style="color:var(--emerald);font-weight:600;">online summer Quran camp for kids</a>.</p>
-
-          <h2>What are common misconceptions about Bismillah?</h2>
-          <p>Bismillah is not a substitute for effort, safety, or professional help. It does not make harmful actions good. It is a Sunnah of beginning good deeds with Allah’s name — a light for the tongue and a reminder for the heart. Teach children both the words and the manners that should follow them: honesty, kindness, and care.</p>
-
-          <div class="highlight-box" style="margin-top:32px;">
-            <strong>Want your child to learn Bismillah, Quran, and Islamic manners with a patient tutor at NoorPath Academy?</strong><br>
-            NoorPath Academy matches students with Quran tutors for 1-on-1 personalized lessons. Learn correct pronunciation in our <a href="/courses/noorani-qaida-online" style="color:var(--emerald);font-weight:700;">Noorani Qaida course</a>, master recitation in <a href="/courses/tajweed-classes-online" style="color:var(--emerald);font-weight:700;">online Tajweed classes</a>, or enroll in our <a href="/hifz-quran-online" style="color:var(--emerald);font-weight:700;">online Hifz program</a>.<br><br>
-            <a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:700;">Book a free trial Quran class →</a> · <a href="/pricing" style="color:var(--emerald);font-weight:700;">See simple pricing plans →</a>
-          </div>
-
-          <h2 id="faqs">Frequently asked questions about Bismillah</h2>
-          <div class="faq-list">
-            <details class="faq-acc">
-              <summary>What does Bismillah mean in English?</summary>
-              <p>Bismillah (بِسْمِ اللَّهِ) translates to "In the name of Allah" in English, serving as a reminder to dedicate all permissible actions to the Almighty.</p>
-            </details>
-            <details class="faq-acc">
-              <summary>What is the full form of Bismillah?</summary>
-              <p>The complete phrase is Bismillah ir-Rahman ir-Raheem (بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ), meaning "In the name of Allah, the Most Gracious, the Most Merciful."</p>
-            </details>
-            <details class="faq-acc">
-              <summary>When should Muslims say Bismillah in daily life?</summary>
-              <p>Muslims recite Bismillah before eating, drinking, starting tasks, studying, entering or leaving the home, traveling, and before reciting any Surah of the Quran.</p>
-            </details>
-            <details class="faq-acc">
-              <summary>Which Surah of the Quran does NOT begin with Bismillah?</summary>
-              <p>Surah At-Tawbah (Chapter 9) is the only surah in the Holy Quran that does not begin with Bismillah ir-Rahman ir-Raheem.</p>
-            </details>
-            <details class="faq-acc">
-              <summary>What should you do if you forget to say Bismillah before eating?</summary>
-              <p>The prophetic Sunnah teaches that if you forget before starting your meal, say: "Bismillahi awwalahu wa akhirahu" (In the name of Allah at its beginning and end).</p>
-            </details>
-          </div>
-
-          <div style="margin-top:48px;border-top:1px solid var(--border);padding-top:32px;">
-            <h3 style="font-size:1.15rem;font-weight:700;margin-bottom:16px;">Related Articles</h3>
-            <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;">
-              <li><a href="/blog/islamic-phrases-meaning" style="color:var(--emerald);font-weight:600;">30 Common Islamic Phrases &amp; Their Meanings</a></li>
-              <li><a href="/blog/inshallah-meaning-in-english" style="color:var(--emerald);font-weight:600;">Inshallah Meaning in English</a></li>
-              <li><a href="/blog/alhamdulillah-meaning-in-english" style="color:var(--emerald);font-weight:600;">Alhamdulillah Meaning</a></li>
-              <li><a href="/blog/mashallah-meaning" style="color:var(--emerald);font-weight:600;">Mashallah Meaning</a></li>
-              <li><a href="/blog/subhanallah-meaning" style="color:var(--emerald);font-weight:600;">Subhanallah Meaning</a></li>
-              <li><a href="/blog/surah-al-fatiha-arabic-english" style="color:var(--emerald);font-weight:600;">Surah Al-Fatiha — Arabic &amp; English</a></li>
-              <li><a href="/free-quran-classes-online" style="color:var(--emerald);font-weight:600;">Free Trial Quran Classes</a></li>
-            </ul>
-          </div>`,
+    content: `<p class="answer-box"><strong>Bismillah</strong> means “In the name of Allah.” The longer phrase adds two names of Allah that describe His mercy. You can help a child recognise both forms by finding the same opening words in each.</p>
+          <h2 id="variants">The short form and the full Basmala</h2>
+          <div class="verse-card"><p class="arabic" dir="rtl" lang="ar">بِسْمِ اللَّهِ</p><p><em>Bismillāh</em>: In the name of Allah.</p></div>
+          <div class="verse-card"><p class="arabic" dir="rtl" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p><p><em>Bismillāhi r-Raḥmāni r-Raḥīm</em>: In the name of Allah, the Most Compassionate, the Most Merciful.</p></div>
+          <p>Start at the right. The first part combines <em>bi</em> (in or with) and <em>ism</em> (name). Then comes the name of Allah. In the longer form, <em>Ar-Raḥmān</em> and <em>Ar-Raḥīm</em> follow.</p>
+          <h2 id="rules-when">Why do we say it before eating?</h2>
+          <p>In <a href="https://sunnah.com/bukhari:5376">Sahih al-Bukhari 5376</a>, Umar ibn Abi Salama remembers a meal when he was a boy. The Prophet ﷺ taught him to mention Allah’s name, use his right hand and eat from the part of the dish nearest him. That gives a parent a very ordinary place to start.</p>
+          <p>At the next meal, say Bismillah so your child can hear you. The following day, pause before taking a bite. If your child remembers, let them lead. If they forget, say it together and carry on eating.</p>
+          <h2 id="quran">Where can I find the full phrase in the Quran?</h2>
+          <p>Read <a href="https://quran.com/1/1">Al-Fatihah 1:1</a>, then look at <a href="https://quran.com/27/30">An-Naml 27:30</a>. In the second passage the words appear within the letter from Sulayman. Ask a learner to find where the familiar phrase begins inside the verse. That small change of location checks whether they recognise the written words.</p>
+          <h2 id="faqs">Reading it aloud</h2>
+          <details class="faq-acc"><summary>Why do I hear Bismillāhi when the reader continues?</summary><p>When joining the words, the reader sounds the final short i on Allāh. When stopping there, you hear Bismillāh. Ask a teacher to read the two versions slowly while you point to the same letters.</p></details>
+          <details class="faq-acc"><summary>What if my child can recite it but cannot read it?</summary><p>Point to the first letter and look underneath it for the short stroke. Practise that sound in the <a href="/noorani-qaida/lessons/kasra">Kasra lesson</a>, then find it again in the phrase.</p></details>`,
   },
 
   "how-long-to-memorize-quran": {
@@ -9883,22 +9169,6 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
     content: `
           <div class="answer-box">
             <strong>Quick Answer:</strong> How long to memorize Quran typically takes between 2 to 5 years depending on daily consistency, starting Arabic fluency, age, and revision rigor. Memorizing one page daily allows completion in approximately two years, while half a page daily takes three to four years through the structured Sabaq, Sabqi, and Manzil method.
-          </div>
-
-          <div class="key-takeaways">
-            <h2>Key Takeaways</h2>
-            <ul>
-              <li>Full Quran memorization typically spans 2 to 4 years based on daily dedication and revision.</li>
-              <li>The traditional Sabaq (new), Sabqi (recent), and Manzil (past) cycle ensures permanent retention.</li>
-              <li>Committing to half a page daily results in completion in roughly three to four years.</li>
-              <li>Adults can successfully complete Hifz through flexible schedules and structured one-on-one online coaching.</li>
-              <li>NoorPath Academy provides experienced Hafiz tutors with customized pacing and daily retention tracking.</li>
-            </ul>
-          </div>
-
-          <div class="tldr-box">
-            <h2>TL;DR</h2>
-            <p>Memorizing the entire 604-page Quran requires between two and five years of disciplined study, balancing new memorization with continuous revision. Utilizing the proven Sabaq, Sabqi, and Manzil framework prevents forgetting previous chapters. Start your journey with tailored one-on-one mentorship from experienced Hafiz instructors at NoorPath Academy.</p>
           </div>
 
           <div class="stat-row">

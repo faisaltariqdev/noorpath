@@ -28,7 +28,7 @@ const S = `.article-body { font-size: 1.05rem; line-height: 1.85; color: #374151
 export const commercialDemandBlogContent: Record<string, { style: string; content: string }> = {
   "how-to-start-hifz-for-kids": {
     style: S,
-    content: `<p>Parents searching <strong>how to start Hifz for kids</strong> usually want a start line — not a viral “finish the Quran in two years” promise. Hifz begins when reading is stable enough to carry memorisation, and when the family can protect revision — not only new pages.</p>
+    content: `<p>Before your child starts Hifz, ask them to recite a short passage they learned last week. If they need a prompt at each line, begin by building a revision routine. If they remember it comfortably, ask the teacher to listen for pronunciation before adding a new line.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Start Hifz after the child can read short passages with reasonable fluency and basic Tajweed awareness. Begin tiny (lines, not pages), build a sabaq + revision habit, and test tutor fit with a free <a href="/free-quran-classes-online">${TRIAL.durationMinutes}-minute trial</a>. Also read <a href="/blog/online-hifz-classes-for-kids">online Hifz classes for kids</a> and <a href="/blog/difference-between-hifz-and-tajweed-classes">Hifz vs Tajweed</a>.
@@ -95,7 +95,7 @@ export const commercialDemandBlogContent: Record<string, { style: string; conten
 
   "online-tajweed-classes-for-kids": {
     style: S,
-    content: `<p><strong>Online Tajweed classes for kids</strong> are among the highest-intent searches parents make after “online Quran classes” — because families want correct sound, not only page-turning. Live one-to-one correction beats silent apps when makharij and rules must be heard.</p>
+    content: `<p>If your child reads fluently but rushes long vowels, ask the teacher to listen to one short passage first. A useful Tajweed lesson gives your child a sound to practise and a way to hear when it changes.</p>
 
           <div class="highlight-box">
             <strong>Quick answer:</strong> Choose live online Tajweed with a child-experienced tutor, short lessons, and rules applied to real surahs — not theory dumps. Start with a free <a href="/free-quran-classes-online">${TRIAL.durationMinutes}-minute trial</a>, and use <a href="/blog/tajweed-rules-complete-guide">Tajweed rules guide</a> as a parent reference, not a replacement for listening.

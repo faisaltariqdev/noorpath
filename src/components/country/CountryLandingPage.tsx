@@ -1,3 +1,4 @@
+import LocalTrialPlanner from "@/components/LocalTrialPlanner";
 import { getCountryLocalFacts } from "@/data/countryLocalFacts";
 import { strengthenGeoTitle } from "@/lib/geoTitle";
 import type { Metadata } from "next";
@@ -452,6 +453,7 @@ export default async function CountryLandingPage({ slug }: { slug: string }) {
           <p className="section-desc" style={{ maxWidth: 760 }}>
             {content.timeZonesIntro}
           </p>
+          <LocalTrialPlanner country={countryLabel} timezone={getLocation(slug)?.timezone ?? "your city’s time zone"} />
           {showZoneCards && (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {content.timeZones.map((tz) => (
@@ -466,7 +468,8 @@ export default async function CountryLandingPage({ slug }: { slug: string }) {
           </div>
           )}
           <div style={{ ...cardStyle, marginTop: 20, background: "rgba(201,146,42,.06)" }}>
-            {showZoneCards && (
+            <LocalTrialPlanner country={countryLabel} timezone={getLocation(slug)?.timezone ?? "your city’s time zone"} />
+          {showZoneCards && (
               <p style={{ color: "var(--muted)", fontSize: ".92rem", lineHeight: 1.7, margin: "0 0 8px" }}>{content.clockNote}</p>
             )}
             <p style={{ color: "var(--muted)", fontSize: ".92rem", lineHeight: 1.7, margin: 0 }}>{content.schoolWeek}</p>

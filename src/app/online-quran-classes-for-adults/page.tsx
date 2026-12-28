@@ -106,8 +106,8 @@ export default function OnlineQuranClassesForAdultsPage() {
             <span style={{ color: "rgba(255,255,255,.4)", margin: "0 8px" }}>›</span>
             <span style={{ color: "rgba(255,255,255,.6)", fontSize: ".85rem" }}>For Adults</span>
           </nav>
-          <h1>Online Quran Classes for Adults — Beginners, Reverts and Tajweed</h1>
-          <p>It is never too late to learn the Quran. Private 1-on-1 classes can be matched for complete beginners, Tajweed, or Hifz. Relevant tutor credentials are confirmed before enrolment.</p>
+          <h1>Online Quran Classes for Adults</h1>
+          <p>You can start with a single letter or bring a page you already read. Tell your tutor if you would rather practise slowly, revisit the basics in private or work on a particular recitation mistake. Ask about their experience before you enrol.</p>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 24 }}>
             <Link href="/free-quran-classes-online" className="btn-primary-np">Book Free Trial →</Link>
             <Link href="/courses" className="btn-outline-np" style={{ color: "#fff", borderColor: "rgba(255,255,255,.5)" }}>View All Courses</Link>
