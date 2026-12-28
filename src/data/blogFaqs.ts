@@ -2419,10 +2419,10 @@ const rawBlogFaqs: Record<string, BlogFaqSchema> = {
     mainEntity: [
       {
         "@type": "Question",
-        name: "Are evening GST slots guaranteed for Gulf families?",
+        name: "Are evening slots guaranteed for Gulf families?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "No. Evening demand is high. Share two or three suitable GST windows; tutor availability is confirmed after matching.",
+          text: "No. Evening demand is high. Share two or three suitable windows in your local time; tutor availability is confirmed after matching.",
         },
       },
       {

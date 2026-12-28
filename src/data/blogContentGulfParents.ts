@@ -30,7 +30,7 @@ export const gulfParentBlogContent: Record<string, { style: string; content: str
     content: `<p><strong>After-school Quran classes for Gulf families</strong> often mean one practical question: can a child still have a calm live lesson after school, traffic, and Maghrib — without adding another car journey? For many households in the UAE and Qatar, remote one-to-one lessons in Gulf time are the workable answer when matching confirms a slot.</p>
 
           <div class="highlight-box">
-            <strong>Quick answer:</strong> Plan evening windows in <strong>GST (UAE/Qatar, UTC+4)</strong>, request live 1-to-1 matching, and do not assume a campus or guaranteed 7pm tutor. Start with a free <a href="/free-quran-classes-online">${TRIAL.durationMinutes}-minute trial</a>, then see <a href="/locations/online-quran-classes-uae">online Quran classes in the UAE</a> or <a href="/locations/online-quran-classes-qatar">Qatar</a> for local scheduling context.
+            <strong>Quick answer:</strong> Plan evening windows in your own local time: <strong>UTC+4 in the UAE, UTC+3 in Qatar</strong>, request live 1-to-1 matching, and do not assume a campus or guaranteed 7pm tutor. Start with a free <a href="/free-quran-classes-online">${TRIAL.durationMinutes}-minute trial</a>, then see <a href="/locations/online-quran-classes-uae">online Quran classes in the UAE</a> or <a href="/locations/online-quran-classes-qatar">Qatar</a> for local scheduling context.
           </div>
 
           <h2 id="why-online">Why after-school online fits many Gulf routines</h2>
@@ -47,7 +47,7 @@ export const gulfParentBlogContent: Record<string, { style: string; content: str
             <strong>Clarity:</strong> NoorPath provides remote live tuition. A UAE or Qatar location page means learners <em>there</em> can request online lessons — it is not a walk-in centre, school partnership campus, or home-visit agency in Dubai, Abu Dhabi, or Doha.
           </div>
 
-          <h2 id="evening">Building a GST evening slot that survives real life</h2>
+          <h2 id="evening">Building an evening slot that survives real life</h2>
           <table class="np-table">
             <tr><th>Window</th><th>Parent tip</th></tr>
             <tr><td>Right after school</td><td>Often too rushed — snack and decompress first</td></tr>
@@ -56,12 +56,12 @@ export const gulfParentBlogContent: Record<string, { style: string; content: str
             <tr><td>Weekend morning</td><td>Useful backup when weeknights collapse</td></tr>
           </table>
           <ol>
-            <li>Give two or three GST windows when you request a tutor — not one rigid minute.</li>
-            <li>Label the recurring appointment in GST explicitly.</li>
+            <li>Give two or three local-time windows when you request a tutor — not one rigid minute.</li>
+            <li>Write the recurring appointment in UAE time or Qatar time.</li>
             <li>Expect confirmation after matching — evening popularity means flexibility helps.</li>
             <li>Keep home echo to 8–12 minutes on non-lesson days so the week stays kind.</li>
           </ol>
-          <p>Not every Gulf household is on the same clock. The UAE and Qatar run on GST (UTC+4), while <a href="/locations/online-quran-classes-saudi-arabia">Saudi Arabia</a> and <a href="/locations/online-quran-classes-kuwait">Kuwait</a> sit an hour behind on AST (UTC+3). If you are in Riyadh, Jeddah or Kuwait City, write the window in your own local time so a one-hour assumption does not quietly move the lesson.</p>
+          <p>Not every Gulf household is on the same clock. The UAE uses Gulf Standard Time (UTC+4). Qatar, <a href="/locations/online-quran-classes-saudi-arabia">Saudi Arabia</a> and <a href="/locations/online-quran-classes-kuwait">Kuwait</a> are one hour behind, on Arabia Standard Time (UTC+3). If you are in Doha, Riyadh, Jeddah or Kuwait City, write the window in your own local time so a one-hour assumption does not quietly move the lesson.</p>
           <p>Ops checklist: <a href="/blog/online-quran-class-checklist-for-parents">online Quran class checklist</a> · <a href="/blog/how-long-should-online-quran-lessons-be">lesson length</a>.</p>
 
           <h2 id="travel">Travel weeks and home leave</h2>
@@ -86,11 +86,11 @@ export const gulfParentBlogContent: Record<string, { style: string; content: str
           <p>See <a href="/blog/what-should-my-child-learn-first-in-quran">what should my child learn first</a> and <a href="/online-quran-classes-for-kids">kids classes</a>.</p>
 
           <h2 id="start">Request an evening trial</h2>
-          <p>Share city, GST windows, child age/level, and female-tutor preference if needed. Trial is ${TRIAL.durationMinutes} minutes with no credit card. <a href="/free-quran-classes-online">Book a free trial</a> · <a href="/locations/online-quran-classes-uae">UAE hub</a> · <a href="/locations/online-quran-classes-qatar">Qatar hub</a>.</p>
+          <p>Share city, local-time windows, child age/level, and female-tutor preference if needed. Trial is ${TRIAL.durationMinutes} minutes with no credit card. <a href="/free-quran-classes-online">Book a free trial</a> · <a href="/locations/online-quran-classes-uae">UAE hub</a> · <a href="/locations/online-quran-classes-qatar">Qatar hub</a>.</p>
 
           <h2 id="faq">FAQ</h2>
-          <details class="faq-acc"><summary>Are evening GST slots guaranteed for Gulf families?<span>+</span></summary>
-            <p>No. Evening demand is high. Share two or three suitable GST windows; tutor availability is confirmed after matching.</p>
+          <details class="faq-acc"><summary>Are evening slots guaranteed for Gulf families?<span>+</span></summary>
+            <p>No. Evening demand is high. Share two or three suitable windows in your local time; tutor availability is confirmed after matching.</p>
           </details>
           <details class="faq-acc"><summary>Is this a UAE or Qatar campus?<span>+</span></summary>
             <p>No. NoorPath’s provision for Gulf learners is remote-only. Location pages help with scheduling context; they are not physical branches.</p>

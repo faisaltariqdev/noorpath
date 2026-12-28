@@ -2608,7 +2608,7 @@ export const blogPosts: BlogPost[] = [
     slug: "after-school-quran-classes-for-gulf-families",
     title: "After-School Quran Classes in the UAE & Qatar — Parent Guide",
     description:
-      "After-school Quran classes for Gulf families: GST evening windows, online-only clarity, travel weeks, USD-to-AED/QAR budgeting, and how to request a trial.",
+      "After-school Quran classes for Gulf families: evening times in the UAE and Qatar, online-only clarity, travel weeks, USD-to-AED/QAR budgeting, and how to request a trial.",
     category: "Kids & Parenting",
     date: "2026-08-02",
     updatedAt: "2026-08-02",
@@ -2622,7 +2622,7 @@ export const blogPosts: BlogPost[] = [
       "gst online quran classes",
     ],
     excerpt:
-      "A UAE & Qatar parent guide to after-school online Quran — GST evenings, no campus confusion, travel weeks, and honest USD budgeting.",
+      "A UAE & Qatar parent guide to after-school online Quran: evening times, no campus confusion, travel weeks, and honest USD budgeting.",
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {
