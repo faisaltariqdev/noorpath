@@ -102,6 +102,8 @@ const COMMERCIAL_BLOG_SLUGS = new Set([
   "is-online-quran-learning-as-effective-as-in-person",
   "difference-between-hifz-and-tajweed-classes",
   "finish-quran-in-ramadan-30-day-plan",
+  "ramadan-activities-for-kids",
+  "how-to-prepare-for-ramadan",
   "how-long-does-noorani-qaida-take",
   "parents-dont-speak-arabic-child-learn-quran",
   "child-wont-sit-for-quran-class",

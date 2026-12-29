@@ -704,6 +704,8 @@ export const BLOG_CLUSTERS = [
       { slug: "quran-memorization-retention-research", label: "Quran memorization retention research review" },
       { slug: "how-to-memorize-juz-amma", label: "How to memorize Juz Amma" },
       { slug: "finish-quran-in-ramadan-30-day-plan", label: "Finishing Quran reading in Ramadan (plan)" },
+      { slug: "how-to-prepare-for-ramadan", label: "How to prepare for Ramadan: 4-week plan for adults" },
+      { slug: "ramadan-activities-for-kids", label: "Ramadan activities for kids by age, with a 30-day calendar" },
     ],
   },
   {

@@ -54,6 +54,7 @@ import { geoCommercialBlogContent } from "./blogContentGeoCommercial";
 import { brandingVisibilityBlogContent } from "./blogContentBranding";
 import { earningPillarBlogContent } from "./blogContentEarningPillars";
 import { guestPostBlogContent } from "./blogContentGuestPosts";
+import { ramadanBlogContent } from "./blogContentRamadan";
 
 const rawBlogContent: Record<string, { style: string; content: string }> = {
   ...highTrafficBlogContent,
@@ -80,6 +81,7 @@ const rawBlogContent: Record<string, { style: string; content: string }> = {
   ...brandingVisibilityBlogContent,
   ...earningPillarBlogContent,
   ...guestPostBlogContent,
+  ...ramadanBlogContent,
   "allahu-akbar-meaning-in-english": {
     style: ISLAMIC_STYLE,
     content: `<div class="answer-box">

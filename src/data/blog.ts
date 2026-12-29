@@ -1295,6 +1295,48 @@ export const blogPosts: BlogPost[] = [
     author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
   },
   {
+    slug: "ramadan-activities-for-kids",
+    title: "Ramadan Activities for Kids at Home: Ideas by Age",
+    description:
+      "Easy Ramadan activities for kids aged 3 to 12 and teens: crafts, a charity jar, a moon diary, five minutes of Quran and a 30-day Ramadan calendar to copy.",
+    category: "Ramadan",
+    date: "2026-12-29",
+    updatedAt: "2026-12-29",
+    readTime: "7 min",
+    keywords: [
+      "ramadan activities for kids",
+      "ramadan for kids",
+      "ramadan calendar for kids",
+      "ramadan crafts for kids",
+      "what is ramadan for kids",
+      "ramadan kids activities",
+    ],
+    excerpt:
+      "Ten easy activities, ideas by age and a 30-day calendar to copy. Most take less than twenty minutes.",
+    author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
+  },
+  {
+    slug: "how-to-prepare-for-ramadan",
+    title: "How to Prepare for Ramadan 2027: A 4-Week Plan",
+    description:
+      "How to prepare for Ramadan 2027 in four weeks: Quran goals by reading level, a daily routine for working adults, a simple planner, meals and sleep.",
+    category: "Ramadan",
+    date: "2026-12-29",
+    updatedAt: "2026-12-29",
+    readTime: "7 min",
+    keywords: [
+      "how to prepare for ramadan",
+      "preparing for ramadan",
+      "preparation for ramadan",
+      "ramadan goals",
+      "ramadan planner",
+      "ramadan daily routine",
+    ],
+    excerpt:
+      "A four-week plan for adults: choose a Quran goal you can keep, set a daily routine and prepare meals and sleep before the month begins.",
+    author: AUTHOR, authorTitle: AUTHOR_TITLE, authorSlug: AUTHOR_SLUG,
+  },
+  {
     slug: "finish-quran-in-ramadan-30-day-plan",
     title: "How to Finish the Quran in Ramadan 2027: 30-Day Plan",
     description:
