@@ -40,6 +40,63 @@
       960
     ]
   },
+  "/marketing/home-faq.png": {
+    "webp": "/marketing/home-faq.webp",
+    "width": 960,
+    "widths": [
+      640
+    ]
+  },
+  "/marketing/home-live-class.png": {
+    "webp": "/marketing/home-live-class.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/home-qaida-bubble-pop.png": {
+    "webp": "/marketing/home-qaida-bubble-pop.webp",
+    "width": 960,
+    "widths": [
+      640
+    ]
+  },
+  "/marketing/home-qaida-games.png": {
+    "webp": "/marketing/home-qaida-games.webp",
+    "width": 960,
+    "widths": [
+      640
+    ]
+  },
+  "/marketing/home-qaida-letters.png": {
+    "webp": "/marketing/home-qaida-letters.webp",
+    "width": 960,
+    "widths": [
+      640
+    ]
+  },
+  "/marketing/home-step-choose-time.png": {
+    "webp": "/marketing/home-step-choose-time.webp",
+    "width": 960,
+    "widths": [
+      640
+    ]
+  },
+  "/marketing/home-step-live-lesson.png": {
+    "webp": "/marketing/home-step-live-lesson.webp",
+    "width": 960,
+    "widths": [
+      640
+    ]
+  },
+  "/marketing/home-step-practise.png": {
+    "webp": "/marketing/home-step-practise.webp",
+    "width": 960,
+    "widths": [
+      640
+    ]
+  },
   "/marketing/kids-hifz-memorisation.jpg": {
     "webp": "/marketing/kids-hifz-memorisation.webp",
     "width": 1200,

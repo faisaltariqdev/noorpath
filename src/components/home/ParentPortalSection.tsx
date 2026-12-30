@@ -3,7 +3,6 @@ import Link from "next/link";
 import {
   BookOpenCheck,
   ClipboardList,
-  Globe2,
   Smartphone,
   Sparkles,
   TrendingUp,
@@ -15,22 +14,22 @@ const highlights = [
   {
     icon: TrendingUp,
     title: "Daily progress",
-    desc: "See lessons completed, attendance, and how each child is advancing — day by day.",
+    desc: "See which lessons are done.",
   },
   {
     icon: BookOpenCheck,
     title: "Homework & quizzes",
-    desc: "Check assigned homework, quiz practice, and what needs attention before the next class.",
+    desc: "Check what is due before the next class.",
   },
   {
     icon: ClipboardList,
     title: "Reports & attendance",
-    desc: "View class history, tutor updates, and attendance in one Family Hub.",
+    desc: "See class history and tutor updates.",
   },
   {
     icon: Smartphone,
     title: "Works on mobile",
-    desc: "Open the portal on phone or tablet anytime — stay connected on the go.",
+    desc: "Open it on your phone or tablet.",
   },
 ] as const;
 
@@ -60,29 +59,10 @@ export default function ParentPortalSection() {
               <em className="accent">Quran Journey</em>
             </h2>
             <p className="section-desc" style={{ marginBottom: 18 }}>
-              Every NoorPath family gets access to our secure{" "}
-              <strong style={{ color: "var(--charcoal)" }}>Parent Portal</strong> —
-              so you can follow homework, daily progress, quizzes, attendance, and
-              tutor updates for all your children in one place. Built for busy
-              parents, and easy to use on mobile.
+              Every enrolled family gets a secure{" "}
+              <strong style={{ color: "var(--charcoal)" }}>Parent Portal</strong> for
+              all their children, on phone or computer.
             </p>
-            <p
-              style={{
-                display: "flex",
-                alignItems: "flex-start",
-                gap: 10,
-                color: "var(--emerald)",
-                fontWeight: 700,
-                fontSize: ".95rem",
-                marginBottom: 28,
-                lineHeight: 1.55,
-              }}
-            >
-              <Globe2 size={20} style={{ flexShrink: 0, marginTop: 2 }} aria-hidden />
-              Trusted by Muslim families worldwide — a leading online Quran academy
-              for clear, connected learning.
-            </p>
-
             <ul
               style={{
                 listStyle: "none",
