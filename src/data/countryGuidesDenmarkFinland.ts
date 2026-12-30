@@ -1,5 +1,6 @@
 import type { CountryGuideContent } from "@/data/countryGuideTypes";
 
+/** Owner confirmed on 30 Dec 2026: NoorPath already has students in Denmark and Finland, taught in English. */
 /** School facts here come from the official pages listed in countryLocalFacts.ts. */
 export const countryGuidesDenmarkFinland: Record<string, CountryGuideContent> = {
   "online-quran-classes-denmark": {
@@ -7,8 +8,22 @@ export const countryGuidesDenmarkFinland: Record<string, CountryGuideContent> = 
     title: "Fitting Quran lessons around school and SFO in Denmark",
     description:
       "How families in Denmark can plan Quran lessons around the Folkeskole, after-school care and holiday weeks, and what to check before choosing a tutor.",
-    reviewedDate: "22 December 2026",
+    reviewedDate: "30 December 2026",
     sections: [
+      {
+        id: "denmark-language",
+        heading: "What language are the lessons in?",
+        directAnswer:
+          "NoorPath already teaches students in Denmark, and their lessons are in English. You can also ask for a tutor who explains in Urdu or Arabic.",
+        paragraphs: [
+          "The Quran itself is always read in Arabic. English is used to explain a letter, a rule or a mistake. We do not have lessons in Danish.",
+          "If your child is new to English, sit beside them in the first lessons. You can repeat a short instruction in Danish. Most Qaida work is listening and repeating, so a young child does not need long explanations.",
+        ],
+        relatedLinks: [
+          { href: "/online-quran-classes-in-urdu", label: "Quran classes in Urdu" },
+          { href: "/our-tutors", label: "How we match tutors" },
+        ],
+      },
       {
         id: "denmark-sfo",
         heading: "When does a Quran lesson fit if your child goes to SFO?",
@@ -53,6 +68,38 @@ export const countryGuidesDenmarkFinland: Record<string, CountryGuideContent> = 
         ],
       },
       {
+        id: "denmark-mosque-or-online",
+        heading: "Online lesson or mosque class in Denmark?",
+        directAnswer:
+          "A mosque class gives your child friends and a link with the community. An online lesson gives your child a teacher who listens to one reader for the whole lesson. You can use both.",
+        paragraphs: [
+          "If your child goes to the mosque on Saturday, choose a weekday for the online lesson. Two different days give more practice than two classes on one day. Tell the tutor which book and page the mosque uses.",
+        ],
+        table: {
+          headers: ["What matters", "Online one-to-one", "Local mosque class"],
+          rows: [
+            ["Reading time", "The whole lesson", "Shared with the class"],
+            ["After SFO", "No extra journey", "One more trip on a full day"],
+            ["Friends", "Limited", "A real strength"],
+            ["Outside the big cities", "Works with a steady connection", "May be far away"],
+            ["Lesson language", "English, Urdu or Arabic", "Ask the mosque"],
+          ],
+        },
+      },
+      {
+        id: "denmark-payment",
+        heading: "How do you pay from Denmark?",
+        directAnswer:
+          "Plans are charged in US dollars. Your bank changes the amount into kroner and may add a fee.",
+        paragraphs: [
+          "You see the plans before you decide, and brothers and sisters get a discount. You can cancel with 7 days' notice. The free trial lessons do not need a card.",
+        ],
+        relatedLinks: [
+          { href: "/pricing", label: "Current plans" },
+          { href: "/refund-policy", label: "Refund policy" },
+        ],
+      },
+      {
         id: "denmark-check",
         heading: "What should Danish families check in the trial?",
         paragraphs: [
@@ -77,8 +124,22 @@ export const countryGuidesDenmarkFinland: Record<string, CountryGuideContent> = 
     title: "Quran lessons alongside school in Finland",
     description:
       "What Finnish schools offer in religious education, how a Quran reading lesson fits beside it, and how to plan around morning and afternoon activities.",
-    reviewedDate: "22 December 2026",
+    reviewedDate: "30 December 2026",
     sections: [
+      {
+        id: "finland-language",
+        heading: "What language are the lessons in?",
+        directAnswer:
+          "NoorPath already teaches students in Finland, and their lessons are in English. You can also ask for a tutor who explains in Urdu or Arabic.",
+        paragraphs: [
+          "The Quran itself is always read in Arabic. English is used to explain a letter, a rule or a mistake. We do not have lessons in Finnish or Swedish.",
+          "If your child is new to English, sit beside them in the first lessons. You can repeat a short instruction in Finnish or Swedish. Most Qaida work is listening and repeating, so a young child does not need long explanations.",
+        ],
+        relatedLinks: [
+          { href: "/online-quran-classes-in-urdu", label: "Quran classes in Urdu" },
+          { href: "/our-tutors", label: "How we match tutors" },
+        ],
+      },
       {
         id: "finland-own-religion",
         heading: "My child studies Islam at school. Do they still need Quran lessons?",
@@ -119,6 +180,39 @@ export const countryGuidesDenmarkFinland: Record<string, CountryGuideContent> = 
         paragraphs: [
           "In winter, Maghrib falls in the afternoon and can land in the middle of a lesson. In summer it is very late, so evening lessons end long before it. Tell the tutor which prayer you want to keep free.",
           "If your family travels in the long summer holiday, ask about moving lessons before you leave. Even five minutes of daily reading helps a child keep what they have learned.",
+        ],
+      },
+      {
+        id: "finland-mosque-or-online",
+        heading: "Online lesson or mosque class in Finland?",
+        directAnswer:
+          "If there is a class you can reach every week, your child will meet other Muslim children there. If there is no class nearby, an online lesson can be the main routine.",
+        paragraphs: [
+          "Children need friends as well as lessons. If you live far from a mosque, plan visits to other Muslim families during the year.",
+          "Families who have both can use the online lesson for extra reading aloud. Tell the tutor which book the mosque uses.",
+        ],
+        table: {
+          headers: ["What matters", "Online one-to-one", "Local mosque class"],
+          rows: [
+            ["Reading time", "One learner for the whole lesson", "Shared with the class"],
+            ["Winter journeys", "None", "Depends on distance and weather"],
+            ["Friends and community", "Limited", "A real strength"],
+            ["Small towns", "Works with a steady connection", "There may be no class"],
+            ["Lesson time", "You choose, and we confirm the tutor", "Set by the class"],
+          ],
+        },
+      },
+      {
+        id: "finland-payment",
+        heading: "How do you pay from Finland?",
+        directAnswer:
+          "Plans are charged in US dollars. Your bank changes the amount into euros and may add a fee.",
+        paragraphs: [
+          "You see the plans before you decide, and brothers and sisters get a discount. You can cancel with 7 days' notice. The free trial lessons do not need a card.",
+        ],
+        relatedLinks: [
+          { href: "/pricing", label: "Current plans" },
+          { href: "/refund-policy", label: "Refund policy" },
         ],
       },
       {

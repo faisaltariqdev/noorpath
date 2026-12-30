@@ -1,6 +1,7 @@
 export interface CountryGuideTable {
-  headers: [string, string];
-  rows: Array<[string, string]>;
+  /** First column is the row label. */
+  headers: string[];
+  rows: string[][];
 }
 
 export interface CountryGuideSection {

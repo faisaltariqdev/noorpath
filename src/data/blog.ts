@@ -1322,7 +1322,7 @@ export const blogPosts: BlogPost[] = [
       "How to prepare for Ramadan 2027 in four weeks: Quran goals by reading level, a daily routine for working adults, a simple planner, meals and sleep.",
     category: "Ramadan",
     date: "2026-12-29",
-    updatedAt: "2026-12-29",
+    updatedAt: "2026-12-30",
     readTime: "7 min",
     keywords: [
       "how to prepare for ramadan",

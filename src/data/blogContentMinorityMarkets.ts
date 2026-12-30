@@ -73,7 +73,7 @@ export const minorityMarketsBlogContent: Record<string, { style: string; content
           <p>After-school weekday slots often compete with extracurricular activities such as football training, swimming, and homework. In winter, late afternoons get dark early across Scandinavia and Finland. A weekend morning lesson (09:00–12:00 CET/EET) feels calmer and more focused for children. Pair it with two or three 10-minute weekday echoes on the interactive portal so the gap between live sessions stays short.</p>
 
           <h2 id="cities">Nordic country & city starting points</h2>
-          <p>See lesson times for your country or city: <a href="/locations/online-quran-classes-denmark">Online Quran Classes Denmark</a>, <a href="/locations/online-quran-classes-finland">Online Quran Classes Finland</a>, <a href="/locations/online-quran-classes-denmark">Copenhagen</a>, <a href="/online-quran-classes/oslo">Oslo</a>, and <a href="/online-quran-classes/helsinki">Helsinki</a>. All lessons are online.</p>
+          <p>See lesson times for your country or city: <a href="/locations/online-quran-classes-denmark">Online Quran Classes Denmark</a>, <a href="/locations/online-quran-classes-finland">Online Quran Classes Finland</a>, <a href="/locations/online-quran-classes-denmark">Copenhagen</a>, <a href="/online-quran-classes/oslo">Oslo</a>, and <a href="/locations/online-quran-classes-finland">Helsinki</a>. All lessons are online.</p>
 
           <h2 id="female">Female tutor requests</h2>
           <p>Parents can state a female tutor preference when booking — particularly popular for daughters, young children, and adult sisters across Denmark and Finland. For how matching works, see <a href="/female-quran-teacher-online">female Quran teacher online</a>.</p>

@@ -171,6 +171,17 @@ export const ramadanBlogContent: Record<string, { style: string; content: string
           </ol>
           <p>Line three is useful if you have a teacher. Bring the list to your next lesson and read those words aloud.</p>
 
+          <h2 id="nordic">Ramadan 2027 in Denmark and Finland</h2>
+          <p>In the north, this Ramadan falls in short winter days. The sun sets a little later each evening, so the family plan changes during the month.</p>
+          <table class="np-table">
+            <tr><th>City</th><th>Sunset, 8 February</th><th>Sunset, 9 March</th></tr>
+            <tr><td>Copenhagen</td><td>about 5:00 pm</td><td>about 6:00 pm</td></tr>
+            <tr><td>Helsinki</td><td>about 4:50 pm</td><td>about 6:05 pm</td></tr>
+          </table>
+          <p>At the start of the month, sunset comes soon after school. Keep that hour free for the family. A short Quran lesson can fit after the meal, or on Saturday or Sunday morning.</p>
+          <p>By March the meal is about an hour later. Look at the lesson time again in the third week, before a child becomes too tired for it.</p>
+          <p>These times are only for planning, and come from timeanddate.com for <a href="https://www.timeanddate.com/sun/denmark/copenhagen?month=2&amp;year=2027" rel="noopener">Copenhagen</a> and <a href="https://www.timeanddate.com/sun/finland/helsinki?month=2&amp;year=2027" rel="noopener">Helsinki</a>. Use your local mosque's timetable for prayer and fasting. You can also read how our lessons work in <a href="/locations/online-quran-classes-denmark">Denmark</a> and <a href="/locations/online-quran-classes-finland">Finland</a>.</p>
+
           <h2 id="food">Food and sleep without stress</h2>
           <ul>
             <li>Choose five simple dinners and repeat them.</li>

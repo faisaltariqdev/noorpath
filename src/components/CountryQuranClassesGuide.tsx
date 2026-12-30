@@ -222,8 +222,8 @@ export default function CountryQuranClassesGuide({
                   </tr>
                 </thead>
                 <tbody>
-                  {section.table.rows.map(([label, detail]) => (
-                    <tr key={`${label}-${detail}`}>
+                  {section.table.rows.map(([label, ...details]) => (
+                    <tr key={`${label}-${details.join("-")}`}>
                       <th
                         scope="row"
                         style={{
@@ -237,17 +237,20 @@ export default function CountryQuranClassesGuide({
                       >
                         {label}
                       </th>
-                      <td
-                        style={{
-                          borderBottom: "1px solid var(--border)",
-                          color: "var(--muted)",
-                          lineHeight: 1.65,
-                          padding: "11px 12px",
-                          verticalAlign: "top",
-                        }}
-                      >
-                        {detail}
-                      </td>
+                      {details.map((detail, index) => (
+                        <td
+                          key={`${label}-${section.table!.headers[index + 1]}`}
+                          style={{
+                            borderBottom: "1px solid var(--border)",
+                            color: "var(--muted)",
+                            lineHeight: 1.65,
+                            padding: "11px 12px",
+                            verticalAlign: "top",
+                          }}
+                        >
+                          {detail}
+                        </td>
+                      ))}
                     </tr>
                   ))}
                 </tbody>
