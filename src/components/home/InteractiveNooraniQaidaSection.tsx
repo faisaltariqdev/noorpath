@@ -1,8 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Gamepad2, Headphones, Mic, PenLine } from "lucide-react";
+import { ChevronDown, Gamepad2, Headphones, Mic, PenLine, Play } from "lucide-react";
 import { NOORANI_QAIDA_LIVE_PREVIEW_URL } from "@/lib/nooraniQaidaPlatform";
 import { serializeJsonLd } from "@/lib/jsonLd";
+import kit from "@/components/country/CountryKit.module.css";
+import css from "./Home.module.css";
 import LazyPreviewVideo from "./LazyPreviewVideo";
 
 const BASE = "https://www.noorpath.online";
@@ -103,102 +105,37 @@ const jsonLd = {
 
 export default function InteractiveNooraniQaidaSection() {
   return (
-    <article
-      id={SECTION_ID}
-      className="home-qaida-section"
-      aria-labelledby="interactive-qaida-heading"
-    >
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }}
-      />
-
-      <section
-        className="home-qaida-panel"
-        aria-label="Interactive Noorani Qaida overview"
-      >
-        <div className="max-w-[1200px] mx-auto px-4">
-          <div className="home-qaida-hero">
-            <div>
-              <span className="section-eyebrow">Ages 3–12</span>
-              <h2 id="interactive-qaida-heading" className="section-title">
-                Interactive <em className="accent">Noorani Qaida</em> for Kids
-              </h2>
-              <p className="home-qaida-lead">
-                Learn the Arabic alphabet with sound, tracing and games.
-              </p>
-
-              <ul className="home-qaida-skills" aria-label="How children practise each letter">
-                {skills.map(({ icon: Icon, label }) => (
-                  <li key={label}>
-                    <Icon size={24} aria-hidden="true" />
-                    {label}
-                  </li>
-                ))}
-              </ul>
-
-              <div className="home-qaida-cta-row">
-                <Link href="/noorani-qaida/games" className="btn-primary-np">
-                  <Gamepad2 size={16} aria-hidden="true" /> Play Free Qaida Games
-                </Link>
-                <Link href="/noorani-qaida" className="btn-outline-np">
-                  Explore Interactive Noorani Qaida
-                </Link>
-              </div>
-              <p className="home-qaida-disclaimer">Free, no account needed. Live lessons start from age 4.</p>
+    <article id={SECTION_ID} className={`${css.sec} ${css.dark} ${css.qaida}`} aria-labelledby="interactive-qaida-heading">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }} />
+      <div className={kit.wrap}>
+        <div className={css.qaidaTop}>
+          <div>
+            <h2 id="interactive-qaida-heading">Interactive Noorani Qaida for Kids</h2>
+            <p>Learn the Arabic alphabet with sound, tracing and games. Ages 3–12.</p>
+            <ol className={css.skills} aria-label="How children practise each letter">
+              {skills.map(({ icon: Icon, label }) => <li key={label}><Icon size={26} strokeWidth={1.7} aria-hidden="true" />{label}</li>)}
+            </ol>
+            <div className={css.heroActions}>
+              <Link href="/noorani-qaida/games" className={css.gold}>Play Free Qaida Games</Link>
+              <Link href="/noorani-qaida" className={css.outline}>Explore Interactive Noorani Qaida</Link>
             </div>
-
-            <figure className="qaida-screenshot qaida-screenshot--video">
-              <a
-                href={NOORANI_QAIDA_LIVE_PREVIEW_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="qaida-video-link"
-                aria-label="Try the interactive Alif lesson (opens in a new tab)"
-              >
-                <LazyPreviewVideo
-                  src="/marketing/noorani-qaida/noorani-qaida-platform-preview.mp4"
-                  poster="/marketing/noorani-qaida/alif-pronunciation-tracing-lesson.png"
-                  className="qaida-preview-video"
-                />
-                <span className="qaida-video-play-hint" aria-hidden="true">
-                  <span className="qaida-video-play-icon">▶</span>
-                  Try the live lesson
-                </span>
-              </a>
-            </figure>
+            <p className={css.small}>Free, no account needed. Live lessons start from age 4.</p>
           </div>
-
-          <ul className="home-qaida-screens" aria-label="Screens from the interactive Noorani Qaida" tabIndex={0}>
-            {screens.map((screen) => (
-              <li key={screen.src}>
-                <figure className="qaida-screenshot">
-                  <Image
-                    src={screen.src}
-                    alt={screen.alt}
-                    width={960}
-                    height={480}
-                    sizes="(max-width: 768px) 82vw, 380px"
-                    loading="lazy"
-                  />
-                  <figcaption>{screen.caption}</figcaption>
-                </figure>
-              </li>
-            ))}
-          </ul>
-
-          <details className="home-qaida-more home-qaida-guides">
-            <summary>More practice and guides for parents</summary>
-            <ul>
-              {guides.map(([href, label]) => (
-                <li key={href}>
-                  <Link href={href}>{label}</Link>
-                </li>
-              ))}
-            </ul>
-          </details>
+          <a href={NOORANI_QAIDA_LIVE_PREVIEW_URL} target="_blank" rel="noopener noreferrer" className={css.film} aria-label="Try the interactive Alif lesson (opens in a new tab)">
+            <LazyPreviewVideo src="/marketing/noorani-qaida/noorani-qaida-platform-preview.mp4" poster="/marketing/noorani-qaida/alif-pronunciation-tracing-lesson.png" />
+            <span aria-hidden="true"><Play size={16} fill="currentColor" /> Try the live lesson</span>
+          </a>
         </div>
-      </section>
+        <ul className={css.screens} aria-label="Screens from the interactive Noorani Qaida" tabIndex={0}>
+          {screens.map((x) => (
+            <li key={x.src}><figure><Image src={x.src} alt={x.alt} width={960} height={480} sizes="(max-width: 760px) 82vw, 33vw" loading="lazy" /><figcaption>{x.caption}</figcaption></figure></li>
+          ))}
+        </ul>
+        <details className={kit.more}>
+          <summary>More practice and guides for parents<ChevronDown size={18} aria-hidden="true" /></summary>
+          <ul className={css.guides}>{guides.map(([href, label]) => <li key={href}><Link href={href}>{label}</Link></li>)}</ul>
+        </details>
+      </div>
     </article>
   );
 }

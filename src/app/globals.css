@@ -813,10 +813,14 @@ footer.site-footer {
   }
 }
 
-@media (min-width: 769px) {
-  body.has-location-conversion-bar {
-    padding-bottom: 120px;
+@media (min-width: 769px) and (max-width: 1599px) {
+  /* Room for the floating buttons, inside the dark footer so no white strip shows below it. */
+  body.has-location-conversion-bar footer.site-footer {
+    padding-bottom: 148px;
   }
+}
+
+@media (min-width: 769px) {
 
   body.has-location-conversion-bar .whatsapp-float {
     display: none !important;
@@ -1597,80 +1601,6 @@ pre { max-width: 100%; }
   .qaida-cta-actions a { justify-content: center; }
 }
 
-/* Homepage — Interactive Noorani Qaida SEO section */
-.home-qaida-section { background: linear-gradient(180deg, #f1fbf6, #fff); scroll-margin-top: 20px; }
-.home-qaida-panel { padding: 72px 0 36px; }
-.home-qaida-more {
-  border-top: 1px solid rgba(10,110,79,.14); margin: .85rem 0 1.1rem; padding-top: .8rem;
-}
-.home-qaida-more summary {
-  align-items: center; color: var(--emerald); cursor: pointer; display: flex; font-size: .84rem;
-  font-weight: 750; gap: .5rem; list-style: none;
-}
-.home-qaida-more summary::-webkit-details-marker { display: none; }
-.home-qaida-more summary::before {
-  align-items: center; background: rgba(10,110,79,.1); border-radius: 50%; content: "+";
-  display: inline-flex; flex: 0 0 22px; height: 22px; justify-content: center;
-}
-.home-qaida-more[open] summary::before { content: "−"; }
-.home-qaida-more[open] summary { margin-bottom: .85rem; }
-.home-qaida-more p:last-child { margin-bottom: 0; }
-.home-qaida-cta-row { display: flex; flex-wrap: wrap; gap: .65rem; margin-bottom: .85rem; }
-.home-qaida-cta-row > a { align-items: center; display: inline-flex; gap: .4rem; justify-content: center; }
-.home-qaida-disclaimer { color: var(--muted); font-size: .76rem; line-height: 1.65; margin: 0; }
-.home-qaida-disclaimer a { color: var(--emerald); font-weight: 650; }
-/* Homepage: illustrated steps, Qaida screens, short FAQ and comparison */
-.home-steps, .home-qaida-screens { display: grid; gap: 1.5rem; list-style: none; margin: 0; padding: 0; }
-.home-steps img { border-radius: 20px; display: block; height: auto; width: 100%; }
-.home-steps h3 { align-items: center; color: var(--charcoal); display: flex; font-size: 1.15rem; font-weight: 700; gap: .6rem; margin: 1rem 0 .4rem; }
-.home-steps h3 span { align-items: center; background: var(--emerald); border-radius: 50%; color: #fff; display: inline-flex; flex: 0 0 30px; font-size: .9rem; height: 30px; justify-content: center; }
-.home-steps p { color: var(--slate); font-size: .95rem; line-height: 1.65; margin: 0; }
-.home-qaida-screens { margin-top: 2rem; }
-.home-qaida-screens .qaida-screenshot { height: 100%; }
-.home-qaida-screens .qaida-screenshot img { aspect-ratio: 2 / 1; object-fit: cover; }
-.home-qaida-hero { align-items: center; display: grid; gap: 1.75rem; }
-.home-qaida-lead { color: var(--slate); font-size: 1.1rem; line-height: 1.6; margin: 0 0 1.25rem; }
-.home-qaida-skills { display: grid; gap: .6rem; grid-template-columns: repeat(4, 1fr); list-style: none; margin: 0 0 1.5rem; padding: 0; }
-.home-qaida-skills li { align-items: center; background: #fff; border: 1px solid var(--border); border-radius: 16px; color: var(--charcoal); display: flex; flex-direction: column; font-size: .88rem; font-weight: 700; gap: .45rem; padding: .85rem .3rem; text-align: center; }
-.home-qaida-skills svg { color: var(--emerald); }
-.home-qaida-guides { border-top: 0; margin: 1.5rem 0 0; text-align: center; }
-.home-qaida-guides summary { font-size: .92rem; justify-content: center; min-height: 44px; }
-.home-qaida-guides ul { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center; list-style: none; margin: 0; padding: 0; }
-.home-qaida-guides li a { background: #fff; border: 1px solid var(--border); border-radius: 999px; color: var(--emerald); display: inline-block; font-size: .88rem; font-weight: 650; padding: .6rem 1rem; text-decoration: none; }
-.home-qaida-screens .qaida-screenshot figcaption { color: var(--charcoal); font-size: .9rem; font-weight: 700; text-align: center; }
-.home-faq { display: grid; gap: 1.75rem; }
-.home-faq-intro img { border-radius: 20px; display: block; height: auto; width: 100%; }
-.home-faq-intro > p { color: var(--slate); font-size: 1rem; line-height: 1.6; margin: 1.1rem 0 .8rem; }
-.home-faq-actions { display: flex; flex-wrap: wrap; gap: .65rem; }
-.home-faq-list { display: grid; gap: .7rem; }
-.home-faq-list details { background: #fff; border: 1px solid var(--border); border-radius: 16px; overflow: hidden; }
-.home-faq-list details[open] { border-color: var(--emerald); box-shadow: 0 14px 34px -22px rgba(6,78,59,.55); }
-.home-faq-list summary { align-items: center; display: flex; gap: 1rem; justify-content: space-between; min-height: 60px; padding: .9rem 1.15rem; }
-.home-faq-list summary:hover h3, .home-faq-list details[open] summary h3 { color: var(--emerald); }
-.home-faq-list summary:focus-visible { outline: 3px solid var(--gold); outline-offset: -3px; }
-.home-faq-list summary h3 { color: var(--charcoal); font-family: inherit; font-size: 1.02rem; font-weight: 700; line-height: 1.4; margin: 0; }
-.home-faq-list summary svg { background: rgba(10,110,79,.1); border-radius: 50%; box-sizing: content-box; color: var(--emerald); flex: 0 0 auto; padding: 6px; transition: transform .2s; }
-.home-faq-list details[open] summary svg { background: var(--emerald); color: #fff; transform: rotate(180deg); }
-.home-faq-list details p { color: var(--slate); font-size: .96rem; line-height: 1.7; margin: 0; overflow-wrap: anywhere; padding: 0 1.15rem 1.15rem; }
-@media (min-width: 1024px) {
-  .home-faq { align-items: start; gap: 3.5rem; grid-template-columns: 5fr 7fr; }
-  .home-faq-intro { position: sticky; top: 100px; }
-}
-@media (prefers-reduced-motion: reduce) { .home-faq-list summary svg { transition: none; } }
-.home-compare { border-collapse: collapse; margin-top: 1.5rem; table-layout: fixed; width: 100%; }
-.home-compare th, .home-compare td { border-bottom: 1px solid var(--border); color: var(--slate); font-size: .92rem; line-height: 1.45; overflow-wrap: break-word; padding: .85rem .7rem; text-align: left; vertical-align: top; }
-.home-compare th { color: var(--charcoal); font-weight: 700; }
-.home-compare tr > :last-child { background: #effaf5; color: #064e3b; font-weight: 650; }
-@media (max-width: 767px) {
-  .home-qaida-screens { gap: .9rem; grid-auto-columns: 82%; grid-auto-flow: column; overflow-x: auto; padding-bottom: .75rem; scroll-snap-type: x mandatory; }
-  .home-qaida-screens li { scroll-snap-align: start; }
-}
-@media (min-width: 768px) {
-  .home-steps, .home-qaida-screens { grid-template-columns: repeat(3, 1fr); }
-}
-@media (min-width: 1024px) {
-  .home-qaida-hero { gap: 3rem; grid-template-columns: 5fr 7fr; }
-}
 /* Qaida video preview */
 .qaida-screenshot--video { margin: 0; }
 .qaida-video-link {
@@ -1738,8 +1668,6 @@ pre { max-width: 100%; }
 @media (min-width: 768px) {
 }
 @media (max-width: 767px) {
-  .home-qaida-panel { padding: 48px 0 28px; }
-  .home-qaida-cta-row a { flex: 1 1 100%; justify-content: center; text-align: center; }
 }
 
 /* ── Noorani Qaida interactive practice / games ── */
@@ -2046,14 +1974,6 @@ pre { max-width: 100%; }
   display: flex;
   align-items: center;
   gap: 14px;
-}
-
-/* Home: let the browser skip layout and paint for below-the-fold sections until they are
-   scrolled near. No visual change; cuts main-thread work on mobile (Lighthouse LCP render delay).
-   #courses is left out: an estimated height above the Qaida section made the header link miss it. */
-.home-cv > section:nth-of-type(n + 4) {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 900px;
 }
 
 /* ══════════════════════════════════════════════════════════════

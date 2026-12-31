@@ -3,49 +3,7 @@ import Link from "next/link";
 import { Check, X, Sparkles, Clock, ShieldCheck, HeartHandshake, Car, Users, Calendar } from "lucide-react";
 import { TRIAL } from "@/lib/academyFacts";
 
-/** Short version for the home page. The class and pricing pages keep the full table. */
-const compactRows = [
-  { metric: "Attention", local: "Shared with the class", online: "One tutor, one learner" },
-  { metric: "Travel", local: "To class and back", online: "None, learn at home" },
-  { metric: "Lesson times", local: "Set for the whole group", online: "Set around your family" },
-  { metric: "Female tutor", local: "Depends on the class", online: "On request" },
-  { metric: "Meeting friends", local: "Yes, in person", online: "No, lessons are private" },
-];
-
-export default function MadrasahVsOnlineComparison({ compact = false }: { compact?: boolean }) {
-  if (compact) {
-    return (
-      <section className="madrasah-vs-online-section" aria-labelledby="comparison-heading">
-        <div className="max-w-[820px] mx-auto px-4">
-          <h2 id="comparison-heading" className="section-title" style={{ textAlign: "center" }}>
-            Local Mosque Madrasah vs. <em className="accent">NoorPath 1-on-1 Online</em>
-          </h2>
-          <table className="home-compare">
-            <thead>
-              <tr>
-                <td />
-                <th scope="col">Mosque or madrasah</th>
-                <th scope="col">NoorPath online</th>
-              </tr>
-            </thead>
-            <tbody>
-              {compactRows.map((row) => (
-                <tr key={row.metric}>
-                  <th scope="row">{row.metric}</th>
-                  <td>{row.local}</td>
-                  <td>{row.online}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-          <p style={{ textAlign: "center", color: "var(--muted)", fontSize: ".9rem", marginTop: 16 }}>
-            <Link href="/online-quran-classes" style={{ color: "var(--emerald)", fontWeight: 700 }}>See the full comparison</Link>
-          </p>
-        </div>
-      </section>
-    );
-  }
-
+export default function MadrasahVsOnlineComparison() {
   const comparisonRows = [
     {
       metric: "1-on-1 Dedicated Attention",
