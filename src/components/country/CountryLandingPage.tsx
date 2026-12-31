@@ -28,6 +28,37 @@ import { getCountryMarket, isSharedCountryFaq, type CountryContent } from "@/dat
 import { getLocation } from "@/data/locations";
 import { getCitiesByCountrySlug, isCityIndexable } from "@/data/cities";
 import { trustpilotReviews } from "@/data/trustpilotReviews";
+import UkCountryPage from "@/components/country/UkCountryPage";
+import AustraliaCountryPage from "@/components/country/AustraliaCountryPage";
+import CanadaCountryPage from "@/components/country/CanadaCountryPage";
+import GermanyCountryPage from "@/components/country/GermanyCountryPage";
+import IrelandCountryPage from "@/components/country/IrelandCountryPage";
+import KuwaitCountryPage from "@/components/country/KuwaitCountryPage";
+import NetherlandsCountryPage from "@/components/country/NetherlandsCountryPage";
+import BangladeshCountryPage from "@/components/country/BangladeshCountryPage";
+import BelgiumCountryPage from "@/components/country/BelgiumCountryPage";
+import DenmarkCountryPage from "@/components/country/DenmarkCountryPage";
+import FinlandCountryPage from "@/components/country/FinlandCountryPage";
+import FranceCountryPage from "@/components/country/FranceCountryPage";
+import IndiaCountryPage from "@/components/country/IndiaCountryPage";
+import IndonesiaCountryPage from "@/components/country/IndonesiaCountryPage";
+import ItalyCountryPage from "@/components/country/ItalyCountryPage";
+import MalaysiaCountryPage from "@/components/country/MalaysiaCountryPage";
+import NigeriaCountryPage from "@/components/country/NigeriaCountryPage";
+import NorwayCountryPage from "@/components/country/NorwayCountryPage";
+import OmanCountryPage from "@/components/country/OmanCountryPage";
+import PakistanCountryPage from "@/components/country/PakistanCountryPage";
+import SingaporeCountryPage from "@/components/country/SingaporeCountryPage";
+import SouthAfricaCountryPage from "@/components/country/SouthAfricaCountryPage";
+import SpainCountryPage from "@/components/country/SpainCountryPage";
+import SwedenCountryPage from "@/components/country/SwedenCountryPage";
+import SwitzerlandCountryPage from "@/components/country/SwitzerlandCountryPage";
+import TurkeyCountryPage from "@/components/country/TurkeyCountryPage";
+import NewZealandCountryPage from "@/components/country/NewZealandCountryPage";
+import QatarCountryPage from "@/components/country/QatarCountryPage";
+import SaudiCountryPage from "@/components/country/SaudiCountryPage";
+import UaeCountryPage from "@/components/country/UaeCountryPage";
+import UsaCountryPage from "@/components/country/UsaCountryPage";
 
 const CTA_LABEL = `Start ${TRIAL.classes} Free Trial Sessions`;
 
@@ -307,12 +338,134 @@ export default async function CountryLandingPage({ slug }: { slug: string }) {
   // One zone (or one summer/winter pair) is already named in the intro; cards only help multi-zone countries.
   const showZoneCards = content.timeZones.length > 2;
 
-  return (
+  const structuredData = (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
+      <FaqJsonLd faqs={faqs.map((faq) => ({ q: faq.q, a: plainText(faq.a) }))} pageUrl={url} />
+    </>
+  );
+  const finalCta = (
+    <section
+      aria-labelledby="country-final-cta-heading"
+      style={{ background: "linear-gradient(135deg, var(--emerald-dk, #0a3d32), var(--emerald, #0d5c4a))" }}
+    >
+      <div className="max-w-[1100px] mx-auto px-4">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+          <div>
+            <h2 id="country-final-cta-heading" style={{ color: "#fff", fontSize: "clamp(1.6rem, 4vw, 2.2rem)", marginBottom: 12, lineHeight: 1.25 }}>
+              Book from {content.countryName}
+            </h2>
+            <p style={{ color: "rgba(255,255,255,.82)", lineHeight: 1.7, marginBottom: 20 }}>
+              {TRIAL_OFFER}, no card.
+            </p>
+            <WhatsAppLink
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: 10,
+                background: "#25D366",
+                color: "#0b3d2e",
+                padding: "13px 22px",
+                borderRadius: 12,
+                fontWeight: 800,
+                textDecoration: "none",
+              }}
+            >
+              <MessageCircle size={18} aria-hidden="true" /> Contact Us on WhatsApp
+            </WhatsAppLink>
+            {content.northAmericaLine && <NorthAmericaPhoneLine />}
+          </div>
+          <div style={{ background: "rgba(255,255,255,.07)", border: "1px solid rgba(255,255,255,.16)", borderRadius: 20, padding: "24px 22px" }}>
+            <h3 style={{ color: "#fff", fontSize: "1.2rem", textAlign: "center", marginBottom: 14 }}>{ctaLabel}</h3>
+            <CTAForm defaultCountry={content.formCountry} idPrefix="country-final-trial" formVariant="country-final" />
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+
+  if (slug === "online-quran-classes-uk" && plainGuide) {
+    return (
+      <>
+        {structuredData}
+        <UkCountryPage
+          content={content}
+          guide={plainGuide}
+          timezone={getLocation(slug)?.timezone ?? "UK time"}
+          ctaLabel={ctaLabel}
+          whatsappUrl={whatsappUrl}
+          courses={COURSES.slice(0, 4)}
+          cityLinks={allCityLinks}
+          facts={getCountryLocalFacts(slug)}
+          faqs={faqs}
+        />
+        <LocationConversionBar whatsappText={content.whatsappText} />
+      </>
+    );
+  }
+
+  const photoPage = {
+    content,
+    countryLabel,
+    timezone: getLocation(slug)?.timezone ?? "your city’s time zone",
+    ctaLabel,
+    whatsappUrl,
+    courses: COURSES.slice(0, 4),
+    cityLinks: allCityLinks,
+    facts: getCountryLocalFacts(slug),
+    faqs,
+  };
+  const photoView =
+    slug === "online-quran-classes-usa" && plainGuide ? <UsaCountryPage {...photoPage} guide={plainGuide} />
+    : slug === "online-quran-classes-canada" && countryGuide ? <CanadaCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-australia" && countryGuide ? <AustraliaCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-uae" && countryGuide ? <UaeCountryPage {...photoPage} guide={countryGuide} reviews={localReviews} />
+    : slug === "online-quran-classes-saudi-arabia" && countryGuide ? <SaudiCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-germany" && countryGuide ? <GermanyCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-ireland" && countryGuide ? <IrelandCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-qatar" && countryGuide ? <QatarCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-kuwait" && countryGuide ? <KuwaitCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-new-zealand" && countryGuide ? <NewZealandCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-netherlands" && countryGuide ? <NetherlandsCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-bangladesh" && countryGuide ? <BangladeshCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-belgium" && countryGuide ? <BelgiumCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-denmark" && countryGuide ? <DenmarkCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-finland" && countryGuide ? <FinlandCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-france" && countryGuide ? <FranceCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-india" && countryGuide ? <IndiaCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-indonesia" && countryGuide ? <IndonesiaCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-italy" && countryGuide ? <ItalyCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-malaysia" && countryGuide ? <MalaysiaCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-nigeria" && countryGuide ? <NigeriaCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-norway" && countryGuide ? <NorwayCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-oman" && countryGuide ? <OmanCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-pakistan" && countryGuide ? <PakistanCountryPage {...photoPage} guide={countryGuide} reviews={localReviews} />
+    : slug === "online-quran-classes-singapore" && countryGuide ? <SingaporeCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-south-africa" && countryGuide ? <SouthAfricaCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-spain" && countryGuide ? <SpainCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-sweden" && countryGuide ? <SwedenCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-switzerland" && countryGuide ? <SwitzerlandCountryPage {...photoPage} guide={countryGuide} />
+    : slug === "online-quran-classes-turkey" && countryGuide ? <TurkeyCountryPage {...photoPage} guide={countryGuide} />
+    : null;
+  if (photoView) {
+    return (
+      <>
+        {structuredData}
+        {photoView}
+        <LocationConversionBar whatsappText={content.whatsappText} />
+      </>
+    );
+  }
+
+  return (
+    <>
+      {structuredData}
 
       {/* Hero */}
       <div className="page-hero">
@@ -606,7 +759,6 @@ export default async function CountryLandingPage({ slug }: { slug: string }) {
           <h2 id="country-faq-heading" className="section-title">
             Online Quran classes in {content.countryName}: <em className="accent">common questions</em>
           </h2>
-          <FaqJsonLd faqs={faqs.map((faq) => ({ q: faq.q, a: plainText(faq.a) }))} pageUrl={url} />
           <div style={{ display: "grid", gap: 12, marginTop: 8 }}>
             {faqs.map((faq) => (
               <details key={faq.q} style={{ ...cardStyle, padding: "18px 22px" }}>
@@ -620,47 +772,7 @@ export default async function CountryLandingPage({ slug }: { slug: string }) {
         </div>
       </section>
 
-      {/* Final CTA */}
-      <section
-        aria-labelledby="country-final-cta-heading"
-        style={{ background: "linear-gradient(135deg, var(--emerald-dk, #0a3d32), var(--emerald, #0d5c4a))" }}
-      >
-        <div className="max-w-[1100px] mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
-            <div>
-              <h2 id="country-final-cta-heading" style={{ color: "#fff", fontSize: "clamp(1.6rem, 4vw, 2.2rem)", marginBottom: 12, lineHeight: 1.25 }}>
-                Book from {content.countryName}
-              </h2>
-              <p style={{ color: "rgba(255,255,255,.82)", lineHeight: 1.7, marginBottom: 20 }}>
-                {TRIAL_OFFER}, no card.
-              </p>
-              <WhatsAppLink
-                href={whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{
-                  display: "inline-flex",
-                  alignItems: "center",
-                  gap: 10,
-                  background: "#25D366",
-                  color: "#0b3d2e",
-                  padding: "13px 22px",
-                  borderRadius: 12,
-                  fontWeight: 800,
-                  textDecoration: "none",
-                }}
-              >
-                <MessageCircle size={18} aria-hidden="true" /> Contact Us on WhatsApp
-              </WhatsAppLink>
-              {content.northAmericaLine && <NorthAmericaPhoneLine />}
-            </div>
-            <div style={{ background: "rgba(255,255,255,.07)", border: "1px solid rgba(255,255,255,.16)", borderRadius: 20, padding: "24px 22px" }}>
-              <h3 style={{ color: "#fff", fontSize: "1.2rem", textAlign: "center", marginBottom: 14 }}>{ctaLabel}</h3>
-              <CTAForm defaultCountry={content.formCountry} idPrefix="country-final-trial" formVariant="country-final" />
-            </div>
-          </div>
-        </div>
-      </section>
+      {finalCta}
 
       <LocationConversionBar whatsappText={content.whatsappText} />
     </>

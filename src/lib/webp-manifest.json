@@ -1,4 +1,65 @@
 {
+  "/marketing/australia-adult-reading.jpg": {
+    "webp": "/marketing/australia-adult-reading.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/australia-beach.jpg": {
+    "webp": "/marketing/australia-beach.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/australia-father-son-reading.jpg": {
+    "webp": "/marketing/australia-father-son-reading.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/australia-melbourne.jpg": {
+    "webp": "/marketing/australia-melbourne.webp",
+    "width": 1440,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/australia-open-quran.jpg": {
+    "webp": "/marketing/australia-open-quran.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/australia-suburb-aerial.jpg": {
+    "webp": "/marketing/australia-suburb-aerial.webp",
+    "width": 1280,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/australia-sydney-harbour.jpg": {
+    "webp": "/marketing/australia-sydney-harbour.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
   "/marketing/ayat-al-shifa-cover.jpg": {
     "webp": "/marketing/ayat-al-shifa-cover.webp",
     "width": 1600,
@@ -8,8 +69,159 @@
       1280
     ]
   },
+  "/marketing/bangladesh-boat.jpg": {
+    "webp": "/marketing/bangladesh-boat.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/bangladesh-dhaka.jpg": {
+    "webp": "/marketing/bangladesh-dhaka.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/bangladesh-lesson.jpg": {
+    "webp": "/marketing/bangladesh-lesson.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/bangladesh-quran.jpg": {
+    "webp": "/marketing/bangladesh-quran.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/belgium-bruges.jpg": {
+    "webp": "/marketing/belgium-bruges.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/belgium-canal.jpg": {
+    "webp": "/marketing/belgium-canal.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/belgium-desk.jpg": {
+    "webp": "/marketing/belgium-desk.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
   "/marketing/benefits-of-reading-quran-every-day-ramadan-cover.jpg": {
     "webp": "/marketing/benefits-of-reading-quran-every-day-ramadan-cover.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/canada-evening-reading.jpg": {
+    "webp": "/marketing/canada-evening-reading.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/canada-girl-headset.jpg": {
+    "webp": "/marketing/canada-girl-headset.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/canada-quran-stand.jpg": {
+    "webp": "/marketing/canada-quran-stand.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/canada-snow-house.jpg": {
+    "webp": "/marketing/canada-snow-house.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/canada-snowy-street.jpg": {
+    "webp": "/marketing/canada-snowy-street.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/canada-window-study.jpg": {
+    "webp": "/marketing/canada-window-study.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/denmark-aarhus.jpg": {
+    "webp": "/marketing/denmark-aarhus.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/denmark-homework.jpg": {
+    "webp": "/marketing/denmark-homework.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/denmark-nyhavn.jpg": {
+    "webp": "/marketing/denmark-nyhavn.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/denmark-writing.jpg": {
+    "webp": "/marketing/denmark-writing.webp",
     "width": 1200,
     "widths": [
       640,
@@ -32,12 +244,156 @@
       960
     ]
   },
+  "/marketing/finland-bedtime.jpg": {
+    "webp": "/marketing/finland-bedtime.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/finland-cabin.jpg": {
+    "webp": "/marketing/finland-cabin.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/finland-helsinki.jpg": {
+    "webp": "/marketing/finland-helsinki.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/finland-road.jpg": {
+    "webp": "/marketing/finland-road.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/france-evening.jpg": {
+    "webp": "/marketing/france-evening.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/france-girl.jpg": {
+    "webp": "/marketing/france-girl.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/france-lyon.jpg": {
+    "webp": "/marketing/france-lyon.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/france-paris.jpg": {
+    "webp": "/marketing/france-paris.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/germany-berlin-river.jpg": {
+    "webp": "/marketing/germany-berlin-river.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/germany-boy-lesson.jpg": {
+    "webp": "/marketing/germany-boy-lesson.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/germany-half-timber.jpg": {
+    "webp": "/marketing/germany-half-timber.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/germany-old-street.jpg": {
+    "webp": "/marketing/germany-old-street.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/germany-woman-call.jpg": {
+    "webp": "/marketing/germany-woman-call.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
   "/marketing/historical-islamic-sites-makkah-cover.jpg": {
     "webp": "/marketing/historical-islamic-sites-makkah-cover.webp",
     "width": 1200,
     "widths": [
       640,
       960
+    ]
+  },
+  "/marketing/home-ask-wave.jpg": {
+    "webp": "/marketing/home-ask-wave.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/home-boy-reading.jpg": {
+    "webp": "/marketing/home-boy-reading.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/home-child-screen.jpg": {
+    "webp": "/marketing/home-child-screen.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
     ]
   },
   "/marketing/home-faq.png": {
@@ -47,12 +403,29 @@
       640
     ]
   },
+  "/marketing/home-film-poster.jpg": {
+    "webp": "/marketing/home-film-poster.webp",
+    "width": 1280,
+    "widths": [
+      640,
+      960
+    ]
+  },
   "/marketing/home-live-class.png": {
     "webp": "/marketing/home-live-class.webp",
     "width": 1200,
     "widths": [
       640,
       960
+    ]
+  },
+  "/marketing/home-parent-tablet.jpg": {
+    "webp": "/marketing/home-parent-tablet.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
     ]
   },
   "/marketing/home-qaida-bubble-pop.png": {
@@ -76,6 +449,15 @@
       640
     ]
   },
+  "/marketing/home-quran-stand.jpg": {
+    "webp": "/marketing/home-quran-stand.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
   "/marketing/home-step-choose-time.png": {
     "webp": "/marketing/home-step-choose-time.webp",
     "width": 960,
@@ -97,6 +479,158 @@
       640
     ]
   },
+  "/marketing/india-boy.jpg": {
+    "webp": "/marketing/india-boy.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/india-charminar.jpg": {
+    "webp": "/marketing/india-charminar.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/india-mumbai.jpg": {
+    "webp": "/marketing/india-mumbai.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/india-woman.jpg": {
+    "webp": "/marketing/india-woman.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/indonesia-children.jpg": {
+    "webp": "/marketing/indonesia-children.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/indonesia-istiqlal.jpg": {
+    "webp": "/marketing/indonesia-istiqlal.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/indonesia-jakarta.jpg": {
+    "webp": "/marketing/indonesia-jakarta.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/indonesia-terraces.jpg": {
+    "webp": "/marketing/indonesia-terraces.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/ireland-cottage-sun.jpg": {
+    "webp": "/marketing/ireland-cottage-sun.webp",
+    "width": 1440,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/ireland-dublin-river.jpg": {
+    "webp": "/marketing/ireland-dublin-river.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/ireland-girl-window.jpg": {
+    "webp": "/marketing/ireland-girl-window.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/ireland-green-fields.jpg": {
+    "webp": "/marketing/ireland-green-fields.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/ireland-kitchen-laptop.jpg": {
+    "webp": "/marketing/ireland-kitchen-laptop.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/ireland-teacher-wave.jpg": {
+    "webp": "/marketing/ireland-teacher-wave.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/italy-cefalu.jpg": {
+    "webp": "/marketing/italy-cefalu.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/italy-father.jpg": {
+    "webp": "/marketing/italy-father.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/italy-harbour.jpg": {
+    "webp": "/marketing/italy-harbour.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
   "/marketing/kids-hifz-memorisation.jpg": {
     "webp": "/marketing/kids-hifz-memorisation.webp",
     "width": 1200,
@@ -113,6 +647,84 @@
       960
     ]
   },
+  "/marketing/kuwait-ahmadi-mosque.jpg": {
+    "webp": "/marketing/kuwait-ahmadi-mosque.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/kuwait-boy-evening.jpg": {
+    "webp": "/marketing/kuwait-boy-evening.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/kuwait-quran-beads.jpg": {
+    "webp": "/marketing/kuwait-quran-beads.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/kuwait-tower-dusk.jpg": {
+    "webp": "/marketing/kuwait-tower-dusk.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/kuwait-woman-laptop.jpg": {
+    "webp": "/marketing/kuwait-woman-laptop.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/malaysia-adult.jpg": {
+    "webp": "/marketing/malaysia-adult.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/malaysia-family.jpg": {
+    "webp": "/marketing/malaysia-family.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/malaysia-kl.jpg": {
+    "webp": "/marketing/malaysia-kl.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/malaysia-putra.jpg": {
+    "webp": "/marketing/malaysia-putra.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
   "/marketing/manzil-dua-cover.jpg": {
     "webp": "/marketing/manzil-dua-cover.webp",
     "width": 1600,
@@ -122,6 +734,234 @@
       1280
     ]
   },
+  "/marketing/netherlands-bike-square.jpg": {
+    "webp": "/marketing/netherlands-bike-square.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/netherlands-canal-autumn.jpg": {
+    "webp": "/marketing/netherlands-canal-autumn.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/netherlands-canal-houses.jpg": {
+    "webp": "/marketing/netherlands-canal-houses.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/netherlands-family-room.jpg": {
+    "webp": "/marketing/netherlands-family-room.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/netherlands-siblings-tablet.jpg": {
+    "webp": "/marketing/netherlands-siblings-tablet.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/netherlands-tutor-wave.jpg": {
+    "webp": "/marketing/netherlands-tutor-wave.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/nigeria-girl.jpg": {
+    "webp": "/marketing/nigeria-girl.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/nigeria-lagos.jpg": {
+    "webp": "/marketing/nigeria-lagos.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/nigeria-laptop.jpg": {
+    "webp": "/marketing/nigeria-laptop.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/nigeria-mosque.jpg": {
+    "webp": "/marketing/nigeria-mosque.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/norway-bergen.jpg": {
+    "webp": "/marketing/norway-bergen.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/norway-father.jpg": {
+    "webp": "/marketing/norway-father.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/norway-fjord.jpg": {
+    "webp": "/marketing/norway-fjord.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/norway-lofoten.jpg": {
+    "webp": "/marketing/norway-lofoten.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/nz-auckland-dusk.jpg": {
+    "webp": "/marketing/nz-auckland-dusk.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/nz-hill-road.jpg": {
+    "webp": "/marketing/nz-hill-road.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/nz-hillside-houses.jpg": {
+    "webp": "/marketing/nz-hillside-houses.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/nz-sheep-hills.jpg": {
+    "webp": "/marketing/nz-sheep-hills.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/nz-tutor-wave.jpg": {
+    "webp": "/marketing/nz-tutor-wave.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/oman-caps.jpg": {
+    "webp": "/marketing/oman-caps.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/oman-laptop.jpg": {
+    "webp": "/marketing/oman-laptop.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/oman-mosque.jpg": {
+    "webp": "/marketing/oman-mosque.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/pakistan-badshahi.jpg": {
+    "webp": "/marketing/pakistan-badshahi.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/pakistan-gate.jpg": {
+    "webp": "/marketing/pakistan-gate.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/pakistan-hands.jpg": {
+    "webp": "/marketing/pakistan-hands.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/pakistan-laptop.jpg": {
+    "webp": "/marketing/pakistan-laptop.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
   "/marketing/parent-portal-promo.jpg": {
     "webp": "/marketing/parent-portal-promo.webp",
     "width": 1600,
@@ -129,6 +969,50 @@
       640,
       960,
       1280
+    ]
+  },
+  "/marketing/qatar-boy-desk.jpg": {
+    "webp": "/marketing/qatar-boy-desk.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/qatar-doha-dhow.jpg": {
+    "webp": "/marketing/qatar-doha-dhow.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/qatar-doha-port.jpg": {
+    "webp": "/marketing/qatar-doha-port.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/qatar-quran-stand.jpg": {
+    "webp": "/marketing/qatar-quran-stand.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/qatar-souq-waqif.jpg": {
+    "webp": "/marketing/qatar-souq-waqif.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
     ]
   },
   "/marketing/quran-during-ramadan-umrah-cover.jpg": {
@@ -146,9 +1030,162 @@
     "width": 624,
     "widths": []
   },
+  "/marketing/saudi-boy-desk.jpg": {
+    "webp": "/marketing/saudi-boy-desk.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/saudi-finger-quran.jpg": {
+    "webp": "/marketing/saudi-finger-quran.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/saudi-man-reading.jpg": {
+    "webp": "/marketing/saudi-man-reading.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/saudi-riyadh-night.jpg": {
+    "webp": "/marketing/saudi-riyadh-night.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/saudi-riyadh-towers.jpg": {
+    "webp": "/marketing/saudi-riyadh-towers.webp",
+    "width": 1440,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
   "/marketing/sayyidul-istighfar-cover.jpg": {
     "webp": "/marketing/sayyidul-istighfar-cover.webp",
     "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/singapore-evening.jpg": {
+    "webp": "/marketing/singapore-evening.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/singapore-flats.jpg": {
+    "webp": "/marketing/singapore-flats.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/singapore-library.jpg": {
+    "webp": "/marketing/singapore-library.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/singapore-sultan.jpg": {
+    "webp": "/marketing/singapore-sultan.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/south-africa-adult.jpg": {
+    "webp": "/marketing/south-africa-adult.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/south-africa-bokaap.jpg": {
+    "webp": "/marketing/south-africa-bokaap.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/south-africa-girl.jpg": {
+    "webp": "/marketing/south-africa-girl.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/south-africa-mountain.jpg": {
+    "webp": "/marketing/south-africa-mountain.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/spain-alhambra.jpg": {
+    "webp": "/marketing/spain-alhambra.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/spain-laspalmas.jpg": {
+    "webp": "/marketing/spain-laspalmas.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/spain-madrid.jpg": {
+    "webp": "/marketing/spain-madrid.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/spain-tutors.jpg": {
+    "webp": "/marketing/spain-tutors.webp",
+    "width": 1920,
     "widths": [
       640,
       960,
@@ -169,6 +1206,253 @@
     "widths": [
       640,
       960
+    ]
+  },
+  "/marketing/sweden-cottage.jpg": {
+    "webp": "/marketing/sweden-cottage.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/sweden-reading.jpg": {
+    "webp": "/marketing/sweden-reading.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/sweden-stockholm.jpg": {
+    "webp": "/marketing/sweden-stockholm.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/sweden-tutor.jpg": {
+    "webp": "/marketing/sweden-tutor.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/switzerland-alps.jpg": {
+    "webp": "/marketing/switzerland-alps.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/switzerland-headset.jpg": {
+    "webp": "/marketing/switzerland-headset.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/switzerland-zurich.jpg": {
+    "webp": "/marketing/switzerland-zurich.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/turkey-ferry.jpg": {
+    "webp": "/marketing/turkey-ferry.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/turkey-istanbul.jpg": {
+    "webp": "/marketing/turkey-istanbul.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/turkey-writing.jpg": {
+    "webp": "/marketing/turkey-writing.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/uae-boy-laptop.jpg": {
+    "webp": "/marketing/uae-boy-laptop.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/uae-dubai-evening.jpg": {
+    "webp": "/marketing/uae-dubai-evening.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/uae-mosque-courtyard.jpg": {
+    "webp": "/marketing/uae-mosque-courtyard.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/uae-old-dubai.jpg": {
+    "webp": "/marketing/uae-old-dubai.webp",
+    "width": 1440,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/uae-sharjah-dhow.jpg": {
+    "webp": "/marketing/uae-sharjah-dhow.webp",
+    "width": 1440,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/uk-big-ben-day.jpg": {
+    "webp": "/marketing/uk-big-ben-day.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/uk-boy-reading-quran.jpg": {
+    "webp": "/marketing/uk-boy-reading-quran.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/uk-father-son-quran.jpg": {
+    "webp": "/marketing/uk-father-son-quran.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/uk-home-lesson.jpg": {
+    "webp": "/marketing/uk-home-lesson.webp",
+    "width": 2000,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/uk-quran-reading-hands.jpg": {
+    "webp": "/marketing/uk-quran-reading-hands.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/uk-tutor-laptop.jpg": {
+    "webp": "/marketing/uk-tutor-laptop.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/usa-adult-lesson.jpg": {
+    "webp": "/marketing/usa-adult-lesson.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/usa-family-houses.jpg": {
+    "webp": "/marketing/usa-family-houses.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/usa-learning-together.jpg": {
+    "webp": "/marketing/usa-learning-together.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/usa-mother-daughter-lesson.jpg": {
+    "webp": "/marketing/usa-mother-daughter-lesson.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/usa-mother-daughter-quran.jpg": {
+    "webp": "/marketing/usa-mother-daughter-quran.webp",
+    "width": 1600,
+    "widths": [
+      640,
+      960,
+      1280
+    ]
+  },
+  "/marketing/usa-open-quran.jpg": {
+    "webp": "/marketing/usa-open-quran.webp",
+    "width": 1200,
+    "widths": [
+      640,
+      960
+    ]
+  },
+  "/marketing/usa-school-bus.jpg": {
+    "webp": "/marketing/usa-school-bus.webp",
+    "width": 1920,
+    "widths": [
+      640,
+      960,
+      1280
     ]
   },
   "/marketing/noorani-qaida/alif-pronunciation-tracing-lesson.png": {

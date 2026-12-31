@@ -1,4 +1,5 @@
 "use client";
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { CONTACT, ENROLLED_STUDENTS_DISPLAY, TRIAL, WHATSAPP_TRIAL_MESSAGE } from "@/lib/academyFacts";
 import { useTrialFormSubmit } from "@/hooks/useTrialFormSubmit";
@@ -53,7 +54,14 @@ type Props = {
   defaultCountry?: string;
   /** Shows an optional free-text box (e.g. "What helps your child?") when set. */
   notesLabel?: string;
+  /** Shows each label above its field, for a white form panel. */
+  labelled?: boolean;
 };
+
+/** Groups a label with its control when labels are visible; adds no markup otherwise. */
+function Field({ on, children }: { on: boolean; children: ReactNode }) {
+  return on ? <div className="cta-field">{children}</div> : <>{children}</>;
+}
 
 export default function CTAForm({
   compact = false,
@@ -61,9 +69,12 @@ export default function CTAForm({
   idPrefix = "trial",
   defaultCountry = "",
   notesLabel,
+  labelled = false,
 }: Props) {
   const { status, msg, handleSubmit } = useTrialFormSubmit({ formVariant });
   const id = (name: string) => `${idPrefix}-${name}`;
+  const light = compact || labelled;
+  const labelClass = labelled ? "cta-label" : "sr-only";
 
   /* ── Success state ── */
   if (status === "success") {
@@ -81,7 +92,7 @@ export default function CTAForm({
         <div style={{ fontSize: "2.6rem", lineHeight: 1 }}>🎉</div>
         <div
           style={{
-            color: compact ? "var(--emerald)" : "var(--gold-lt)",
+            color: light ? "var(--emerald)" : "var(--gold-lt)",
             fontWeight: 800,
             fontSize: "1.1rem",
             fontFamily: "'Playfair Display', serif",
@@ -92,7 +103,7 @@ export default function CTAForm({
         </div>
         <p
           style={{
-            color: compact ? "var(--slate)" : "rgba(255,255,255,.85)",
+            color: light ? "var(--slate)" : "rgba(255,255,255,.85)",
             fontSize: ".88rem",
             lineHeight: 1.7,
             maxWidth: 340,
@@ -116,9 +127,9 @@ export default function CTAForm({
               style={{
                 fontSize: ".73rem",
                 fontWeight: 700,
-                color: compact ? "var(--emerald)" : "#4ade80",
-                background: compact ? "rgba(10,110,79,.08)" : "rgba(74,222,128,.1)",
-                border: `1px solid ${compact ? "rgba(10,110,79,.18)" : "rgba(74,222,128,.25)"}`,
+                color: light ? "var(--emerald)" : "#4ade80",
+                background: light ? "rgba(10,110,79,.08)" : "rgba(74,222,128,.1)",
+                border: `1px solid ${light ? "rgba(10,110,79,.18)" : "rgba(74,222,128,.25)"}`,
                 borderRadius: 50,
                 padding: "4px 12px",
               }}
@@ -145,119 +156,135 @@ export default function CTAForm({
       />
       <input type="hidden" name="course" value={compact ? "Trial — from article/course CTA" : "Free trial class"} />
 
-      <label className="sr-only" htmlFor={id("name")}>Parent / your full name</label>
-      <input
-        className="cta-input"
-        type="text"
-        name="name"
-        id={id("name")}
-        placeholder="Parent / your full name"
-        required
-        autoComplete="name"
-      />
+      <Field on={labelled}>
+        <label className={labelClass} htmlFor={id("name")}>Parent / your full name</label>
+        <input
+          className="cta-input"
+          type="text"
+          name="name"
+          id={id("name")}
+          placeholder={labelled ? undefined : "Parent / your full name"}
+          required
+          autoComplete="name"
+        />
+      </Field>
 
-      <label className="sr-only" htmlFor={id("contact")}>WhatsApp number or email</label>
-      <input
-        className="cta-input"
-        type="text"
-        name="contact"
-        id={id("contact")}
-        placeholder="WhatsApp number (with country code) or email"
-        required
-        autoComplete="tel"
-        inputMode="text"
-      />
+      <Field on={labelled}>
+        <label className={labelClass} htmlFor={id("contact")}>WhatsApp number or email</label>
+        <input
+          className="cta-input"
+          type="text"
+          name="contact"
+          id={id("contact")}
+          placeholder={labelled ? "Include the country code" : "WhatsApp number (with country code) or email"}
+          required
+          autoComplete="tel"
+          inputMode="text"
+        />
+      </Field>
 
-      <label className="sr-only" htmlFor={id("country")}>Country</label>
-      <select
-        className="cta-input"
-        name="country"
-        id={id("country")}
-        required
-        style={{ cursor: "pointer" }}
-        defaultValue={countries.includes(defaultCountry) ? defaultCountry : ""}
-      >
-        <option value="" disabled>
-          Select your country
-        </option>
-        {countries.map((c) => (
-          <option key={c} value={c}>
-            {c}
+      <Field on={labelled}>
+        <label className={labelClass} htmlFor={id("country")}>Country</label>
+        <select
+          className="cta-input"
+          name="country"
+          id={id("country")}
+          required
+          style={{ cursor: "pointer" }}
+          defaultValue={countries.includes(defaultCountry) ? defaultCountry : ""}
+        >
+          <option value="" disabled>
+            Select your country
           </option>
-        ))}
-      </select>
+          {countries.map((c) => (
+            <option key={c} value={c}>
+              {c}
+            </option>
+          ))}
+        </select>
+      </Field>
 
-      <label className="sr-only" htmlFor={id("learnerType")}>Who will take the class?</label>
-      <select
-        className="cta-input"
-        name="learner_type"
-        id={id("learnerType")}
-        required
-        defaultValue=""
-        style={{ cursor: "pointer" }}
-      >
-        <option value="" disabled>Who will take the class?</option>
-        <option value="child">My child</option>
-        <option value="self">Me</option>
-        <option value="other">Another family member</option>
-      </select>
+      <Field on={labelled}>
+        <label className={labelClass} htmlFor={id("learnerType")}>Who will take the class?</label>
+        <select
+          className="cta-input"
+          name="learner_type"
+          id={id("learnerType")}
+          required
+          defaultValue=""
+          style={{ cursor: "pointer" }}
+        >
+          <option value="" disabled>{labelled ? "Choose" : "Who will take the class?"}</option>
+          <option value="child">My child</option>
+          <option value="self">Me</option>
+          <option value="other">Another family member</option>
+        </select>
+      </Field>
 
-      <label className="sr-only" htmlFor={id("childName")}>Learner&apos;s name (optional)</label>
-      <input
-        className="cta-input"
-        type="text"
-        name="child_name"
-        id={id("childName")}
-        placeholder="Learner's name (optional)"
-        autoComplete="off"
-      />
+      <Field on={labelled}>
+        <label className={labelClass} htmlFor={id("childName")}>Learner&apos;s name (optional)</label>
+        <input
+          className="cta-input"
+          type="text"
+          name="child_name"
+          id={id("childName")}
+          placeholder={labelled ? undefined : "Learner's name (optional)"}
+          autoComplete="off"
+        />
+      </Field>
 
-      <label className="sr-only" htmlFor={id("childAge")}>Learner&apos;s age</label>
-      <input
-        className="cta-input"
-        type="number"
-        name="child_age"
-        id={id("childAge")}
-        placeholder="Learner's age"
-        required
-        min={3}
-        max={100}
-        inputMode="numeric"
-      />
+      <Field on={labelled}>
+        <label className={labelClass} htmlFor={id("childAge")}>Learner&apos;s age</label>
+        <input
+          className="cta-input"
+          type="number"
+          name="child_age"
+          id={id("childAge")}
+          placeholder={labelled ? undefined : "Learner's age"}
+          required
+          min={3}
+          max={100}
+          inputMode="numeric"
+        />
+      </Field>
 
-      <label className="sr-only" htmlFor={id("preferredTime")}>Preferred lesson time</label>
-      <select
-        className="cta-input"
-        name="preferred_class_time"
-        id={id("preferredTime")}
-        defaultValue=""
-        style={{ cursor: "pointer" }}
-      >
-        <option value="">Preferred time (optional)</option>
-        <option value="Morning">Morning</option>
-        <option value="Afternoon">Afternoon</option>
-        <option value="Evening">Evening</option>
-        <option value="Weekend">Weekend</option>
-        <option value="Flexible">Flexible</option>
-      </select>
+      <Field on={labelled}>
+        <label className={labelClass} htmlFor={id("preferredTime")}>Preferred lesson time{labelled && " (optional)"}</label>
+        <select
+          className="cta-input"
+          name="preferred_class_time"
+          id={id("preferredTime")}
+          defaultValue=""
+          style={{ cursor: "pointer" }}
+        >
+          <option value="">{labelled ? "Any time" : "Preferred time (optional)"}</option>
+          <option value="Morning">Morning</option>
+          <option value="Afternoon">Afternoon</option>
+          <option value="Evening">Evening</option>
+          <option value="Weekend">Weekend</option>
+          <option value="Flexible">Flexible</option>
+        </select>
+      </Field>
 
-      <label className="sr-only" htmlFor={id("tutorPreference")}>Tutor preference</label>
-      <select
-        className="cta-input"
-        name="tutor_preference"
-        id={id("tutorPreference")}
-        defaultValue=""
-        style={{ cursor: "pointer" }}
-      >
-        <option value="">Tutor preference (optional)</option>
-        <option value="Female tutor requested">Female tutor requested</option>
-        <option value="Male tutor requested">Male tutor requested</option>
-        <option value="No preference">No preference</option>
-      </select>
+      <Field on={labelled}>
+        <label className={labelClass} htmlFor={id("tutorPreference")}>Tutor preference{labelled && " (optional)"}</label>
+        <select
+          className="cta-input"
+          name="tutor_preference"
+          id={id("tutorPreference")}
+          defaultValue=""
+          style={{ cursor: "pointer" }}
+        >
+          <option value="">{labelled ? "Choose" : "Tutor preference (optional)"}</option>
+          <option value="Female tutor requested">Female tutor requested</option>
+          <option value="Male tutor requested">Male tutor requested</option>
+          <option value="No preference">No preference</option>
+        </select>
+      </Field>
 
       {notesLabel && (
         <>
-          <label className="sr-only" htmlFor={id("learnerNotes")}>{notesLabel}</label>
+          <label className={labelClass} htmlFor={id("learnerNotes")}>{notesLabel}</label>
           <textarea
             className="cta-input"
             name="learner_notes"
@@ -275,7 +302,7 @@ export default function CTAForm({
           display: "flex",
           alignItems: "flex-start",
           gap: 10,
-          color: compact ? "var(--muted)" : "rgba(255,255,255,.82)",
+          color: light ? "var(--muted)" : "rgba(255,255,255,.82)",
           fontSize: ".78rem",
           lineHeight: 1.5,
           marginBottom: 14,
@@ -292,50 +319,52 @@ export default function CTAForm({
             height: 18,
             flexShrink: 0,
             marginTop: 1,
-            accentColor: compact ? "var(--emerald)" : "var(--gold)",
+            accentColor: light ? "var(--emerald)" : "var(--gold)",
             cursor: "pointer",
           }}
         />
         <span>
           I agree that NoorPath may contact me about this free trial.{" "}
-          <Link href="/privacy-policy" style={{ color: compact ? "var(--emerald)" : "var(--gold-lt)" }}>
+          <Link href="/privacy-policy" style={{ color: light ? "var(--emerald)" : "var(--gold-lt)" }}>
             Privacy
           </Link>
           {" · "}
-          <Link href="/terms-of-service" style={{ color: compact ? "var(--emerald)" : "var(--gold-lt)" }}>
+          <Link href="/terms-of-service" style={{ color: light ? "var(--emerald)" : "var(--gold-lt)" }}>
             Terms
           </Link>
         </span>
       </label>
 
       {/* Trust micro-copy — above the submit button */}
-      <div
-        style={{
-          display: "flex",
-          flexWrap: "wrap",
-          gap: compact ? 6 : 8,
-          justifyContent: "center",
-          marginBottom: 10,
-        }}
-      >
-        {[
-          `✓ Join ${ENROLLED_STUDENTS_DISPLAY} students`,
-          "✓ No credit card required",
-          `✓ ${TRIAL.classes} free classes`,
-        ].map((item) => (
-          <span
-            key={item}
-            style={{
-              fontSize: ".7rem",
-              fontWeight: 700,
-              color: compact ? "var(--emerald)" : "rgba(255,255,255,.8)",
-              letterSpacing: ".01em",
-            }}
-          >
-            {item}
-          </span>
-        ))}
-      </div>
+      {!labelled && (
+        <div
+          style={{
+            display: "flex",
+            flexWrap: "wrap",
+            gap: compact ? 6 : 8,
+            justifyContent: "center",
+            marginBottom: 10,
+          }}
+        >
+          {[
+            `✓ Join ${ENROLLED_STUDENTS_DISPLAY} students`,
+            "✓ No credit card required",
+            `✓ ${TRIAL.classes} free classes`,
+          ].map((item) => (
+            <span
+              key={item}
+              style={{
+                fontSize: ".7rem",
+                fontWeight: 700,
+                color: light ? "var(--emerald)" : "rgba(255,255,255,.8)",
+                letterSpacing: ".01em",
+              }}
+            >
+              {item}
+            </span>
+          ))}
+        </div>
+      )}
 
       <button type="submit" className="btn-cta-submit" disabled={status === "loading"}>
         {status === "loading" ? (
@@ -347,13 +376,13 @@ export default function CTAForm({
             }} />
             Sending your request…
           </span>
-        ) : "Book My Free Class →"}
+        ) : labelled ? "Book My Free Class" : "Book My Free Class →"}
       </button>
 
       {msg && status === "error" && (
         <p
           style={{
-            color: compact ? "#b91c1c" : "#ffb4b4",
+            color: light ? "#b91c1c" : "#ffb4b4",
             fontSize: ".82rem",
             textAlign: "center",
             marginTop: 10,
@@ -364,7 +393,7 @@ export default function CTAForm({
             href={`${CONTACT.whatsappUrl}?text=${encodeURIComponent(WHATSAPP_TRIAL_MESSAGE)}`}
             target="_blank"
             rel="noopener noreferrer"
-            style={{ color: compact ? "var(--emerald)" : "var(--gold-lt)", fontWeight: 700 }}
+            style={{ color: light ? "var(--emerald)" : "var(--gold-lt)", fontWeight: 700 }}
           >
             Open WhatsApp
           </WhatsAppLink>
@@ -373,7 +402,7 @@ export default function CTAForm({
 
       <p
         style={{
-          color: compact ? "var(--muted)" : "rgba(255,255,255,.6)",
+          color: light ? "var(--muted)" : "rgba(255,255,255,.6)",
           fontSize: ".72rem",
           textAlign: "center",
           marginTop: 12,

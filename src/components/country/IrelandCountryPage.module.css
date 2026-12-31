@@ -1,0 +1,163 @@
+/* Ireland: brand green, gold and cream from CountryKit. Only the layout is its own. */
+.ireland { --space:clamp(60px,7.5vw,112px); }
+.ireland h3 { font-size:1.12rem; font-weight:650; letter-spacing:-.012em; line-height:1.35; margin:0 0 4px; }
+.ireland article h2, .ireland .why h2 { font-size:clamp(1.45rem,2vw,1.85rem); letter-spacing:-.026em; line-height:1.2; }
+.head { display:grid; gap:4px 72px; margin-bottom:clamp(26px,3vw,44px); }
+.ireland .head h2, .ireland .head p { margin:0; }
+.ireland .head p { font-size:1.06rem; max-width:560px; }
+@media (min-width:1001px) { .head { align-items:end; grid-template-columns:7fr 5fr; } }
+
+/* Hero and booking panel */
+.ireland .hero { background:var(--panel); padding:calc(72px + clamp(24px,3.4vw,52px)) 0 clamp(120px,12vw,170px); }
+.hero > div { display:grid; gap:34px; }
+.hero h1, .ireland .hero > div > div:first-child > p, .hero nav a, .hero nav span, .ireland .hero li, .ireland .hero li svg { color:#fff; }
+.ireland .hero h1 { color:#fff; }
+.ireland .hero li svg { color:var(--accent); }
+.ireland .hero > div > div:first-child > p { color:#dbe7dd; font-size:1.12rem; max-width:530px; }
+.hero ul { border-top:1px solid rgba(255,255,255,.22); margin-top:28px !important; max-width:560px; padding-top:16px !important; }
+.hero a[href="#trial"] { background:var(--accent); color:#052c1f; }
+.hero a[href="#trial"]:hover { background:#fff; }
+.ireland .hero a:focus-visible { outline-color:var(--accent); }
+.heroPhoto { position:relative; }
+.heroPhoto img { border-radius:20px; display:block; height:auto; object-fit:cover; width:100%; }
+.ireland .heroPhoto p { align-items:center; background:#fff; border-radius:14px; bottom:18px; box-shadow:0 18px 40px -16px rgba(0,0,0,.5); color:var(--body); display:flex; font-size:.9rem; gap:14px; left:18px; line-height:1.45; margin:0; max-width:calc(100% - 36px); padding:14px 18px; position:absolute; }
+.heroPhoto p svg { color:var(--green); flex:none; }
+.heroPhoto p strong { color:var(--ink); display:block; font-size:1rem; }
+@media (min-width:1001px) {
+  .hero > div { align-items:center; column-gap:64px; grid-template-columns:1fr 1fr; }
+  .heroPhoto img { height:min(560px,66vh); min-height:460px; object-position:46% 50%; }
+}
+.book { margin-top:calc(-1 * clamp(84px,8vw,118px)) !important; padding-bottom:clamp(36px,4vw,56px); position:relative; }
+@media (max-width:700px) { .heroPhoto { order:-1; } .heroPhoto img { aspect-ratio:1; object-position:44% 50%; } .ireland .heroPhoto p { bottom:12px; left:12px; max-width:calc(100% - 24px); padding:12px 14px; } .hero > div { gap:26px; } }
+
+/* How it works */
+.ireland .how { padding-bottom:var(--space); padding-top:var(--space); }
+.how > div:first-child { display:grid; gap:32px; }
+.how ol { counter-reset:s; display:grid; list-style:none; margin:0; padding:0; }
+.how ol li { padding:0 0 26px 62px; position:relative; }
+.how ol li:not(:last-child)::before { background:var(--rule); bottom:0; content:""; left:23px; position:absolute; top:0; width:2px; }
+.how ol svg { background:var(--tint); border:11px solid var(--tint); border-radius:50%; box-sizing:content-box; color:var(--green); left:0; position:absolute; top:-2px; }
+.ireland .how ol p { margin:0; }
+.how :global(.np-quick-answer) > p { font-size:1.12rem; max-width:480px; }
+@media (min-width:1001px) { .how > div:first-child { column-gap:72px; grid-template-columns:5fr 7fr; } .how ol { gap:24px; grid-template-columns:repeat(3,1fr); }
+  .how ol li { padding:70px 0 0; } .how ol li:not(:last-child)::before { bottom:auto; height:2px; left:0; right:-24px; top:22px; width:auto; } }
+.why { margin-top:clamp(40px,5vw,72px) !important; }
+.why img { border-radius:20px; display:block; height:auto; width:100%; }
+.why > div { background:#fff; padding:26px 0 0; }
+.ireland .why p { margin:0; }
+.why p a { color:var(--green); font-weight:600; text-decoration:underline; }
+@media (min-width:861px) { .why { position:relative; } .why img { height:500px; object-fit:cover; object-position:50% 48%; }
+  .why > div { border-radius:18px; bottom:32px; max-width:480px; padding:32px 34px; position:absolute; right:calc(clamp(20px,4vw,48px) + 32px); } }
+
+/* Lesson planner */
+.ireland .times { background:var(--tint); padding-bottom:var(--space); padding-top:var(--space); }
+.planner { background:#fff; border:1px solid var(--rule); border-radius:20px; display:grid; margin-bottom:20px; overflow:hidden; }
+.board { display:flex; flex-direction:column; padding:clamp(18px,2.6vw,36px); }
+.controls { display:flex; flex-wrap:wrap; gap:14px 24px; justify-content:space-between; margin-bottom:26px; }
+.planner button { background:none; border:0; border-radius:9px; color:var(--ink); cursor:pointer; font:inherit; font-weight:600; min-height:46px; transition:background-color .15s,color .15s; }
+.segment { background:var(--tint); border-radius:12px; display:flex; padding:4px; }
+.segment button { flex:1; padding:0 22px; }
+.planner .segment button[aria-pressed="true"] { background:#fff; box-shadow:0 1px 4px rgba(16,41,28,.24); }
+.days { display:grid; gap:4px; grid-template-columns:repeat(7,1fr); }
+.days button { min-width:42px; padding:0 8px; }
+.planner .days button:hover { background:var(--tint); }
+.planner .days button[aria-pressed="true"] { background:var(--panel); color:#fff; }
+.clocks { display:grid; gap:0 6px; grid-auto-flow:column; grid-template-columns:auto repeat(5,1fr); flex:1; grid-template-rows:minmax(74px,1fr) minmax(74px,1fr); position:relative; }
+.clocks::before { border-top:1px solid var(--rule); content:""; left:0; position:absolute; right:0; top:50%; }
+.ireland .clocks p { display:flex; flex-direction:column; justify-content:center; line-height:1.4; margin:0; padding-right:18px; }
+.clocks p strong { color:var(--ink); } .clocks p span { font-size:.84rem; }
+.planner .clocks button { border:1px solid var(--rule); border-radius:14px; display:grid; grid-row:1 / 3; grid-template-rows:1fr 1fr; padding:0 4px; place-items:center; position:relative; }
+.clocks button strong { font-size:1.25rem; font-weight:650; letter-spacing:-.02em; } .clocks button span { color:var(--body); font-size:.95rem; font-weight:500; }
+.planner .clocks button:hover { border-color:var(--green); }
+.planner .clocks button[aria-pressed="true"] { background:var(--green); border-color:var(--green); color:#fff; }
+.clocks button[aria-pressed="true"] span { color:#fff; }
+.message { background:var(--panel); padding:clamp(22px,2.6vw,36px); }
+.ireland .message h3 { color:#fff; margin-bottom:14px; }
+.ireland .message p { background:var(--cream); border-radius:4px 16px 16px 16px; color:#10291c; font-size:1.02rem; line-height:1.6; margin:0 0 20px; padding:16px 18px; }
+.message a { background:var(--accent); color:#052c1f; width:100%; }
+.message a:hover { background:#fff; color:#052c1f; }
+@media (min-width:1001px) { .planner { grid-template-columns:1fr 380px; } .message { display:flex; flex-direction:column; } .message p { min-height:146px; } .message a { margin-top:auto; } }
+@media (max-width:700px) {
+  .segment { width:100%; } .days { width:100%; } .days button { font-size:.86rem; min-width:0; padding:0; }
+  .clocks { gap:0 4px; grid-template-columns:repeat(5,1fr); grid-template-rows:auto 60px 54px; }
+  .clocks::before { display:none; } .ireland .clocks p { flex-direction:row; gap:6px; grid-column:1 / 4; grid-row:1; justify-content:flex-start; padding:0 0 10px; }
+  .ireland .clocks p + p { grid-column:3 / 6; justify-content:flex-end; }
+  .planner .clocks button { grid-row:2 / 4; padding:0; } .clocks button strong { font-size:1.02rem; } .clocks button span { font-size:.72rem; white-space:nowrap; }
+}
+
+/* Online or local */
+.ireland .guide { padding-bottom:var(--space); padding-top:var(--space); }
+.choose { display:grid; gap:18px; }
+.choose > img { border-radius:20px; display:block; height:auto; object-fit:cover; width:100%; }
+.choose article { background:var(--tint); border-radius:20px; padding:clamp(24px,3vw,40px); }
+.choose article + article { background:#fff; border:1px solid var(--rule); }
+.choose ul:not([class]) { display:grid; gap:10px; list-style:none; margin:4px 0 18px; padding:0; }
+.choose ul:not([class]) li { background:var(--tint); border-radius:12px; color:var(--ink); font-size:1.08rem; font-weight:600; line-height:1.4; padding:16px 18px; }
+@media (min-width:1001px) { .choose { align-items:start; grid-template-columns:1fr 1fr; } .choose > img { grid-row:1 / 3; height:100%; max-height:820px; min-height:640px; object-position:14% 50%; } }
+
+/* School year chart */
+.ireland .year { background:var(--panel); padding-bottom:var(--space); padding-top:var(--space); }
+.ireland .year h2, .ireland .year h3, .ireland .year > div > details > summary { color:#fff; }
+.year h2 { max-width:760px; }
+.chart { margin:34px 0 18px; }
+.months { display:grid; grid-template-columns:repeat(10,1fr); list-style:none; margin:0; padding:0; }
+.months li { color:#dbe7dd; font-size:.9rem; font-weight:600; padding:0 0 12px 4px; }
+.row { border-top:1px solid rgba(255,255,255,.2); padding:14px 0; }
+.row > div { background:repeating-linear-gradient(90deg,rgba(255,255,255,.14) 0 1px,transparent 1px 10%); display:grid; grid-template-columns:repeat(10,1fr); }
+.ireland .row p { background:#cfe6da; border-radius:10px; color:#10291c; font-weight:650; line-height:1.3; margin:0 2px 0 0; padding:15px 16px; }
+.ireland .row p[data-kind="light"] { background:repeating-linear-gradient(135deg,#e6bd64 0 8px,#eccd8a 8px 16px); }
+.ireland .row p[data-kind="more"] { background:var(--accent); }
+.ireland .row p[data-kind="exam"] { background:#fff; font-size:.92rem; justify-self:end; min-width:calc(50% - 2px); padding:12px 4px; text-align:center; }
+.ireland .breaks { color:#dbe7dd; margin-bottom:18px; }
+.year details > div { background:#fff; border-radius:16px; margin-top:14px; max-width:none; padding:26px 28px 12px; }
+.ireland .year details > div h2 { color:var(--ink); }
+@media (min-width:861px) { .months { margin-left:210px; } .row { align-items:center; display:grid; grid-template-columns:210px 1fr; } .ireland .row h3 { margin:0; padding-right:16px; } }
+@media (max-width:860px) { .months li { font-size:.74rem; padding-left:0; } .ireland .row h3 { margin-bottom:8px; } .ireland .row p { font-size:.9rem; padding:13px 10px; } .ireland .row p[data-kind="exam"] { font-size:.82rem; justify-self:end; margin:0; padding:8px 12px; } }
+
+/* Starting level */
+.ireland .levels { padding-bottom:var(--space); padding-top:var(--space); }
+.levels > div { display:grid; gap:30px; }
+.levels > div > img { border-radius:20px; display:block; height:auto; object-fit:cover; width:100%; }
+.levels ul:not([class]) { list-style:none; margin:22px 0 22px; padding:0; }
+.levels ul:not([class]) > li { border-top:1px solid var(--rule); display:grid; gap:6px 18px; grid-template-columns:26px 1fr; padding:22px 0; }
+.levels li svg { color:var(--green); grid-row:1 / 3; margin-top:2px; }
+.levels li span { display:block; font-size:.96rem; line-height:1.5; }
+.levels li a { color:var(--green); display:inline-block; font-weight:650; line-height:1.4; padding:3px 0; text-decoration:underline; text-underline-offset:5px; }
+@media (min-width:640px) { .levels ul:not([class]) > li { grid-template-columns:26px 5fr 6fr; } }
+@media (min-width:1001px) { .levels > div { align-items:center; column-gap:72px; grid-template-columns:5fr 7fr; } .levels > div > img { height:620px; object-position:66% 50%; } }
+
+/* Female teacher */
+.ireland .female { padding-bottom:0; }
+.female > div { display:grid; }
+.female > div > div { background:var(--panel); border-radius:0 0 20px 20px; padding:clamp(26px,4vw,60px); }
+.ireland .female h2, .ireland .female > div > div > details > summary { color:#fff; }
+.ireland .female > div > div > p { color:#dbe7dd; font-size:1.08rem; }
+.female > div > img { border-radius:20px 20px 0 0; display:block; height:auto; object-fit:cover; order:-1; width:100%; }
+.female details { margin-top:14px; }
+.female details > div { background:#fff; border-radius:14px; margin-top:12px; padding:20px 22px 8px; }
+.gold { align-items:center; background:var(--accent); border-radius:10px; color:#052c1f; display:inline-flex; font-weight:650; gap:10px; justify-content:center; margin-top:10px; min-height:54px; padding:0 24px; text-decoration:none; }
+.gold:hover { background:#fff; }
+.ireland .female a:focus-visible, .ireland .message a:focus-visible, .ireland .year summary:focus-visible, .ireland .female summary:focus-visible { outline-color:var(--accent); }
+@media (min-width:1001px) { .female > div { grid-template-columns:5fr 7fr; } .female > div > div { border-radius:20px 0 0 20px; display:flex; flex-direction:column; align-items:flex-start; justify-content:center; min-height:540px; } .female > div > img { border-radius:0 20px 20px 0; height:100%; order:0; } }
+@media (max-width:700px) { .gold { width:100%; } }
+
+/* First week */
+.ireland .start { padding-bottom:var(--space); padding-top:var(--space); }
+.start ol { display:grid; gap:14px; list-style:none; margin:30px 0 24px; padding:0; }
+.start ol > li { border:1px solid var(--rule); border-radius:16px; display:grid; gap:0 18px; grid-template-columns:48px 1fr; padding:20px; }
+.start ol > li > span { align-items:center; background:var(--tint); border-radius:12px; color:var(--green); display:flex; grid-row:1 / 3; height:48px; justify-content:center; width:48px; }
+.ireland .start ol p { line-height:1.5; margin:0; }
+@media (min-width:640px) { .start ol { grid-template-columns:1fr 1fr; } }
+@media (min-width:1001px) { .start ol { border:1px solid var(--rule); border-radius:20px; gap:0; grid-template-columns:repeat(4,1fr); } .start ol > li { border:0; border-radius:0; display:block; padding:30px 28px 34px; } .start ol > li + li { border-left:1px solid var(--rule); } .start ol > li > span { margin-bottom:26px; } }
+
+.ask { margin-top:8px; } .ask > a { margin-top:4px; }
+
+.ireland .final { background:var(--tint); padding-bottom:var(--space); }
+.final > div { display:grid; }
+.final > div > div { background:var(--panel); border-radius:0 0 20px 20px; padding:clamp(28px,4vw,64px); }
+.ireland .final h2 { color:#fff; } .ireland .final p { color:#dbe7dd; font-size:1.08rem; }
+.final a[href="#trial"] { background:var(--accent); color:#052c1f; } .final a[href="#trial"]:hover { background:#fff; }
+.final > div > img { border-radius:20px 20px 0 0; display:block; height:auto; object-fit:cover; order:-1; width:100%; }
+@media (min-width:1001px) { .final > div { grid-template-columns:1fr 1fr; } .final > div > div { align-self:stretch; border-radius:20px 0 0 20px; display:flex; flex-direction:column; justify-content:center; } .final > div > img { border-radius:0 20px 20px 0; height:440px; object-position:50% 62%; order:0; } }
+
+.ireland > section[aria-labelledby="country-policy-heading"] { padding-top:0; }
